@@ -1,7 +1,7 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-11-27 14:50",
+  "updated_at": "2026-11-30 14:34",
   "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现",
   "items": [
     {
@@ -2643,7 +2643,7 @@
       "title": "长盈通：CPO光模块/光引擎/硅光芯片封装/海外产能布局/投资者关系",
       "url": "https://www.yoec.com.cn",
       "time": "2026-11-27"
-},
+    },
     {
       "theme": "人形机器人·华为生态链",
       "company": "",
@@ -3463,6 +3463,396 @@
       "title": "工信部公告：平板玻璃 玻璃纤维 耐火材料行业生产线名单公告",
       "url": "https://www.glass.com.cn/glassnews/newsinfo_283337.html",
       "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国AGV网",
+      "site": "https://www.chinaagv.com",
+      "title": "凯傲集团&英伟达 | 共探智慧物流新未来",
+      "url": "https://www.chinaagv.com/news/detail/202408/31201.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国AGV网",
+      "site": "https://www.chinaagv.com",
+      "title": "Stability AI 首席执行官 Emad Mostaque 预测：5年后将不再有程序员",
+      "url": "https://www.chinaagv.com/news/detail/202402/29497.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国AGV网",
+      "site": "https://www.chinaagv.com",
+      "title": "《The Gazette》：“杀手机器人”即将来临，联合国对此感到担忧",
+      "url": "https://www.chinaagv.com/news/detail/202401/29257.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "智能制造网",
+      "site": "https://www.gkzhan.com",
+      "title": "我国智能SAR卫星成功入轨 太空算力再进一步",
+      "url": "https://www.gkzhan.com/news/detail/197947.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "智能制造网",
+      "site": "https://www.gkzhan.com",
+      "title": "5000张英伟达GPU！微盟4.3亿元算力采购计划出炉",
+      "url": "https://www.gkzhan.com/news/detail/197953.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "智能制造网",
+      "site": "https://www.gkzhan.com",
+      "title": "最新消息！三星首款自研人形机器人明年1月亮相",
+      "url": "https://www.gkzhan.com/news/detail/197950.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机床工具工业协会",
+      "site": "https://www.cmtba.org.cn",
+      "title": "高端机床装备应用验证平台启动会暨年度工作会顺利召开",
+      "url": "https://www.cmtba.org.cn/web/202611/10759.html",
+      "time": "2026-11-17"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "河南省机器人与数控机床行业协会",
+      "site": "https://www.henanjiqiren.com",
+      "title": "AI赋能企业降本增效 协会第四期专题沙龙成功举办",
+      "url": "https://www.topnews.cn/news/1451DEED43BB4B76",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工业新闻网",
+      "site": "https://www.chinaindustrynews.com",
+      "title": "中国工业报社：权威媒体矩阵覆盖工业全领域 新媒体用户触达1793万人",
+      "url": "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%B7%A5%E4%B8%9A%E6%8A%A5%E7%A4%BE",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "",
+      "kind": "industry",
+      "source": "中国新闻技术工作者联合会",
+      "site": "https://www.capt.cn",
+      "title": "关于《中国传媒科技创新报告（2026）：AI赋能主流媒体系统性变革》的订购通知",
+      "url": "https://www.capt.cn/xhdt/3174.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "",
+      "kind": "industry",
+      "source": "中国新闻技术工作者联合会",
+      "site": "https://www.capt.cn",
+      "title": "中国新闻技术工作者联合会成为全球媒体人工智能标准共建计划首批共建伙伴",
+      "url": "https://www.capt.cn/xhdt/3171.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "",
+      "kind": "industry",
+      "source": "中国新闻技术工作者联合会",
+      "site": "https://www.capt.cn",
+      "title": "数智出版发展交流会暨出版数智技术分会第二届一次会议成功举办",
+      "url": "https://www.capt.cn/xhdt/3167.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "",
+      "kind": "industry",
+      "source": "网经社 AI台",
+      "site": "https://www.ec100.cn",
+      "title": "【网经社AI科普】MiMo AI:小米推出的端云协同大模型 深度融入人车家全生态",
+      "url": "https://www.ec100.cn/detail--6666208.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "",
+      "kind": "industry",
+      "source": "中国玻璃纤维工业协会",
+      "site": "https://www.cficia.com",
+      "title": "运行快报（60）：8月我国玻纤及制品出口量实现同比、环比双增",
+      "url": "https://www.cficia.com/page67?article_id=2631",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "",
+      "kind": "industry",
+      "source": "中国玻璃纤维工业协会",
+      "site": "https://www.cficia.com",
+      "title": "AI市场需求带动行业效益持续改善 科技创新驱动高质量发展任重道远 ——2026年半年报",
+      "url": "https://www.cficia.com/page67?article_id=2498",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "",
+      "kind": "industry",
+      "source": "中国玻璃纤维工业协会",
+      "site": "https://www.cficia.com",
+      "title": "云天化国际复材2026年客户交流会在重庆召开 协会应邀出席",
+      "url": "https://www.cficia.com/page73?article_id=2650",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "",
+      "kind": "industry",
+      "source": "中玻网 中国玻璃网",
+      "site": "https://www.glass.com.cn",
+      "title": "总投资3亿元，昭通首条高压玻璃绝缘子生产线在大关投产",
+      "url": "https://www.glass.com.cn/glassnews/newsinfo_293212.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "",
+      "kind": "industry",
+      "source": "中玻网 中国玻璃网",
+      "site": "https://www.glass.com.cn",
+      "title": "Kristal 配备 LiSEC 玻璃切割线的新标准",
+      "url": "https://www.glass.com.cn/glassnews/newsinfo_293191.html",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "展会收官｜盛会落幕，匠心不止",
+      "url": "https://mp.weixin.qq.com/s/-Q7TqWBC_6_KyN46rcC_7A",
+      "time": "2026-07-01"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "端午节｜粽香迎端午，清风叙安康",
+      "url": "https://mp.weixin.qq.com/s/eLN8r4DnnvGyLpcyl2cJ7A",
+      "time": "2026-06-19"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "邀请函｜CWIEME SHANGHAI 2026",
+      "url": "https://mp.weixin.qq.com/s/80oDFrvtj0Tcm7PeJ4IS4w",
+      "time": "2026-06-17"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "展会收官｜盛会落幕，匠心不止",
+      "url": "https://mp.weixin.qq.com/s/-Q7TqWBC_6_KyN46rcC_7A",
+      "time": "2026-07-01"
+    },
+    {
+      "theme": "自动化设备·高端装备",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "邀请函｜CWIEME SHANGHAI 2026",
+      "url": "https://mp.weixin.qq.com/s/80oDFrvtj0Tcm7PeJ4IS4w",
+      "time": "2026-06-17"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "拓斯达 300607",
+      "kind": "company",
+      "source": "拓斯达官网",
+      "site": "https://www.topstarltd.com",
+      "title": "拓斯达董事长吴丰礼：以AI之力，服务AI产业",
+      "url": "https://www.topstarltd.com/lang-cn/newsview/2539.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "拓斯达 300607",
+      "kind": "company",
+      "source": "拓斯达官网",
+      "site": "https://www.topstarltd.com",
+      "title": "TOPS DAY 2026：以AI服务AI，人形机器人等多项合作集中签约",
+      "url": "https://www.topstarltd.com/lang-cn/newsview/2538.html",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "拓斯达 300607",
+      "kind": "company",
+      "source": "拓斯达官网",
+      "site": "https://www.topstarltd.com",
+      "title": "从小时级调试到分钟级换产：拓斯达人形双臂机器人切入3C异形件分拣",
+      "url": "https://www.topstarltd.com/lang-cn/newsview/2536.html",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "拓斯达 300607",
+      "kind": "company",
+      "source": "拓斯达官网",
+      "site": "https://www.topstarltd.com",
+      "title": "拓斯达董事长吴丰礼：以AI之力，服务AI产业",
+      "url": "https://www.topstarltd.com/lang-cn/newsview/2539.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "拓斯达 300607",
+      "kind": "company",
+      "source": "拓斯达官网",
+      "site": "https://www.topstarltd.com",
+      "title": "TOPS DAY 2026：以AI服务AI，人形机器人等多项合作集中签约",
+      "url": "https://www.topstarltd.com/lang-cn/newsview/2538.html",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "恒而达 300946",
+      "kind": "company",
+      "source": "恒而达官网",
+      "site": "https://www.hengerda.com",
+      "title": "建设进度播报丨恒而达智能装备与新材料厂房及配套项目正式动土开工",
+      "url": "https://www.hengerda.com/info/146.html",
+      "time": "2026-10-27"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "恒而达 300946",
+      "kind": "company",
+      "source": "恒而达官网",
+      "site": "https://www.hengerda.com",
+      "title": "主场亮剑 双璧首发｜恒而达闪耀2026中国工博会 定义精密制造新坐标",
+      "url": "https://www.hengerda.com/info/144.html",
+      "time": "2026-10-16"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "恒而达 300946",
+      "kind": "company",
+      "source": "恒而达官网",
+      "site": "https://www.hengerda.com",
+      "title": "行进中国丨一家闽企的技术“长征”",
+      "url": "https://www.hengerda.com/info/139.html",
+      "time": "2026-08-05"
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "华海诚科 688535",
+      "kind": "company",
+      "source": "华海诚科官网",
+      "site": "https://www.hhck-em.com",
+      "title": "公司参加了SEMICON Taiwan 2013会展",
+      "url": "https://www.hhck-em.com/news_Detail.aspx?n_id=5726",
+      "time": "2013-09-04"
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "华海诚科 688535",
+      "kind": "company",
+      "source": "华海诚科官网",
+      "site": "https://www.hhck-em.com",
+      "title": "华海诚科研发出LED支架用白色环氧塑封料 打破国外垄断",
+      "url": "https://www.hhck-em.com/news_Detail.aspx?n_id=5721",
+      "time": "2013-11-13"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "宏和科技 603256",
+      "kind": "company",
+      "source": "宏和科技官网",
+      "site": "https://www.gracefabric.com",
+      "title": "织芯路，乘势AI | 宏和科技26周年庆典",
+      "url": "https://www.gracefabric.com/news_more.html?article_id=223",
+      "time": "2026-04-20"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "宏和科技 603256",
+      "kind": "company",
+      "source": "宏和科技官网",
+      "site": "https://www.gracefabric.com",
+      "title": "正青春，向未来 | 宏和科技25周年庆典",
+      "url": "https://www.gracefabric.com/news_more.html?article_id=221",
+      "time": "2025-04-24"
+    },
+    {
+      "theme": "玻璃玻纤·光伏封装",
+      "company": "宏和科技 603256",
+      "kind": "company",
+      "source": "宏和科技官网",
+      "site": "https://www.gracefabric.com",
+      "title": "成功打破国外垄断 | 宏和科技高端极薄布打响「上海品牌」",
+      "url": "https://www.gracefabric.com/news_more.html?article_id=213",
+      "time": "2024-06-18"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "城市传媒 600229",
+      "kind": "company",
+      "source": "城市传媒官网",
+      "site": "https://www.citymedia.cn",
+      "title": "“青少年科普和创新文化传播平台”获评“王选新闻科学技术奖”",
+      "url": "https://www.citymedia.cn/news/company/detail/557.html",
+      "time": "2026-10-08"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "城市传媒 600229",
+      "kind": "company",
+      "source": "城市传媒官网",
+      "site": "https://www.citymedia.cn",
+      "title": "城市传媒文化科技融合再结硕果",
+      "url": "https://www.citymedia.cn/news/company/detail/552.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "城市传媒 600229",
+      "kind": "company",
+      "source": "城市传媒官网",
+      "site": "https://www.citymedia.cn",
+      "title": "城市传媒荣膺第十五届“全国文化企业30强”提名企业",
+      "url": "https://www.citymedia.cn/news/company/detail/554.html",
+      "time": "2026-06-07"
     }
   ]
 }

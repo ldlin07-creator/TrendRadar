@@ -1,214 +1,214 @@
 {
-  "updated_at": "2026-11-30 13:01",
-  "source": "通达信涨停MCP(tdx_screener) | 今日涨停共161只 显示前30只 | 2026-11-30 | 桥接写入",
+  "updated_at": "2026-11-30 14:07",
+  "source": "通达信涨停MCP(tdx_screener) | 今日涨停共170只 显示前30只 | 2026-11-30 | 桥接写入",
   "items": [
     {
-      "title": "常山北明 涨停（非周期股/国企改革/信创/软件服务）3天3板",
+      "title": "常山北明 涨停（非周期股.国企改革.信创.软件服务）3天3板",
       "pub": "2026-11-30",
       "url": "https://guba.eastmoney.com/list,000158.html",
       "source": "通达信涨停",
       "rank": 1
     },
     {
-      "title": "拓维信息 涨停（非周期股/云服务/电商概念）3天3板",
+      "title": "拓维信息 涨停（非周期股.云服务.电商概念）3天3板",
       "pub": "2026-11-30",
       "url": "https://guba.eastmoney.com/list,002261.html",
       "source": "通达信涨停",
       "rank": 2
     },
     {
-      "title": "润和软件 20%涨停（人形机器人/非周期股）2天2板",
+      "title": "华胜天成 涨停（非周期股.芯片.云服务.人工智能）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,300339.html",
+      "url": "https://guba.eastmoney.com/list,600410.html",
       "source": "通达信涨停",
       "rank": 3
     },
     {
-      "title": "华胜天成 涨停（非周期股/芯片/云服务/人工智能）2天2板",
+      "title": "证通电子 涨停（芯片.云服务.人工智能.机器人概念.绿色照明）4天4板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,600410.html",
+      "url": "https://guba.eastmoney.com/list,002197.html",
       "source": "通达信涨停",
       "rank": 4
     },
     {
-      "title": "证通电子 涨停（芯片/云服务/人工智能/机器人概念/绿色照明）4天4板",
+      "title": "润和软件 20%涨停（人形机器人.非周期股）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002197.html",
+      "url": "https://guba.eastmoney.com/list,300339.html",
       "source": "通达信涨停",
       "rank": 5
     },
     {
-      "title": "长盈精密 20%涨停（非周期股/芯片/机器人概念）1天1板",
+      "title": "兆易创新 涨停（存储芯片.人形机器人.非周期股）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,300115.html",
+      "url": "https://guba.eastmoney.com/list,603986.html",
       "source": "通达信涨停",
       "rank": 6
     },
     {
-      "title": "长电科技 涨停（存储芯片/非周期股）2天2板",
+      "title": "长电科技 涨停（存储芯片.非周期股）2天2板",
       "pub": "2026-11-30",
       "url": "https://guba.eastmoney.com/list,600584.html",
       "source": "通达信涨停",
       "rank": 7
     },
     {
-      "title": "拓斯达 20%涨停（人形机器人/人工智能/自动化设备/机器人概念/飞行汽车）1天1板",
+      "title": "长盈精密 20%涨停（非周期股.芯片.机器人概念）1天1板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,300607.html",
+      "url": "https://guba.eastmoney.com/list,300115.html",
       "source": "通达信涨停",
       "rank": 8
     },
     {
-      "title": "埃斯顿 涨停（人形机器人/自动化设备/机器人概念/专精特新/农机）1天1板",
+      "title": "海宁皮城 涨停（商业物业经营.国企改革.养老概念）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002747.html",
+      "url": "https://guba.eastmoney.com/list,002344.html",
       "source": "通达信涨停",
       "rank": 9
     },
     {
-      "title": "海宁皮城 涨停（商业物业经营/国企改革/养老概念）2天2板",
+      "title": "拓斯达 20%涨停（人形机器人.人工智能.自动化设备.机器人概念.飞行汽车）1天1板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002344.html",
+      "url": "https://guba.eastmoney.com/list,300607.html",
       "source": "通达信涨停",
       "rank": 10
     },
     {
-      "title": "万向钱潮 涨停（储能/人形机器人/机器人概念/小米概念/尾气治理）1天1板",
+      "title": "光迅科技 涨停（非周期股.新进指标股.通信设备）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,000559.html",
+      "url": "https://guba.eastmoney.com/list,002281.html",
       "source": "通达信涨停",
       "rank": 11
     },
     {
-      "title": "沈阳机床 涨停（国企改革/通用设备/新型工业化/金融租赁）1天1板",
+      "title": "华正新材 涨停（芯片.储能.元器件.华为概念.回购计划.MiniLED）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,000410.html",
+      "url": "https://guba.eastmoney.com/list,603186.html",
       "source": "通达信涨停",
       "rank": 12
     },
     {
-      "title": "天源迪科 20%涨停（机器人概念/信创/人工智能）2天2板",
+      "title": "天源迪科 20%涨停（机器人概念.信创.人工智能）2天2板",
       "pub": "2026-11-30",
       "url": "https://guba.eastmoney.com/list,300047.html",
       "source": "通达信涨停",
       "rank": 13
     },
     {
-      "title": "慧博云通 20%涨停（芯片/信创/人工智能/华为概念/软件服务/财税数字化）2天2板",
+      "title": "慧博云通 20%涨停（芯片.信创.人工智能.华为概念.软件服务.财税数字化）2天2板",
       "pub": "2026-11-30",
       "url": "https://guba.eastmoney.com/list,301316.html",
       "source": "通达信涨停",
       "rank": 14
     },
     {
-      "title": "光迅科技 涨停（非周期股/新进指标股/通信设备）2天2板",
+      "title": "沈阳机床 涨停（国企改革.通用设备.新型工业化.金融租赁）1天1板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002281.html",
+      "url": "https://guba.eastmoney.com/list,000410.html",
       "source": "通达信涨停",
       "rank": 15
     },
     {
-      "title": "华正新材 涨停（芯片/储能/元器件/华为概念/回购计划/MiniLED）2天2板",
+      "title": "四川长虹 涨停（非周期股.芯片.国企改革.机器人概念）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,603186.html",
+      "url": "https://guba.eastmoney.com/list,600839.html",
       "source": "通达信涨停",
       "rank": 16
     },
     {
-      "title": "四川长虹 涨停（非周期股/芯片/国企改革/机器人概念）2天2板",
+      "title": "兴森科技 涨停（存储芯片.CPO概念.非周期股）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,600839.html",
+      "url": "https://guba.eastmoney.com/list,002436.html",
       "source": "通达信涨停",
       "rank": 17
     },
     {
-      "title": "九阳股份 涨停（电商概念/小家电/机器人概念/净水概念/大豆）1天1板",
+      "title": "华工科技 涨停（存储芯片.非周期股）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002242.html",
+      "url": "https://guba.eastmoney.com/list,000988.html",
       "source": "通达信涨停",
       "rank": 18
     },
     {
-      "title": "文投控股 涨停（国企改革/影视院线/网络直播/冬奥纪念品/前期暴炒股）5天2板",
+      "title": "光洋股份 涨停（人形机器人.专项贷款.国企改革.机器人概念）6天4板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,600715.html",
+      "url": "https://guba.eastmoney.com/list,002708.html",
       "source": "通达信涨停",
       "rank": 19
     },
     {
-      "title": "移远通信 涨停（非周期股/芯片/电商概念/机器人概念）6天3板",
+      "title": "中嘉博创 涨停（通信工程.东数西算.华为概念）3天3板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,603236.html",
+      "url": "https://guba.eastmoney.com/list,000889.html",
       "source": "通达信涨停",
       "rank": 20
     },
     {
-      "title": "通宇通讯 涨停（储能/CPO概念/华为概念/一带一路/光通信/通信设备）1天1板",
+      "title": "深圳华强 涨停（存储芯片.CPO概念）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002792.html",
+      "url": "https://guba.eastmoney.com/list,000062.html",
       "source": "通达信涨停",
       "rank": 21
     },
     {
-      "title": "兴森科技 涨停（存储芯片/CPO概念/非周期股）2天2板",
+      "title": "德明利 涨停（存储芯片.CPO概念.非周期股）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002436.html",
+      "url": "https://guba.eastmoney.com/list,001309.html",
       "source": "通达信涨停",
       "rank": 22
     },
     {
-      "title": "中嘉博创 涨停（通信工程/东数西算/华为概念）3天3板",
+      "title": "移远通信 涨停（非周期股.芯片.电商概念.机器人概念）6天3板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,000889.html",
+      "url": "https://guba.eastmoney.com/list,603236.html",
       "source": "通达信涨停",
       "rank": 23
     },
     {
-      "title": "光洋股份 涨停（人形机器人/专项贷款/国企改革/机器人概念）6天4板",
+      "title": "万向钱潮 涨停（储能.人形机器人.机器人概念.小米概念.尾气治理）1天1板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002708.html",
+      "url": "https://guba.eastmoney.com/list,000559.html",
       "source": "通达信涨停",
       "rank": 24
     },
     {
-      "title": "深圳华强 涨停（存储芯片/CPO概念）2天2板",
+      "title": "埃斯顿 涨停（人形机器人.自动化设备.机器人概念.专精特新.农机）1天1板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,000062.html",
+      "url": "https://guba.eastmoney.com/list,002747.html",
       "source": "通达信涨停",
       "rank": 25
     },
     {
-      "title": "荣联科技 涨停（华为算力/国企改革/信创）7天5板",
+      "title": "神州数码 涨停（存储芯片.非周期股）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,002642.html",
+      "url": "https://guba.eastmoney.com/list,000034.html",
       "source": "通达信涨停",
       "rank": 26
     },
     {
-      "title": "福莱新材 涨停（人形机器人/物理AI/塑料/机器人概念/华为概念/股东减持）1天1板",
+      "title": "华丰科技 20%涨停（人形机器人.非周期股.机器人概念）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,605488.html",
+      "url": "https://guba.eastmoney.com/list,688629.html",
       "source": "通达信涨停",
       "rank": 27
     },
     {
-      "title": "神州数码 涨停（存储芯片/非周期股）2天2板",
+      "title": "文投控股 涨停（国企改革.影视院线.网络直播.冬奥纪念品.前期暴炒股）5天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,000034.html",
+      "url": "https://guba.eastmoney.com/list,600715.html",
       "source": "通达信涨停",
       "rank": 28
     },
     {
-      "title": "三佳科技 涨停（芯片/先进封装/国企改革/机器人概念/无人餐厅）3天3板",
+      "title": "长飞光纤 涨停（光纤概念.特高压）2天2板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,600520.html",
+      "url": "https://guba.eastmoney.com/list,601869.html",
       "source": "通达信涨停",
       "rank": 29
     },
     {
-      "title": "凡拓数创 20%涨停（物理AI/人工智能/机器人概念/虚拟数字人）1天1板",
+      "title": "荣联科技 涨停（华为算力.国企改革.信创）7天5板",
       "pub": "2026-11-30",
-      "url": "https://guba.eastmoney.com/list,301313.html",
+      "url": "https://guba.eastmoney.com/list,002642.html",
       "source": "通达信涨停",
       "rank": 30
     }

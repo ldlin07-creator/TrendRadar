@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 13:01",
-  "source": "通达信问达新闻MCP(wenda_news_query) | 近7日(2026-11-23至2026-11-30) | 8大题材合计31条 | 桥接写入",
+  "updated_at": "2026-11-30 14:07",
+  "source": "通达信问达新闻MCP(wenda_news_query) | 近7日(2026-11-23至2026-11-30) | 8大题材合计32条 | 桥接写入",
   "items": [
     {
       "title": "异动快报：方正电机（002196）11月25日9点32分触及涨停板",
@@ -99,42 +99,42 @@
       "rank": 1
     },
     {
-      "title": "半导体基板设备交期延长近4倍 ，半导体设备ETF广发（560780）标的指数涨超7%，成交额快速突破3.7亿元",
-      "time": "2026-11-30 11:27:13",
-      "url": "https://m.21jingji.com/article/20261130/herald/3ca222e0d1c779499fee251e6b2c0e54.html",
-      "source": "21世纪经济报道",
-      "theme": "半导体·设备材料",
-      "rank": 2
-    },
-    {
       "title": "AI存储需求预期重新升温，南方基金旗下半导体ETF南方(159325)交投活跃、标的指数涨势延续超4%",
       "time": "2026-11-30 11:02:42",
       "url": "https://www.cls.cn/detail/2547776",
       "source": "财联社",
       "theme": "半导体·设备材料",
+      "rank": 2
+    },
+    {
+      "title": "半导体芯片产业链全线大涨，AI算力与端侧应用共振",
+      "time": "2026-11-30 11:00:53",
+      "url": "https://www.cls.cn/detail/2547767",
+      "source": "财联社",
+      "theme": "半导体·设备材料",
       "rank": 3
     },
     {
-      "title": "半导体板块高开领涨市场，半导体设备ETF易方达（159558）标的指数涨超6%",
-      "time": "2026-11-30 10:14:15",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1055468",
-      "source": "21世纪经济报道",
+      "title": "国产替代逻辑强,半导体产业链表现活跃",
+      "time": "2026-11-30 10:50:00",
+      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261130825",
+      "source": "经济通",
       "theme": "半导体·设备材料",
       "rank": 4
     },
     {
-      "title": "华为昇腾950开启海外商用，国产算力提速与半导体自主可控共振，半导体设备ETF万家（159327）标的指数涨6.05%，前一交易日涨17.4%",
-      "time": "2026-11-30 10:08:52",
-      "url": "https://tongbicapital.com/article/detail?id=1482793",
-      "source": "同壁财经",
+      "title": "半导体板块盘初上涨，金海通2连板",
+      "time": "2026-11-30 09:36:17",
+      "url": "https://m.21jingji.com/timeline/29705240f1d115f87832b9e0431d4a81.html",
+      "source": "21世纪经济报道",
       "theme": "半导体·设备材料",
       "rank": 5
     },
     {
-      "title": "人形机器人迎国内外密集催化：特斯拉Optimus量产提速，鸿蒙具身智能系统上新，机器人ETF万家（560630）标的指数涨6.63%",
-      "time": "2026-11-30 12:57:17",
-      "url": "https://tongbicapital.com/article/detail?id=1482955",
-      "source": "同壁财经",
+      "title": "异动快报：田中精机（300461）11月30日14点0分触及涨停板",
+      "time": "2026-11-30 14:05:33",
+      "url": "https://stock.stockstar.com/RB2026113000014502.shtml",
+      "source": "证券之星",
       "theme": "自动化设备·高端装备",
       "rank": 1
     },
