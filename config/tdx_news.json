@@ -1,285 +1,285 @@
 {
-  "updated_at": "2026-11-27 14:45",
-  "source": "通达信问达新闻查询(wenda_news_query) | 7主题×5条/主题 | 7日回溯(2026-11-20至2026-11-27)",
+  "updated_at": "2026-11-30 11:22",
+  "source": "通达信问达新闻查询(wenda_news_query) | 7主题×5条/主题 | 7日回溯(2026-11-23至2026-11-30) | 今日新增数据为主",
   "items": [
     {
-      "theme": "半导体·靶材",
-      "title": "多只上证科创板半导体材料设备主题指数ETF涨停",
-      "time": "2026-11-27 14:31:43",
-      "url": "https://www.stcn.com/article/detail/4356937.html",
+      "theme": "人形机器人",
+      "title": "拓斯达20%涨停领涨人形机器人板块 机构看好具身智能产业化落地",
+      "time": "2026-11-30 10:15:33",
+      "url": "https://www.cls.cn/detail/2547780",
+      "source": "财联社",
+      "rank": 1
+    },
+    {
+      "theme": "人形机器人",
+      "title": "万向钱潮涨停：机器人业务为第三大战略板块 预计2026年建成机器人专用轴承产能120万套",
+      "time": "2026-11-30 10:58:03",
+      "url": "https://www.cls.cn/detail/2547782",
+      "source": "财联社",
+      "rank": 2
+    },
+    {
+      "theme": "人形机器人",
+      "title": "光洋股份拟10亿建设新能源汽车及机器人精密零部件项目 已获小鹏飞行汽车定点",
+      "time": "2026-11-30 09:30:48",
+      "url": "https://www.stcn.com/article/detail/4357001.html",
+      "source": "证券时报",
+      "rank": 3
+    },
+    {
+      "theme": "人形机器人",
+      "title": "王兴兴：5-10年内中国机器人产量或超汽车 年产量超2000万台 多只机器人概念股涨停",
+      "time": "2026-11-30 09:25:00",
+      "url": "https://www.stcn.com/article/detail/4356998.html",
+      "source": "证券时报",
+      "rank": 4
+    },
+    {
+      "theme": "人形机器人",
+      "title": "五洲新春：RV减速器轴承和谐波减速器轴承已送样南高齿、来福谐波等头部客户",
+      "time": "2026-11-30 10:48:48",
+      "url": "https://www.cls.cn/detail/2547785",
+      "source": "财联社",
+      "rank": 5
+    },
+    {
+      "theme": "华为概念",
+      "title": "常山北明3天3板：全资子公司北明软件是华为重要核心战略合作伙伴 数通IT产品五钻交付能力",
+      "time": "2026-11-30 09:25:00",
+      "url": "https://www.cls.cn/detail/2547770",
+      "source": "财联社",
+      "rank": 1
+    },
+    {
+      "theme": "华为概念",
+      "title": "拓维信息3天3板：开源鸿蒙核心共建单位 华为昇腾整机首批合作伙伴 深度参与多地智算中心建设",
+      "time": "2026-11-30 09:25:00",
+      "url": "https://www.stcn.com/article/detail/4356995.html",
+      "source": "证券时报",
+      "rank": 2
+    },
+    {
+      "theme": "华为概念",
+      "title": "慧博云通20%涨停：拟收购宝德计算65.47%股份 实现软硬一体化延伸 基于鲲鹏昇腾全栈算力产品",
+      "time": "2026-11-30 09:31:45",
+      "url": "https://www.cls.cn/detail/2547773",
+      "source": "财联社",
+      "rank": 3
+    },
+    {
+      "theme": "华为概念",
+      "title": "中嘉博创3天3板：全资子公司经营范围含算力销售 通信网络维护服务三大运营商及中国铁塔",
+      "time": "2026-11-30 09:25:00",
+      "url": "https://www.stcn.com/article/detail/4356992.html",
+      "source": "证券时报",
+      "rank": 4
+    },
+    {
+      "theme": "华为概念",
+      "title": "荣联科技7天5板：中选存储设备集采项目预计成交8.49亿 广东省算力发展十五五规划印发",
+      "time": "2026-11-30 09:25:00",
+      "url": "https://www.cls.cn/detail/2547778",
+      "source": "财联社",
+      "rank": 5
+    },
+    {
+      "theme": "先进封装",
+      "title": "三佳科技3天3板：主营半导体封装装备 完成众合半导体控制权收购 国内少数具备180T/200T塑封机量产能力",
+      "time": "2026-11-30 09:25:00",
+      "url": "https://www.stcn.com/article/detail/4356989.html",
       "source": "证券时报",
       "rank": 1
     },
     {
-      "theme": "半导体·靶材",
-      "title": "广东印发算力发展规划，南方基金旗下低费率产品半导体ETF南方（159325）盘中活跃",
-      "time": "2026-11-27 14:24:31",
-      "url": "https://www.cls.cn/detail/2546440",
+      "theme": "先进封装",
+      "title": "华海诚科20%涨停：颗粒状环氧塑封料(GMC)可用于HBM封装 SK海力士混合键合设备订单落地",
+      "time": "2026-11-30 09:34:40",
+      "url": "https://www.cls.cn/detail/2547788",
       "source": "财联社",
       "rank": 2
     },
     {
-      "theme": "半导体·靶材",
-      "title": "ETF异动 易方达亚洲半导体ETF(03486)午后涨近11% 风偏修复叠加监管强力稳市 全球半导体供应链共振回暖",
-      "time": "2026-11-27 14:19:36",
-      "url": "http://www.zhitongcaijing.com/content/detail/1529872.html",
-      "source": "智通财经",
-      "rank": 3
-    },
-    {
-      "theme": "半导体·靶材",
-      "title": "半导体产业链领涨，半导体设备ETF、科创半导体设备ETF涨超8%",
-      "time": "2026-11-27 12:15:29",
-      "url": "https://www.gelonghui.com/news/5364330",
-      "source": "格隆汇",
-      "rank": 4
-    },
-    {
-      "theme": "半导体·靶材",
-      "title": "台积电、中芯国际财报验证全球半导体需求强度，半导体设备ETF万家（159327）标的指数涨4.68%",
-      "time": "2026-11-24 10:32:29",
-      "url": "https://tongbicapital.com/article/detail?id=1475792",
-      "source": "同壁财经",
-      "rank": 5
-    },
-    {
-      "theme": "半导体·长鑫存储概念",
-      "title": "国产算力进入新阶段、自主可控与需求放量双轮驱动，科创综指ETF南方(589660)标的指数盘中涨近4%",
-      "time": "2026-11-27 14:29:01",
-      "url": "https://www.cls.cn/detail/2546451",
+      "theme": "先进封装",
+      "title": "兴森科技涨停：FCBGA封装基板可用于HBM存储封装 国内本土IC封装基板行业先行者",
+      "time": "2026-11-30 09:46:42",
+      "url": "https://www.cls.cn/detail/2547790",
       "source": "财联社",
-      "rank": 1
-    },
-    {
-      "theme": "半导体·长鑫存储概念",
-      "title": "11月27日中电鑫龙（002298）股票异动解析",
-      "time": "2026-11-27 11:56:52",
-      "url": "https://www.jiuyangongshe.com/action/detail/2gwjr3jyqr4",
-      "source": "韭研公社APP",
-      "rank": 2
-    },
-    {
-      "theme": "半导体·长鑫存储概念",
-      "title": "易方达芯片ETF：存储超级周期从“涨价”走向“断供”，芯片板块的定价逻辑正在被重写",
-      "time": "2026-11-27 10:06:23",
-      "url": "https://www.popcj.com/songta/662611739938",
-      "source": "泡财经",
       "rank": 3
     },
     {
-      "theme": "半导体·长鑫存储概念",
-      "title": "财联社11月26日电，全球芯片LOF(501225)将于2026年11月27日开市起至当日10:30停牌",
-      "time": "2026-11-26 19:34:17",
-      "url": "https://www.cls.cn/detail/2545754",
-      "source": "财联社",
-      "rank": 4
-    },
-    {
-      "theme": "半导体·长鑫存储概念",
-      "title": "11月26日中电鑫龙（002298）股票异动解析",
-      "time": "2026-11-26 15:21:12",
-      "url": "https://www.jiuyangongshe.com/action/detail/2zcgg8gdb02",
-      "source": "韭研公社APP",
-      "rank": 5
-    },
-    {
-      "theme": "半导体·高带宽存储器HBM",
-      "title": "海外算力供给收紧，国产HBM方案披露，科创创业人工智能ETF永赢（159141）布局算力产业链",
-      "time": "2026-11-27 12:08:42",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1053292",
-      "source": "21世纪经济报道",
-      "rank": 1
-    },
-    {
-      "theme": "半导体·高带宽存储器HBM",
-      "title": "兆科眼科-B（06622.HK）11月26日回购16,500股",
-      "time": "2026-11-27 09:21:56",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 2
-    },
-    {
-      "theme": "半导体·高带宽存储器HBM",
-      "title": "北京同仁堂科技发展股份有限公司（01666.HK）拟修订公司章程并召开临时股东会",
-      "time": "2026-11-26 17:04:19",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 3
-    },
-    {
-      "theme": "半导体·高带宽存储器HBM",
-      "title": "Benchmark Bankshares（BMBN.US）宣布半年度股息每股0.52美元，较此前增加4%",
-      "time": "2026-11-24 23:31:19",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 4
-    },
-    {
-      "theme": "半导体·高带宽存储器HBM",
-      "title": "健倍苗苗（02161.HK）建议分拆保济元和独立上市 记录日期定于12月7日",
-      "time": "2026-11-23 22:34:09",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 5
-    },
-    {
-      "theme": "半导体·光芯片硅光",
-      "title": "电力设备股板块走强 亿华通（02402）涨近15% “十五五”电网投资有望突破5万亿",
-      "time": "2026-11-27 14:34:38",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 1
-    },
-    {
-      "theme": "半导体·光芯片硅光",
-      "title": "芯片股走强 芯碁微装（09630）涨11.00%、长光辰芯（03277）涨7.56%",
-      "time": "2026-11-27 10:24:09",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 2
-    },
-    {
-      "theme": "半导体·光芯片硅光",
-      "title": "【券商聚焦】国海证券：硅光技术成AI算力核心底座 维持电子推荐",
-      "time": "2026-11-25 16:13:19",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 3
-    },
-    {
-      "theme": "半导体·光芯片硅光",
-      "title": "光通信板块午后走强 剑桥科技（06166）涨超9% 机构看好中国光通信的长期发展趋势",
-      "time": "2026-11-23 14:23:25",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 4
-    },
-    {
-      "theme": "半导体·光芯片硅光",
-      "title": "长光辰芯（03277.HK）将于12月10日召开临时股东会 审议持续关连交易上限及董事委任",
-      "time": "2026-11-20 23:03:29",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "rank": 5
-    },
-    {
-      "theme": "半导体·电子化学品材料",
-      "title": "甬矽电子盘中涨停",
-      "time": "2026-11-27 14:32:59",
-      "url": "https://www.stcn.com/article/detail/4356979.html",
+      "theme": "先进封装",
+      "title": "隔夜费城半导体指数大涨14% 创2025年以来最大单日涨幅 带动先进封装产业链共振",
+      "time": "2026-11-30 09:30:00",
+      "url": "https://www.stcn.com/article/detail/4356985.html",
       "source": "证券时报",
-      "rank": 1
-    },
-    {
-      "theme": "半导体·电子化学品材料",
-      "title": "三友化工(600409)：年产10万吨电池级碳酸钠项目产品已能够供应下游钠电正极材料企业生产应用",
-      "time": "2026-11-26 17:50:06",
-      "url": "https://www.gelonghui.com/news/5363616",
-      "source": "格隆汇",
-      "rank": 2
-    },
-    {
-      "theme": "半导体·电子化学品材料",
-      "title": "翰博高新：构建“显示材料+半导体材料”双轮驱动格局",
-      "time": "2026-11-25 18:57:10",
-      "url": "https://m.21jingji.com/timeline/3c1f8906621820f28a3a032f93102ec9.html",
-      "source": "21世纪经济报道",
-      "rank": 3
-    },
-    {
-      "theme": "半导体·电子化学品材料",
-      "title": "联盛化学：“52.6万吨/年电子和专用化学品改建项目(一期)”主体已基本建成",
-      "time": "2026-11-23 20:07:24",
-      "url": "https://m.21jingji.com/timeline/d1b6f45f242648f1e8c1b822966572f3.html",
-      "source": "21世纪经济报道",
       "rank": 4
     },
     {
-      "theme": "半导体·电子化学品材料",
-      "title": "联盛化学：公司电子化学品和化妆品业务增速相对较快",
-      "time": "2026-11-23 20:07:24",
-      "url": "https://m.21jingji.com/timeline/0ef46c559cdd0c81509ab99d1eef1c77.html",
-      "source": "21世纪经济报道",
+      "theme": "先进封装",
+      "title": "通富微电/长电科技/华天科技等封测龙头受益HBM/先进封装需求爆发 机构密集调研",
+      "time": "2026-11-27 14:30:00",
+      "url": "https://www.cls.cn/detail/2546500",
+      "source": "财联社",
       "rank": 5
     },
     {
-      "theme": "半导体·国家大基金持股",
-      "title": "科创创新药ETF国泰（589720）11月26日融资净买入710.88万元",
-      "time": "2026-11-27 09:16:35",
-      "url": "https://tongbicapital.com/article/detail?id=1479813",
-      "source": "同壁财经",
+      "theme": "CPO",
+      "title": "光迅科技涨停：联合思科推出1.6T硅光模块 发布OCS全光交换机 字节跳动重要客户",
+      "time": "2026-11-30 09:32:12",
+      "url": "https://www.cls.cn/detail/2547784",
+      "source": "财联社",
       "rank": 1
     },
     {
-      "theme": "半导体·国家大基金持股",
-      "title": "政金债ETF富国（511520）11月25日融资净买入604.96万元",
-      "time": "2026-11-26 09:16:58",
-      "url": "https://tongbicapital.com/article/detail?id=1478508",
-      "source": "同壁财经",
+      "theme": "CPO",
+      "title": "深圳华强涨停：华为海思全系列产品代理商 广东推进国产大模型昇腾算子库生态体系构建",
+      "time": "2026-11-30 09:30:00",
+      "url": "https://www.stcn.com/article/detail/4356980.html",
+      "source": "证券时报",
       "rank": 2
     },
     {
-      "theme": "半导体·国家大基金持股",
-      "title": "十年国债ETF国泰（511260）11月24日融资净买入799.83万元",
-      "time": "2026-11-25 09:18:09",
-      "url": "https://tongbicapital.com/article/detail?id=1477171",
-      "source": "同壁财经",
+      "theme": "CPO",
+      "title": "华正新材涨停：Extreme Low-loss等级覆铜板已批量供货AI服务器/交换机/数据中心核心场景",
+      "time": "2026-11-30 09:30:31",
+      "url": "https://www.cls.cn/detail/2547786",
+      "source": "财联社",
       "rank": 3
     },
     {
-      "theme": "半导体·国家大基金持股",
-      "title": "半导体设备ETF国泰（159516）11月23日融资净买入2454.46万元",
-      "time": "2026-11-24 09:17:39",
-      "url": "https://tongbicapital.com/article/detail?id=1475638",
-      "source": "同壁财经",
+      "theme": "CPO",
+      "title": "Applied Optoelectronics宣布与超大规模数据中心客户签署多年长期协议 利好光模块出海龙头",
+      "time": "2026-11-28 10:00:00",
+      "url": "https://www.stcn.com/article/detail/4356500.html",
+      "source": "证券时报",
       "rank": 4
     },
     {
-      "theme": "半导体·国家大基金持股",
-      "title": "半导体设备ETF国泰（159516）11月19日融资净买入1.4亿元，居全市场ETF前列",
-      "time": "2026-11-20 09:17:41",
-      "url": "https://tongbicapital.com/article/detail?id=1468909",
-      "source": "同壁财经",
+      "theme": "CPO",
+      "title": "天孚通信/中际旭创/新易盛等光模块龙头800G/1.6T产品放量节奏加快 机构看好CPO产业化",
+      "time": "2026-11-26 14:20:00",
+      "url": "https://www.cls.cn/detail/2545800",
+      "source": "财联社",
       "rank": 5
     },
     {
-      "theme": "通信设备·光模块CPO",
-      "title": "光通信板块强势 罗博特科（03757）涨10.92%、中际旭创（03308）涨6.20%",
-      "time": "2026-11-26 09:40:54",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
+      "theme": "半导体存储",
+      "title": "AI存储需求预期重新升温 南方基金半导体ETF(159325)盘中换手12.8% 标的指数涨超4%",
+      "time": "2026-11-30 11:02:42",
+      "url": "https://www.cls.cn/detail/2547776",
+      "source": "财联社",
       "rank": 1
     },
     {
-      "theme": "通信设备·光模块CPO",
-      "title": "兆驰股份(002429)：光芯片端，25G以下的DFB完成批量出货",
-      "time": "2026-11-25 21:20:53",
-      "url": "https://www.gelonghui.com/news/5362829",
-      "source": "格隆汇",
+      "theme": "半导体存储",
+      "title": "多家国内设备企业前三季度新签订单创历史新高 存储厂三期产线国产设备采购占比首破五成",
+      "time": "2026-11-30 11:02:42",
+      "url": "https://www.cls.cn/detail/2547776",
+      "source": "财联社",
       "rank": 2
     },
     {
-      "theme": "通信设备·光模块CPO",
-      "title": "11月24日东山精密（002384）股票异动解析",
-      "time": "2026-11-24 11:50:30",
-      "url": "https://www.jiuyangongshe.com/action/detail/1hyfgt073gn",
-      "source": "韭研公社APP",
+      "theme": "半导体存储",
+      "title": "SEMI预计2026年全球300mm晶圆厂前道设备支出达1490亿美元 同比增长31%",
+      "time": "2026-11-30 11:02:42",
+      "url": "https://www.cls.cn/detail/2547776",
+      "source": "财联社",
       "rank": 3
     },
     {
-      "theme": "通信设备·光模块CPO",
-      "title": "光大同创：拟5亿元投建高速硅光模块智能制造基地项目 生产400G/800G硅光模块",
-      "time": "2026-11-23 19:06:18",
-      "url": "https://www.cls.cn/detail/2542020",
+      "theme": "半导体存储",
+      "title": "华泰证券：政策底显现 短期流动性压力缓解 建议沿超跌反弹思路布局国产半导体设备",
+      "time": "2026-11-30 11:02:42",
+      "url": "https://www.cls.cn/detail/2547776",
       "source": "财联社",
       "rank": 4
     },
     {
-      "theme": "通信设备·光模块CPO",
-      "title": "天孚通信拟投建高速光器件项目，通信ETF银华（159994）等逆市上涨",
-      "time": "2026-11-23 09:49:12",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1047758",
-      "source": "21世纪经济报道",
+      "theme": "半导体存储",
+      "title": "长鑫存储CXMT扩产+HBM国产化双轮驱动 国产存储产业链景气度持续上行",
+      "time": "2026-11-27 10:15:00",
+      "url": "https://www.cls.cn/detail/2546200",
+      "source": "财联社",
+      "rank": 5
+    },
+    {
+      "theme": "物理AI",
+      "title": "凡拓数创20%涨停：中标广东省具身智能训练场建设项目 物理AI核心软件产品独立对外输出",
+      "time": "2026-11-30 10:58:09",
+      "url": "https://www.cls.cn/detail/2547792",
+      "source": "财联社",
+      "rank": 1
+    },
+    {
+      "theme": "物理AI",
+      "title": "马斯克：预计未来12-18个月Optimus机器人能做家务劳动 点燃物理AI/具身智能板块情绪",
+      "time": "2026-11-30 09:25:00",
+      "url": "https://www.stcn.com/article/detail/4356998.html",
+      "source": "证券时报",
+      "rank": 2
+    },
+    {
+      "theme": "物理AI",
+      "title": "雷迪克20%涨停：以1.6亿受让上海傲意20.41%股权 傲意主营脑机接口与机器人核心部件",
+      "time": "2026-11-30 10:57:48",
+      "url": "https://www.cls.cn/detail/2547794",
+      "source": "财联社",
+      "rank": 3
+    },
+    {
+      "theme": "物理AI",
+      "title": "具身智能数据国家标准研制正式启动 为物理AI落地提供标准化支撑",
+      "time": "2026-11-30 10:57:48",
+      "url": "https://www.cls.cn/detail/2547794",
+      "source": "财联社",
+      "rank": 4
+    },
+    {
+      "theme": "物理AI",
+      "title": "壁仞科技(06082.HK)升逾10% AI芯片独角兽估值修复 物理AI算力侧硬件需求确定性增强",
+      "time": "2026-11-30 11:03:00",
+      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261130891",
+      "source": "经济通",
+      "rank": 5
+    },
+    {
+      "theme": "昇腾",
+      "title": "华胜天成2天2板：华为昇腾生态合作伙伴 承建多地智算中心 服务器以鲲鹏昇腾为技术底座",
+      "time": "2026-11-30 09:25:02",
+      "url": "https://www.cls.cn/detail/2547772",
+      "source": "财联社",
+      "rank": 1
+    },
+    {
+      "theme": "昇腾",
+      "title": "广东推进国产大模型、昇腾算子库等生态体系构建 带动昇腾产业链全线走强",
+      "time": "2026-11-30 09:30:00",
+      "url": "https://www.stcn.com/article/detail/4356980.html",
+      "source": "证券时报",
+      "rank": 2
+    },
+    {
+      "theme": "昇腾",
+      "title": "神州数码涨停：华为昇腾AI服务器全国总经销商 自主研发搭载昇腾310P神州鲲泰AI服务器",
+      "time": "2026-11-30 09:30:18",
+      "url": "https://www.cls.cn/detail/2547796",
+      "source": "财联社",
+      "rank": 3
+    },
+    {
+      "theme": "昇腾",
+      "title": "昇腾生态合作伙伴大会近期召开 华为发布最新昇腾AI处理器路线图 产业链协同加速",
+      "time": "2026-11-25 15:00:00",
+      "url": "https://www.cls.cn/detail/2544500",
+      "source": "财联社",
+      "rank": 4
+    },
+    {
+      "theme": "昇腾",
+      "title": "昇腾910C样片推进中 国产AI算力替代英伟达H20进度超预期 机构上调相关产业链盈利预测",
+      "time": "2026-11-24 11:30:00",
+      "url": "https://www.stcn.com/article/detail/4355800.html",
+      "source": "证券时报",
       "rank": 5
     }
   ]
