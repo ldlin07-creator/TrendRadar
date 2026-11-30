@@ -1,111 +1,146 @@
 {
-  "updated_at": "2026-11-30 11:18",
+  "updated_at": "2026-11-30 13:01",
   "source": "新华财经资讯MCP(get_xhcj_hotNews) | 今日数据(2026-11-30) | 桥接写入",
   "items": [
+    {
+      "title": "【新华财经调查】洛阳钼业开启精细运营2.0时代  重视平台化能力建设",
+      "pub": "2026-11-30 12:10:48",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551442983799840768/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "午评：创业板指探底回升涨2.77% 全市场超百股涨停",
+      "pub": "2026-11-30 11:50:50",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552166523633508352/1",
+      "source": "新华财经",
+      "rank": 2
+    },
+    {
+      "title": "【央行圆桌汇】非农报告牵动加息预期（2026.11.30）",
+      "pub": "2026-11-30 11:30:21",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551131424204595200/1",
+      "source": "新华财经",
+      "rank": 3
+    },
     {
       "title": "日本央行行长释放12月加息信号 央行“逐次会议”决定利率",
       "pub": "2026-11-30 10:25:02",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552146024341807104/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "【教育部印发《中小学生人工智能素养框架（2026年版）》】坚持育人为本、安全向善，以“人机协同中的人类主导”为核心理念",
       "pub": "2026-11-30 10:06:49",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552142113752670208/1",
       "source": "新华财经",
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "一周流动性观察 | 央行“收长放短”资金分层加深 月初资金面有望逐步缓和",
       "pub": "2026-11-30 10:05:20",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552109273761636352/1",
       "source": "新华财经",
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "【11月份制造业PMI为49.4%】比上月上升0.1个百分点，制造业景气水平略有回升",
       "pub": "2026-11-30 09:34:46",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552133194955726848/1",
       "source": "新华财经",
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "【11月份非制造业PMI为49.7%】与上月持平",
       "pub": "2026-11-30 09:34:31",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552133564653969408/1",
       "source": "新华财经",
-      "rank": 5
+      "rank": 8
     },
     {
-      "title": "今日起A股融资保证金比例下限降至80% 存量合约同步适用",
+      "title": "今日起A股融资保证金比例下限降至80%",
       "pub": "2026-11-30 09:20:55",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552130377679495168/1",
-      "source": "证券日报",
-      "rank": 6
+      "source": "新华财经",
+      "rank": 9
     },
     {
       "title": "持续完善稳市机制 A股韧性有望进一步增强 多重力量共同托举",
       "pub": "2026-11-30 09:05:44",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552126677833293824/1",
-      "source": "中国证券报",
-      "rank": 7
+      "source": "新华财经",
+      "rank": 10
     },
     {
       "title": "基金业内人士表示：长钱入市提速 看好A股投资价值",
       "pub": "2026-11-30 08:42:10",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552120458733543424/1",
-      "source": "中国证券报",
-      "rank": 8
+      "source": "新华财经",
+      "rank": 11
     },
     {
       "title": "【五大信披媒体精华摘要】11月30日 融资保证金比例降至80%今起施行 142家公司现金分红近200亿元",
       "pub": "2026-11-30 08:34:31",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552098351748341760/1",
       "source": "新华财经",
-      "rank": 9
+      "rank": 12
     },
     {
       "title": "向海而兴 天涯变近——海南自贸港封关运作观察 数字经济核心产业营收增长15%",
       "pub": "2026-11-30 07:19:39",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552100096272310272/1",
-      "source": "经济参考报",
-      "rank": 10
+      "source": "新华财经",
+      "rank": 13
     },
     {
       "title": "战略引领明方向 向新向优启新程——写在第九届中国企业论坛召开之际",
       "pub": "2026-11-30 07:17:14",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552099397316567040/1",
-      "source": "经济参考报",
-      "rank": 11
+      "source": "新华财经",
+      "rank": 14
     },
     {
       "title": "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
       "pub": "2026-11-30 06:50:12",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552089245771276288/1",
-      "source": "新华社",
-      "rank": 12
-    },
-    {
-      "title": "【环球财经】“欧佩克+”主要产油国呼吁确保能源供应安全",
-      "pub": "2026-11-30 06:24:03",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552038664478482432/1",
-      "source": "新华社",
-      "rank": 13
-    },
-    {
-      "title": "【读财报】个人养老金基金四周年：逾七成产品实现正收益 易方达/华夏基金表现居前",
-      "pub": "2026-11-30 06:29:45",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551084178045853696/1",
       "source": "新华财经",
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "以媒：内塔尼亚胡与艾森科特因“重大分歧”结束会谈",
       "pub": "2026-11-30 06:31:35",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551962410345652224/1",
-      "source": "新华社",
-      "rank": 15
+      "source": "新华财经",
+      "rank": 16
+    },
+    {
+      "title": "【读财报】个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前",
+      "pub": "2026-11-30 06:29:45",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551084178045853696/1",
+      "source": "新华财经",
+      "rank": 17
+    },
+    {
+      "title": "【环球财经】“欧佩克+”主要产油国呼吁确保能源供应安全",
+      "pub": "2026-11-30 06:24:03",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552038664478482432/1",
+      "source": "新华财经",
+      "rank": 18
+    },
+    {
+      "title": "航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功。",
+      "pub": "2026-11-30 06:23:15",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552077412457062400/1",
+      "source": "新华财经",
+      "rank": 19
+    },
+    {
+      "title": "【财经分析】人工智能债务扩张未见尽头 AI科技巨头或存高融资杠杆风险",
+      "pub": "2026-11-29 21:34:58",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/550450303041380352/1",
+      "source": "新华财经",
+      "rank": 20
     }
   ]
 }
