@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01 12:00",
-  "source": "通达信涨停MCP(tdx_screener) | 今日涨停共78只 显示前30只 | 2026-12-01 | WebSearch补充(通达信MCP需认证) | 桥接写入",
+  "updated_at": "2026-12-01 13:00",
+  "source": "通达信涨停MCP(tdx_screener) | 今日涨停共58只 显示前30只 | 2026-12-01 | WebSearch补充(通达信MCP需认证) | 桥接写入",
   "items": [
     {
-      "title": "华正新材 涨停（覆铜板.PCB.MLCC.MiniLED.华为概念.回购）",
+      "title": "华正新材 涨停（覆铜板.PCB.MLCC.MiniLED.华为概念.回购.净利增11倍）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,603186.html",
       "source": "通达信涨停",
@@ -17,7 +17,7 @@
       "rank": 2
     },
     {
-      "title": "光迅科技 涨停（光模块.CPO.5G.量子概念.主力净买入居前）",
+      "title": "光迅科技 涨停（光模块.CPO.5G.量子概念.三连板.主力净流入居前）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,002281.html",
       "source": "通达信涨停",
@@ -122,7 +122,7 @@
       "rank": 17
     },
     {
-      "title": "振华科技 涨停（MLCC.IGBT.功率半导体）",
+      "title": "振华科技 涨停（MLCC.IGBT.功率半导体.欧洲航天局认证）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,000733.html",
       "source": "通达信涨停",
@@ -150,14 +150,14 @@
       "rank": 21
     },
     {
-      "title": "格尔软件 涨停（量子计算.MCU芯片.信创）",
+      "title": "格尔软件 涨停（量子计算.MCU芯片.信创.二连板）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,603232.html",
       "source": "通达信涨停",
       "rank": 22
     },
     {
-      "title": "吉大正元 涨停（量子加密.CIPS.信创.数字货币）",
+      "title": "吉大正元 涨停（量子加密.CIPS.信创.数字货币.二连板）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,003029.html",
       "source": "通达信涨停",
@@ -192,7 +192,7 @@
       "rank": 27
     },
     {
-      "title": "天创股份 涨停（C2M.柔性制造.纺织机械）",
+      "title": "天创股份 涨停（C2M.柔性制造.纺织机械.三连板）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,603608.html",
       "source": "通达信涨停",

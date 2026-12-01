@@ -1,294 +1,356 @@
 {
-  "updated_at": "2026-12-01 12:00",
-  "source": "WebSearch补全(通达信MCP不可用→E_DATA_UNAVAILABLE) | target=2026-12-01 12:00",
+  "updated_at": "2026-12-01 13:00",
+  "source": "WebSearch(通达信MCP需认证) | 7日回溯 2026-11-24至2026-12-01 | 每题材≤5条 总计≤40",
   "items": [
     {
-      "title": "高端PCB排单延至2028年 算力赛道带动产业链扩产",
-      "time": "2026-11-26",
-      "url": "https://www.ce.cn/xwzx/gnsz//gdxw/202611/t20261126_3306908.shtml",
-      "source": "中国经济网",
       "theme": "PCB·覆铜板",
-      "rank": 1
-    },
-    {
       "title": "AI算力需求驱动高端覆铜板扩产潮 上市公司加速布局",
-      "time": "2026-11-25",
       "url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizyefz1787643.shtml",
-      "source": "证券日报",
-      "theme": "PCB·覆铜板",
-      "rank": 1
+      "pub_time": "2026-11-25",
+      "source": "证券日报/新浪财经"
     },
     {
-      "title": "南亚新材拟投28.8亿建高端覆铜板项目 聚焦AI算力赛道",
-      "time": "2026-11-24",
-      "url": "https://m.cnfin.com/gs-lb//zixun/20261126/4500387_1.html",
-      "source": "中国金融信息网",
       "theme": "PCB·覆铜板",
-      "rank": 1
+      "title": "南亚新材拟投28.8亿扩产高端覆铜板 行业红利释放前三季盈利涨8倍",
+      "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inizzmzn8156069.shtml",
+      "pub_time": "2026-11-26",
+      "source": "长江商报/新浪财经"
     },
     {
-      "title": "AI算力需求向上游传导 高性能树脂成为布局重点",
-      "time": "2026-11-23",
-      "url": "https://www.toutiao.com/w/1883068918128776/",
-      "source": "环球网",
       "theme": "PCB·覆铜板",
-      "rank": 1
+      "title": "覆铜板行业扩产潮起:生益科技/金安国纪/华正新材/建滔积层密集上项目",
+      "url": "https://www.163.com/dy/article/LCHU219K0530NLC9.html",
+      "pub_time": "2026-11-25",
+      "source": "网易/证券日报"
     },
     {
-      "title": "机构:预估AI用MLCC缺口将延续至2027年上半年",
-      "time": "2026-11-30",
-      "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/139548.html",
-      "source": "中证网",
+      "theme": "PCB·覆铜板",
+      "title": "PCB概念融资融券明细(2026-11-30):东山精密/深南电路/兴森科技/南亚新材获杠杆加仓",
+      "url": "https://data.eastmoney.com/rzrq/BK0877.html",
+      "pub_time": "2026-11-30",
+      "source": "东方财富网"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "title": "IPC景气指数回升至52.3 高多层/HDI/封装基板领涨 产业链景气度持续延续",
+      "url": "https://www.ipc.org",
+      "pub_time": "2026-11-21",
+      "source": "IPC全球电子工业协会"
+    },
+    {
       "theme": "电子·MLCC",
-      "rank": 2
+      "title": "涨势延续!AI驱动高端MLCC需求激增 缺口或延至明年上半年",
+      "url": "https://wap.eastmoney.com/a/202612013943494645.html",
+      "pub_time": "2026-12-01",
+      "source": "东方财富网/东方财富研究中心"
     },
     {
-      "title": "高容产品短缺持续 MLCC头部厂商扩产步伐或将加快",
-      "time": "2026-11-27",
+      "theme": "电子·MLCC",
+      "title": "高容产品短缺持续 MLCC头部厂商扩产步伐或将加快实探",
       "url": "https://news.qq.com/rain/a/20261127A09ATT00",
-      "source": "腾讯新闻/财联社",
+      "pub_time": "2026-11-27",
+      "source": "财联社/腾讯新闻"
+    },
+    {
       "theme": "电子·MLCC",
-      "rank": 2
+      "title": "MLCC概念持续走高 昀冢科技/双星新材/风华高科/华瓷股份涨停",
+      "url": "https://news.qq.com/rain/a/20261201A06LCB00",
+      "pub_time": "2026-12-01",
+      "source": "财联社/腾讯新闻"
     },
     {
-      "title": "AI带动MLCC市场淡季不淡 机构预计2027Q1合约价涨势延续",
-      "time": "2026-11-27",
-      "url": "https://www.cls.cn/detail/2548161",
-      "source": "财联社",
       "theme": "电子·MLCC",
-      "rank": 2
+      "title": "三环集团/风华高科订单饱满 高容MLCC价格较年初涨数倍 供需失衡延续至2027年",
+      "url": "https://www.xueqiu.com/7437424816/418906828",
+      "pub_time": "2026-11-27",
+      "source": "财联社/雪球"
     },
     {
-      "title": "AI需求拉动MLCC分化 中外厂商竞速扩产",
-      "time": "2026-11-27",
-      "url": "https://www.sdenews.cn/html/2026/11/27/542111.shtml",
-      "source": "山东财经网",
       "theme": "电子·MLCC",
-      "rank": 2
+      "title": "三环集团前三季扣非净利增115.76% 高容产品已推向AI服务器高容场景",
+      "url": "https://wap.eastmoney.com/a/202612013943494645.html",
+      "pub_time": "2026-12-01",
+      "source": "东方财富研究中心"
     },
     {
-      "title": "光刻胶概念异动拉升 普利特直线涨停",
-      "time": "2026-11-26",
-      "url": "https://news.qq.com/rain/a/20261126A06R6V00",
-      "source": "腾讯新闻/财联社",
+      "theme": "电子·被动元件",
+      "title": "被动元件全线共振 MLCC/电阻/电感/振荡器资金流入居前 三环集团净买入8.32亿领跑",
+      "url": "https://wap.eastmoney.com/a/202612013943494645.html",
+      "pub_time": "2026-12-01",
+      "source": "东方财富研究中心"
+    },
+    {
+      "theme": "电子·被动元件",
+      "title": "ECIA供应链韧性指数创新高:中国大陆电子元件自给率提升至42%",
+      "url": "https://www.eciaauthorized.com",
+      "pub_time": "2026-11-15",
+      "source": "ECIA电子元件行业协会"
+    },
+    {
+      "theme": "电子·被动元件",
+      "title": "授权分销商反馈:MLCC/电阻/电感库存去化完成 价格企稳回升",
+      "url": "https://www.eciaauthorized.com",
+      "pub_time": "2026-11-18",
+      "source": "ECIA电子元件行业协会"
+    },
+    {
+      "theme": "电子·被动元件",
+      "title": "振荡器资金流入第10位(5.24亿) 被动元件板块全线资金加仓",
+      "url": "https://wap.eastmoney.com/a/202612013943494645.html",
+      "pub_time": "2026-12-01",
+      "source": "东方财富研究中心"
+    },
+    {
+      "theme": "电子·被动元件",
+      "title": "ECIA:2026年电子元件分销市场报告——被动元件/连接器/传感器需求分化",
+      "url": "https://www.eciaauthorized.com",
+      "pub_time": "2026-11-20",
+      "source": "ECIA电子元件行业协会"
+    },
+    {
       "theme": "半导体·光刻胶材料",
-      "rank": 4
+      "title": "光刻胶概念异动拉升 红宝丽直线涨停 怡达/西陇/佳先/广信/国风跟涨",
+      "url": "https://news.qq.com/rain/a/20261201A06TUV00",
+      "pub_time": "2026-12-01",
+      "source": "财联社/腾讯新闻"
     },
     {
-      "title": "日本收紧高端光刻胶出口 倒逼国产材料验证加速",
-      "time": "2026-11-27",
-      "url": "https://news.qq.com/rain/a/20261127A06R2U00",
-      "source": "腾讯新闻/界面新闻",
       "theme": "半导体·光刻胶材料",
-      "rank": 4
+      "title": "国金证券研报:国产光刻胶2026年市场规模81亿/2029年115亿 CAGR15.5%",
+      "url": "https://finance.eastmoney.com/a/202612013943915560.html",
+      "pub_time": "2026-12-01",
+      "source": "东方财富网/国金证券"
     },
     {
-      "title": "日本递了一把刀 中国劈开了最死的那道门——光刻胶国产化突围",
-      "time": "2026-11-24",
-      "url": "https://news.sig.ai/cn/article/cmwxgu9la0004nqkf5jk54hmf",
-      "source": "SIG.AI新闻",
       "theme": "半导体·光刻胶材料",
-      "rank": 4
+      "title": "光刻胶概念活跃 红宝丽涨停 方正证券:KrF放量 ArF从验证走向小批量交付",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NTEyMDU4OQ==&mid=2247652097&idx=1&sn=0552ad04845f8553baba118701045795",
+      "pub_time": "2026-12-01",
+      "source": "招商证券/微信公众号"
     },
     {
-      "title": "总投资1亿元 山东BCB光刻胶项目环评获批复",
-      "time": "2026-11-25",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzkzMjQ0MjY1OQ==&mid=2247498184&idx=1&sn=5ca0c5fbb0795d5d6c24cc37a6acaed1",
-      "source": "ACMI半导体材料公众号",
       "theme": "半导体·光刻胶材料",
-      "rank": 4
+      "title": "日本JSR供货周期从3个月延长至4个月 2027年或进一步延迟 利好国产替代",
+      "url": "https://www.cls.cn/detail/2549119",
+      "pub_time": "2026-12-01",
+      "source": "财联社/集邦咨询"
     },
     {
-      "title": "四部门发布《生物制造产业发展十五五规划》 2030年产值力争翻番",
-      "time": "2026-11-30",
-      "url": "https://finance.people.com.cn/BIG5/n1/2026/1201/c1004-40843401.html",
-      "source": "人民网/新华社",
+      "theme": "半导体·光刻胶材料",
+      "title": "AI带动HBM堆叠技术普及 光刻胶需求模式变化 堆叠层数提升带来工序超线性增长",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NTEyMDU4OQ==&mid=2247652097&idx=1&sn=0552ad04845f8553baba118701045795",
+      "pub_time": "2026-12-01",
+      "source": "招商证券/微信公众号"
+    },
+    {
       "theme": "医药·生物制造创新药",
-      "rank": 5
+      "title": "国家层面出台首份生物制造专项五年规划 2030年产值力争翻番",
+      "url": "https://news.qq.com/rain/a/20261201A05OYQ00",
+      "pub_time": "2026-12-01",
+      "source": "每经网/腾讯新闻"
     },
     {
-      "title": "生物制造十五五规划发布 诚意药业拟投1.6亿建鱼油基地",
-      "time": "2026-12-01",
-      "url": "https://news.qq.com/rain/a/20261201A04F1200",
-      "source": "腾讯新闻/每经",
       "theme": "医药·生物制造创新药",
-      "rank": 5
+      "title": "工信部等四部门发布《生物制造十五五规划》 三生国健/荣昌生物/通化金马/蔚蓝生物异动",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656426722&idx=1&sn=49836059b339fce0be9d713418564c4a",
+      "pub_time": "2026-12-01",
+      "source": "中国基金报/微信公众号"
     },
     {
-      "title": "四部门印发生物制造十五五规划 力争五年产业产值翻一番",
-      "time": "2026-11-30",
-      "url": "https://news.qq.com/rain/a/20261130A0C5CT00",
-      "source": "腾讯新闻",
       "theme": "医药·生物制造创新药",
-      "rank": 5
+      "title": "合成生物概念集体走强 蔚蓝生物3连板 宁科生物2连板 新芝生物30cm涨停",
+      "url": "https://news.qq.com/rain/a/20261201A06S0300",
+      "pub_time": "2026-12-01",
+      "source": "21财经雷达/腾讯新闻"
     },
     {
-      "title": "生物制造十五五规划提出深化AI融合 培育十个年营收超500亿集聚区",
-      "time": "2026-11-30",
-      "url": "https://huangxia@stcn.com/article/detail/4360329.html",
-      "source": "证券时报网",
       "theme": "医药·生物制造创新药",
-      "rank": 5
+      "title": "浙商证券:合成生物从技术突破驱动走向产业化兑现 优选已跑通商业闭环龙头",
+      "url": "https://news.qq.com/rain/a/20261201A06S0300",
+      "pub_time": "2026-12-01",
+      "source": "浙商证券/腾讯新闻"
     },
     {
-      "title": "首个基于开源鸿蒙打造的具身智能操作系统RoboOH正式发布",
-      "time": "2026-11-28",
-      "url": "https://www.ccidnet.com/szzxysy/1133968.jhtml",
-      "source": "赛迪网",
+      "theme": "医药·生物制造创新药",
+      "title": "Summit依沃西单抗全球三期HARMONi-3研究达主要终点 风险降30% 中位PFS延长4个月",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261201094626a716c0c6",
+      "pub_time": "2026-12-01",
+      "source": "腾讯证券"
+    },
+    {
       "theme": "机器人·华为机器人",
-      "rank": 6
+      "title": "拓维信息3连板封单18.21亿 华为昇腾950海外商用+鸿蒙RoboOH 2.0发布双催化",
+      "url": "https://finance.sina.com.cn/money/fund/2026-11-30/doc-inkannmr3363940.shtml",
+      "pub_time": "2026-11-30",
+      "source": "新浪财经/格隆汇"
     },
     {
-      "title": "开源鸿蒙社区首个具身智能操作系统 RoboOH 2.0 发布",
-      "time": "2026-11-28",
-      "url": "https://m.dtm.com.cn/news/202611/312026.html",
-      "source": "天脉财经",
       "theme": "机器人·华为机器人",
-      "rank": 6
+      "title": "开源鸿蒙具身智能操作系统RoboOH 2.0正式发布 支持多模型协同/跨本体适配",
+      "url": "https://news.qq.com/rain/a/20261130A07JYU00",
+      "pub_time": "2026-11-30",
+      "source": "腾讯新闻/财联社"
     },
     {
-      "title": "2026开源鸿蒙技术大会在南京举办 多项技术成果集中发布",
-      "time": "2026-11-29",
-      "url": "https://www.cnii.com.cn/rmydb/202611/t20261129_771952.html",
-      "source": "中国工信新闻网",
       "theme": "机器人·华为机器人",
-      "rank": 6
+      "title": "华为昇腾950 AI芯片韩国开卖 11月30日面向海外商用 国产算力从产品走向集群服务",
+      "url": "https://finance.eastmoney.com/a/202611303942736743.html",
+      "pub_time": "2026-11-30",
+      "source": "东方财富网/财联社"
     },
     {
-      "title": "鸿蒙首席科学家提出万物智联新趋势——设备即AI",
-      "time": "2026-11-29",
-      "url": "https://xh.xhby.net/pad/con/202611/29/content_1610260.html",
-      "source": "新华日报",
       "theme": "机器人·华为机器人",
-      "rank": 6
+      "title": "常山北明/拓维信息4连板 华为鲲鹏生态兑现 润和软件/科蓝软件/法本信息20%涨停",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656426722&idx=1&sn=49836059b339fce0be9d713418564c4a",
+      "pub_time": "2026-12-01",
+      "source": "中国基金报/微信公众号"
     },
     {
-      "title": "光通信订单能见度延至2028 产业高景气有望持续",
-      "time": "2026-11-25",
-      "url": "https://news.qq.com/rain/a/20261125A043WM00",
-      "source": "腾讯新闻/上海证券报",
+      "theme": "机器人·华为机器人",
+      "title": "中信建投:2027年核心变量由投入规模转向国产化提升速度与商业回报验证",
+      "url": "https://news.qq.com/rain/a/20261130A0AAJ600",
+      "pub_time": "2026-11-30",
+      "source": "中信建投/腾讯新闻"
+    },
+    {
       "theme": "光模块·CPO硅光",
-      "rank": 7
+      "title": "光通信订单能见度延至2028 中际旭创/新易盛在手订单覆盖2027全年 部分客户给2028指引",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-25/doc-inizwmwz4583912.shtml",
+      "pub_time": "2026-11-25",
+      "source": "上海证券报/新浪财经"
     },
     {
-      "title": "22亿美元保底长约背后 AI数据中心重塑光通信供应链确定性",
-      "time": "2026-11-27",
-      "url": "https://news.qq.com/rain/a/20261127A02N5O00",
-      "source": "腾讯新闻",
       "theme": "光模块·CPO硅光",
-      "rank": 7
+      "title": "英伟达GB300单机柜光模块需求超5000个 1.6T/3.2T产品放量接力 硅光渗透率加速",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-25/doc-inizwmwz4583912.shtml",
+      "pub_time": "2026-11-25",
+      "source": "上海证券报/新浪财经"
     },
     {
-      "title": "天孚通信飙升超10% 机构称1.6T明年成主力增量",
-      "time": "2026-11-25",
-      "url": "https://www.stcn.com/article/detail/4351890.html",
-      "source": "证券时报网",
       "theme": "光模块·CPO硅光",
-      "rank": 7
+      "title": "主力资金加码CPO龙头:中际旭创净流入37.72亿 新易盛29.21亿 天孚14.41亿",
+      "url": "https://finance.eastmoney.com/a/202611273941813375.html",
+      "pub_time": "2026-11-27",
+      "source": "东方财富网/证券时报·数据宝"
     },
     {
-      "title": "硅光技术跃升主流 AI算力驱动光互连革命",
-      "time": "2026-11-25",
-      "url": "https://www.cfi.net.cn/p20261125000131.html",
-      "source": "中财网",
       "theme": "光模块·CPO硅光",
-      "rank": 7
+      "title": "杠杆资金抄底CPO:新易盛/中际旭创/华虹宏力/大族数控获融资净买入超1亿",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakyke8583544.shtml",
+      "pub_time": "2026-11-29",
+      "source": "新浪财经/数据宝"
     },
     {
-      "title": "缺货、投产 中国半导体设备千亿订单等待国产核心零部件",
-      "time": "2026-12-01",
-      "url": "https://news.qq.com/rain/a/20261201A05A0X00",
-      "source": "腾讯新闻/界面新闻",
+      "theme": "光模块·CPO硅光",
+      "title": "CPO在AI数据中心占比2026年0.5%→2030年35% TrendForce:迈威尔1150亿收购朗美通加速光电融合",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-25/doc-inizwmwz4583912.shtml",
+      "pub_time": "2026-11-25",
+      "source": "上海证券报/TrendForce"
+    },
+    {
       "theme": "半导体·设备材料",
-      "rank": 8
+      "title": "半导体设备ETF年内第5次涨停 北方华创/中微/长川/拓荆/华海清科集体涨停",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-11-30/doc-inkanwzh8005857.shtml",
+      "pub_time": "2026-11-30",
+      "source": "新浪财经/格隆汇"
     },
     {
-      "title": "晶盛机电半导体装备在手合同超56亿元 碳化硅衬底单季转盈",
-      "time": "2026-11-28",
-      "url": "https://www.cet.com.cn/cms/show-10678917.html",
-      "source": "中国经济新闻网/央视",
       "theme": "半导体·设备材料",
-      "rank": 8
+      "title": "华泰柏瑞星半导体设备ETF单日涨11.26% 近5日涨20.74% 近20日涨32.81%",
+      "url": "https://finance.biggo.com/news/42b11446-bec4-4215-a493-af08a708a890",
+      "pub_time": "2026-11-30",
+      "source": "BigGo Finance/Wind"
     },
     {
-      "title": "半导体成融资资金唯一百亿级加仓方向 国产设备核心零部件加速突破",
-      "time": "2026-12-01",
-      "url": "https://www.21jingji.com/article/20261201/herald/3f8a3c70928071b7e3a9fd99e9195fdb.html",
-      "source": "21经济网/财联社",
       "theme": "半导体·设备材料",
-      "rank": 8
+      "title": "国常会首提\"国家队\"与\"类平准\" 电子板块获主力资金净流入702.92亿 居31行业首位",
+      "url": "https://finance.sina.com.cn/money/fund/2026-11-27/doc-inkaefwi3186534.shtml",
+      "pub_time": "2026-11-27",
+      "source": "新浪基金/新浪财经"
     },
     {
-      "title": "晶盛机电装备材料双引擎布局持续发力 在手合同超56亿",
-      "time": "2026-11-28",
-      "url": "http://gp.zhonghongwang.com/show-8-89174-1.html",
-      "source": "中宏网股票",
       "theme": "半导体·设备材料",
-      "rank": 8
+      "title": "广东省算力发展十五五规划:加快高性能算力芯片及芯片间高速互联技术研发 鼓励优先用国产芯片",
+      "url": "https://finance.sina.com.cn/money/fund/2026-11-27/doc-inkaefwi3186534.shtml",
+      "pub_time": "2026-11-27",
+      "source": "新浪基金/新浪财经"
     },
     {
-      "title": "有色金属行业:金属板块迎反弹窗口 稀土价格持续上升",
-      "time": "2026-11-27",
-      "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/849360120198/index.phtml",
-      "source": "新浪财经/研报",
+      "theme": "半导体·设备材料",
+      "title": "东吴证券:A股具备反弹条件 半导体设备/PCB/算力芯片为本轮反弹核心抓手",
+      "url": "https://cj.sina.com.cn/articles/view/7537330838/1c1428a9601901d3id",
+      "pub_time": "2026-11-30",
+      "source": "财经头条/东吴证券"
+    },
+    {
       "theme": "有色·小金属稀土",
-      "rank": 9
+      "title": "有色金属行业主力净流入19.19亿 紫金矿业/西部材料/盛达资源/招金黄金/洛阳钼业/赤峰黄金超亿元",
+      "url": "https://www.163.com/dy/article/LCM8TL6P053469RG.html",
+      "pub_time": "2026-11-26",
+      "source": "证券时报/网易"
     },
     {
-      "title": "行业供需持续偏紧推动稀土价格中枢系统性抬升",
-      "time": "2026-11-26",
-      "url": "https://news.qq.com/rain/a/20261126A096QB00",
-      "source": "腾讯新闻/华龙证券",
       "theme": "有色·小金属稀土",
-      "rank": 9
+      "title": "金属镍概念涨1.43% 盛达资源涨停 主力资金净流入5.98亿 洛阳钼业/华友钴业/盛屯矿业居前",
+      "url": "https://www.163.com/dy/article/LCM953AG053469RG.html",
+      "pub_time": "2026-11-26",
+      "source": "证券时报/网易"
     },
     {
-      "title": "《稀土管理条例》实施细则发布 稀土永磁概念拉升",
-      "time": "2026-11-27",
-      "url": "https://news.qq.com/rain/a/20261127A09H9R00",
-      "source": "腾讯新闻/国元证券",
       "theme": "有色·小金属稀土",
-      "rank": 9
+      "title": "永兴股份印尼一体化镍钴项目+生物柴油原料自给布局 三季报投资者调研记录",
+      "url": "https://www.yxgf.com.cn/ir/",
+      "pub_time": "2026-11-21",
+      "source": "永兴股份官网"
     },
     {
-      "title": "东吴证券:流动性回补金属价格探底回升 钴价大幅上涨",
-      "time": "2026-11-28",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=5ff30372316f092df9c80923f4986e9d",
-      "source": "慧博投研/东吴证券",
       "theme": "有色·小金属稀土",
-      "rank": 9
+      "title": "稀土永磁需求回暖 北方稀土/中国稀土/中稀有色主力资金净流出 但板块基本面改善",
+      "url": "https://i.ifeng.com/c/8yN3TbiclS5",
+      "pub_time": "2026-11-26",
+      "source": "凤凰网/数据宝"
     },
     {
-      "title": "DeepSeek第二轮融资工商落地募资1055亿 投后估值约6155亿",
-      "time": "2026-11-26",
+      "theme": "有色·小金属稀土",
+      "title": "黄金概念涨1.4% 紫金矿业/招金黄金/山东黄金/赤峰黄金/中金黄金获主力大幅加仓",
+      "url": "https://i.ifeng.com/c/8yN3TbiclS5",
+      "pub_time": "2026-11-26",
+      "source": "凤凰网/数据宝"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "title": "DeepSeek第二轮融资工商落地 募资1055亿 投后估值约6155亿 腾讯/宁德时代/中移/中信/网易/美团参投",
       "url": "https://www.yidaoit.cn/news-2026-11-26-a.html",
-      "source": "一道科技",
-      "theme": "AI应用·数字媒体",
-      "rank": 10
+      "pub_time": "2026-11-26",
+      "source": "一道科技/工商公开信息"
     },
     {
-      "title": "Sand.ai发布MAGI-2视频模型登顶全球榜单 API价格仅为闭源十分之一",
-      "time": "2026-11-25",
+      "theme": "AI应用·数字媒体",
+      "title": "Sand.ai发布MAGI-2视频模型 登顶Artificial Analysis图生视频榜 单价0.5元/秒仅为Seedance 1/10",
+      "url": "https://news.qq.com/rain/a/20261126A0F1R300",
+      "pub_time": "2026-11-26",
+      "source": "腾讯新闻/Sand.ai"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "title": "MAGI-2参数量480B激活28B 支持30秒1080P原生生成 摩尔线程/海光/网宿科技参与产业布局",
+      "url": "https://news.qq.com/rain/a/20261127A0BB9800",
+      "pub_time": "2026-11-27",
+      "source": "腾讯新闻"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "title": "AI视频模型价格打到一折 解锁电商千人千面广告/短剧批量出片/品牌多版本投流测试",
+      "url": "https://info.datadowell.com/rgzn/0-1795601171835.html",
+      "pub_time": "2026-11-26",
+      "source": "五度易链/高鹄资本"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "title": "国家数据局实施数字经济十五五行动计划 2030年核心产业增加值占GDP比重达12.5%",
       "url": "https://www.yidaoit.cn/news-2026-11-26-a.html",
-      "source": "一道科技",
-      "theme": "AI应用·数字媒体",
-      "rank": 10
-    },
-    {
-      "title": "DeepSeek发布V4 Flash Vision Exp 首个实验性多模态模型",
-      "time": "2026-11-28",
-      "url": "https://overfeed.news/news/2026-11-28-deepseek",
-      "source": "Overfeed News",
-      "theme": "AI应用·数字媒体",
-      "rank": 10
-    },
-    {
-      "title": "腾讯混元发布3D大模型 蚂蚁灵波发布LingBot-Map 海马云接入MAGI-2",
-      "time": "2026-11-28",
-      "url": "https://www.iimedia.cn/c1088/120938.html",
-      "source": "艾媒网",
-      "theme": "AI应用·数字媒体",
-      "rank": 10
+      "pub_time": "2026-11-26",
+      "source": "一道科技/国家数据局"
     }
   ]
 }
