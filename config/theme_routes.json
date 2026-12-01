@@ -42,7 +42,13 @@
     "jiuyangongshe": {
       "type": "rss",
       "name": "韭研公社",
-      "url": "https://rsshub.rssforever.com/jiuyangongshe/community"
+      "url": "https://rsshub.woodland.cafe/jiuyangongshe/community",
+      "urls": [
+        "https://rsshub.woodland.cafe/jiuyangongshe/community",
+        "https://rsshub.rssforever.com/jiuyangongshe/community",
+        "https://rsshub.app/jiuyangongshe/community"
+      ],
+      "_updated": "2026-11-30 原 rssforever 超时，改 woodland 首选+多镜像容错"
     },
     "leiphone": {
       "type": "rss",
@@ -57,7 +63,13 @@
     "huxiu": {
       "type": "rss",
       "name": "虎嗅·商业财经",
-      "url": "https://rsshub.rssforever.com/huxiu/moment"
+      "url": "https://rsshub.woodland.cafe/huxiu/moment",
+      "urls": [
+        "https://rsshub.woodland.cafe/huxiu/moment",
+        "https://rsshub.rssforever.com/huxiu/moment",
+        "https://rsshub.app/huxiu/moment"
+      ],
+      "_updated": "2026-11-30 原 rssforever 超时，改 woodland 首选+多镜像容错"
     },
     "hacker-news": {
       "type": "rss",

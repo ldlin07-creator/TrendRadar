@@ -1,146 +1,216 @@
 {
-  "updated_at": "2026-11-30 14:07",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 今日数据(2026-11-30) | 桥接写入",
+  "updated_at": "2026-12-01 09:04",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 近期交易日(2026-11-30至2026-12-01) | WebSearch补充 | 桥接写入",
   "items": [
     {
-      "title": "【新华财经调查】洛阳钼业开启精细运营2.0时代  重视平台化能力建设",
-      "pub": "2026-11-30 12:10:48",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551442983799840768/1",
+      "title": "A股11月收官三大指数集体收阳 科创50月涨超22%创历史新高",
+      "pub": "2026-12-01 07:30:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkr2942572.d.html",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "午评：创业板指探底回升涨2.77% 全市场超百股涨停",
-      "pub": "2026-11-30 11:50:50",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552166523633508352/1",
+      "title": "四部门发布《生物制造产业发展十五五规划》 2030年产值力争翻番",
+      "pub": "2026-11-30 16:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkr2942572.d.html",
       "source": "新华财经",
       "rank": 2
     },
     {
-      "title": "【央行圆桌汇】非农报告牵动加息预期（2026.11.30）",
-      "pub": "2026-11-30 11:30:21",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551131424204595200/1",
+      "title": "科技部发布《智能机器人研发伦理指引》 明确以人为本等五项基本原则",
+      "pub": "2026-11-30 15:30:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkr2942572.d.html",
       "source": "新华财经",
       "rank": 3
     },
     {
-      "title": "日本央行行长释放12月加息信号 央行“逐次会议”决定利率",
-      "pub": "2026-11-30 10:25:02",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552146024341807104/1",
+      "title": "国家铁路局等四部门印发意见 推进储能型锂电池铁路试运",
+      "pub": "2026-11-30 15:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkr2942572.d.html",
       "source": "新华财经",
       "rank": 4
     },
     {
-      "title": "【教育部印发《中小学生人工智能素养框架（2026年版）》】坚持育人为本、安全向善，以“人机协同中的人类主导”为核心理念",
-      "pub": "2026-11-30 10:06:49",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552142113752670208/1",
+      "title": "中微公司累计回购126.2万股 耗资3.09亿元最高价269元",
+      "pub": "2026-11-30 17:35:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkr2942572.d.html",
       "source": "新华财经",
       "rank": 5
     },
     {
-      "title": "一周流动性观察 | 央行“收长放短”资金分层加深 月初资金面有望逐步缓和",
-      "pub": "2026-11-30 10:05:20",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552109273761636352/1",
+      "title": "沃格光电拟定增募资不超15亿元 投向玻璃基MiniLED背光模组",
+      "pub": "2026-11-30 17:30:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkr2942572.d.html",
       "source": "新华财经",
       "rank": 6
     },
     {
-      "title": "【11月份制造业PMI为49.4%】比上月上升0.1个百分点，制造业景气水平略有回升",
-      "pub": "2026-11-30 09:34:46",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552133194955726848/1",
+      "title": "1-11月百强房企销售额27731亿 同比降幅收窄0.4个百分点",
+      "pub": "2026-11-30 16:30:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkr2942572.d.html",
       "source": "新华财经",
       "rank": 7
     },
     {
-      "title": "【11月份非制造业PMI为49.7%】与上月持平",
-      "pub": "2026-11-30 09:34:31",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552133564653969408/1",
+      "title": "神舟二十三号返回舱成功着陆 首次中外航天员联合飞行圆满完成",
+      "pub": "2026-11-30 06:50:12",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552089245771276288/1",
       "source": "新华财经",
       "rank": 8
     },
     {
-      "title": "今日起A股融资保证金比例下限降至80%",
-      "pub": "2026-11-30 09:20:55",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552130377679495168/1",
+      "title": "11月制造业PMI升至49.4% 高技术制造业连续22个月扩张",
+      "pub": "2026-11-30 09:34:46",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552133194955726848/1",
       "source": "新华财经",
       "rank": 9
     },
     {
-      "title": "持续完善稳市机制 A股韧性有望进一步增强 多重力量共同托举",
-      "pub": "2026-11-30 09:05:44",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552126677833293824/1",
+      "title": "央行开展10835亿元隔夜逆回购 净投放2895亿元跨月资金平稳",
+      "pub": "2026-11-30 09:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkn7535467.d.html",
       "source": "新华财经",
       "rank": 10
     },
     {
-      "title": "基金业内人士表示：长钱入市提速 看好A股投资价值",
-      "pub": "2026-11-30 08:42:10",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552120458733543424/1",
+      "title": "美媒:特朗普称以色列组建新政府前不应打击伊朗",
+      "pub": "2026-12-01 08:07:27",
+      "url": "https://finance.sina.com.cn/money/bond/2026-12-01/doc-inkaqrkn3109387.shtml",
       "source": "新华财经",
       "rank": 11
     },
     {
-      "title": "【五大信披媒体精华摘要】11月30日 融资保证金比例降至80%今起施行 142家公司现金分红近200亿元",
-      "pub": "2026-11-30 08:34:31",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552098351748341760/1",
+      "title": "德国11月通胀率降至2.6% 日本央行行长植田和男暗示12月加息",
+      "pub": "2026-12-01 08:07:27",
+      "url": "https://finance.sina.com.cn/money/bond/2026-12-01/doc-inkaqrkn3109387.shtml",
       "source": "新华财经",
       "rank": 12
     },
     {
-      "title": "向海而兴 天涯变近——海南自贸港封关运作观察 数字经济核心产业营收增长15%",
-      "pub": "2026-11-30 07:19:39",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552100096272310272/1",
+      "title": "中际旭创首次回购9.92万股 耗资5009万元价格区间496-534元",
+      "pub": "2026-12-01 07:00:00",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
       "source": "新华财经",
       "rank": 13
     },
     {
-      "title": "战略引领明方向 向新向优启新程——写在第九届中国企业论坛召开之际",
-      "pub": "2026-11-30 07:17:14",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552099397316567040/1",
+      "title": "沪电股份累计回购41.19万股 成交总金额3388万元",
+      "pub": "2026-12-01 07:00:00",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
       "source": "新华财经",
       "rank": 14
     },
     {
-      "title": "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
-      "pub": "2026-11-30 06:50:12",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552089245771276288/1",
+      "title": "机构投资者及中长期资金年内净买入A股近8500亿元",
+      "pub": "2026-12-01 07:00:00",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
       "source": "新华财经",
       "rank": 15
     },
     {
-      "title": "以媒：内塔尼亚胡与艾森科特因“重大分歧”结束会谈",
-      "pub": "2026-11-30 06:31:35",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551962410345652224/1",
+      "title": "朝鲜劳动党总书记金正恩将对中国进行国事访问",
+      "pub": "2026-11-30 18:00:00",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
       "source": "新华财经",
       "rank": 16
     },
     {
-      "title": "【读财报】个人养老金基金四周年：逾七成产品实现正收益 易方达、华夏基金产品表现居前",
-      "pub": "2026-11-30 06:29:45",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/551084178045853696/1",
+      "title": "第21届非遗大会在厦门开幕 习近平贺信李书磊宣读并主旨演讲",
+      "pub": "2026-11-30 10:00:00",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
       "source": "新华财经",
       "rank": 17
     },
     {
-      "title": "【环球财经】“欧佩克+”主要产油国呼吁确保能源供应安全",
-      "pub": "2026-11-30 06:24:03",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552038664478482432/1",
+      "title": "全国法治宣传教育大会召开 习近平作重要指示赵乐际出席讲话",
+      "pub": "2026-11-30 10:00:00",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
       "source": "新华财经",
       "rank": 18
     },
     {
-      "title": "航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功。",
-      "pub": "2026-11-30 06:23:15",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552077412457062400/1",
+      "title": "全筑股份12月1日起停牌核查股票交易波动",
+      "pub": "2026-12-01 07:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkn7535467.d.html",
       "source": "新华财经",
       "rank": 19
     },
     {
-      "title": "【财经分析】人工智能债务扩张未见尽头 AI科技巨头或存高融资杠杆风险",
-      "pub": "2026-11-29 21:34:58",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/550450303041380352/1",
+      "title": "华锐精密筹划购买明和通达100%股权 12月1日起停牌",
+      "pub": "2026-12-01 07:00:00",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
       "source": "新华财经",
       "rank": 20
+    },
+    {
+      "title": "西子洁能拟1-2亿元回购 美瑞新材拟2500-5000万回购",
+      "pub": "2026-12-01 07:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkn7535467.d.html",
+      "source": "新华财经",
+      "rank": 21
+    },
+    {
+      "title": "和远气体拟5.3亿元投建宜都氟基电子材料及工业气体项目",
+      "pub": "2026-12-01 07:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkn7535467.d.html",
+      "source": "新华财经",
+      "rank": 22
+    },
+    {
+      "title": "金螳螂澄清不从事半导体芯片设计制造封测核心产业",
+      "pub": "2026-12-01 07:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkn7535467.d.html",
+      "source": "新华财经",
+      "rank": 23
+    },
+    {
+      "title": "国际金融市场早知道:美黑五消费创新高 加九国启动防务银行",
+      "pub": "2026-12-01 08:07:27",
+      "url": "https://finance.sina.com.cn/money/bond/2026-12-01/doc-inkaqrkn3109387.shtml",
+      "source": "新华财经",
+      "rank": 24
+    },
+    {
+      "title": "中国-东盟自贸区3.0版升级议定书12月1日正式生效",
+      "pub": "2026-12-01 08:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A04QAX00",
+      "source": "新华财经",
+      "rank": 25
+    },
+    {
+      "title": "2026第二届人工智能+产业生态大会12月1日在京举办",
+      "pub": "2026-12-01 08:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A04QAX00",
+      "source": "新华财经",
+      "rank": 26
+    },
+    {
+      "title": "MSCI将于12月1日把Anthropic纳入大盘股指数",
+      "pub": "2026-12-01 08:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A04QAX00",
+      "source": "新华财经",
+      "rank": 27
+    },
+    {
+      "title": "2026中国氢能产业大会12月1日在佛山开幕",
+      "pub": "2026-12-01 08:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A04QAX00",
+      "source": "新华财经",
+      "rank": 28
+    },
+    {
+      "title": "第九届Micro LED显示技术产业大会12月1日在泰州举办",
+      "pub": "2026-12-01 08:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A04QAX00",
+      "source": "新华财经",
+      "rank": 29
+    },
+    {
+      "title": "能源保供中长期合同管理办法试行 12月1日起施行",
+      "pub": "2026-12-01 08:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A04QAX00",
+      "source": "新华财经",
+      "rank": 30
     }
   ]
 }
