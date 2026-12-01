@@ -1,390 +1,294 @@
 {
-  "updated_at": "2026-12-01 09:15",
-  "source": "WebSearch+WebFetch | 近7日(2026-11-24至2026-11-30) | 10大题材合计40条 | 桥接写入",
+  "updated_at": "2026-12-01 11:00",
+  "source": "WebSearch补全(通达信MCP不可用→E_DATA_UNAVAILABLE) | target=2026-12-01 11:00",
   "items": [
     {
-      "title": "兆易创新与德赛西威联合成立技术实验室,强化车规芯片与系统协同",
-      "time": "2026-11-24 10:00:00",
-      "url": "https://www.gigadevice.com.cn/about/news-and-event/news/gigadevice-desaysv-automotive-chip-joint-lab",
-      "source": "兆易创新官网",
-      "theme": "半导体·存储芯片",
+      "title": "高端PCB排单延至2028年 算力赛道带动产业链扩产",
+      "time": "2026-11-26",
+      "url": "https://www.ce.cn/xwzx/gnsz//gdxw/202611/t20261126_3306908.shtml",
+      "source": "中国经济网",
+      "theme": "PCB·覆铜板",
       "rank": 1
     },
     {
-      "title": "存储芯片2026:暴利时代下的博弈、重构与反噬",
-      "time": "2026-11-30 08:00:00",
-      "url": "https://m.21jingji.com/article/20261130/herald/fa36ec6f903ffff2267c320f3cacc9dd.html",
-      "source": "21世纪经济报道",
-      "theme": "半导体·存储芯片",
+      "title": "AI算力需求驱动高端覆铜板扩产潮 上市公司加速布局",
+      "time": "2026-11-25",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizyefz1787643.shtml",
+      "source": "证券日报",
+      "theme": "PCB·覆铜板",
+      "rank": 1
+    },
+    {
+      "title": "南亚新材拟投28.8亿建高端覆铜板项目 聚焦AI算力赛道",
+      "time": "2026-11-24",
+      "url": "https://m.cnfin.com/gs-lb//zixun/20261126/4500387_1.html",
+      "source": "中国金融信息网",
+      "theme": "PCB·覆铜板",
+      "rank": 1
+    },
+    {
+      "title": "AI算力需求向上游传导 高性能树脂成为布局重点",
+      "time": "2026-11-23",
+      "url": "https://www.toutiao.com/w/1883068918128776/",
+      "source": "环球网",
+      "theme": "PCB·覆铜板",
+      "rank": 1
+    },
+    {
+      "title": "机构:预估AI用MLCC缺口将延续至2027年上半年",
+      "time": "2026-11-30",
+      "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/139548.html",
+      "source": "中证网",
+      "theme": "电子·MLCC",
       "rank": 2
     },
     {
-      "title": "【百强透视】存储集体发力!兆易创新(03986.HK)大涨近15%",
-      "time": "2026-11-30 16:00:00",
-      "url": "https://news.qq.com/rain/a/20261130A0EL8P00",
-      "source": "腾讯新闻",
-      "theme": "半导体·存储芯片",
-      "rank": 3
+      "title": "高容产品短缺持续 MLCC头部厂商扩产步伐或将加快",
+      "time": "2026-11-27",
+      "url": "https://news.qq.com/rain/a/20261127A09ATT00",
+      "source": "腾讯新闻/财联社",
+      "theme": "电子·MLCC",
+      "rank": 2
     },
     {
-      "title": "兆易创新取得存储器相关专利,该存储器操作可提升读写并行协议执行效率",
-      "time": "2026-11-30 09:00:00",
-      "url": "https://www.163.com/dy/article/LCVK1PQH05568W0A.html",
-      "source": "网易",
-      "theme": "半导体·存储芯片",
+      "title": "AI带动MLCC市场淡季不淡 机构预计2027Q1合约价涨势延续",
+      "time": "2026-11-27",
+      "url": "https://www.cls.cn/detail/2548161",
+      "source": "财联社",
+      "theme": "电子·MLCC",
+      "rank": 2
+    },
+    {
+      "title": "AI需求拉动MLCC分化 中外厂商竞速扩产",
+      "time": "2026-11-27",
+      "url": "https://www.sdenews.cn/html/2026/11/27/542111.shtml",
+      "source": "山东财经网",
+      "theme": "电子·MLCC",
+      "rank": 2
+    },
+    {
+      "title": "光刻胶概念异动拉升 普利特直线涨停",
+      "time": "2026-11-26",
+      "url": "https://news.qq.com/rain/a/20261126A06R6V00",
+      "source": "腾讯新闻/财联社",
+      "theme": "半导体·光刻胶材料",
       "rank": 4
     },
     {
-      "title": "国产半导体装备求解“信任”难题 首套专属质量管理体系标准落地",
-      "time": "2026-11-25 07:00:00",
-      "url": "https://epaper.cs.com.cn/zgzqb/html/2026-11/25/nw.D110000zgzqb_20261125_2-A07.htm",
-      "source": "中国证券报",
-      "theme": "半导体·设备材料",
-      "rank": 1
+      "title": "日本收紧高端光刻胶出口 倒逼国产材料验证加速",
+      "time": "2026-11-27",
+      "url": "https://news.qq.com/rain/a/20261127A06R2U00",
+      "source": "腾讯新闻/界面新闻",
+      "theme": "半导体·光刻胶材料",
+      "rank": 4
     },
     {
-      "title": "科创半导体设备ETF鹏华589020标的指数上涨8.5% 板块迎来国产化替代机遇",
-      "time": "2026-11-27 11:15:00",
-      "url": "https://news.qq.com/rain/a/20261127A07HM900",
+      "title": "日本递了一把刀 中国劈开了最死的那道门——光刻胶国产化突围",
+      "time": "2026-11-24",
+      "url": "https://news.sig.ai/cn/article/cmwxgu9la0004nqkf5jk54hmf",
+      "source": "SIG.AI新闻",
+      "theme": "半导体·光刻胶材料",
+      "rank": 4
+    },
+    {
+      "title": "总投资1亿元 山东BCB光刻胶项目环评获批复",
+      "time": "2026-11-25",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzMjQ0MjY1OQ==&mid=2247498184&idx=1&sn=5ca0c5fbb0795d5d6c24cc37a6acaed1",
+      "source": "ACMI半导体材料公众号",
+      "theme": "半导体·光刻胶材料",
+      "rank": 4
+    },
+    {
+      "title": "四部门发布《生物制造产业发展十五五规划》 2030年产值力争翻番",
+      "time": "2026-11-30",
+      "url": "https://finance.people.com.cn/BIG5/n1/2026/1201/c1004-40843401.html",
+      "source": "人民网/新华社",
+      "theme": "医药·生物制造创新药",
+      "rank": 5
+    },
+    {
+      "title": "生物制造十五五规划发布 诚意药业拟投1.6亿建鱼油基地",
+      "time": "2026-12-01",
+      "url": "https://news.qq.com/rain/a/20261201A04F1200",
+      "source": "腾讯新闻/每经",
+      "theme": "医药·生物制造创新药",
+      "rank": 5
+    },
+    {
+      "title": "四部门印发生物制造十五五规划 力争五年产业产值翻一番",
+      "time": "2026-11-30",
+      "url": "https://news.qq.com/rain/a/20261130A0C5CT00",
       "source": "腾讯新闻",
-      "theme": "半导体·设备材料",
-      "rank": 2
+      "theme": "医药·生物制造创新药",
+      "rank": 5
     },
     {
-      "title": "多家半导体设备企业前三季度新签订单创历史新高 半导体设备ETF广发标的指数涨超4%",
-      "time": "2026-11-27 10:30:00",
-      "url": "https://news.qq.com/rain/a/20261127A06ESF00",
+      "title": "生物制造十五五规划提出深化AI融合 培育十个年营收超500亿集聚区",
+      "time": "2026-11-30",
+      "url": "https://huangxia@stcn.com/article/detail/4360329.html",
+      "source": "证券时报网",
+      "theme": "医药·生物制造创新药",
+      "rank": 5
+    },
+    {
+      "title": "首个基于开源鸿蒙打造的具身智能操作系统RoboOH正式发布",
+      "time": "2026-11-28",
+      "url": "https://www.ccidnet.com/szzxysy/1133968.jhtml",
+      "source": "赛迪网",
+      "theme": "机器人·华为机器人",
+      "rank": 6
+    },
+    {
+      "title": "开源鸿蒙社区首个具身智能操作系统 RoboOH 2.0 发布",
+      "time": "2026-11-28",
+      "url": "https://m.dtm.com.cn/news/202611/312026.html",
+      "source": "天脉财经",
+      "theme": "机器人·华为机器人",
+      "rank": 6
+    },
+    {
+      "title": "2026开源鸿蒙技术大会在南京举办 多项技术成果集中发布",
+      "time": "2026-11-29",
+      "url": "https://www.cnii.com.cn/rmydb/202611/t20261129_771952.html",
+      "source": "中国工信新闻网",
+      "theme": "机器人·华为机器人",
+      "rank": 6
+    },
+    {
+      "title": "鸿蒙首席科学家提出万物智联新趋势——设备即AI",
+      "time": "2026-11-29",
+      "url": "https://xh.xhby.net/pad/con/202611/29/content_1610260.html",
+      "source": "新华日报",
+      "theme": "机器人·华为机器人",
+      "rank": 6
+    },
+    {
+      "title": "光通信订单能见度延至2028 产业高景气有望持续",
+      "time": "2026-11-25",
+      "url": "https://news.qq.com/rain/a/20261125A043WM00",
+      "source": "腾讯新闻/上海证券报",
+      "theme": "光模块·CPO硅光",
+      "rank": 7
+    },
+    {
+      "title": "22亿美元保底长约背后 AI数据中心重塑光通信供应链确定性",
+      "time": "2026-11-27",
+      "url": "https://news.qq.com/rain/a/20261127A02N5O00",
       "source": "腾讯新闻",
-      "theme": "半导体·设备材料",
-      "rank": 3
+      "theme": "光模块·CPO硅光",
+      "rank": 7
     },
     {
-      "title": "晶盛机电登央视《强国智造》:半导体装备在手合同超56亿元 碳化硅衬底业务单季转盈",
-      "time": "2026-11-28 19:00:00",
+      "title": "天孚通信飙升超10% 机构称1.6T明年成主力增量",
+      "time": "2026-11-25",
+      "url": "https://www.stcn.com/article/detail/4351890.html",
+      "source": "证券时报网",
+      "theme": "光模块·CPO硅光",
+      "rank": 7
+    },
+    {
+      "title": "硅光技术跃升主流 AI算力驱动光互连革命",
+      "time": "2026-11-25",
+      "url": "https://www.cfi.net.cn/p20261125000131.html",
+      "source": "中财网",
+      "theme": "光模块·CPO硅光",
+      "rank": 7
+    },
+    {
+      "title": "缺货、投产 中国半导体设备千亿订单等待国产核心零部件",
+      "time": "2026-12-01",
+      "url": "https://news.qq.com/rain/a/20261201A05A0X00",
+      "source": "腾讯新闻/界面新闻",
+      "theme": "半导体·设备材料",
+      "rank": 8
+    },
+    {
+      "title": "晶盛机电半导体装备在手合同超56亿元 碳化硅衬底单季转盈",
+      "time": "2026-11-28",
       "url": "https://www.cet.com.cn/cms/show-10678917.html",
-      "source": "中国经济新闻网",
+      "source": "中国经济新闻网/央视",
       "theme": "半导体·设备材料",
-      "rank": 4
+      "rank": 8
     },
     {
-      "title": "“国家队”加力稳市 国产替代成反攻急先锋 半导体设备ETF招商午后涨停",
-      "time": "2026-11-27 13:44:00",
-      "url": "https://dy.163.com/article/LCOCTC1M0534A4SC.html",
-      "source": "网易/界面新闻",
+      "title": "半导体成融资资金唯一百亿级加仓方向 国产设备核心零部件加速突破",
+      "time": "2026-12-01",
+      "url": "https://www.21jingji.com/article/20261201/herald/3f8a3c70928071b7e3a9fd99e9195fdb.html",
+      "source": "21经济网/财联社",
       "theme": "半导体·设备材料",
-      "rank": 5
+      "rank": 8
     },
     {
-      "title": "从核心驱动到整机应用:拓邦TH系列灵巧手在第二十八届高交会发布",
-      "time": "2026-11-27 14:00:00",
-      "url": "https://www.zgswcn.com/news.html?aid=387918",
-      "source": "中国商报网",
-      "theme": "机器人·空心杯电机",
-      "rank": 1
+      "title": "晶盛机电装备材料双引擎布局持续发力 在手合同超56亿",
+      "time": "2026-11-28",
+      "url": "http://gp.zhonghongwang.com/show-8-89174-1.html",
+      "source": "中宏网股票",
+      "theme": "半导体·设备材料",
+      "rank": 8
     },
     {
-      "title": "从核心驱动到整机应用 粤企灵巧手矩阵亮相高交会",
-      "time": "2026-11-30 08:00:00",
-      "url": "https://finance.people.com.cn/n1/2026/1130/c1004-40843050.html",
-      "source": "人民网财经",
-      "theme": "机器人·空心杯电机",
-      "rank": 2
+      "title": "有色金属行业:金属板块迎反弹窗口 稀土价格持续上升",
+      "time": "2026-11-27",
+      "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/849360120198/index.phtml",
+      "source": "新浪财经/研报",
+      "theme": "有色·小金属稀土",
+      "rank": 9
     },
     {
-      "title": "从核心驱动到整机应用!粤企灵巧手矩阵亮相高交会 TH系列灵巧手发布",
-      "time": "2026-11-27 10:00:00",
-      "url": "https://m.21jingji.com/article/20261127/herald/28a0745fe2d9f0c7e57b0fca6ed38f7e.html",
-      "source": "21财经",
-      "theme": "机器人·空心杯电机",
-      "rank": 3
+      "title": "行业供需持续偏紧推动稀土价格中枢系统性抬升",
+      "time": "2026-11-26",
+      "url": "https://news.qq.com/rain/a/20261126A096QB00",
+      "source": "腾讯新闻/华龙证券",
+      "theme": "有色·小金属稀土",
+      "rank": 9
     },
     {
-      "title": "空心杯电机:助力人形机器人关节模组轻量化发展 国产替代节奏持续加快",
-      "time": "2026-11-28 09:00:00",
-      "url": "https://www.simol.cn/archives/2758",
-      "source": "西莫网",
-      "theme": "机器人·空心杯电机",
-      "rank": 4
+      "title": "《稀土管理条例》实施细则发布 稀土永磁概念拉升",
+      "time": "2026-11-27",
+      "url": "https://news.qq.com/rain/a/20261127A09H9R00",
+      "source": "腾讯新闻/国元证券",
+      "theme": "有色·小金属稀土",
+      "rank": 9
     },
     {
-      "title": "探寻人形机器人的动力心脏——关节电机的类型、技术与趋势 SMM电机年会分享",
-      "time": "2026-11-26 14:00:00",
-      "url": "https://news.smm.cn/news/WSMXXZ2WAYCXUCJ2IGJEPRSBB2OJEZSPP4WF7XI",
-      "source": "上海有色网",
-      "theme": "机器人·空心杯电机",
-      "rank": 5
+      "title": "东吴证券:流动性回补金属价格探底回升 钴价大幅上涨",
+      "time": "2026-11-28",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=5ff30372316f092df9c80923f4986e9d",
+      "source": "慧博投研/东吴证券",
+      "theme": "有色·小金属稀土",
+      "rank": 9
     },
     {
-      "title": "华为昇腾950芯片登陆海外 鸿蒙具身智能操作系统RoboOH 2.0正式发布",
-      "time": "2026-11-28 15:00:00",
-      "url": "https://www.9fzt.com/jfgwzyjc/research_308ae658025b82e285be938db87fe630.html",
-      "source": "九方智投",
-      "theme": "机器人·华为机器人",
-      "rank": 1
-    },
-    {
-      "title": "RoboOH 2.0发布:开源鸿蒙统一机器人脑与体 打破国外方案垄断",
-      "time": "2026-11-28 16:00:00",
-      "url": "https://www.openai-hub.com/news/3054",
-      "source": "OpenAI Hub",
-      "theme": "机器人·华为机器人",
-      "rank": 2
-    },
-    {
-      "title": "瞄准千亿级!“南京时刻”落子有声 2026开源鸿蒙技术大会发布具身智能OS",
-      "time": "2026-11-29 08:00:00",
-      "url": "https://www.njdaily.cn/news/2026/1129/228902386716223054.html",
-      "source": "南报网",
-      "theme": "机器人·华为机器人",
-      "rank": 3
-    },
-    {
-      "title": "鸿蒙具身智能系统上新 人形机器人涨停潮 融资客最新抢筹这些股",
-      "time": "2026-11-30 09:30:00",
-      "url": "https://stock.eastmoney.com/a/202611303942690854.html",
-      "source": "东方财富网",
-      "theme": "机器人·华为机器人",
-      "rank": 4
-    },
-    {
-      "title": "河南又一牛股出世 市值一个半月涨73% 华为昇腾原生具身世界模型开源",
-      "time": "2026-11-30 10:00:00",
-      "url": "https://m.10jqka.com.cn/20261130/c682361226.shtml",
-      "source": "同花顺财经",
-      "theme": "机器人·华为机器人",
-      "rank": 5
-    },
-    {
-      "title": "机器人再掀攻势 指数涨近4% 绿的谐波/奥比中光齐发力 特斯拉申报收购EMAG",
-      "time": "2026-11-30 10:47:00",
-      "url": "https://news.qq.com/rain/a/20261130A07UIX00",
-      "source": "腾讯新闻",
-      "theme": "机器人·执行器",
-      "rank": 1
-    },
-    {
-      "title": "特斯拉或收购德国机床制造商EMAG 用以制造Optimus精密部件 谐波减速器核心环节",
-      "time": "2026-11-27 17:04:00",
-      "url": "https://www.toutiao.com/article/7712774499912942122",
-      "source": "财联社/今日头条",
-      "theme": "机器人·执行器",
-      "rank": 2
-    },
-    {
-      "title": "特斯拉大动作 要收购这家德国公司资产 为生产人形机器人Optimus铺路",
-      "time": "2026-11-28 10:00:00",
-      "url": "https://news.qq.com/rain/a/20261128A0C95900",
-      "source": "腾讯新闻/中新经纬",
-      "theme": "机器人·执行器",
-      "rank": 3
-    },
-    {
-      "title": "物理AI具身智能订单爆发 10家供应链企业陆续交付 绿的谐波/双环传动/雷迪克领跑",
-      "time": "2026-11-28 14:00:00",
-      "url": "https://www.163.com/dy/article/LCO0888A0556299F_pdya11y.html",
-      "source": "网易/高工咨询",
-      "theme": "机器人·执行器",
-      "rank": 4
-    },
-    {
-      "title": "人形机器人最新15家人气核心 绿的谐波/中大力德/雷迪克/兆威机电/鸣志电器卡位执行器链",
-      "time": "2026-11-27 09:00:00",
-      "url": "https://m-robo.datayes.com/feed/detail?id=669691",
-      "source": "萝卜投研",
-      "theme": "机器人·执行器",
-      "rank": 5
-    },
-    {
-      "title": "一副数据手套如何帮助机器人获得触觉 猿声科技高交会首发Magic Glove 2",
-      "time": "2026-11-28 10:00:00",
-      "url": "https://news.cyol.com/gb/keji/articles/2026-11/28/content_2bZzmWhEaQ.html",
-      "source": "中青在线",
-      "theme": "机器人·数据采集",
-      "rank": 1
-    },
-    {
-      "title": "物理AI带火“电子皮肤” 部分厂商海外增速超国内 触觉赛道玩法生变",
-      "time": "2026-11-26 11:00:00",
-      "url": "https://news.qq.com/rain/a/20261126A0HL8A00",
-      "source": "腾讯新闻/每经记者",
-      "theme": "机器人·数据采集",
-      "rank": 2
-    },
-    {
-      "title": "聚焦空间触觉新方案 具身智能竞争正从“大脑”延伸到“皮肤” 粤海信发布光电皮肤",
-      "time": "2026-11-25 15:00:00",
-      "url": "https://www.cnr.cn/jingji/ygxny/20261125/t20261125_527882836.shtml",
-      "source": "央广网",
-      "theme": "机器人·数据采集",
-      "rank": 3
-    },
-    {
-      "title": "聚焦空间触觉新方案 具身智能竞争正从“大脑”延伸到“皮肤” 6G通感一体方向",
-      "time": "2026-11-25 15:00:00",
-      "url": "https://news.qq.com/rain/a/20261125A0AKQU00",
-      "source": "腾讯新闻",
-      "theme": "机器人·数据采集",
-      "rank": 4
-    },
-    {
-      "title": "高交会猿声科技Magic Glove 2首发 实现动作与触觉同步采集 补齐具身智能手感数据",
-      "time": "2026-11-26 14:00:00",
-      "url": "https://k.sina.com.cn/article_2131593523_7f0d893302001qp7x.html",
-      "source": "新浪网",
-      "theme": "机器人·数据采集",
-      "rank": 5
-    },
-    {
-      "title": "2026年把1.6T光模块产能包圆的隐性代价 量价齐涨 制造业代际切换加速",
-      "time": "2026-11-30 12:00:00",
-      "url": "https://cloud.tencent.com/developer/article/2797448",
-      "source": "腾讯云开发者社区",
-      "theme": "光模块·CPO",
-      "rank": 1
-    },
-    {
-      "title": "光模块企业披露扩产进展 800G和1.6T光模块已从送样验证走向大规模放量 CPO技术储备就绪",
-      "time": "2026-11-30 10:00:00",
-      "url": "http://m.jiujiang.yunpingwl.cn/rtgnews/202611/378568_article865400.htm",
-      "source": "九江云平网",
-      "theme": "光模块·CPO",
-      "rank": 2
-    },
-    {
-      "title": "源杰17.44亿大订单 B客户疑为AI算力高速光模块需求 1.6T商用阶段开启",
-      "time": "2026-11-30 09:00:00",
-      "url": "https://cj.sina.com.cn/articles/view/8312916113/1ef7d089107201qcfg",
-      "source": "新浪财经",
-      "theme": "光模块·CPO",
-      "rank": 3
-    },
-    {
-      "title": "美国光模块供应商AOI:1.6T订单远超供货能力 800G收入环比增长近4倍",
-      "time": "2026-11-06 08:00:00",
-      "url": "http://h5.mackrui.com/fcfnews/099213_article799163.shtml",
-      "source": "C114/迈凯瑞",
-      "theme": "光模块·CPO",
-      "rank": 4
-    },
-    {
-      "title": "高端PCB排单延至2028年 算力赛道带动产业链扩产 胜宏/鹏鼎/深南电路/景旺/沪电扩产超千亿",
-      "time": "2026-11-26 08:00:00",
-      "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261126_3306908.shtml",
-      "source": "中国经济网/中国证券报",
-      "theme": "PCB·高多层封装基板",
-      "rank": 1
-    },
-    {
-      "title": "高端PCB排单延至2028年 算力赛道带动产业链扩产 全球电子协会发布供应链警报",
-      "time": "2026-11-26 09:00:00",
-      "url": "http://www.senn.com.cn/dz/2026/11/26/26620.html",
-      "source": "南方企业新闻网/中国证券报",
-      "theme": "PCB·高多层封装基板",
-      "rank": 2
-    },
-    {
-      "title": "高端PCB排单延至2028年 算力赛道带动产业链扩产 头部厂商产能利用率超九成",
-      "time": "2026-11-26 10:00:00",
-      "url": "http://nenn.org.cn/jjgc/2026/11/26/206442.html",
-      "source": "北方企业新闻网/中国证券报",
-      "theme": "PCB·高多层封装基板",
-      "rank": 3
-    },
-    {
-      "title": "扩产计划超千亿 国内PCB产业瞄准高端缺口 AI服务器板/高多层/高阶HDI/封装基板领跑",
-      "time": "2026-11-19 14:00:00",
-      "url": "https://www.eet-china.com/mp/a541944.html",
-      "source": "电子工程专辑",
-      "theme": "PCB·高多层封装基板",
-      "rank": 4
-    },
-    {
-      "title": "高端PCB排单延至2028年 算力赛道带动产业链扩产 东吴证券称AI服务器高多层需求持续放量",
-      "time": "2026-11-26 11:00:00",
-      "url": "https://finance.eastmoney.com/a/202611263939971360.html",
-      "source": "东方财富网/中国证券报",
-      "theme": "PCB·高多层封装基板",
-      "rank": 5
-    },
-    {
-      "title": "中国巨石综合分析报告:全球玻纤龙头 周期底部反转+AI电子布结构性成长双重利好",
-      "time": "2026-11-28 19:35:00",
-      "url": "https://caifuhao.eastmoney.com/news/20261128193514448635230",
-      "source": "东方财富网财富号",
-      "theme": "玻璃玻纤·光伏封装",
-      "rank": 1
-    },
-    {
-      "title": "中国巨石2026年11月27日涨停分析:玻纤高增+电子布景气+产能升级 前三季净利同比翻倍",
-      "time": "2026-11-27 15:30:00",
-      "url": "https://finance.sina.com.cn/stock/aiassist/ydfx/2026-11-27/doc-inkaefwc1056995.shtml",
-      "source": "新浪财经/芝麻AI",
-      "theme": "玻璃玻纤·光伏封装",
-      "rank": 2
-    },
-    {
-      "title": "中国巨石2026年11月30日涨停分析 玻纤业绩高增+电子布景气+产能升级 中期分红累计派现超13亿",
-      "time": "2026-11-30 12:00:00",
-      "url": "https://guba.sina.com.cn/?s=thread&tid=266495&bid=1101",
-      "source": "新浪股市汇",
-      "theme": "玻璃玻纤·光伏封装",
-      "rank": 3
-    },
-    {
-      "title": "中国巨石11月19日获融资买入1.77亿元 融资余额41.70亿元占流通市值3.90%",
-      "time": "2026-11-20 11:00:00",
-      "url": "https://baijiahao.baidu.com/s?id=1882332948343631699&wfr=spider&for=pc",
-      "source": "百家号/百度",
-      "theme": "玻璃玻纤·光伏封装",
-      "rank": 4
-    },
-    {
-      "title": "电子布持续兑现高景气 浙商证券维持中国巨石“买入”评级 Q3归母净利润同比+173.80%",
-      "time": "2026-11-26 10:00:00",
-      "url": "https://baijiahao.baidu.com/s?id=1882901517289424879&wfr=spider&for=pc",
-      "source": "百家号/浙商证券",
-      "theme": "玻璃玻纤·光伏封装",
-      "rank": 5
-    },
-    {
-      "title": "2.2万赞185倍互动 MAGI-2首发两天 LibTV和Higgs创作者先跑起来 视频模型的DeepSeek时刻",
-      "time": "2026-11-30 08:00:00",
-      "url": "https://news.qq.com/rain/a/20261130A0EELC00",
-      "source": "腾讯新闻",
-      "theme": "AI应用·数字媒体",
-      "rank": 1
-    },
-    {
-      "title": "DeepSeek第二轮融资工商落地募资1055亿元 Sand.ai发布480B音视频模型MAGI-2登顶榜单",
-      "time": "2026-11-26 10:00:00",
+      "title": "DeepSeek第二轮融资工商落地募资1055亿 投后估值约6155亿",
+      "time": "2026-11-26",
       "url": "https://www.yidaoit.cn/news-2026-11-26-a.html",
       "source": "一道科技",
       "theme": "AI应用·数字媒体",
-      "rank": 2
+      "rank": 10
     },
     {
-      "title": "AI行业动态简报2026年11月26日 豆包Seedance 2.5 flash新发布 即梦Seedance 2.5 4K支持10bit色彩",
-      "time": "2026-11-26 09:00:00",
-      "url": "https://www.toutiao.com/a7712252862247584256",
-      "source": "今日头条",
+      "title": "Sand.ai发布MAGI-2视频模型登顶全球榜单 API价格仅为闭源十分之一",
+      "time": "2026-11-25",
+      "url": "https://www.yidaoit.cn/news-2026-11-26-a.html",
+      "source": "一道科技",
       "theme": "AI应用·数字媒体",
-      "rank": 3
+      "rank": 10
     },
     {
-      "title": "用代码做视频的开源工具全盘点 Agent插件 AI视频Skills OpenMotion/Remotion/html-video",
-      "time": "2026-11-22 10:00:00",
-      "url": "https://news.qiniu.com/articles/open-source-code-to-video-tools-agent-ai-skills",
-      "source": "七牛云博客",
+      "title": "DeepSeek发布V4 Flash Vision Exp 首个实验性多模态模型",
+      "time": "2026-11-28",
+      "url": "https://overfeed.news/news/2026-11-28-deepseek",
+      "source": "Overfeed News",
       "theme": "AI应用·数字媒体",
-      "rank": 4
+      "rank": 10
     },
     {
-      "title": "00后徐昊杰:勇立潮头的AIGC短剧创作者 7个月40多部作品上线 DeepSeek等工具赋能内容生产",
-      "time": "2026-11-26 07:00:00",
-      "url": "http://epaper.pdsxww.com/pdswb/html/2026-11/26/content_507165.htm",
-      "source": "平顶山日报",
+      "title": "腾讯混元发布3D大模型 蚂蚁灵波发布LingBot-Map 海马云接入MAGI-2",
+      "time": "2026-11-28",
+      "url": "https://www.iimedia.cn/c1088/120938.html",
+      "source": "艾媒网",
       "theme": "AI应用·数字媒体",
-      "rank": 5
+      "rank": 10
     }
   ]
 }

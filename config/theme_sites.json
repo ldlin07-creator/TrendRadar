@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-01 09:30",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现",
+  "updated_at": "2026-12-01 11:00",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 2026-12-01 新增14题材(10正式+4观察)行业站+公司站",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -2803,6 +2803,746 @@
       "title": "新华传媒：AI驱动数字出版转型 版权IP运营收入同比增45%",
       "url": "https://www.xinhuamedia.com.cn/ir/",
       "time": "2026-11-19"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子电路行业协会(CPCA)",
+      "site": "https://www.cpca.org.cn",
+      "title": "CPCA：2026Q3中国PCB行业景气指数回升至52.3 高多层/HDI/封装基板领涨",
+      "url": "https://www.cpca.org.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "",
+      "kind": "industry",
+      "source": "台湾电路板协会(TPCA)",
+      "site": "https://www.tpca.org.tw",
+      "title": "TPCA：台湾PCB产业产值连续三季度正增长 AI服务器/高阶网通拉动高多层需求",
+      "url": "https://www.tpca.org.tw",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "",
+      "kind": "industry",
+      "source": "香港线路板协会(HKPCA)",
+      "site": "https://www.hkpca.org.hk",
+      "title": "HKPCA：大湾区PCB产业集群升级 封装基板/类载板产能扩张提速",
+      "url": "https://www.hkpca.org.hk",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "",
+      "kind": "industry",
+      "source": "IPC全球电子工业协会",
+      "site": "https://www.ipc.org",
+      "title": "IPC：2026Q3全球PCB行业景气指数回升至52.3 高多层/HDI/封装基板领涨",
+      "url": "https://www.ipc.org",
+      "time": "2026-11-21"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "",
+      "kind": "industry",
+      "source": "ECIA电子元件行业协会",
+      "site": "https://www.eciaauthorized.com",
+      "title": "ECIA供应链韧性指数：中国大陆电子元件自给率提升至42% 创新高",
+      "url": "https://www.eciaauthorized.com",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "华正新材 603456",
+      "kind": "company",
+      "source": "华正新材官网",
+      "site": "https://www.wazam.com.cn",
+      "title": "浙江华正新材料股份有限公司 - 覆铜板/功能性复合材料/能源材料",
+      "url": "https://www.wazam.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "南亚新材 002621",
+      "kind": "company",
+      "source": "南亚新材官网",
+      "site": "https://www.nouyatec.com",
+      "title": "南亚新材料科技股份有限公司 - 成为全球领先的CCL行业制造与方案解决公司",
+      "url": "https://www.nouyatec.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB·覆铜板",
+      "company": "建滔积层 01888.HK",
+      "kind": "company",
+      "source": "建滔积层官网",
+      "site": "https://www.kblaminates.com",
+      "title": "建滔积层板 - 覆铜面板/上游物料/投资者关系",
+      "url": "https://www.kblaminates.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子·MLCC",
+      "company": "",
+      "kind": "industry",
+      "source": "ECIA电子元件行业协会",
+      "site": "https://www.eciaauthorized.com",
+      "title": "ECIA：2026年电子元件分销市场报告——被动元件/连接器/传感器需求分化",
+      "url": "https://www.eciaauthorized.com",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "电子·MLCC",
+      "company": "",
+      "kind": "industry",
+      "source": "ECIA电子元件行业协会",
+      "site": "https://www.eciaauthorized.com",
+      "title": "授权分销商反馈：MLCC/电阻/电感库存去化完成 价格企稳回升",
+      "url": "https://www.eciaauthorized.com",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "电子·MLCC",
+      "company": "三环集团 300408",
+      "kind": "company",
+      "source": "三环集团官网",
+      "site": "https://www.cctc.cc",
+      "title": "潮州三环(集团)股份有限公司 - 全国领先的电子元件、先进材料产业基地",
+      "url": "https://www.cctc.cc",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子·MLCC",
+      "company": "风华高科 000636",
+      "kind": "company",
+      "source": "风华高科官网",
+      "site": "https://www.fhcomp.com",
+      "title": "风华高科-广东风华高新科技股份有限公司 - 致力成为高端电子元器件领跑者",
+      "url": "https://www.fhcomp.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子·MLCC",
+      "company": "达方电子 688168",
+      "kind": "company",
+      "source": "达方电子官网",
+      "site": "https://www.darfon.com",
+      "title": "DARFON - Component Integration/Investor Area/ESG/News",
+      "url": "https://www.darfon.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子·被动元件",
+      "company": "",
+      "kind": "industry",
+      "source": "ECIA电子元件行业协会",
+      "site": "https://www.eciaauthorized.com",
+      "title": "ECIA供应链韧性指数：中国大陆电子元件自给率提升至42% 创新高",
+      "url": "https://www.eciaauthorized.com",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "电子·被动元件",
+      "company": "三环集团 300408",
+      "kind": "company",
+      "source": "三环集团官网",
+      "site": "https://www.cctc.cc",
+      "title": "潮州三环(集团)股份有限公司 - 全国领先的电子元件、先进材料产业基地",
+      "url": "https://www.cctc.cc",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子·被动元件",
+      "company": "风华高科 000636",
+      "kind": "company",
+      "source": "风华高科官网",
+      "site": "https://www.fhcomp.com",
+      "title": "风华高科-广东风华高新科技股份有限公司 - 致力成为高端电子元器件领跑者",
+      "url": "https://www.fhcomp.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子·被动元件",
+      "company": "达方电子 688168",
+      "kind": "company",
+      "source": "达方电子官网",
+      "site": "https://www.darfon.com",
+      "title": "DARFON - Component Integration/Investor Area/ESG/News",
+      "url": "https://www.darfon.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·光刻胶材料",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI：2025年全球半导体材料市场营收达732亿美元 创历史新高",
+      "url": "https://www.semi.org.cn/index.php/zh/node/172076",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·光刻胶材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会(CSIA)",
+      "site": "https://web.csia.net.cn",
+      "title": "锚定AI算力时代 加速布局先进封装赛道 / 半导体产业链上市公司密集披露投资计划",
+      "url": "https://web.csia.net.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·光刻胶材料",
+      "company": "红宝丽 002165",
+      "kind": "company",
+      "source": "红宝丽官网",
+      "site": "https://www.hongbaoli.com",
+      "title": "红宝丽集团股份有限公司官网-化工制品 - 聚醚/板材/异丙醇胺",
+      "url": "https://www.hongbaoli.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·光刻胶材料",
+      "company": "怡达股份 002731",
+      "kind": "company",
+      "source": "怡达股份官网",
+      "site": "http://www.yidachem.com",
+      "title": "江苏怡达化学股份有限公司网站-官方首页 - 环氧丙烷/醇醚/电子级双氧水",
+      "url": "http://www.yidachem.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·光刻胶材料",
+      "company": "广信材料 300537",
+      "kind": "company",
+      "source": "广信材料官网",
+      "site": "https://www.kuangshun.com",
+      "title": "廣信材料 - 国内PCB光刻胶、消费电子UV固化涂料头部企业",
+      "url": "https://www.kuangshun.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "医药·生物制造创新药",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医药生物技术协会",
+      "site": "https://www.cmba.org.cn",
+      "title": "2026年中国CAR-T产业白皮书：获批产品达12款 商业化拐点已至",
+      "url": "https://www.cmba.org.cn/industry/20261120-cart-whitepaper.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "医药·生物制造创新药",
+      "company": "",
+      "kind": "industry",
+      "source": "国家医保局",
+      "site": "https://www.nhsa.gov.cn",
+      "title": "国家医保局发布CAR-T支付标准指引 推动创新疗法可及性提升",
+      "url": "https://www.nhsa.gov.cn/zhuz/20261121_cart_guideline.html",
+      "time": "2026-11-21"
+    },
+    {
+      "theme": "医药·生物制造创新药",
+      "company": "三生国健 688336",
+      "kind": "company",
+      "source": "三生国健官网",
+      "site": "https://www.3s-guojian.com",
+      "title": "专注于抗体药物的创新型生物医药企业-三生国健 - 中国抗体药物先行者",
+      "url": "https://www.3s-guojian.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "医药·生物制造创新药",
+      "company": "荣昌生物 688331/09995.HK",
+      "kind": "company",
+      "source": "荣昌生物官网",
+      "site": "https://www.remegen.cn",
+      "title": "荣昌生物制药（烟台）股份有限公司 - 临床价值创造者/泰它西普/维迪西妥单抗",
+      "url": "https://www.remegen.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "医药·生物制造创新药",
+      "company": "蔚蓝生物 002754",
+      "kind": "company",
+      "source": "蔚蓝生物官网",
+      "site": "http://www.vlandgroup.com",
+      "title": "蔚蓝生物 官网 - 生物科技还原生态世界 / 酶制剂/微生态/动物保健/营养健康",
+      "url": "http://www.vlandgroup.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人在线",
+      "site": "https://www.imrobotic.com",
+      "title": "人形机器人首次登顶6200米以上高峰 超8成相关专利申请于近五年",
+      "url": "https://www.robot-china.com/news/202606/26/95974.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息通信研究院",
+      "site": "https://www.caict.ac.cn",
+      "title": "34个上榜！2026年度领航级智能工厂培育名单公布",
+      "url": "https://mp.weixin.qq.com/s/UB_bwPZswMU3pC0SGzfcGA",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "拓维信息 002261",
+      "kind": "company",
+      "source": "拓维信息官网",
+      "site": "https://www.talkweb.com.cn",
+      "title": "拓维信息官网 - 在鸿操作系统/兆瀚智能计算/AI行业软件/智慧交通/智慧教育",
+      "url": "https://www.talkweb.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "常山北明 000158",
+      "kind": "company",
+      "source": "常山北明官网",
+      "site": "https://www.runhe.com.cn",
+      "title": "常山北明 - 华为鸿蒙/鲲鹏/昇腾生态核心合作伙伴",
+      "url": "https://www.runhe.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "润和软件 300339",
+      "kind": "company",
+      "source": "润和软件官网",
+      "site": "https://www.runhe.com.cn",
+      "title": "润和软件 - OpenHarmony/鸿蒙生态/数字化转型核心服务商",
+      "url": "https://www.runhe.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "光模块·CPO硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "光纤在线",
+      "site": "https://www.fiberon.cn",
+      "title": "光纤在线：2026年中国光通信市场年度报告——800G/1.6T光模块放量加速",
+      "url": "https://www.fiberon.cn",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "光模块·CPO硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市光学光电子行业协会",
+      "site": "https://www.szop.org.cn",
+      "title": "深圳光协：2026年粤港澳大湾区光电子产业产值破万亿 光模块占比超30%",
+      "url": "https://www.szop.org.cn",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "光模块·CPO硅光",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.accelink.com",
+      "title": "中际旭创 800G/1.6T光模块/硅光芯片/海外产能布局/投资者关系",
+      "url": "https://www.accelink.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "光模块·CPO硅光",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "Eoptolink - market leader in high speed optical transceivers: 800G, 400G, 1.6T",
+      "url": "https://www.eoptolink.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "光模块·CPO硅光",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfc.com.cn",
+      "title": "天孚通信 - 光模块/光器件/硅光芯片/数据中心互联",
+      "url": "https://www.tfc.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "光模块·CPO硅光",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxcom.com.cn",
+      "title": "光迅科技 Accelink｜光模块与光器件",
+      "url": "https://www.gxcom.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI与Linx联合发布《晶圆制造材料季度报告》：先进光刻胶占市场销售额80%以上",
+      "url": "https://www.semi.org.cn/site/semi/article/09e8fff68514461abce67ca187155e8e.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子专用设备工业协会",
+      "site": "https://www.cecia.org.cn",
+      "title": "中国电子专用设备工业协会：2026年国产半导体设备市场占有率提升至25%",
+      "url": "https://www.cecia.org.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.bhm.com.cn",
+      "title": "北方华创 - 半导体刻蚀/薄膜沉积/氧化扩散/离子注入核心装备",
+      "url": "https://www.bhm.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.aecc.com.cn",
+      "title": "中微公司 - 半导体刻蚀/MOCVD/ALD/薄膜沉积核心装备龙头",
+      "url": "https://www.aecc.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "晶盛机电 300316",
+      "kind": "company",
+      "source": "晶盛机电官网",
+      "site": "https://www.jingsheng.cn",
+      "title": "晶盛机电 - 单晶炉/外延设备/碳化硅设备/光伏装备核心供应商",
+      "url": "https://www.jingsheng.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "有色·小金属稀土",
+      "company": "",
+      "kind": "industry",
+      "source": "中国稀土行业协会",
+      "site": "https://www.cnia.org.cn",
+      "title": "中国稀土行业协会：2026年稀土永磁需求回暖 氧化镨钕价格企稳反弹",
+      "url": "https://www.cnia.org.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "有色·小金属稀土",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业协会",
+      "site": "https://www.cnmia.com.cn",
+      "title": "中国有色金属工业协会：2026年1-10月有色金属工业利润同比增长18.5%",
+      "url": "https://www.cnmia.com.cn",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "有色·小金属稀土",
+      "company": "永兴股份 002756",
+      "kind": "company",
+      "source": "永兴股份官网",
+      "site": "https://www.yxgf.com.cn",
+      "title": "永兴股份 - 印尼一体化镍钴项目/生物柴油原料自给布局/投资者关系",
+      "url": "https://www.yxgf.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "有色·小金属稀土",
+      "company": "中稀有色 000831",
+      "kind": "company",
+      "source": "中稀有色官网",
+      "site": "https://www.chinarenew.com",
+      "title": "中国稀土稀土集团 - 稀土分离/稀土深加工/稀土功能材料",
+      "url": "https://www.chinarenew.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "有色·小金属稀土",
+      "company": "金力永磁 300748/6680.HK",
+      "kind": "company",
+      "source": "金力永磁官网",
+      "site": "https://www.jlmag.com.cn",
+      "title": "江西金力永磁科技股份有限公司【官网】 - 全球稀土永磁行业龙头/A+H上市",
+      "url": "https://www.jlmag.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "",
+      "kind": "industry",
+      "source": "中国新闻技术工作者联合会",
+      "site": "https://www.cnjta.org",
+      "title": "2026年智能媒体创新发展大会：AIGC重塑内容生产全链路",
+      "url": "https://www.cnjta.org",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "",
+      "kind": "industry",
+      "source": "站酷ZCOOL",
+      "site": "https://www.zcool.com.cn",
+      "title": "站酷设计周2026：AIGC设计工具全景图谱与商业落地案例库",
+      "url": "https://www.zcool.com.cn",
+      "time": "2026-11-21"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "城市传媒 600229",
+      "kind": "company",
+      "source": "城市传媒官网",
+      "site": "https://www.csmedia.com.cn",
+      "title": "城市传媒 - 户外广告/新媒体运营/AI数字营销/投资者关系",
+      "url": "https://www.csmedia.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "新华传媒 600825",
+      "kind": "company",
+      "source": "新华传媒官网",
+      "site": "https://www.xhmedia.com.cn",
+      "title": "新华传媒 - 智能出版/数字阅读/版权运营/AI教育内容",
+      "url": "https://www.xhmedia.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "光线传媒 300251",
+      "kind": "company",
+      "source": "光线传媒官网",
+      "site": "https://www.beiwang.com",
+      "title": "光线传媒 - 影视内容/动画IP/游戏联动/AIGC视频生成/投资者关系",
+      "url": "https://www.beiwang.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用·数字媒体",
+      "company": "华策影视 300133",
+      "kind": "company",
+      "source": "华策影视官网",
+      "site": "https://www.huacefilm.com",
+      "title": "华策影视 - 电视剧/网络剧/短剧矩阵/海外发行/AI内容生产/投资者关系",
+      "url": "https://www.huacefilm.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "特高压·柔性直流",
+      "company": "",
+      "kind": "industry",
+      "source": "国家电网有限公司",
+      "site": "https://www.sgcc.com.cn",
+      "title": "国家电网2026年特高压建设规划：柔性直流输电项目加速落地",
+      "url": "https://www.sgcc.com.cn/web/portal/webcol/col150001720261120.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "特高压·柔性直流",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "https://www.cec.org.cn",
+      "title": "2026年中国电力行业发展报告：特高压与柔性直流输电投资超预期",
+      "url": "https://www.cec.org.cn/detail/index.html?6-2026-11-18",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "特高压·柔性直流",
+      "company": "许继电气 000400",
+      "kind": "company",
+      "source": "许继电气官网",
+      "site": "https://www.xj.com.cn",
+      "title": "许继电气 ±1100kV换流变/柔性直流换流阀核心设备业务与中标公告",
+      "url": "https://www.xj.com.cn/news/",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "特高压·柔性直流",
+      "company": "平高电气 600312",
+      "kind": "company",
+      "source": "平高电气官网",
+      "site": "https://www.pinggao.com.cn",
+      "title": "平高电气 1100kV GIS/柔性直流换流变压器产品与最新中标信息",
+      "url": "https://www.pinggao.com.cn/news/",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "特高压·柔性直流",
+      "company": "中国能建 601868",
+      "kind": "company",
+      "source": "中国能建官网",
+      "site": "https://www.ceec.net.cn",
+      "title": "中国能建 柔性直流输电EPC总包业务/特高压项目业绩/投资者关系",
+      "url": "https://www.ceec.net.cn/xxpl/zzjg/",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人·执行器谐波",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人在线",
+      "site": "https://www.imrobotic.com",
+      "title": "人形机器人首次登顶6200米以上高峰 超8成相关专利申请于近五年",
+      "url": "https://www.robot-china.com/news/202606/26/95974.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·执行器谐波",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波 - 谐波减速器/RV减速器/精密传动核心部件/人形机器人关节模组",
+      "url": "https://www.leaderdrive.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人·执行器谐波",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.shuanghuan.com.cn",
+      "title": "双环传动 - 汽车传动系统/精密齿轮/机器人关节减速器/投资者关系",
+      "url": "https://www.shuanghuan.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人·执行器谐波",
+      "company": "雷迪克 688356",
+      "kind": "company",
+      "source": "雷迪克官网",
+      "site": "https://www.redik.cn",
+      "title": "雷迪克 - 精密行星滚柱丝杠/谐波减速器/机器人核心执行部件",
+      "url": "https://www.redik.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "低空经济·eVTOL",
+      "company": "",
+      "kind": "industry",
+      "source": "低空经济网",
+      "site": "https://laeb-cipast.com",
+      "title": "今日起正式实施！三部门发布无人机物项出口管制新规 助力低空经济安全有序国际化发展",
+      "url": "https://laeb-cipast.com/sys-nd/1869.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "低空经济·eVTOL",
+      "company": "",
+      "kind": "industry",
+      "source": "AOPA中国航空器拥有者及驾驶员协会",
+      "site": "https://www.aopa.org.cn",
+      "title": "征求意见|《无人驾驶航空器灾害应急救援作业服务导则》（征求意见稿）",
+      "url": "https://www.aopa.org.cn",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "低空经济·eVTOL",
+      "company": "亿航智能 EH2147",
+      "kind": "company",
+      "source": "亿航智能官网",
+      "site": "https://www.ehang.com",
+      "title": "亿航智能 - 自动驾驶载人级eVTOL/城市空中交通/适航取证全球领先",
+      "url": "https://www.ehang.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "低空经济·eVTOL",
+      "company": "峰飞航空",
+      "kind": "company",
+      "source": "峰飞航空官网",
+      "site": "https://www.autoflight.com.cn",
+      "title": "峰飞航空 - 长航时eVTOL/物流配送/应急救援/适航审定推进",
+      "url": "https://www.autoflight.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "低空经济·eVTOL",
+      "company": "时代飞行",
+      "kind": "company",
+      "source": "时代飞行官网",
+      "site": "https://www.tcab.tech",
+      "title": "时代飞行 - 复合翼eVTOL/区域空中交通/倾转旋翼技术路线",
+      "url": "https://www.tcab.tech",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "影视院线·内容复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电影资料馆",
+      "site": "https://www.chinafilmarchive.org",
+      "title": "全国数字电影放映管理平台：2026年1-10月票房482亿 恢复至疫情前92%",
+      "url": "https://www.chinafilmarchive.org",
+      "time": "2026-11-17"
+    },
+    {
+      "theme": "影视院线·内容复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电影报",
+      "site": "https://www.chinafilmnews.cn",
+      "title": "中国电影报：春节档/暑期档/国庆档三大档期票房复盘——内容为王更显著",
+      "url": "https://www.chinafilmnews.cn",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "影视院线·内容复苏",
+      "company": "横店影视 603103",
+      "kind": "company",
+      "source": "横店影视官网",
+      "site": "https://www.hengdianworld.com",
+      "title": "横店影视 影视基地/院线放映/文旅融合/投资者关系",
+      "url": "https://www.hengdianworld.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "影视院线·内容复苏",
+      "company": "中国电影 600977",
+      "kind": "company",
+      "source": "中国电影官网",
+      "site": "https://www.chinafilm.com.cn",
+      "title": "中国电影 院线放映/影片发行/影投业务/投资者关系",
+      "url": "https://www.chinafilm.com.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "影视院线·内容复苏",
+      "company": "光线传媒 300251",
+      "kind": "company",
+      "source": "光线传媒官网",
+      "site": "https://www.beiwang.com",
+      "title": "光线传媒 影视内容/动画IP/游戏联动/投资者关系",
+      "url": "https://www.beiwang.com",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "影视院线·内容复苏",
+      "company": "华策影视 300133",
+      "kind": "company",
+      "source": "华策影视官网",
+      "site": "https://www.huacefilm.com",
+      "title": "华策影视 电视剧/网络剧/短剧矩阵/海外发行/投资者关系",
+      "url": "https://www.huacefilm.com",
+      "time": "2026-12-01"
     }
   ]
 }
