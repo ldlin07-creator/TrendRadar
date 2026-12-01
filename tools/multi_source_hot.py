@@ -48,9 +48,9 @@ XINHUA_JSON = ROOT / "config" / "xinhua_hot.json"
 TDX_JSON = ROOT / "config" / "tdx_hot.json"
 
 MIRRORS = [
+    "https://rsshub.woodland.cafe/jiuyangongshe/community",
     "https://rsshub.rssforever.com/jiuyangongshe/community",
     "https://rsshub.app/jiuyangongshe/community",
-    "https://rsshub.privatered.site/jiuyangongshe/community",
 ]
 
 # 现有渠道归纳路：财联社(快讯权威) + 头条/微博(大众热度) + 知乎(讨论) + 雪球(散户股吧, 替代淘股吧维度)

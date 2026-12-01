@@ -67,8 +67,22 @@ def fetch_hot(channel):
 
 
 def fetch_rss(channel):
-    """RSS → [{title, url, time, source}]"""
-    raw = http_get(channel["url"])
+    """RSS → [{title, url, time, source}]（多镜像容错：任一镜像成功即返回）"""
+    urls = channel.get("urls") or ([channel["url"]] if channel.get("url") else [])
+    if not urls:
+        raise ValueError("RSS 渠道未配置 url/urls")
+    raw, last_err = None, ""
+    for u in urls:
+        try:
+            cand = http_get(u, timeout=12)
+            ET.fromstring(cand)  # 空/坏 feed 视为该镜像失败，继续下一个
+            raw = cand
+            break
+        except Exception as e:
+            last_err = f"{type(e).__name__}: {str(e)[:80]}"
+            raw = None
+    if raw is None:
+        raise RuntimeError(last_err or "所有 RSS 镜像均失败")
     root = ET.fromstring(raw)
     # 兼容 RSS2.0 与 Atom
     ns = {"a": "http://www.w3.org/2005/Atom"}
@@ -136,17 +150,35 @@ def fetch_bridge(channel, theme=None):
     return out
 
 
+# 进程内抓取缓存：深挖层 N 个题材并发查同一渠道，只真正抓一次，避免公共 RSS 限流(429)
+import threading
+_FETCH_CACHE = {}
+_FETCH_LOCK = threading.Lock()
+
+
 def fetch_channel(channel, theme=None):
+    # bridge 渠道按 theme 过滤，结果因题材而异，不缓存；hot/rss 结果全题材通用，缓存复用
+    cid = channel.get("id") or channel.get("name")
+    cacheable = channel["type"] in ("hot", "rss") and cid
+    with _FETCH_LOCK:
+        cached = _FETCH_CACHE.get(cid) if cacheable else None
+    if cached is not None:
+        return channel["name"], list(cached), None
     try:
         if channel["type"] == "hot":
-            return channel["name"], fetch_hot(channel), None
+            items = fetch_hot(channel)
         elif channel["type"] == "rss":
-            return channel["name"], fetch_rss(channel), None
+            items = fetch_rss(channel)
         elif channel["type"] == "bridge":
-            return channel["name"], fetch_bridge(channel, theme=theme), None
+            items = fetch_bridge(channel, theme=theme)
+        else:
+            return channel["name"], [], "未知渠道类型"
+        if cacheable:
+            with _FETCH_LOCK:
+                _FETCH_CACHE[cid] = list(items)
+        return channel["name"], items, None
     except Exception as e:
         return channel["name"], [], f"{type(e).__name__}: {str(e)[:80]}"
-    return channel["name"], [], "未知渠道类型"
 
 
 def build_keywords(theme, route, fuzzy):

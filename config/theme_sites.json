@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-01 11:00",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 2026-12-01 新增14题材(10正式+4观察)行业站+公司站",
+  "updated_at": "2026-12-01 12:00",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 2026-12-01 新增14题材(10正式+4观察)行业站+公司站 + 2公司官网(科蓝软件/法本信息)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -3543,6 +3543,46 @@
       "title": "华策影视 电视剧/网络剧/短剧矩阵/海外发行/投资者关系",
       "url": "https://www.huacefilm.com",
       "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "科蓝软件 300925",
+      "kind": "company",
+      "source": "科蓝软件官网",
+      "site": "http://www.csii.com.cn",
+      "title": "官网新闻栏目加载失败(JS渲染)，未能提取最新动态",
+      "url": "http://www.csii.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "法本信息 300925",
+      "kind": "company",
+      "source": "法本信息官网",
+      "site": "https://www.farben.com.cn",
+      "title": "二十周年，行者无疆｜法本信息图存图强二十载，再向数智新程",
+      "url": "https://mp.weixin.qq.com/s/PoPjJDqAuRGG9Jd0vrLBWQ",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "法本信息 300925",
+      "kind": "company",
+      "source": "法本信息官网",
+      "site": "https://www.farben.com.cn",
+      "title": "法本信息亮相2026香港金融科技周，以AI赋能金融创新，共创数智金融新生态",
+      "url": "https://www.farben.com.cn/articles/1680.html",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "法本信息 300925",
+      "kind": "company",
+      "source": "法本信息官网",
+      "site": "https://www.farben.com.cn",
+      "title": "SAP大中华地区总裁原欣率队到访法本信息，双方深入洽谈合作方向与路径",
+      "url": "https://mp.weixin.qq.com/s/l45RDO10vWjU1y2NJb_6tw",
+      "time": "2026-11-27"
     }
   ]
 }

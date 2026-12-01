@@ -51,10 +51,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MIRRORS = [
+    "https://rsshub.woodland.cafe/jiuyangongshe/community",
     "https://rsshub.rssforever.com/jiuyangongshe/community",
     "https://rsshub.app/jiuyangongshe/community",
-    "https://rsshub.privatered.site/jiuyangongshe/community",
-    "https://rsshub.rssforever.com/jiuyangongshe/community",
 ]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
 CST = timezone(timedelta(hours=8))
