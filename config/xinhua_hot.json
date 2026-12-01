@@ -1,144 +1,144 @@
 {
-  "updated_at": "2026-12-01 13:00",
+  "updated_at": "2026-12-01 15:00",
   "source": "新华财经资讯MCP(get_xhcj_hotNews) | 近期交易日(2026-11-30至2026-12-01) | WebSearch补充 | 桥接写入",
   "items": [
+    {
+      "title": "午评:创业板指下跌2.29% 两市半日缩量超2400亿",
+      "pub": "2026-12-01 11:30:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqzyh3058528.d.html",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "房地产板块逆势走强 万科A/华远控股/新大正涨停",
+      "pub": "2026-12-01 11:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A09N8U00",
+      "source": "新华财经",
+      "rank": 2
+    },
+    {
+      "title": "MLCC概念大涨 昀冢科技20cm涨停 三星电机拒绝苹果降价要求",
+      "pub": "2026-12-01 11:00:00",
+      "url": "https://news.qq.com/rain/a/20261201A07Z8Z00",
+      "source": "新华财经",
+      "rank": 3
+    },
+    {
+      "title": "生物制造十五五规划利好 蔚蓝生物/宁科生物/通化金马涨停",
+      "pub": "2026-12-01 10:30:00",
+      "url": "https://news.qq.com/rain/a/20261201A07Z8Z00",
+      "source": "新华财经",
+      "rank": 4
+    },
+    {
+      "title": "华为鲲鹏概念持续活跃 拓维信息/常山北明四连板封单巨大",
+      "pub": "2026-12-01 10:00:00",
+      "url": "https://www.chnfund.com/article/AR2789fb51-af0f-57ab-7058-3a25417b46dd",
+      "source": "新华财经",
+      "rank": 5
+    },
     {
       "title": "A股12月逾3500亿元解禁 摩尔线程国际复材解禁规模居前",
       "pub": "2026-12-01 10:00:00",
       "url": "https://www.cnfin.com/gs-lb/detail/20261201/4502483_1.html",
       "source": "新华财经",
-      "rank": 1
-    },
-    {
-      "title": "五大信披媒体精华摘要：国产算力平台加快迭代 高端PCB需求增长",
-      "pub": "2026-12-01 09:00:00",
-      "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502565_1.html",
-      "source": "新华财经",
-      "rank": 2
-    },
-    {
-      "title": "新华财经早报：11月制造业PMI升至49.4% 高技术制造业连续22个月扩张",
-      "pub": "2026-11-30 09:34:46",
-      "url": "https://news.qq.com/rain/a/20261201A05TZE00",
-      "source": "新华财经",
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "四部门发布《生物制造产业发展十五五规划》 2030年产值力争翻番",
       "pub": "2026-11-30 16:00:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502509_1.html",
       "source": "新华财经",
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "科技部发布《智能机器人研发伦理指引》 明确以人为本等五项基本原则",
       "pub": "2026-11-30 15:30:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502509_1.html",
       "source": "新华财经",
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "国家铁路局等四部门印发意见 推进储能型锂电池铁路试运",
       "pub": "2026-11-30 15:00:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502509_1.html",
       "source": "新华财经",
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "中微公司累计回购126.2万股 耗资3.09亿元最高价269元",
       "pub": "2026-11-30 17:35:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502509_1.html",
       "source": "新华财经",
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "沃格光电拟定增募资不超15亿元 投向玻璃基MiniLED背光模组",
       "pub": "2026-11-30 17:30:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502509_1.html",
       "source": "新华财经",
-      "rank": 8
+      "rank": 11
     },
     {
       "title": "1-11月百强房企销售额27731亿 同比降幅收窄0.4个百分点",
       "pub": "2026-11-30 16:30:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502509_1.html",
       "source": "新华财经",
-      "rank": 9
+      "rank": 12
     },
     {
       "title": "国际金价大幅震荡 产业链企业多举措对冲价格风险",
       "pub": "2026-12-01 08:00:00",
       "url": "https://news.qq.com/rain/a/20261201A05TZE00",
       "source": "新华财经",
-      "rank": 10
+      "rank": 13
     },
     {
       "title": "国产算力平台加快迭代 高端PCB需求有望增长 华为昇腾超节点互联扩大",
       "pub": "2026-12-01 08:00:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502565_1.html",
       "source": "新华财经",
-      "rank": 11
+      "rank": 14
     },
     {
       "title": "外资机构展望2027年中国股市:盈利驱动上行 均衡配置成共识",
       "pub": "2026-12-01 08:00:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502565_1.html",
       "source": "新华财经",
-      "rank": 12
+      "rank": 15
     },
     {
       "title": "智能体深度入局 企业加速拥抱人机协同 AI智能体渗透生产研发全链路",
       "pub": "2026-12-01 08:00:00",
       "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502565_1.html",
       "source": "新华财经",
-      "rank": 13
+      "rank": 16
     },
     {
       "title": "央行开展10835亿元隔夜逆回购 净投放2895亿元跨月资金平稳",
       "pub": "2026-11-30 09:00:00",
       "url": "https://news.qq.com/rain/a/20261201A04EB200",
       "source": "新华财经",
-      "rank": 14
+      "rank": 17
     },
     {
       "title": "前10个月全国国有企业利润总额35023.9亿元 同比增长1.3%",
       "pub": "2026-11-30 17:00:00",
       "url": "https://news.qq.com/rain/a/20261201A04EB200",
       "source": "新华财经",
-      "rank": 15
+      "rank": 18
     },
     {
       "title": "全国电力交易电量64971亿千瓦时 同比增长18.3% 市场配置作用增强",
       "pub": "2026-11-30 17:00:00",
       "url": "https://news.qq.com/rain/a/20261201A04EB200",
       "source": "新华财经",
-      "rank": 16
+      "rank": 19
     },
     {
       "title": "商务部对日美韩马进口聚苯硫醚继续征收反倾销税 实施期限5年",
       "pub": "2026-11-30 17:00:00",
       "url": "https://news.qq.com/rain/a/20261201A04EB200",
-      "source": "新华财经",
-      "rank": 17
-    },
-    {
-      "title": "国务院令公布《跨境赌博防治条例》 2027年1月1日起施行",
-      "pub": "2026-11-30 17:00:00",
-      "url": "https://news.qq.com/rain/a/20261201A04EB200",
-      "source": "新华财经",
-      "rank": 18
-    },
-    {
-      "title": "比亚迪与爱车集团新设合营企业 宇树科技获中石油战略投资",
-      "pub": "2026-11-30 17:00:00",
-      "url": "https://news.qq.com/rain/a/20261201A04EB200",
-      "source": "新华财经",
-      "rank": 19
-    },
-    {
-      "title": "非制造业商务活动指数49.7% 综合PMI产出指数升至50.0%临界点",
-      "pub": "2026-11-30 09:34:46",
-      "url": "https://news.qq.com/rain/a/20261201A05TZE00",
       "source": "新华财经",
       "rank": 20
     },
@@ -164,51 +164,51 @@
       "rank": 23
     },
     {
-      "title": "全筑股份12月1日起停牌核查股票交易波动",
-      "pub": "2026-12-01 07:00:00",
-      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkn7535467.d.html",
+      "title": "量子科技/网安概念延续强势 格尔软件吉大正元2连板 三未信安20CM",
+      "pub": "2026-12-01 11:00:00",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqzyh3058528.d.html",
       "source": "新华财经",
       "rank": 24
     },
     {
-      "title": "华锐精密筹划购买明和通达100%股权 12月1日起停牌",
-      "pub": "2026-12-01 07:00:00",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzU2ODE1OTU4MQ==&mid=2247508381&idx=1&sn=2c728dd1f1afdc49bf24a0b740a7fa6d",
+      "title": "稀土永磁概念活跃 中国稀土涨停 九菱科技涨超10%",
+      "pub": "2026-12-01 14:00:00",
+      "url": "https://caifuhao.eastmoney.com/news/20261201140238490162280",
       "source": "新华财经",
       "rank": 25
     },
     {
-      "title": "午评:创业板指半日跌超2% 房地产板块逆势走强",
-      "pub": "2026-12-01 11:30:00",
-      "url": "https://news.qq.com/rain/a/20261201A07BVU00",
+      "title": "白酒板块逆势领涨 川酒消费券政策叠加摩根大通上调茅台评级",
+      "pub": "2026-12-01 14:00:00",
+      "url": "https://caifuhao.eastmoney.com/news/20261201140238490162280",
       "source": "新华财经",
       "rank": 26
     },
     {
-      "title": "房地产板块盘中爆发 万科A/华远控股/新大正涨停",
-      "pub": "2026-12-01 11:00:00",
-      "url": "https://finance.ifeng.com/c/8yUxlvh5jIi",
+      "title": "电力公用事业防御属性主导 西昌电力涨停 瀚蓝环境涨3.59%",
+      "pub": "2026-12-01 14:00:00",
+      "url": "https://caifuhao.eastmoney.com/news/20261201140238490162280",
       "source": "新华财经",
       "rank": 27
     },
     {
-      "title": "MLCC概念大涨 昀冢科技20cm涨停 三星电机拒绝苹果降价要求",
-      "pub": "2026-12-01 11:00:00",
-      "url": "https://news.qq.com/rain/a/20261201A07Z8Z00",
+      "title": "合成生物概念集体走强 蔚蓝生物3连板 宁科生物2连板 新芝生物涨超20%",
+      "pub": "2026-12-01 11:30:00",
+      "url": "https://news.qq.com/rain/a/20261201A06S0300",
       "source": "新华财经",
       "rank": 28
     },
     {
-      "title": "生物制造十五五规划利好 蔚蓝生物/宁科生物/通化金马涨停",
+      "title": "光刻胶概念异动拉升 红宝丽直线涨停 怡达西陇佳先广信国风跟涨",
       "pub": "2026-12-01 10:30:00",
-      "url": "https://news.qq.com/rain/a/20261201A07Z8Z00",
+      "url": "https://news.qq.com/rain/a/20261201A06TUV00",
       "source": "新华财经",
       "rank": 29
     },
     {
-      "title": "华为鲲鹏概念持续活跃 拓维信息/常山北明四连板封单巨大",
+      "title": "PCB覆铜板概念领涨 华正新材涨停 PCB高景气+净利增11倍+定增注册",
       "pub": "2026-12-01 10:00:00",
-      "url": "https://www.chnfund.com/article/AR2789fb51-af0f-57ab-7058-3a25417b46dd",
+      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/01123059334556.shtml",
       "source": "新华财经",
       "rank": 30
     }

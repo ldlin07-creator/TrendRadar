@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 13:00",
+  "updated_at": "2026-12-01 15:00",
   "source": "通达信涨停MCP(tdx_screener) | 今日涨停共58只 显示前30只 | 2026-12-01 | WebSearch补充(通达信MCP需认证) | 桥接写入",
   "items": [
     {
@@ -10,16 +10,16 @@
       "rank": 1
     },
     {
-      "title": "超声电子 涨停（MLCC.PCB.5G.三季报预增.主力净买入8.32亿）",
+      "title": "昀冢科技 20%涨停（MLCC.国产替代.二连板）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,000823.html",
+      "url": "https://guba.eastmoney.com/list,688260.html",
       "source": "通达信涨停",
       "rank": 2
     },
     {
-      "title": "光迅科技 涨停（光模块.CPO.5G.量子概念.三连板.主力净流入居前）",
+      "title": "双星新材 涨停（MLCC.MSCI.OLED.覆铜板）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,002281.html",
+      "url": "https://guba.eastmoney.com/list,002585.html",
       "source": "通达信涨停",
       "rank": 3
     },
@@ -31,184 +31,184 @@
       "rank": 4
     },
     {
-      "title": "常山北明 涨停（华为鲲鹏.DeepSeek.AI应用.国企改革.四连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,000158.html",
-      "source": "通达信涨停",
-      "rank": 5
-    },
-    {
-      "title": "拓维信息 涨停（华为鲲鹏.ChatGPT.DeepSeek.OpenClaw.四连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,002261.html",
-      "source": "通达信涨停",
-      "rank": 6
-    },
-    {
-      "title": "蔚蓝生物 涨停（CRO.创新药.生物制造.三连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,603739.html",
-      "source": "通达信涨停",
-      "rank": 7
-    },
-    {
-      "title": "通化金马 涨停（创新药.DeepSeek.生物制造.三连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,000766.html",
-      "source": "通达信涨停",
-      "rank": 8
-    },
-    {
-      "title": "三未信安 20%涨停（量子计算.AI概念.二连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,300485.html",
-      "source": "通达信涨停",
-      "rank": 9
-    },
-    {
-      "title": "东土科技 20%涨停（工业互联网.5G.EDA.二连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,300353.html",
-      "source": "通达信涨停",
-      "rank": 10
-    },
-    {
-      "title": "神宇股份 20%涨停（AIPC.5G.EDR.机器人概念.二连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,300563.html",
-      "source": "通达信涨停",
-      "rank": 11
-    },
-    {
-      "title": "昀冢科技 20%涨停（MLCC.国产替代.二连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,688260.html",
-      "source": "通达信涨停",
-      "rank": 12
-    },
-    {
-      "title": "鸿远电子 涨停（MLCC.MSCI.高频高速）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,603267.html",
-      "source": "通达信涨停",
-      "rank": 13
-    },
-    {
-      "title": "火炬电子 涨停（MLCC.5G.MSCI.被动元件）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,603678.html",
-      "source": "通达信涨停",
-      "rank": 14
-    },
-    {
-      "title": "博迁新材 涨停（3D打印.MLCC.光刻胶材料）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,605376.html",
-      "source": "通达信涨停",
-      "rank": 15
-    },
-    {
-      "title": "双星新材 涨停（MLCC.MSCI.OLED.覆铜板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,002585.html",
-      "source": "通达信涨停",
-      "rank": 16
-    },
-    {
-      "title": "宝明科技 涨停（AI眼镜.LED.MiniLED.消费电子）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,002992.html",
-      "source": "通达信涨停",
-      "rank": 17
-    },
-    {
       "title": "振华科技 涨停（MLCC.IGBT.功率半导体.欧洲航天局认证）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,000733.html",
       "source": "通达信涨停",
-      "rank": 18
-    },
-    {
-      "title": "深圳华强 涨停（存储芯片.CPO.MLCC.6G.二连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,000062.html",
-      "source": "通达信涨停",
-      "rank": 19
-    },
-    {
-      "title": "赛升药业 20%涨停（创新药.生物制造.肝素.健康中国）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,300485.html",
-      "source": "通达信涨停",
-      "rank": 20
-    },
-    {
-      "title": "三元基因 涨停（创新药.基因测序.生物制造.涨超16%）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,301203.html",
-      "source": "通达信涨停",
-      "rank": 21
-    },
-    {
-      "title": "格尔软件 涨停（量子计算.MCU芯片.信创.二连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,603232.html",
-      "source": "通达信涨停",
-      "rank": 22
-    },
-    {
-      "title": "吉大正元 涨停（量子加密.CIPS.信创.数字货币.二连板）",
-      "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,003029.html",
-      "source": "通达信涨停",
-      "rank": 23
+      "rank": 5
     },
     {
       "title": "华瓷股份 涨停（HALO.MiniLED.NFT.电子陶瓷）",
       "pub": "2026-12-01",
       "url": "https://guba.eastmoney.com/list,001216.html",
       "source": "通达信涨停",
+      "rank": 6
+    },
+    {
+      "title": "火炬电子 涨停（MLCC.5G.MSCI.被动元件）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,603678.html",
+      "source": "通达信涨停",
+      "rank": 7
+    },
+    {
+      "title": "鸿远电子 涨停（MLCC.MSCI.高频高速）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,603267.html",
+      "source": "通达信涨停",
+      "rank": 8
+    },
+    {
+      "title": "博迁新材 涨停（3D打印.MLCC.光刻胶材料）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,605376.html",
+      "source": "通达信涨停",
+      "rank": 9
+    },
+    {
+      "title": "中国稀土 涨停（稀土永磁.战略资源.午后异动.成交21.7亿）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,000831.html",
+      "source": "通达信涨停",
+      "rank": 10
+    },
+    {
+      "title": "蔚蓝生物 涨停（CRO.创新药.生物制造.三连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,603739.html",
+      "source": "通达信涨停",
+      "rank": 11
+    },
+    {
+      "title": "宁科生物 涨停（生物制造.合成生物.二连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,603190.html",
+      "source": "通达信涨停",
+      "rank": 12
+    },
+    {
+      "title": "新芝生物 30%涨停（合成生物.生物制造.首板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,688339.html",
+      "source": "通达信涨停",
+      "rank": 13
+    },
+    {
+      "title": "通化金马 涨停（创新药.DeepSeek.生物制造.7天4板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,000766.html",
+      "source": "通达信涨停",
+      "rank": 14
+    },
+    {
+      "title": "赛升药业 20%涨停（创新药.生物制造.肝素.健康中国）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,300485.html",
+      "source": "通达信涨停",
+      "rank": 15
+    },
+    {
+      "title": "三元基因 涨停（创新药.基因测序.生物制造.涨超16%）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,301203.html",
+      "source": "通达信涨停",
+      "rank": 16
+    },
+    {
+      "title": "三未信安 20%涨停（量子计算.AI概念.二连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,300485.html",
+      "source": "通达信涨停",
+      "rank": 17
+    },
+    {
+      "title": "格尔软件 涨停（量子计算.MCU芯片.信创.二连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,603232.html",
+      "source": "通达信涨停",
+      "rank": 18
+    },
+    {
+      "title": "吉大正元 涨停（量子加密.CIPS.信创.数字货币.二连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,003029.html",
+      "source": "通达信涨停",
+      "rank": 19
+    },
+    {
+      "title": "常山北明 涨停（华为鲲鹏.DeepSeek.AI应用.国企改革.四连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,000158.html",
+      "source": "通达信涨停",
+      "rank": 20
+    },
+    {
+      "title": "拓维信息 涨停（华为鲲鹏.ChatGPT.DeepSeek.OpenClaw.四连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,002261.html",
+      "source": "通达信涨停",
+      "rank": 21
+    },
+    {
+      "title": "润和软件 20%涨停（华为鸿蒙.具身智能.操作系统.二连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,300339.html",
+      "source": "通达信涨停",
+      "rank": 22
+    },
+    {
+      "title": "科蓝软件 20%涨停（华为机器人.鸿蒙.工业软件.二连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,301303.html",
+      "source": "通达信涨停",
+      "rank": 23
+    },
+    {
+      "title": "法本信息 20%涨停（华为机器人.鸿蒙.数据要素.二连板）",
+      "pub": "2026-12-01",
+      "url": "https://guba.eastmoney.com/list,300925.html",
+      "source": "通达信涨停",
       "rank": 24
     },
     {
-      "title": "先导基电 涨停（半导体设备.OLED.光刻机.主力净流入居前）",
+      "title": "光迅科技 涨停（光模块.CPO.5G.量子概念.三连板.主力净流入居前）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,600641.html",
+      "url": "https://guba.eastmoney.com/list,002281.html",
       "source": "通达信涨停",
       "rank": 25
     },
     {
-      "title": "青龙管业 涨停（HALO.供水供气.基建）",
+      "title": "红宝丽 涨停（光刻胶材料.国产替代.国金证券研报.首板）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,002457.html",
+      "url": "https://guba.eastmoney.com/list,002165.html",
       "source": "通达信涨停",
       "rank": 26
     },
     {
-      "title": "宇晶股份 涨停（HJT电池.光伏设备.异质结）",
+      "title": "万科A 涨停（房地产.销售降幅收窄.政策托底.首板）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,002943.html",
+      "url": "https://guba.eastmoney.com/list,000002.html",
       "source": "通达信涨停",
       "rank": 27
     },
     {
-      "title": "天创股份 涨停（C2M.柔性制造.纺织机械.三连板）",
+      "title": "华远控股 涨停（房地产.京津冀.国企改革.首板）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,603608.html",
+      "url": "https://guba.eastmoney.com/list,600743.html",
       "source": "通达信涨停",
       "rank": 28
     },
     {
-      "title": "金海通 涨停（AMD概念.AI芯片.散热模组）",
+      "title": "新大正 涨停（房地产.重组.国有股权.控制权变更.首板）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,603061.html",
+      "url": "https://guba.eastmoney.com/list,002968.html",
       "source": "通达信涨停",
       "rank": 29
     },
     {
-      "title": "飞亚达 涨停（AB股.智能穿戴.消费电子）",
+      "title": "皇台酒业 涨停（白酒.消费券.低估值.首板）",
       "pub": "2026-12-01",
-      "url": "https://guba.eastmoney.com/list,000026.html",
+      "url": "https://guba.eastmoney.com/list,000995.html",
       "source": "通达信涨停",
       "rank": 30
     }
