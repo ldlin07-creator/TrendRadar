@@ -31,7 +31,7 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   run:
@@ -73,3 +73,30 @@ jobs:
             --multi-source \
             --deep-dive --deep-top 3 --deep-per 5 \
             $PUSH_FLAG
+
+      # 云端留档：把完整 JSON 存回仓库，避免关机/本地未开机导致数据丢失。
+      # 只存 latest.json（含全部原文），报告 HTML 不存；滚动保留最近 90 天。
+      - name: 归档到仓库（云端留档）
+        if: always()
+        run: |
+          set -e
+          if [ ! -f output/jiuyan_heat/latest.json ]; then
+            echo "无产物，跳过归档"
+            exit 0
+          fi
+          mkdir -p archive
+          TS=$(date -u +%Y%m%d_%H%M)
+          gzip -c output/jiuyan_heat/latest.json > "archive/${TS}.json.gz"
+          echo "已归档 archive/${TS}.json.gz ($(stat -c%s "archive/${TS}.json.gz") 字节)"
+          # 滚动清理：只留最近 90 天
+          find archive -name "*.json.gz" -mtime +90 -delete
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive
+          if git diff --cached --quiet; then
+            echo "无新增归档，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(archive): 热点归档 ${TS}"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+          git push
