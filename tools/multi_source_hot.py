@@ -9,7 +9,7 @@
 六路来源（每路独立容错，单路失败不影响其他）：
   1. 韭研公社        RSSHub RSS（多镜像）
   2. 华尔街见闻      NewsNow wallstreetcn-hot
-  3. 现有渠道归纳    财联社/头条/微博/知乎/雪球（NewsNow 热榜聚合）
+  3. 现有渠道归纳    财联社/头条/微博/雪球（NewsNow 热榜聚合）
   4. 东方财富        人气榜 API（股票代码 → 行情名 → 题材词典归类）
   5. 新华财经        MCP 桥接文件 config/xinhua_hot.json（WorkBuddy 任务调 MCP 写入并推送）
   6. 通达信涨停      MCP 桥接文件 config/tdx_hot.json（tdx_screener 带题材标签，WorkBuddy 写入）
@@ -53,10 +53,11 @@ MIRRORS = [
     "https://rsshub.app/jiuyangongshe/community",
 ]
 
-# 现有渠道归纳路：财联社(快讯权威) + 头条/微博(大众热度) + 知乎(讨论) + 雪球(散户股吧, 替代淘股吧维度)
-AGGREGATE_IDS = ["cls-hot", "toutiao", "weibo", "zhihu", "xueqiu"]
+# 现有渠道归纳路：财联社(快讯权威) + 头条/微博(大众热度) + 雪球(散户股吧, 替代淘股吧维度)
+# 知乎已于 2026-12-02 按用户要求下线：问答区与题材催化相关性低，噪音多。
+AGGREGATE_IDS = ["cls-hot", "toutiao", "weibo", "xueqiu"]
 AGGREGATE_NAMES = {"cls-hot": "财联社", "toutiao": "今日头条", "weibo": "微博",
-                   "zhihu": "知乎", "xueqiu": "雪球"}
+                   "xueqiu": "雪球"}
 
 # 题材词典：与主脚本保持一致（导入不到时内嵌兜底）
 try:
@@ -312,7 +313,7 @@ def fetch_wallstreetcn():
 
 
 def fetch_aggregate():
-    """路3：现有渠道归纳（财联社/头条/微博/知乎/雪球）"""
+    """路3：现有渠道归纳（财联社/头条/微博/雪球）"""
     out, errs = [], []
     for cid in AGGREGATE_IDS:
         try:

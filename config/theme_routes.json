@@ -29,11 +29,6 @@
       "name": "微博热搜",
       "id": "weibo"
     },
-    "zhihu": {
-      "type": "hot",
-      "name": "知乎热榜",
-      "id": "zhihu"
-    },
     "toutiao": {
       "type": "hot",
       "name": "今日头条",
@@ -135,7 +130,6 @@
         "leiphone",
         "qbitai",
         "hacker-news",
-        "zhihu",
         "wallstreetcn-hot",
         "cls-hot",
         "tdx-news",
@@ -165,7 +159,6 @@
         "wallstreetcn-hot",
         "thepaper",
         "weibo",
-        "zhihu",
         "toutiao",
         "hacker-news",
         "yahoo-finance",
