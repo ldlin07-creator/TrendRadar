@@ -45,6 +45,18 @@ jobs:
           fetch-depth: 1
           clean: true
 
+      # 读上次抓取时间：让每一轮知道上一轮停在哪一刻，断没断一眼可见。
+      - name: 读取上次抓取水位
+        id: wm
+        run: |
+          SINCE=""
+          if [ -f state/last_run.json ]; then
+            SINCE=$(python -c "import json;print(json.load(open('state/last_run.json')).get('last_run_at',''))")
+          fi
+          echo "since=$SINCE" >> "$GITHUB_OUTPUT"
+          echo "本轮开始（北京）: $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
+          echo "上次抓取（北京）: ${SINCE:-无记录，首次运行}"
+
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -52,6 +64,7 @@ jobs:
 
       - name: 抓取分析并推送
         env:
+          SINCE_TIME: ${{ steps.wm.outputs.since }}
           WEWORK_WEBHOOK_URL: ${{ secrets.WEWORK_WEBHOOK_URL }}
           GENERIC_WEBHOOK_URL: ${{ secrets.GENERIC_WEBHOOK_URL }}
           NTFY_SERVER_URL: ${{ secrets.NTFY_SERVER_URL }}
@@ -67,6 +80,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.skip_push }}" = "true" ]; then
             PUSH_FLAG=""
           fi
+          echo "本轮窗口起点: ${SINCE_TIME:-首次}"
           python tools/jiuyan_hot_theme.py \
             --json output/jiuyan_heat/latest.json \
             --report output/jiuyan_heat/latest.html \
@@ -74,27 +88,60 @@ jobs:
             --deep-dive --deep-top 3 --deep-per 5 \
             $PUSH_FLAG
 
-      # 云端留档：把完整 JSON 存回仓库，避免关机/本地未开机导致数据丢失。
-      # 只存 latest.json（含全部原文），报告 HTML 不存；滚动保留最近 90 天。
-      - name: 归档到仓库（云端留档）
+      # 云端留档 + 记水位：JSON 存回仓库，state/last_run.json 记住这一轮的时间，
+      # 下一轮从这里接；间隔超过 90 分钟记进 state/gaps.jsonl，断没断可回查。
+      - name: 归档到仓库并记录抓取水位
         if: always()
         run: |
           set -e
-          if [ ! -f output/jiuyan_heat/latest.json ]; then
-            echo "无产物，跳过归档"
-            exit 0
-          fi
-          mkdir -p archive
+          mkdir -p archive state
           TS=$(date -u +%Y%m%d_%H%M)
-          gzip -c output/jiuyan_heat/latest.json > "archive/${TS}.json.gz"
-          echo "已归档 archive/${TS}.json.gz ($(stat -c%s "archive/${TS}.json.gz") 字节)"
+          NOW_CN=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')
+          if [ -f output/jiuyan_heat/latest.json ]; then
+            gzip -c output/jiuyan_heat/latest.json > "archive/${TS}.json.gz"
+            echo "已归档 archive/${TS}.json.gz ($(stat -c%s "archive/${TS}.json.gz") 字节)"
+          else
+            echo "无产物，本轮只记水位"
+          fi
           # 滚动清理：只留最近 90 天
           find archive -name "*.json.gz" -mtime +90 -delete
+          python - "${{ steps.wm.outputs.since }}" "$NOW_CN" "${TS}.json.gz" <<'PY'
+          import json, os, sys
+          from datetime import datetime
+
+          since, now_cn, archive = sys.argv[1], sys.argv[2], sys.argv[3]
+          def parse(s):
+              try:
+                  return datetime.strptime(s[:19], "%Y-%m-%d %H:%M:%S")
+              except Exception:
+                  return None
+          gap = None
+          if since and parse(since) and parse(now_cn):
+              gap = int((parse(now_cn) - parse(since)).total_seconds() // 60)
+          state = {
+              "last_run_at": now_cn,
+              "last_archive": archive,
+              "gap_minutes": gap,
+              "status": "first" if not since else ("gap" if (gap or 0) > 90 else "ok"),
+              "updated_at": now_cn,
+          }
+          os.makedirs("state", exist_ok=True)
+          with open("state/last_run.json", "w", encoding="utf-8") as f:
+              json.dump(state, f, ensure_ascii=False, indent=2)
+          if gap is not None and gap > 90:
+              with open("state/gaps.jsonl", "a", encoding="utf-8") as f:
+                  f.write(json.dumps({"from": since, "to": now_cn, "gap_minutes": gap},
+                                     ensure_ascii=False) + "\n")
+              print(f"本轮与上次间隔 {gap} 分钟，超过 90 分钟，已记入 state/gaps.jsonl")
+          else:
+              print(f"本轮间隔 {gap if gap is not None else '-'} 分钟")
+          print("水位写入 state/last_run.json:", now_cn)
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add archive
+          git add archive state
           if git diff --cached --quiet; then
-            echo "无新增归档，跳过提交"
+            echo "无新增归档或水位，跳过提交"
             exit 0
           fi
           git commit -m "chore(archive): 热点归档 ${TS}"
