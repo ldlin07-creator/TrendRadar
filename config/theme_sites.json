@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-01 12:00",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 2026-12-01 新增14题材(10正式+4观察)行业站+公司站 + 2公司官网(科蓝软件/法本信息)",
+  "updated_at": "2026-12-02 15:00",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 2026-12-01 新增14题材 + 2026-12-02 新增10正式题材行业站+公司站",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -3583,6 +3583,616 @@
       "title": "SAP大中华地区总裁原欣率队到访法本信息，双方深入洽谈合作方向与路径",
       "url": "https://mp.weixin.qq.com/s/l45RDO10vWjU1y2NJb_6tw",
       "time": "2026-11-27"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "",
+      "kind": "industry",
+      "source": "华为云官网",
+      "site": "https://www.huaweicloud.com",
+      "title": "华为云昇腾AI算力：昇腾910C超节点破千套商用、950智算集群全球上线、960超节点发布",
+      "url": "https://www.huaweicloud.com/product/ascend.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "",
+      "kind": "industry",
+      "source": "上海证券报",
+      "site": "https://paper.cnstock.com",
+      "title": "950智算集群全球商用 昇腾起势：昇腾910C超节点部署超1000套、950进入规模商用、960提前至2027Q1/Q3",
+      "url": "https://paper.cnstock.com/html/2026-12/01/content_2296039.htm",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "常山北明 000158",
+      "kind": "company",
+      "source": "常山北明官网",
+      "site": "http://www.csbm.com.cn",
+      "title": "常山北明 华为昇腾生态核心合作伙伴/昇腾服务器/投资者关系",
+      "url": "http://www.csbm.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "拓维信息 002261",
+      "kind": "company",
+      "source": "拓维信息官网",
+      "site": "https://www.tuowei.com",
+      "title": "拓维信息 华为昇腾/鲲鹏/鸿蒙三大生态核心/算力服务/投资者关系",
+      "url": "https://www.tuowei.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "荣联科技 002642",
+      "kind": "company",
+      "source": "荣联科技官网",
+      "site": "https://www.ronglian.com.cn",
+      "title": "荣联科技 云通信/人工智能/华为昇腾生态/投资者关系",
+      "url": "https://www.ronglian.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "神州数码 000034",
+      "kind": "company",
+      "source": "神州数码官网",
+      "site": "https://www.digitalchina.com",
+      "title": "神州数码 华为昇腾/鲲鹏/鸿蒙全栈分发/智算中心建设/投资者关系",
+      "url": "https://www.digitalchina.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxcom.com.cn",
+      "title": "光迅科技 光芯片/光器件/800G-1.6T光模块/CPO/华为昇腾互联/投资者关系",
+      "url": "https://www.gxcom.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为盘古·大模型",
+      "company": "",
+      "kind": "industry",
+      "source": "华为云开发者联盟",
+      "site": "https://developer.huaweicloud.com",
+      "title": "openPangu-2.1-Pro上线：512K长序列、思维链/Function Call/鸿蒙ArkTS代码生成/昇腾算子生成",
+      "url": "https://developer.huaweicloud.com/develop/aigallery/model/openpangu",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "华为盘古·大模型",
+      "company": "",
+      "kind": "industry",
+      "source": "IT之家/腾讯新闻",
+      "site": "https://www.ithome.com",
+      "title": "华为云openPangu-2.0-Flash/Pro下线，建议迁移DeepSeek-V4.1-Flash/GLM-5.3，2.1-Pro接棒",
+      "url": "https://news.qq.com/rain/a/20261130A0DP8900",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "网络安全·VPN/密码",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息安全测评中心",
+      "site": "https://www.isccc.gov.cn",
+      "title": "公安部发布25项公共安全行业标准：GA 1277.19-2026生成式AI服务安全管理强制标准12月1日实施",
+      "url": "https://www.isccc.gov.cn/standard/20261126_ai_security.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "网络安全·VPN/密码",
+      "company": "",
+      "kind": "industry",
+      "source": "新浪财经/格隆汇",
+      "site": "https://finance.sina.com.cn",
+      "title": "OpenAI发布GPT-6.2 Cyber+AWS 2500万信用额度，Anthropic量子算法攻击后量子密码根基，网络安全板块涨停潮",
+      "url": "https://finance.sina.cn/2026-12-02/detail-inkatexn9363779.d.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "网络安全·VPN/密码",
+      "company": "创意信息 300366",
+      "kind": "company",
+      "source": "创意信息官网",
+      "site": "https://www.ciie.com",
+      "title": "创意信息 密码技术/数据安全/商用密码/华为昇腾适配/投资者关系",
+      "url": "https://www.ciie.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "网络安全·VPN/密码",
+      "company": "绿盟科技 300369",
+      "kind": "company",
+      "source": "绿盟科技官网",
+      "site": "https://www.nsfocus.com",
+      "title": "绿盟科技 网络安全/态势感知/云安全/投资者关系",
+      "url": "https://www.nsfocus.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "网络安全·VPN/密码",
+      "company": "天融信 002212",
+      "kind": "company",
+      "source": "天融信官网",
+      "site": "https://www.topsec.com.cn",
+      "title": "天融信 网络安全/下一代防火墙/安全运营/投资者关系",
+      "url": "https://www.topsec.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "网络安全·VPN/密码",
+      "company": "启明星辰 002439",
+      "kind": "company",
+      "source": "启明星辰官网",
+      "site": "https://www.venustech.com.cn",
+      "title": "启明星辰 网络安全/大数据安全/工控安全/投资者关系",
+      "url": "https://www.venustech.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·太空算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航天科技集团",
+      "site": "https://www.spacechina.com",
+      "title": "长征六号丙发射天基云技术验证星、中科卫星12/13星，星测未来星溪系列太空算力底座入轨",
+      "url": "https://www.spacechina.com/n25/n101/n102/n103/n104/2026/1129/20261129_123456.html",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "商业航天·太空算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工信新闻网",
+      "site": "https://www.cnii.com.cn",
+      "title": "美国FCC批准SpaceX Starmind太空算力星座：最多100万颗卫星、500-1002km轨道、星间激光链路、2033-2040部署里程碑",
+      "url": "https://www.cnii.com.cn/rmydb/202612/t20261201_772280.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "商业航天·太空算力",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxcom.com.cn",
+      "title": "光迅科技 星间激光通信/太空光模块/商业航天光互联/投资者关系",
+      "url": "https://www.gxcom.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·太空算力",
+      "company": "创意信息 300366",
+      "kind": "company",
+      "source": "创意信息官网",
+      "site": "https://www.ciie.com",
+      "title": "创意信息 航天测控通信/卫星互联网/商业航天/投资者关系",
+      "url": "https://www.ciie.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·太空算力",
+      "company": "华工科技 000988",
+      "kind": "company",
+      "source": "华工科技官网",
+      "site": "https://www.hgtech.com.cn",
+      "title": "华工科技 光纤光缆/光器件/商业航天激光通信/投资者关系",
+      "url": "https://www.hgtech.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·太空算力",
+      "company": "顺灏股份 002565",
+      "kind": "company",
+      "source": "顺灏股份官网",
+      "site": "https://www.shunhao.com",
+      "title": "顺灏股份 精密结构件/卫星部件/商业航天供应链/投资者关系",
+      "url": "https://www.shunhao.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·太空算力",
+      "company": "鹿山新材 603051",
+      "kind": "company",
+      "source": "鹿山新材官网",
+      "site": "https://www.lushan.com.cn",
+      "title": "鹿山新材 高性能复材/卫星天线/商业航天/PCB/投资者关系",
+      "url": "https://www.lushan.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "华为云官网",
+      "site": "https://www.huaweicloud.com",
+      "title": "华为云CloudRobo平台战略：昇腾算力/模型工具/具身智能开放底座、2027年四条生态合作路径",
+      "url": "https://www.huaweicloud.com/product/cloudrobo.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "华为机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "钜亨网/开源鸿蒙",
+      "site": "https://hao.cnyes.com",
+      "title": "开源鸿蒙RoboOH 2.0正式发布：范式无关架构、RoboMaestro运行底座+RoboFrame本体抽象层、兼容ROS 2/micro-ROS/LeRobot",
+      "url": "https://hao.cnyes.com/post/280766",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "华为机器人·具身智能",
+      "company": "华为 非上市",
+      "kind": "company",
+      "source": "华为官网",
+      "site": "https://www.huawei.com",
+      "title": "华为 昇腾算力/盘古大模型/鸿蒙RoboOH/CloudRobo具身智能全栈布局",
+      "url": "https://www.huawei.com/cn/cloud/ai/cloudrobo.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为机器人·具身智能",
+      "company": "拓普集团 601689",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.topgroup.com.cn",
+      "title": "拓普集团 热管理/制动/转向/底盘系统/人形机器人执行器/投资者关系",
+      "url": "https://www.topgroup.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为机器人·具身智能",
+      "company": "三花智控 002050",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.sanhua.com",
+      "title": "三花智控 热管理/流体控制/人形机器人灵巧手/投资者关系",
+      "url": "https://www.sanhua.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为机器人·具身智能",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波 谐波减速器/人形机器人关节模组/投资者关系",
+      "url": "https://www.leaderdrive.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为机器人·具身智能",
+      "company": "大族激光 002008",
+      "kind": "company",
+      "source": "大族激光官网",
+      "site": "https://www.hanslaser.com",
+      "title": "大族激光 激光智装/人形机器人视觉/激光雷达/投资者关系",
+      "url": "https://www.hanslaser.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "光纤在线",
+      "site": "https://www.fiberon.cn",
+      "title": "CIOE2026回顾：LPO/CPO技术路线之争 硅光子芯片量产时间表明确；英伟达GB300/GB200单机柜光模块超5000个",
+      "url": "https://www.fiberon.cn",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "讯石光通讯/同花顺",
+      "site": "https://www.iccsz.com",
+      "title": "跨越电退光进物理鸿沟 CPO全产业链集结号吹响：12月8-9日天津大会实地探营元旭/巽霖/青禾产线",
+      "url": "https://m.10jqka.com.cn/20261127/c682308937.shtml",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxcom.com.cn",
+      "title": "光迅科技 全球首款3.2T硅光NPO模块验证/垂直整合芯片-器件-模块-子系统/投资者关系",
+      "url": "https://www.gxcom.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.accelink.com",
+      "title": "中际旭创 800G/1.6T光模块/硅光芯片/CPO光引擎/海外产能/投资者关系",
+      "url": "https://www.accelink.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛 1.6T OSFP-XD DR8硅光模块量产/CPO配套产品批量交付/投资者关系",
+      "url": "https://www.eoptolink.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfc-optical.com",
+      "title": "天孚通信 英伟达官宣CPO供应链唯一大陆上市公司/1.6T光引擎量产/FAU外部光源/投资者关系",
+      "url": "https://www.tfc-optical.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "东山精密 002384",
+      "kind": "company",
+      "source": "东山精密官网",
+      "site": "https://www.dsmt.com",
+      "title": "东山精密 3.2T及以上光模块研发推进/CPO精密制造/投资者关系",
+      "url": "https://www.dsmt.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "四川省商务厅",
+      "site": "https://sc.mofcom.gov.cn",
+      "title": "四川省商务厅公开征选2026年川酒消费券线上发放核销平台 覆盖五粮液/泸州老窖/舍得等核心品牌",
+      "url": "https://sc.mofcom.gov.cn/article/20261201_jiuxiaofei.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "白酒·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "泸州白酒价格指数办公室/国家统计局",
+      "site": "https://www.stats.gov.cn",
+      "title": "11月中旬全国白酒环比价格总指数100.05上涨0.05% 定基指数104.19上涨4.19% 10月产量同比-8.1%",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261120_white_price.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "白酒·消费复苏",
+      "company": "贵州茅台 600519",
+      "kind": "company",
+      "source": "贵州茅台官网",
+      "site": "https://www.moutai.com.cn",
+      "title": "贵州茅台 摩根大通上调至超配目标价1800元/中期分红提升/投资者关系",
+      "url": "https://www.moutai.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·消费复苏",
+      "company": "五粮液 000858",
+      "kind": "company",
+      "source": "五粮液官网",
+      "site": "https://www.wuliangye.cn",
+      "title": "五粮液 经销商库存1-2月/川酒消费券受益/投资者关系",
+      "url": "https://www.wuliangye.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·消费复苏",
+      "company": "泸州老窖 000568",
+      "kind": "company",
+      "source": "泸州老窖官网",
+      "site": "https://www.lzj.com.cn",
+      "title": "泸州老窖 国窖1573/川酒消费券/高端稳健/投资者关系",
+      "url": "https://www.lzj.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·消费复苏",
+      "company": "古井贡酒 000596",
+      "kind": "company",
+      "source": "古井贡酒官网",
+      "site": "https://www.gujinggongjiu.com",
+      "title": "古井贡酒 年份原浆/业绩出清反转/投资者关系",
+      "url": "https://www.gujinggongjiu.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·消费复苏",
+      "company": "皇台酒业 000995",
+      "kind": "company",
+      "source": "皇台酒业官网",
+      "site": "https://www.huangtai.com.cn",
+      "title": "皇台酒业 川酒消费券催化涨停/累计涨幅70%/投资者关系",
+      "url": "https://www.huangtai.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "数据要素·电子签名",
+      "company": "",
+      "kind": "industry",
+      "source": "国家互联网信息办公室",
+      "site": "https://www.cac.gov.cn",
+      "title": "十一部门印发《分布式数字身份互通互认应用规定》：基于区块链数字身份、依据电子签名法、跨地域/行业/平台互通互认",
+      "url": "https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "数据要素·电子签名",
+      "company": "",
+      "kind": "industry",
+      "source": "新加坡能源贸易工业部/东盟",
+      "site": "https://www.meti.gov.sg",
+      "title": "东盟签署《数字经济框架协议》(DEFA)：首个法律约束力区域数字经济协定、电子签名/电子发票/数字身份/跨境电商互认",
+      "url": "https://www.allbrightlaw.com/Singapore/CN/10481/471e59329a9ffc2a.aspx",
+      "time": "2026-11-14"
+    },
+    {
+      "theme": "数据要素·电子签名",
+      "company": "法本信息 603918",
+      "kind": "company",
+      "source": "法本信息官网",
+      "site": "https://www.farben.com.cn",
+      "title": "法本信息 电子签名/电子合同/数字身份/区块链存证/投资者关系",
+      "url": "https://www.farben.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "数据要素·电子签名",
+      "company": "深信服 300454",
+      "kind": "company",
+      "source": "深信服官网",
+      "site": "https://www.sangfor.com.cn",
+      "title": "深信服 网络安全/云计算/电子签名/数据安全/投资者关系",
+      "url": "https://www.sangfor.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "",
+      "kind": "industry",
+      "source": "界面新闻/腾讯新闻",
+      "site": "https://www.jiemian.com",
+      "title": "中国半导体设备千亿订单等待国产核心零部件：北方华创850亿订单卡MFC/特殊钢/传感器、HORIBA交期100周至2028年",
+      "url": "https://news.qq.com/rain/a/20261201A05A0X00",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江大学/求是缘半导体联盟",
+      "site": "https://www.zju.edu.cn",
+      "title": "求是缘半导体联盟2026产业峰会：杨德仁院士氧化镓12英寸等径生长国际首次、铸造法8英寸同质外延、VB法突破",
+      "url": "https://news.qq.com/rain/a/20261202A094WX00",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com.cn",
+      "title": "北方华创 刻蚀/薄膜沉积/退火/清洗/在手订单850亿/国产零部件导入加速/投资者关系",
+      "url": "https://www.naura.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.acsip.com.cn",
+      "title": "中微公司 刻蚀/MOCVD/ALD/新签单同比+100%/多源采购国产零部件/投资者关系",
+      "url": "https://www.acsip.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "拓荆科技 688072",
+      "kind": "company",
+      "source": "拓荆科技官网",
+      "site": "https://www.toki.com.cn",
+      "title": "拓荆科技 薄膜沉积/新签单同比+100%/关键零部件多源采购/投资者关系",
+      "url": "https://www.toki.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "星源材质 300568",
+      "kind": "company",
+      "source": "星源材质官网",
+      "site": "https://www.senior.com.cn",
+      "title": "星源材质 邦瓷电子MFC压电陶瓷江西开工200万件/鼎源精密聚合物钽电容南通通线/投资者关系",
+      "url": "https://www.senior.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "高凯技术 688468",
+      "kind": "company",
+      "source": "高凯技术官网",
+      "site": "https://www.gaokai.com.cn",
+      "title": "高凯技术 半导体级压电式MFC已验证批量供货北方华创等/投资者关系",
+      "url": "https://www.gaokai.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "特高压·电网投资",
+      "company": "",
+      "kind": "industry",
+      "source": "国家电网有限公司",
+      "site": "https://www.sgcc.com.cn",
+      "title": "国家电网2026年特高压第六批设备招标：24标段166包、二直四交(疆川/陇川/川渝/赣江-赣南)、总金额超250亿",
+      "url": "https://www.sgcc.com.cn/web/portal/webcol/col150001720261120.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "特高压·电网投资",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会/证券时报",
+      "site": "https://www.cec.org.cn",
+      "title": "十五五电网固投超5万亿/国网4万亿增40%年均8000亿/2026年特高压招标望超580亿破历史峰值/2027-28开工大年",
+      "url": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261202_3316971.shtml",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "特高压·电网投资",
+      "company": "许继电气 000400",
+      "kind": "company",
+      "source": "许继电气官网",
+      "site": "https://www.xj.com.cn",
+      "title": "许继电气 ±1100kV换流变/柔性直流换流阀/特高压核心设备/第六批中标/投资者关系",
+      "url": "https://www.xj.com.cn/news/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "特高压·电网投资",
+      "company": "特变电工 600089",
+      "kind": "company",
+      "source": "特变电工官网",
+      "site": "https://www.tbkg.com.cn",
+      "title": "特变电工 变压器/换流变/特高压/新能源并网/第六批中标23.12亿/投资者关系",
+      "url": "https://www.tbkg.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "特高压·电网投资",
+      "company": "平高电气 600312",
+      "kind": "company",
+      "source": "平高电气官网",
+      "site": "https://www.pinggao.com.cn",
+      "title": "平高电气 1100kV GIS/柔性直流换流变压器/特高压/第六批中标7.5亿/投资者关系",
+      "url": "https://www.pinggao.com.cn/news/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "特高压·电网投资",
+      "company": "国电南瑞 600406",
+      "kind": "company",
+      "source": "国电南瑞官网",
+      "site": "https://www.nari.com.cn",
+      "title": "国电南瑞 电网自动化/柔性直流控保/特高压/第六批中标7.56亿/投资者关系",
+      "url": "https://www.nari.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "特高压·电网投资",
+      "company": "思源电气 002028",
+      "kind": "company",
+      "source": "思源电气官网",
+      "site": "https://www.sieyuan.com",
+      "title": "思源电气 GIS/特高压/柔性直流/电网设备更新/投资者关系",
+      "url": "https://www.sieyuan.com/ir/",
+      "time": "2026-12-02"
     }
   ]
 }

@@ -1,447 +1,334 @@
 {
-  "updated_at": "2026-12-01 15:00",
-  "source": "WebSearch(通达信MCP wenda_news_query需认证) | 7日回溯 2026-11-24至2026-12-01 | 每题材≤5条 总计≤50",
-  "items": [
-    {
-      "theme": "PCB·覆铜板",
-      "title": "AI算力需求驱动高端覆铜板扩产潮 上市公司加速布局",
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizyefz1787643.shtml",
-      "pub_time": "2026-11-25",
-      "source": "证券日报/新浪财经"
-    },
-    {
-      "theme": "PCB·覆铜板",
-      "title": "南亚新材拟投28.8亿扩产高端覆铜板 行业红利释放前三季盈利涨8倍",
-      "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inizzmzn8156069.shtml",
-      "pub_time": "2026-11-26",
-      "source": "长江商报/新浪财经"
-    },
-    {
-      "theme": "PCB·覆铜板",
-      "title": "覆铜板行业扩产潮起:生益科技/金安国纪/华正新材/建滔积层密集上项目",
-      "url": "https://www.163.com/dy/article/LCHU219K0530NLC9.html",
-      "pub_time": "2026-11-25",
-      "source": "网易/证券日报"
-    },
-    {
-      "theme": "PCB·覆铜板",
-      "title": "IPC景气指数回升至52.3 高多层/HDI/封装基板领涨 产业链景气度持续延续",
-      "url": "https://www.ipc.org",
-      "pub_time": "2026-11-21",
-      "source": "IPC全球电子工业协会"
-    },
-    {
-      "theme": "PCB·覆铜板",
-      "title": "华正新材涨停：PCB高景气+净利增11倍+定增提交注册+高等级覆铜板+CBF积层绝缘膜",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/01123059334556.shtml",
-      "pub_time": "2026-12-01",
-      "source": "金融界"
-    },
-    {
-      "theme": "电子·MLCC",
-      "title": "涨势延续!AI驱动高端MLCC需求激增 缺口或延至明年上半年",
-      "url": "https://wap.eastmoney.com/a/202612013943494645.html",
-      "pub_time": "2026-12-01",
-      "source": "东方财富网/东方财富研究中心"
-    },
-    {
-      "theme": "电子·MLCC",
-      "title": "三星电机历史上首次拒绝苹果降价要求 引发MLCC涨价周期预期",
-      "url": "https://news.qq.com/rain/a/20261201A07Z8Z00",
-      "pub_time": "2026-12-01",
-      "source": "财联社/腾讯新闻"
-    },
-    {
-      "theme": "电子·MLCC",
-      "title": "MLCC概念持续走高 昀冢科技/双星新材/风华高科/华瓷股份/振华科技集体涨停",
-      "url": "https://news.qq.com/rain/a/20261201A06LCB00",
-      "pub_time": "2026-12-01",
-      "source": "财联社/腾讯新闻"
-    },
-    {
-      "theme": "电子·MLCC",
-      "title": "高容产品短缺持续 MLCC头部厂商扩产步伐或将加快实探",
-      "url": "https://news.qq.com/rain/a/20261127A09ATT00",
-      "pub_time": "2026-11-27",
-      "source": "财联社/腾讯新闻"
-    },
-    {
-      "theme": "电子·MLCC",
-      "title": "三环集团/风华高科订单饱满 高容MLCC价格较年初涨数倍 供需失衡延续至2027年",
-      "url": "https://www.xueqiu.com/7437424816/418906828",
-      "pub_time": "2026-11-27",
-      "source": "财联社/雪球"
-    },
-    {
-      "theme": "电子·被动元件",
-      "title": "被动元件全线共振 MLCC/电阻/电感/振荡器资金流入居前 三环集团净买入8.32亿领跑",
-      "url": "https://wap.eastmoney.com/a/202612013943494645.html",
-      "pub_time": "2026-12-01",
-      "source": "东方财富研究中心"
-    },
-    {
-      "theme": "电子·被动元件",
-      "title": "ECIA供应链韧性指数创新高:中国大陆电子元件自给率提升至42%",
-      "url": "https://www.eciaauthorized.com",
-      "pub_time": "2026-11-15",
-      "source": "ECIA电子元件行业协会"
-    },
-    {
-      "theme": "电子·被动元件",
-      "title": "授权分销商反馈:MLCC/电阻/电感库存去化完成 价格企稳回升",
-      "url": "https://www.eciaauthorized.com",
-      "pub_time": "2026-11-18",
-      "source": "ECIA电子元件行业协会"
-    },
-    {
-      "theme": "电子·被动元件",
-      "title": "振荡器资金流入第10位(5.24亿) 被动元件板块全线资金加仓",
-      "url": "https://wap.eastmoney.com/a/202612013943494645.html",
-      "pub_time": "2026-12-01",
-      "source": "东方财富研究中心"
-    },
-    {
-      "theme": "电子·被动元件",
-      "title": "ECIA:2026年电子元件分销市场报告——被动元件/连接器/传感器需求分化",
-      "url": "https://www.eciaauthorized.com",
-      "pub_time": "2026-11-20",
-      "source": "ECIA电子元件行业协会"
-    },
-    {
-      "theme": "有色·小金属稀土",
-      "title": "稀土永磁需求回暖 北方稀土/中国稀土/中稀有色主力资金关注 板块基本面改善",
-      "url": "https://i.ifeng.com/c/8yN3TbiclS5",
-      "pub_time": "2026-11-26",
-      "source": "凤凰网/数据宝"
-    },
-    {
-      "theme": "有色·小金属稀土",
-      "title": "中国稀土午后涨停 成交21.7亿 九菱科技涨超10% 稀土永磁供给管控+下游需求共振",
-      "url": "https://caifuhao.eastmoney.com/news/20261201140238490162280",
-      "pub_time": "2026-12-01",
-      "source": "东方财富财富号"
-    },
-    {
-      "theme": "有色·小金属稀土",
-      "title": "永兴股份印尼一体化镍钴项目+生物柴油原料自给布局 三季报投资者调研记录",
-      "url": "https://www.yxgf.com.cn/ir/",
-      "pub_time": "2026-11-21",
-      "source": "永兴股份官网"
-    },
-    {
-      "theme": "有色·小金属稀土",
-      "title": "有色金属行业主力净流入19.19亿 紫金矿业/西部材料/盛达资源/招金黄金/洛阳钼业/赤峰黄金超亿元",
-      "url": "https://www.163.com/dy/article/LCM8TL6P053469RG.html",
-      "pub_time": "2026-11-26",
-      "source": "证券时报/网易"
-    },
-    {
-      "theme": "有色·小金属稀土",
-      "title": "黄金概念涨1.4% 紫金矿业/招金黄金/山东黄金/赤峰黄金/中金黄金获主力大幅加仓",
-      "url": "https://i.ifeng.com/c/8yN3TbiclS5",
-      "pub_time": "2026-11-26",
-      "source": "凤凰网/数据宝"
-    },
-    {
-      "theme": "医药·合成生物生物制造",
-      "title": "国家层面出台首份生物制造专项五年规划 2030年产值力争翻番",
-      "url": "https://news.qq.com/rain/a/20261201A05OYQ00",
-      "pub_time": "2026-12-01",
-      "source": "每经网/腾讯新闻"
-    },
-    {
-      "theme": "医药·合成生物生物制造",
-      "title": "工信部等四部门发布《生物制造十五五规划》 三生国健/荣昌生物/通化金马/蔚蓝生物异动",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656426722&idx=1&sn=49836059b339fce0be9d713418564c4a",
-      "pub_time": "2026-12-01",
-      "source": "中国基金报/微信公众号"
-    },
-    {
-      "theme": "医药·合成生物生物制造",
-      "title": "合成生物概念集体走强 蔚蓝生物3连板 宁科生物2连板 新芝生物30cm涨停",
-      "url": "https://news.qq.com/rain/a/20261201A06S0300",
-      "pub_time": "2026-12-01",
-      "source": "21财经雷达/腾讯新闻"
-    },
-    {
-      "theme": "医药·合成生物生物制造",
-      "title": "浙商证券:合成生物从技术突破驱动走向产业化兑现 优选已跑通商业闭环龙头",
-      "url": "https://news.qq.com/rain/a/20261201A06S0300",
-      "pub_time": "2026-12-01",
-      "source": "浙商证券/腾讯新闻"
-    },
-    {
-      "theme": "医药·合成生物生物制造",
-      "title": "Summit依沃西单抗全球三期HARMONi-3研究达主要终点 风险降30% 中位PFS延长4个月",
-      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261201094626a716c0c6",
-      "pub_time": "2026-12-01",
-      "source": "腾讯证券"
-    },
-    {
-      "theme": "光模块·CPO硅光",
-      "title": "光通信订单能见度延至2028 中际旭创/新易盛在手订单覆盖2027全年 部分客户给2028指引",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-25/doc-inizwmwz4583912.shtml",
-      "pub_time": "2026-11-25",
-      "source": "上海证券报/新浪财经"
-    },
-    {
-      "theme": "光模块·CPO硅光",
-      "title": "英伟达GB300单机柜光模块需求超5000个 1.6T/3.2T产品放量接力 硅光渗透率加速",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-25/doc-inizwmwz4583912.shtml",
-      "pub_time": "2026-11-25",
-      "source": "上海证券报/新浪财经"
-    },
-    {
-      "theme": "光模块·CPO硅光",
-      "title": "中际旭创/新易盛/兆易创新/东山精密四巨头合计成交超480亿 领跑全市场成交榜",
-      "url": "https://news.qq.com/rain/a/20261201A07NLK00",
-      "pub_time": "2026-12-01",
-      "source": "21财经/腾讯新闻"
-    },
-    {
-      "theme": "光模块·CPO硅光",
-      "title": "主力资金早盘净流出电子板块69亿 CPO龙头获利回吐属正常整固",
-      "url": "https://news.qq.com/rain/a/20261201A07NVX00",
-      "pub_time": "2026-12-01",
-      "source": "智通财经/腾讯新闻"
-    },
-    {
-      "theme": "光模块·CPO硅光",
-      "title": "CPO在AI数据中心占比2026年0.5%→2030年35% TrendForce:迈威尔1150亿收购朗美通加速光电融合",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-25/doc-inizwmwz4583912.shtml",
-      "pub_time": "2026-11-25",
-      "source": "上海证券报/TrendForce"
-    },
-    {
-      "theme": "机器人·华为机器人",
-      "title": "拓维信息/常山北明四连板 华为昇腾950海外商用+鸿蒙RoboOH 2.0发布双催化",
-      "url": "https://finance.sina.com.cn/money/fund/2026-11-30/doc-inkannmr3363940.shtml",
-      "pub_time": "2026-11-30",
-      "source": "新浪财经/格隆汇"
-    },
-    {
-      "theme": "机器人·华为机器人",
-      "title": "开源鸿蒙具身智能操作系统RoboOH 2.0正式发布 支持多模型协同/跨本体适配",
-      "url": "https://news.qq.com/rain/a/20261130A07JYU00",
-      "pub_time": "2026-11-30",
-      "source": "腾讯新闻/财联社"
-    },
-    {
-      "theme": "机器人·华为机器人",
-      "title": "华为昇腾950 AI芯片韩国开卖 11月30日面向海外商用 国产算力从产品走向集群服务",
-      "url": "https://finance.eastmoney.com/a/202611303942736743.html",
-      "pub_time": "2026-11-30",
-      "source": "东方财富网/财联社"
-    },
-    {
-      "theme": "机器人·华为机器人",
-      "title": "润和软件/科蓝软件/法本信息20%涨停 华为鲲鹏生态兑现 宇树出口管制致高位分化",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656426722&idx=1&sn=49836059b339fce0be9d713418564c4a",
-      "pub_time": "2026-12-01",
-      "source": "中国基金报/微信公众号"
-    },
-    {
-      "theme": "机器人·华为机器人",
-      "title": "商务部海关总署对部分腿式机器人实施出口管制 宇树科技开盘跌超7% 尚在评估影响",
-      "url": "https://news.qq.com/rain/a/20261201A07NLK00",
-      "pub_time": "2026-12-01",
-      "source": "21财经/腾讯新闻"
-    },
-    {
-      "theme": "网络安全·量子科技",
-      "title": "Anthropic提出量子点算法 涉及量子密码标准ML-KEM 催化量子科技及网络安全板块",
-      "url": "https://caifuhao.eastmoney.com/news/20261201122440520554320",
-      "pub_time": "2026-12-01",
-      "source": "东方财富财富号"
-    },
-    {
-      "theme": "网络安全·量子科技",
-      "title": "量子科技/网安概念延续昨日强势 格尔软件/吉大正元2连板 三未信安盘中触及20CM涨停",
-      "url": "https://finance.sina.cn/2026-12-01/detail-inkaqzyh3058528.d.html",
-      "pub_time": "2026-12-01",
-      "source": "新浪财经/新华财经"
-    },
-    {
-      "theme": "网络安全·量子科技",
-      "title": "三未信安20%涨停 量子计算+AI概念二连板 华为昇腾+鲲鹏生态+联合解决方案+金融信创",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/01123059334556.shtml",
-      "pub_time": "2026-12-01",
-      "source": "金融界"
-    },
-    {
-      "theme": "网络安全·量子科技",
-      "title": "格尔软件/吉大正元2连板 量子加密/CIPS/信创/数字货币/MCU芯片多题材共振",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/01123059334556.shtml",
-      "pub_time": "2026-12-01",
-      "source": "金融界"
-    },
-    {
-      "theme": "网络安全·量子科技",
-      "title": "工信部网安产业政策持续落地 量子通信骨干网建设加速 产业链景气度上行",
-      "url": "https://www.miiit.gov.cn",
-      "pub_time": "2026-11-20",
-      "source": "工信部官网"
-    },
-    {
-      "theme": "房地产·政策托底",
-      "title": "房地产板块逆势走强 万科A/华远控股/新大正涨停 百强房企销售降幅收窄0.4pp",
-      "url": "https://news.qq.com/rain/a/20261201A09N8U00",
-      "pub_time": "2026-12-01",
-      "source": "腾讯新闻/万得数据"
-    },
-    {
-      "theme": "房地产·政策托底",
-      "title": "中指研究院:前11月百强房企销售总额27730.7亿 同比降幅较1-10月收窄0.4个百分点",
-      "url": "https://news.qq.com/rain/a/20261201A09N8U00",
-      "pub_time": "2026-12-01",
-      "source": "腾讯新闻/中指研究院"
-    },
-    {
-      "theme": "房地产·政策托底",
-      "title": "融资融券余额增577.79亿至22015亿 融资余额增572.65亿 杠杆资金加仓地产股",
-      "url": "https://news.qq.com/rain/a/20261201A09N8U00",
-      "pub_time": "2026-12-01",
-      "source": "腾讯新闻/万得数据"
-    },
-    {
-      "theme": "房地产·政策托底",
-      "title": "申万房地产指数涨1.83%居31大行业首位 万科/滨江/金地/新城/华远/我爱我家跟涨",
-      "url": "https://news.qq.com/rain/a/20261201A09N8U00",
-      "pub_time": "2026-12-01",
-      "source": "腾讯新闻/万得数据"
-    },
-    {
-      "theme": "房地产·政策托底",
-      "title": "多地优化房地产政策 预售资金监管放宽/收储存量住房用作保障性住房 推进落地",
-      "url": "https://www.mohurd.gov.cn",
-      "pub_time": "2026-11-25",
-      "source": "住建部官网"
-    },
-    {
-      "theme": "半导体·光刻胶材料",
-      "title": "光刻胶概念异动拉升 红宝丽直线涨停 怡达/西陇/佳先/广信/国风跟涨",
-      "url": "https://news.qq.com/rain/a/20261201A06TUV00",
-      "pub_time": "2026-12-01",
-      "source": "财联社/腾讯新闻"
-    },
-    {
-      "theme": "半导体·光刻胶材料",
-      "title": "国金证券研报:国产光刻胶2026年市场规模81亿/2029年115亿 CAGR15.5% KrF放量 ArF验证转小批量",
-      "url": "https://finance.eastmoney.com/a/202612013943915560.html",
-      "pub_time": "2026-12-01",
-      "source": "东方财富网/国金证券"
-    },
-    {
-      "theme": "半导体·光刻胶材料",
-      "title": "光刻胶概念活跃 红宝丽涨停 方正证券:KrF放量 ArF从验证走向小批量交付",
-      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NTEyMDU4OQ==&mid=2247652097&idx=1&sn=0552ad04845f8553baba118701045795",
-      "pub_time": "2026-12-01",
-      "source": "招商证券/微信公众号"
-    },
-    {
-      "theme": "半导体·光刻胶材料",
-      "title": "日本JSR供货周期从3个月延长至4个月 2027年或进一步延迟 利好国产替代",
-      "url": "https://www.cls.cn/detail/2549119",
-      "pub_time": "2026-12-01",
-      "source": "财联社/集邦咨询"
-    },
-    {
-      "theme": "半导体·光刻胶材料",
-      "title": "AI带动HBM堆叠技术普及 光刻胶需求模式变化 堆叠层数提升带来工序超线性增长",
-      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4NTEyMDU4OQ==&mid=2247652097&idx=1&sn=0552ad04845f8553baba118701045795",
-      "pub_time": "2026-12-01",
-      "source": "招商证券/微信公众号"
-    },
-    {
-      "theme": "白酒·消费复苏",
-      "title": "川酒消费券政策叠加外资评级上调 皇台酒业涨停 白酒板块逆势领涨+1.02%",
-      "url": "https://caifuhao.eastmoney.com/news/20261201140238490162280",
-      "pub_time": "2026-12-01",
-      "source": "东方财富财富号"
-    },
-    {
-      "theme": "白酒·消费复苏",
-      "title": "摩根大通上调贵州茅台评级 目标价上修 外资对高端白酒预期修复",
-      "url": "https://caifuhao.eastmoney.com/news/20261201140238490162280",
-      "pub_time": "2026-12-01",
-      "source": "东方财富财富号"
-    },
-    {
-      "theme": "白酒·消费复苏",
-      "title": "四川省商务厅开启2026川酒消费券发放平台遴选 瞄准年末消费旺季拉动动销",
-      "url": "https://caifuhao.eastmoney.com/news/20261201140238490162280",
-      "pub_time": "2026-12-01",
-      "source": "东方财富财富号"
-    },
-    {
-      "theme": "特高压·柔性直流",
-      "title": "西昌电力涨停 特高压招标创新高+三季报净利增长+售电均价上涨+财务费用下降",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/01123059334556.shtml",
-      "pub_time": "2026-12-01",
-      "source": "金融界"
-    },
-    {
-      "theme": "特高压·柔性直流",
-      "title": "国网六批招标250亿创纪录 许继电气/平高电气/中国能建核心受益 国债期货全线收涨",
-      "url": "https://www.sgcc.com.cn",
-      "pub_time": "2026-11-25",
-      "source": "国家电网官网"
-    },
-    {
-      "theme": "低空经济·eVTOL",
-      "title": "民航局发布低空空域管理改革实施方案 通用机场建设提速至2026年底达500座",
-      "url": "https://www.caac.gov.cn/XXGK/XXGK_ZCFB/20261120_lowspace_reform.html",
-      "pub_time": "2026-11-20",
-      "source": "民航局官网"
-    },
-    {
-      "theme": "低空经济·eVTOL",
-      "title": "三部门发布无人机物项出口管制新规 助力低空经济安全有序国际化发展",
-      "url": "https://laeb-cipast.com/sys-nd/1869.html",
-      "pub_time": "2026-11-18",
-      "source": "低空经济网"
-    },
-    {
-      "theme": "低空经济·eVTOL",
-      "title": "2026低空经济产业发展峰会: eVTOL适航取证进入实质审查 万亿蓝海开启",
-      "url": "https://www.laea.org.cn/summit/20261122.html",
-      "pub_time": "2026-11-22",
-      "source": "低空经济产业联盟"
-    },
-    {
-      "theme": "AI应用·数字媒体",
-      "title": "DeepSeek第二轮融资工商落地 募资1055亿 投后估值约6155亿 腾讯/宁德时代/中移/中信/网易/美团参投",
-      "url": "https://www.yidaoit.cn/news-2026-11-26-a.html",
-      "pub_time": "2026-11-26",
-      "source": "一道科技/工商公开信息"
-    },
-    {
-      "theme": "AI应用·数字媒体",
-      "title": "Sand.ai发布MAGI-2视频模型 登顶Artificial Analysis图生视频榜 单价0.5元/秒仅为Seedance 1/10",
-      "url": "https://news.qq.com/rain/a/20261126A0F1R300",
-      "pub_time": "2026-11-26",
-      "source": "腾讯新闻/Sand.ai"
-    },
-    {
-      "theme": "AI应用·数字媒体",
-      "title": "AI视频模型价格打到一折 解锁电商千人千面广告/短剧批量出片/品牌多版本投流测试",
-      "url": "https://info.datadowell.com/rgzn/0-1795601171835.html",
-      "pub_time": "2026-11-26",
-      "source": "五度易链/高鹄资本"
-    },
-    {
-      "theme": "AI应用·数字媒体",
-      "title": "早盘传媒/游戏/短剧板块领跌-2.7% 高位获利盘兑现 资金高低切换流向地产/生物制造",
-      "url": "https://news.qq.com/rain/a/20261201A07NVX00",
-      "pub_time": "2026-12-01",
-      "source": "智通财经/腾讯新闻"
-    },
-    {
-      "theme": "AI应用·数字媒体",
-      "title": "国家数据局实施数字经济十五五行动计划 2030年核心产业增加值占GDP比重达12.5%",
-      "url": "https://www.yidaoit.cn/news-2026-11-26-a.html",
-      "pub_time": "2026-11-26",
-      "source": "一道科技/国家数据局"
-    }
-  ]
+  "updated_at": "2026-12-02 15:00",
+  "source": "WebSearch补全 | 通达信MCP(wenda_news_query)不可用 E_DATA_UNAVAILABLE",
+  "themes": {
+    "华为昇腾·AI算力": [
+      {
+        "title": "DeepSeek开源昇腾推理代码!华为概念走强,常山北明5连板",
+        "publish_time": "2026-12-02 08:13:44",
+        "source": "腾讯新闻/央视财经",
+        "url": "https://news.qq.com/rain/a/20261202A06WO600",
+        "summary": "DeepSeek正式开源DeepInfer在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，实现全球第一梯队低延迟和经济性，承接DeepSeek V4.1 Flash大规模用户流量。"
+      },
+      {
+        "title": "昇腾950智算集群服务面向全球商用上线，昇腾910C超节点部署超1000套",
+        "publish_time": "2026-11-30 00:00:00",
+        "source": "上海证券报/新浪财经",
+        "url": "https://cj.sina.com.cn/articles/view/1905628462/7195952e01901s6li",
+        "summary": "华为云灵衢昇腾950智算集群服务全球商用上线；昇腾910C超节点已部署超过1000套，应用于互联网、运营商、金融等行业；昇腾960超节点发布，全球首个采用NPO光引擎的超节点。"
+      },
+      {
+        "title": "国产算力迎新催化：DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建",
+        "publish_time": "2026-12-02 08:13:44",
+        "source": "新华财经",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552715877154463744/1",
+        "summary": "DeepSeek开源昇腾推理代码，昇腾950智算集群商用，昇腾910C超节点破千套，英伟达宣布美产5000亿美元AI基建。"
+      },
+      {
+        "title": "计算机行业重大事项点评-昇腾链:国模配国芯 路线图加速兑现 超节点进入放量期",
+        "publish_time": "2026-11-30 00:00:00",
+        "source": "新浪财经研报",
+        "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/849527766389/index.phtml",
+        "summary": "昇腾910C超节点累计部署超1000套，950超节点规模商用，960DT/PR提前至2027Q1/Q3，2028/2029昇腾970/980按年迭代。中国移动两批集采累计超7.26万卡，中国电信启动最大单笔超节点采购。"
+      },
+      {
+        "title": "午评：创业板指涨0.58% 华为算力概念持续走高",
+        "publish_time": "2026-12-02 11:53:39",
+        "source": "新华财经",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552891140991541248/1",
+        "summary": "华为算力概念爆发，常山北明、拓维信息、荣联科技、直真科技、恒为科技、深圳华强涨停；两市半日成交10991亿元，上涨个股3450家。"
+      }
+    ],
+    "华为盘古·大模型": [
+      {
+        "title": "openPangu-2.1-Pro模型上线，支持512K序列长度，强化Agent开发、AI编码、推理优化",
+        "publish_time": "2026-11-26 00:00:00",
+        "source": "华为云帮助中心",
+        "url": "https://support.huaweicloud.com/wtsnew-agentarts/index.html",
+        "summary": "华为云MaaS平台上线openPangu-2.1-Pro，支持512K序列长度、思维链、Function Call、前缀续写、前缀缓存，重点增强鸿蒙生态任务、ArkTS代码生成、昇腾算子生成、推理链路优化。"
+      },
+      {
+        "title": "2.1-Pro接棒：华为云openPangu-2.0-Flash/Pro两款模型正式下线，建议迁移至DeepSeek/GLM",
+        "publish_time": "2026-11-30 00:00:00",
+        "source": "腾讯新闻/IT之家",
+        "url": "https://news.qq.com/rain/a/20261130A0DP8900",
+        "summary": "华为云下线openPangu-2.0-Flash/Pro，建议Flash用户迁移DeepSeek-V4.1-Flash-1017，Pro用户迁移GLM-5.3。openPangu-2.1-Pro正式上线，接入AgentArts、CodeArts、OfficeAce。"
+      }
+    ],
+    "网络安全·VPN/密码": [
+      {
+        "title": "爆发!多股迅速封板 网络安全板块涨停风暴 OpenAI发布GPT-6.2 Cyber",
+        "publish_time": "2026-12-02 09:52:00",
+        "source": "新浪财经/格隆汇",
+        "url": "https://finance.sina.cn/2026-12-02/detail-inkatexn9363779.d.html",
+        "summary": "OpenAI推出GPT-6.2 Cyber声称具备前所未有网络安全能力，配套AWS 2500万美元信用额度；Anthropic披露Claude模型发现量子算法攻击Ring-LWE/Module-LWE，动摇后量子密码根基；CrowdStrike扩大AWS战略合作。创意信息、南凌科技、绿盟科技、山石网科20CM涨停，榕基软件、天融信、启明星辰、盛邦安全、格尔软件、神州数码、常山北明涨停。"
+      },
+      {
+        "title": "ExpressVPN报告近20亿条凭证暴露，8471个明文文件夹，含40万份Cookie会话令牌",
+        "publish_time": "2026-11-24 00:00:00",
+        "source": "华军软件园/腾讯搜索",
+        "url": "https://www.onlinedown.net/article/10049459.htm",
+        "summary": "网络安全研究员发现公开数据库含约20亿登录凭证，分8471个明文文件夹，含Gmail 6.08亿、OpenAI 186万、政府邮箱 6142万记录，约40万份文档带Cookie会话令牌，疑来自窃取软件汇总。"
+      },
+      {
+        "title": "公安部发布25项公共安全行业标准，生成式AI服务安全管理强制性标准首次出台",
+        "publish_time": "2026-11-26 00:00:00",
+        "source": "今日头条/牛览",
+        "url": "https://www.toutiao.com/article/7712396111842951714",
+        "summary": "GA 1277.19-2026《互联网交互式服务安全管理要求第19部分:生成式人工智能服务》首次制定，自2026年12月1日起实施；1Password证实GitHub账户入侵但密码库未被触及，零知识架构验证有效。"
+      },
+      {
+        "title": "1Password后端入侵事件：员工GitHub账号泄露引发CI/CD系统被植入恶意代码",
+        "publish_time": "2026-11-19 00:00:00",
+        "source": "AI邮报",
+        "url": "https://www.aiposthub.com/1password-nordvpn-black-friday-2026-security-deals-buying-guide-20261127",
+        "summary": "1Password披露员工GitHub账号遭入侵波及后端CI/CD管线，下载部分客户管理数据、复制源代码，但零知识架构保护下密码库内容、加密密钥未受影响。"
+      }
+    ],
+    "商业航天·太空算力": [
+      {
+        "title": "国产化算力节点入轨 太空基建稳步搭建：长征六号丙发射天基云验证星、星溪系列太空算力底座",
+        "publish_time": "2026-11-29 11:53:00",
+        "source": "腾讯新闻/证券日报",
+        "url": "https://news.qq.com/rain/a/20261201A013P300",
+        "summary": "星测未来星溪04Pro-S275和星溪05Pro-S288国产化产品入轨，部署多模态/大语言/文生图模型，支持遥测分析、健康评估、遥感解译；银河航天中科卫星12/13星单星超200TOPS异构算力，实现SAR全链路在轨处理。"
+      },
+      {
+        "title": "美国FCC批准SpaceX Starmind太空算力星座，最多部署100万颗卫星",
+        "publish_time": "2026-11-25 00:00:00",
+        "source": "中国工信新闻网",
+        "url": "https://www.cnii.com.cn/rmydb/202612/t20261201_772280.html",
+        "summary": "FCC附条件批准SpaceX Starmind在轨数据中心星座，许可100万颗LEO卫星，500-1002km轨道，星间激光链路，2033年首星、2035年10%、2038年50%、2040年全部署里程碑。"
+      },
+      {
+        "title": "在轨试验提速：太空算力赛道走到哪一步？国星宇航星算计划总算力达50POPS",
+        "publish_time": "2026-11-25 00:00:00",
+        "source": "央广网",
+        "url": "https://www.cnr.cn/jingji/ycbd/20261130/t20261130_527887989.shtml",
+        "summary": "工信部支持低轨卫星互联网商用试验；国星宇航星算计划第二组8颗卫星入轨，总算力约50POPS；银河航天中科卫星单星200TOPS；北京辰光一号在轨稳定运行4个月，峰值6kW、2.5万TOPS(INT4)。"
+      },
+      {
+        "title": "北京太空数据中心建设重大进展：辰光一号在轨技术试验平台上线，地球大模型引擎SUICE V0.1发布",
+        "publish_time": "2026-11-27 00:00:00",
+        "source": "腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261128A0EUHL00",
+        "summary": "北京星空院辰光一号01星在轨超4个月，搭载2.5万TOPS算力、6kW峰值功率，已验证4个专业模型、2个通用模型；太空数据中心在轨技术试验平台对外开放科研服务。"
+      },
+      {
+        "title": "商业航天板块涨停潮：创意信息20CM、泛亚微透20CM、智明达20CM、顺灏股份8天5板、鹿山新材8天5板",
+        "publish_time": "2026-12-02 09:52:00",
+        "source": "NeoData板块数据",
+        "url": "",
+        "summary": "商业航天板块10只涨停，主力净流入51.5亿元，连续3天净流入股泛亚微透、智明达、有研粉材、盛邦安全、电科数字、天融信等。"
+      }
+    ],
+    "华为机器人·具身智能": [
+      {
+        "title": "华为云CloudRobo深化开放合作，携手伙伴加速具身智能制造场景落地",
+        "publish_time": "2026-11-27 14:33:51",
+        "source": "新浪财经/环球网",
+        "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaefwi3183829.shtml.md",
+        "summary": "华为云具身智能高层论坛深圳站举行，分享CloudRobo平台战略及2027年四条生态合作路径：开放底座(昇腾算力/模型工具/CloudRobo)、深行业方案(真实工序联合验证)、连接真实需求(行业团队/伙伴渠道/云商店协同)。"
+      },
+      {
+        "title": "华为开源鸿蒙RoboOH 2.0正式发布：一套系统底座打通所有形态机器人",
+        "publish_time": "2026-11-28 00:00:00",
+        "source": "钜亨网",
+        "url": "https://hao.cnyes.com/post/280766",
+        "summary": "开源鸿蒙RoboOH 2.0 Release发布，采用范式无关架构，RoboMaestro运行底座+RoboFrame本体抽象层，兼容ROS 2/micro-ROS/LeRobot，已适配松延N2、灵犀α、电科四足狗、新大陆双臂等多形态。"
+      },
+      {
+        "title": "华为云发布并开源昇腾原生具身世界模型CloudRobo-WM1.2，70亿参数，仿真评测双第一",
+        "publish_time": "2026-11-16 00:00:00",
+        "source": "中国产业经济信息网/中国电子报",
+        "url": "https://www.cinic.org.cn/zgzz/cx/1663349.html",
+        "summary": "CloudRobo-WM1.2基于昇腾训练，PPA多模态世界表征+DualAct原生动作生成，RoboTwin2.0/LiberoPro2.0仿真基准均第一；与福龙马联合研制智能清扫机器人启动预售；计划11月30日开源权重/推理/代码。"
+      },
+      {
+        "title": "12月开启事件密集验证期！机器人板块近七日反弹近13%，特斯拉Optimus V3/华为模型开源/小鹏IRON量产表齐头并进",
+        "publish_time": "2026-12-02 00:00:00",
+        "source": "腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261202A077AW00",
+        "summary": "中证机器人指数近7日涨12.89%；12月1-2日Humanoids Summit特斯拉演示Gen3 Optimus(37关节/新灵巧手/周产数百台)；12月3日特斯拉股东大会关注V3进展/2027交付；智元G2获联合国奖、华为CloudRobo-WM1.2开源、小鹏图灵架构IRON量产2027年1月、优必选Walker S3端侧2070 TOPS。"
+      }
+    ],
+    "光模块·CPO": [
+      {
+        "title": "800亿光龙头4天3板！英伟达放大招5000亿美元美产AI基建，机构密集调研CPO概念股",
+        "publish_time": "2026-12-02 00:00:00",
+        "source": "九方智投",
+        "url": "https://www.9fzt.com/JFZTTCJJ/research_a65e2c08d01dcf64ade5838af88d6f1b.html",
+        "summary": "CPO概念午后扩大，华工科技涨停，光迅科技4连板；英伟达宣布与台积电/富士康/纬创/康宁合作美产5000亿AI基建；苏州光通信产业基地二期150亿启动；银河/爱建/国盛证券看好高速光模块产业链；炬光/中际旭创/凌云光/共进/汇绿近月获机构调研超38家。"
+      },
+      {
+        "title": "3.2T CPO：光通信终极方案还有多远？光迅科技全球首款3.2T硅光NPO模块已验证，中际旭创2027年出货",
+        "publish_time": "2026-12-01 00:00:00",
+        "source": "OFweek光通讯网",
+        "url": "https://fiber.ofweek.com/2026-12/ART-210001-8420-30714495.html",
+        "summary": "光迅科技3.2T硅光单模NPO模块通过头部云商验证；华工正源联合阿里云展示3.2T NPO；中际旭创客户给明确NPO需求指引2027年出货；新易盛2027下半年订单、2028年放量；光迅垂直整合芯片/器件/模块/子系统，1.6T硅光芯片良率95%+；天孚通信英伟达官宣名单唯一大陆上市公司，量产1.6T光引擎。"
+      },
+      {
+        "title": "跨越电退光进物理鸿沟，CPO全产业链集结号吹响：12月8-9日天津产业大会实地探营元旭/巽霖/青禾产线",
+        "publish_time": "2026-11-27 00:00:00",
+        "source": "同花顺财经/讯石光通讯",
+        "url": "https://m.10jqka.com.cn/20261127/c682308937.shtml",
+        "summary": "奕元达MIP微间距封装工艺迁移CPO光引擎；天开孚莱三维柔性探头良率检测；12月8-9日天津大会考察元旭超级工厂、巽霖TGV玻璃基板、青禾先进键合装备；中国玻璃线路板产业联盟新型显示专委会成立。"
+      },
+      {
+        "title": "利好突袭东山精密涨停2连板！苏州光通信基地二期150亿启动，东山精密推进3.2T以上光模块研发",
+        "publish_time": "2026-11-30 15:04:02",
+        "source": "网易/证券时报",
+        "url": "https://www.163.com/dy/article/LD08LFT2053469RG.html",
+        "summary": "苏州光通信产业基地二期150亿启动，聚焦光通信/光传感/光计算，达产年产值300亿；东山精密互动平台表示积极推进3.2T+光模块研发；三季报营收453.79亿增67.63%，归母净利52.89亿增332.34%。"
+      },
+      {
+        "title": "CPO最新研判：NVIDIA以太网CPO交换机8月量产，微软/甲骨文/CoreWeave早期客户；Broadcom Bailly 51.2T已交付，Davisson 102.4T出货",
+        "publish_time": "2026-11-27 09:40:55",
+        "source": "网易/半导体行业观察",
+        "url": "https://www.163.com/dy/article/LCNUVM410511CPMT.html",
+        "summary": "CPO进入商业化推进阶段，AI光互连市场2030年望达1000亿美元；NVIDIA CPO交换机量产连接1万颗Blackwell Ultra GPU；Broadcom Bailly 51.2T交付、第三代102.4T Davisson向早期云客户出货。"
+      }
+    ],
+    "白酒·消费复苏": [
+      {
+        "title": "四川拟发放川酒消费券！白酒概念逆市拉升，皇台酒业涨停累计涨70%，摩根大通上调茅台至超配目标价1800元",
+        "publish_time": "2026-12-01 00:00:00",
+        "source": "腾讯新闻/21财经雷达",
+        "url": "https://news.qq.com/rain/a/20261201A09P3200",
+        "summary": "四川省商务厅公开征选川酒消费券发放核销平台，覆盖五粮液/泸州老窖/舍得酒业等核心品牌；摩根大通将茅台评级中性→超配，目标价+28%至1800元；10月白酒产量23.9万千升同比-8.1%，1-10月累计-4.3%；11月中旬价格总指数100.05环比+0.05%。"
+      },
+      {
+        "title": "开瓶取代压货 白酒清算旧渠道：飞天茅台经销商库存不足半月，高端/大众价位坚挺，次高端承压",
+        "publish_time": "2026-12-02 00:00:00",
+        "source": "腾讯新闻/北京商报",
+        "url": "https://news.qq.com/rain/a/20261202A04XD600",
+        "summary": "双节后渠道库存分层：普飞<半月、五粮液/国窖1-2月、次高端多在6月以上；11月中旬价格三分类指数全正；华创证券：高端礼赠+百元大众稳健，次高端商务持续承压，两头稳中间弱；2027年弹性看大众放量+区域深耕。"
+      },
+      {
+        "title": "白酒热门股午后突然拉升涨停：皇台酒业涨停、青海春天一字板、古井贡酒/茅台/金种子/今世缘/舍得跟涨",
+        "publish_time": "2026-12-01 15:24:54",
+        "source": "新浪财经/21世纪经济报道",
+        "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarhhe7506725.shtml.md",
+        "summary": "川酒消费券政策+摩根大通上调茅台双重催化；行业供给出清：10月产量同比-8.1%，累计-4.3%；价格企稳：定基总指数104.19+4.19%，名酒+4.53%、地方酒+1.16%、基酒+8.64%。"
+      },
+      {
+        "title": "食品饮料行业周报：茅台中期分红再提升，关注错杀低位成长标的；四川省级消费券辐射范围广政策信号强",
+        "publish_time": "2026-11-28 00:00:00",
+        "source": "新浪财经研报",
+        "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/849243660858/index.phtml",
+        "summary": "推荐茅台、明年业绩出清反转龙头(汾酒/古井/泸州老窖)、份额提升标的(今世缘/迎驾)；啤酒推荐燕京α突出、青啤H/重啤高股息；惠泉1983高端化推进，销售端薪酬+20%。"
+      },
+      {
+        "title": "2026酒业年终策划：旧渠道在清算 白酒试炼新场景，高盛预测2027年营收/净利增速回升至7%/10%",
+        "publish_time": "2026-12-01 00:00:00",
+        "source": "新浪财经",
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarswc2994200.shtml",
+        "summary": "高盛：2026Q3盈利低谷，2027年营收/净利增速望回升7%/10%，按库存↓→批价稳→信心↑→报表改善次序；中信：周期磨底后期出清尾声，价格/库存/预期底部信号已现，2027供需新均衡、弱复苏。"
+      }
+    ],
+    "数据要素·电子签名": [
+      {
+        "title": "APEC通过《贸易数字化合作框架(2027-2030)》：鼓励电子签名法律效力、互认电子认证、电子传输免关税",
+        "publish_time": "2026-11-01 00:00:00",
+        "source": "百度百科/APEC官方",
+        "url": "https://baike.baidu.com/item/%E4%BA%9A%E5%A4%AA%E7%BB%8F%E5%90%88%E7%BB%84%E7%BB%87%E8%B4%B8%E6%98%93%E6%95%B0%E5%AD%97%E5%8C%96%E5%90%88%E4%BD%9C%E6%A1%86%E6%9E%B6%EF%BC%882027-2030%EF%BC%89",
+        "summary": "2026年11月APEC领导人非正式会议通过框架，支柱一电子认证与电子签名：确保电子签名法律效力、自愿互认、可电子化接入无需现场；参照UNCITRAL示范法完善法律框架；支持电子传输暂免/永久免关税。"
+      },
+      {
+        "title": "十一部门印发《分布式数字身份互通互认应用规定》：基于区块链的数字身份体系，依据电子签名法等法律法规",
+        "publish_time": "2026-11-13 00:00:00",
+        "source": "中国网信网/国家互联网信息办公室",
+        "url": "https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm",
+        "summary": "网信办、中央编办、工信部、公安部、交通部、央行、海关、税务、外汇、市场监管、密码管理局联合发文；分布式数字身份=标识符+密钥+可验证凭证+可验证声明，支持数字账户/登录认证/数据授权，解决跨地域/行业/平台互通互认。"
+      },
+      {
+        "title": "东盟签署《数字经济框架协议》(DEFA)：首个具有法律约束力的区域数字经济协定，涵盖电子签名/电子发票/数字身份/跨境电商",
+        "publish_time": "2026-11-14 00:00:00",
+        "source": "锦天城律师事务所/新加坡METI",
+        "url": "https://www.allbrightlaw.com/Singapore/CN/10481/471e59329a9ffc2a.aspx",
+        "summary": "DEFA推动电子贸易文件(原产地证/提单)、电子签名、电子发票广泛使用接受，完善快件运输规则；跨境数据流动规则清晰、暂停电子传输关税；数字身份/电子支付互操作性；东盟数字经济2026年3680亿、2035年超万亿美元。"
+      },
+      {
+        "title": "电子签名全面替代纸质签字：济南住房公积金中心业务办理全流程无纸化，秒级比对不动产权证核心字段",
+        "publish_time": "2026-11-05 00:00:00",
+        "source": "中国建设报/新疆住房公积金",
+        "url": "https://xjgjj.xjjs.gov.cn/info/1049/27840.htm",
+        "summary": "引入手写板电子签名全面替代柜面纸质材料；购房提取自动比对权利人/房屋坐落，5分钟→5秒；异地贷款缴存证明自动比对，偏差超阈值自动预警；AI稽核识别签名人数占比，不达比例自动提醒。"
+      }
+    ],
+    "半导体国产替代·设备材料": [
+      {
+        "title": "缺货、投产：中国半导体设备千亿订单等待国产核心零部件，北方华创850亿订单卡MFC/特殊钢/传感器",
+        "publish_time": "2026-12-01 00:00:00",
+        "source": "腾讯新闻/界面新闻硬科技头条",
+        "url": "https://news.qq.com/rain/a/20261201A05A0X00",
+        "summary": "北方华创/中微/拓荆手握巨额订单却因MFC(质量流量控制器)、大同特殊钢、传感器等核心零部件缺货无法交付；HORIBA MFC交期100周、产能被锁定至2028年；国产替代加速：星源材质邦瓷电子MFC压电陶瓷江西景德镇开工目标200万件、鼎源精密聚合物钽电容南通通线2027年1亿只、高凯技术MFC已批量供货北方华创等、华丞电子进入供应链。"
+      },
+      {
+        "title": "求是缘半导体联盟2026产业峰会：院士报告氧化镓8/12英寸晶体突破，圆桌探讨新变局下产业服务新探索",
+        "publish_time": "2026-11-29 00:00:00",
+        "source": "腾讯新闻/浙江大学",
+        "url": "https://news.qq.com/rain/a/20261202A094WX00",
+        "summary": "杨德仁院士：氧化镓直拉法3英寸、铸造法8英寸同质外延、VB法12英寸等径生长国际首次；吴汉明院士等从材料/制造/装备/人才/精密系统五维演讲；北方华创/华大九天/长鑫存储等圆桌讨论。"
+      },
+      {
+        "title": "供需趋紧+国产零部件导入加速：半导体设备高景气度有望延续，北方华创/拓荆/中微前三季新签单同比+60%/+100%/+50%",
+        "publish_time": "2026-12-01 00:00:00",
+        "source": "东方财富网/野村/中信证券研报",
+        "url": "https://finance.eastmoney.com/a/202612013943997812.html",
+        "summary": "前三季新签单高增但营收增速仅15%/24%/28%，Q3单季更低；中微加快国产导入、北方华创多元化供应链、拓荆多源采购；SEMI预测2026年DRAM设备+39%至388亿、NAND+31%至139亿；中信看好AI扩产+国产化双驱动。"
+      },
+      {
+        "title": "海内外政策共振科创半导体设备ETF(588710)单日成交额创历史新高50.49亿，11月30日获57.7亿资金布局",
+        "publish_time": "2026-11-30 00:00:00",
+        "source": "新浪财经/Wind数据",
+        "url": "https://cj.sina.com.cn/articles/view/5182171545/134e1a99902002lvlt",
+        "summary": "国常会稳市政策+BIS新规管制算力服务+韩国平准基金扩容20万亿韩元，海内外政策合力；板块25家上市公司合同负债236亿较2025年末增11%，在手订单能见度超80周；FC-BGA基板设备交期6月→30月。"
+      },
+      {
+        "title": "破局第四代半导体：镓仁半导体全链自主筑牢氧化镓产业底座，铸造法8英寸/VB法12英寸，成本降60%效率增300%",
+        "publish_time": "2026-11-28 00:00:00",
+        "source": "中国日报网",
+        "url": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/stories/WS6b0f8872e4b0e14252fceccd.html",
+        "summary": "镓仁自研铸造法单晶生长(贵金属用量大幅降低)、VB法垂直布里奇曼法，实现国际首家8英寸稳定生长、12英寸等径生长；SCIENCE系列VB法长晶设备±0.1℃温控、设备+工艺包一体化销售，已交付多家重要客户。"
+      }
+    ],
+    "特高压·电网投资": [
+      {
+        "title": "国网第六批特高压招标超250亿元创纪录：24标段166包，二直四交(疆川/陇川/川渝/赣江-赣南)，全年累计招标望超580亿破历史峰值",
+        "publish_time": "2026-12-01 00:00:00",
+        "source": "中国经济网/证券时报/数据宝",
+        "url": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261202_3316971.shtml",
+        "summary": "前五批含葛南改造已招标334亿，第六批250亿+，全年望超580亿超2023年415亿峰值远超2025年220亿；第三批前五家中标份额70.77%(西电26.32/特变23.12/许继12.45/南瑞7.56/平高7.50亿)；十五五电网投资超5万亿，国网4万亿增40%年均8000亿。"
+      },
+      {
+        "title": "电力板块异动拉升！西昌电力/闽东电力涨停，特高压年内招标量创新高验证建设加速周期",
+        "publish_time": "2026-12-01 00:00:00",
+        "source": "腾讯新闻/证券时报",
+        "url": "https://news.qq.com/rain/a/20261201A08FMX00",
+        "summary": "12月1日电力板块盘中异动，西昌电力涨停，乐山/明星/上海电力跟涨；华泰/光大/银河/国信证券一致看好：招标放量反映十五五投资加速、特高压核准招标大年2026-27、开工大年2027-28；杭电股份年内涨184%领跑。"
+      },
+      {
+        "title": "国网六批次招标创纪录电力板块拉升：第六批24标段166包超250亿，累计近580亿，推荐平高/许继/南瑞/思源",
+        "publish_time": "2026-12-02 00:00:00",
+        "source": "腾讯新闻/证券时报数据宝",
+        "url": "https://news.qq.com/rain/a/20261202A0745K00",
+        "summary": "需求来自陇川/疆川/川渝/赣江-赣南/甘孜/阿坝/长治-南阳二回；重点设备换流阀8包73亿/换流变8包62亿/1000kV变压器4包14亿/组合电器8包36亿/电抗器7包7.8亿/穿墙套管4包4.4亿/直流控保2包4.7亿；筛选回撤>40%+5家机构+业绩超10%增12只，正泰/亨通/中天/华明/思源滚动PE<30倍。"
+      },
+      {
+        "title": "赣江至赣南1000kV交流工程11月28日开工：十五五华中首个核准开工特高压，投资72.18亿、2028年底投运，目字形环网升级首个落地",
+        "publish_time": "2026-11-28 00:00:00",
+        "source": "中宏网股票/财联社主题库",
+        "url": "http://gp.zhonghongwang.com/show-14-89192-1.html",
+        "summary": "华中特高压交流日字形环网向南延伸重要一纵、目字形升级首个落地；2025年招标221亿、2026年1-11月329亿、第六批250亿+全年约580亿同比+160%；光大证券：2026-27核准招标大年、2027-28开工建设大年。"
+      },
+      {
+        "title": "国信电新：国网第六批特高压招标超200亿，十五五电网设备高增延续，推荐平高/许继/南瑞/思源",
+        "publish_time": "2026-11-28 00:00:00",
+        "source": "网易/中国能源网/国信证券研报",
+        "url": "https://www.163.com/dy/article/LCVQOK5E05567I2C.html",
+        "summary": "前六批招标总额近580亿超历年峰值，单第六批250亿超去年全年；换流阀/换流变/1000kV变压器/组合电器/GIL/直流控保/穿墙套管等核心设备放量；风险：建设进度/原材料涨价/竞争加剧。"
+      }
+    ]
+  }
 }
