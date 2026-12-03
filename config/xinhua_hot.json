@@ -1,106 +1,153 @@
 {
-  "updated_at": "2026-12-02 15:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
+  "updated_at": "2026-12-03 09:16",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点夹到2小时(07:15-09:15)",
   "items": [
     {
+      "title": "【读财报】11月董监高增减持动态：减持总额环比下降70% 新强联、可立克增持金额居前",
+      "pub": "2026-12-03 07:51:47",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553190791385292800/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "收评：科创50指数震荡反弹涨近2% 算力芯片、华为算力概念股集体走强",
+      "pub": "2026-12-02 15:27:16",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552945799060381696/1",
+      "source": "新华财经",
+      "rank": 2
+    },
+    {
+      "title": "【财经分析】金银今年冲高后大幅回落 2027年怎么走？",
+      "pub": "2026-12-02 14:37:13",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552868165982691328/1",
+      "source": "新华财经",
+      "rank": 3
+    },
+    {
       "title": "午评：创业板指涨0.58% 华为算力概念持续走高",
-      "publishTime": "2026-12-02 11:53:39",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552891140991541248/1"
+      "pub": "2026-12-02 11:53:39",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552891140991541248/1",
+      "source": "新华财经",
+      "rank": 4
     },
     {
       "title": "美元指数逼近105关口创21个月新高 日元跌破160关口",
-      "publishTime": "2026-12-02 11:29:01",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552885083766448128/1"
+      "pub": "2026-12-02 11:29:01",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552885083766448128/1",
+      "source": "新华财经",
+      "rank": 5
     },
     {
       "title": "【环球财经】中东地缘局势紧张刺激国际油价显著上涨",
-      "publishTime": "2026-12-02 10:15:00",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552849501807878144/1"
+      "pub": "2026-12-02 10:15:00",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552849501807878144/1",
+      "source": "新华财经",
+      "rank": 6
     },
     {
       "title": "美国知名投资人沃伦·巴菲特逝世 个人财富净值超过1500亿美元",
-      "publishTime": "2026-12-02 09:33:33",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552841196859645952/1"
+      "pub": "2026-12-02 09:33:33",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552841196859645952/1",
+      "source": "新华财经",
+      "rank": 7
     },
     {
       "title": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建",
-      "publishTime": "2026-12-02 08:13:44",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552715877154463744/1"
+      "pub": "2026-12-02 08:13:44",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552715877154463744/1",
+      "source": "新华财经",
+      "rank": 8
     },
     {
       "title": "【五大信披媒体精华摘要】12月2日",
-      "publishTime": "2026-12-02 08:12:37",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552826516632051712/1"
+      "pub": "2026-12-02 08:12:37",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552826516632051712/1",
+      "source": "新华财经",
+      "rank": 9
     },
     {
       "title": "【读财报】11月上市公司定增动态：实际募资总额约139亿元 华天科技、天音控股募资居前",
-      "publishTime": "2026-12-02 07:18:26",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552823973470658560/1"
+      "pub": "2026-12-02 07:18:26",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552823973470658560/1",
+      "source": "新华财经",
+      "rank": 10
     },
     {
       "title": "多地2027年重点项目投资计划亮相 “六张网”成基础设施主赛道",
-      "publishTime": "2026-12-02 07:13:49",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552822817226416128/1"
+      "pub": "2026-12-02 07:13:49",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552822817226416128/1",
+      "source": "新华财经",
+      "rank": 11
     },
     {
       "title": "多家机构发布最新数据 11月重点城市二手房交易保持较高活跃度",
-      "publishTime": "2026-12-02 07:06:14",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552821061809971200/1"
+      "pub": "2026-12-02 07:06:14",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552821061809971200/1",
+      "source": "新华财经",
+      "rank": 12
     },
     {
       "title": "战略引领 中国企业向“新”进发",
-      "publishTime": "2026-12-02 07:03:21",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552820491460141056/1"
+      "pub": "2026-12-02 07:03:21",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552820491460141056/1",
+      "source": "新华财经",
+      "rank": 13
     },
     {
       "title": "当前中国经济问答②丨如何更好激活消费主引擎？",
-      "publishTime": "2026-12-02 06:39:58",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552708320285515776/1"
+      "pub": "2026-12-02 06:39:58",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552708320285515776/1",
+      "source": "新华财经",
+      "rank": 14
     },
     {
       "title": "特朗普：美国已无意与伊朗达成协议以结束冲突",
-      "publishTime": "2026-12-02 06:26:08",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552789106770665472/1"
+      "pub": "2026-12-02 06:26:08",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552789106770665472/1",
+      "source": "新华财经",
+      "rank": 15
     },
     {
       "title": "货币市场日报：12月1日",
-      "publishTime": "2026-12-01 20:24:56",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552656730967367680/1"
+      "pub": "2026-12-01 20:24:56",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552656730967367680/1",
+      "source": "新华财经",
+      "rank": 16
     },
     {
       "title": "【财经分析】从“定盘星”到“新引擎”“十五五”产业跃升或迎来新坐标系",
-      "publishTime": "2026-12-01 19:41:52",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552643393520754688/1"
+      "pub": "2026-12-01 19:41:52",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552643393520754688/1",
+      "source": "新华财经",
+      "rank": 17
     },
     {
       "title": "商品日报（12月1日）：能化领涨液化石油气涨近6% 红枣跌超4%",
-      "publishTime": "2026-12-01 18:40:34",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552578720595107840/1"
+      "pub": "2026-12-01 18:40:34",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552578720595107840/1",
+      "source": "新华财经",
+      "rank": 18
     },
     {
       "title": "央行这两部新规，将如何影响你的“钱袋子”",
-      "publishTime": "2026-12-01 17:38:47",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552617488748306432/1"
+      "pub": "2026-12-01 17:38:47",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552617488748306432/1",
+      "source": "新华财经",
+      "rank": 19
     },
     {
       "title": "【中经社信号】从算法竞赛到药效验证 AI制药迎临床大考",
-      "publishTime": "2026-12-01 16:59:43",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552606643750363136/1"
+      "pub": "2026-12-01 16:59:43",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552606643750363136/1",
+      "source": "新华财经",
+      "rank": 20
     },
     {
       "title": "债市日报：12月1日",
-      "publishTime": "2026-12-01 15:34:33",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552584657351401472/1"
-    },
-    {
-      "title": "【中方决定将对49国单免政策延长至2028年12月31日】外交部发言人毛宁1日在例行记者会上答问时表示，为进一步扩大高水平对外开放，持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延长至2028年12月31日。具体信息请关注外交部领事司和中国驻外使领馆发布的信息。",
-      "publishTime": "2026-12-01 15:30:43",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552585743571722240/1"
-    },
-    {
-      "title": "收评：创业板指震荡调整跌2.88% 稀土永磁板块逆势上涨",
-      "publishTime": "2026-12-01 15:25:27",
-      "sourceUrl": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552581408552574976/1"
+      "pub": "2026-12-01 15:34:33",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/552584657351401472/1",
+      "source": "新华财经",
+      "rank": 21
     }
   ]
 }

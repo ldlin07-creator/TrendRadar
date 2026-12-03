@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02 15:00",
-  "source": "WebSearch补全 | 通达信MCP(tdx_screener)不可用 E_DATA_UNAVAILABLE",
+  "updated_at": "2026-12-03 09:17",
+  "source": "通达信MCP(tdx_screener)不可用 E_DATA_UNAUTH_REQUIRED | 保留上轮数据",
   "items": [
     {
       "code": "000158",

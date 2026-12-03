@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-02 15:00",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 2026-12-01 新增14题材 + 2026-12-02 新增10正式题材行业站+公司站",
+  "updated_at": "2026-12-02 16:31",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -4192,6 +4192,2046 @@
       "site": "https://www.sieyuan.com",
       "title": "思源电气 GIS/特高压/柔性直流/电网设备更新/投资者关系",
       "url": "https://www.sieyuan.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "AI应用",
+      "company": "中公教育科技 002607",
+      "kind": "company",
+      "source": "中公教育科技股份有限公司官网",
+      "site": "https://www.offcn.com/",
+      "title": "2027国家公务员考试行测/申论试题解读汇总",
+      "url": "https://www.offcn.com/gjgwy/2026/1129/129913.html",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "AI应用",
+      "company": "中公教育科技 002607",
+      "kind": "company",
+      "source": "中公教育科技股份有限公司官网",
+      "site": "https://www.offcn.com/",
+      "title": "粮食和物资垂管局招30人",
+      "url": "https://www.offcn.com/sydw/2026/1124/1185933.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "AI应用",
+      "company": "中公教育科技 002607",
+      "kind": "company",
+      "source": "中公教育科技股份有限公司官网",
+      "site": "https://www.offcn.com/",
+      "title": "重庆市属事业单位招166人",
+      "url": "https://www.offcn.com/sydw/2026/1124/1185922.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "光通信",
+      "company": "东莞铭普光磁 002902",
+      "kind": "company",
+      "source": "东莞铭普光磁股份有限公司官网",
+      "site": "https://www.mentech.cn/",
+      "title": "产品新闻 光能筑底，智造向绿：泌阳铭普分布式光伏电站竣工投运 2026-11-27 从厂房屋顶到光电矩阵，泌阳铭普分布式光伏电站正式投运。自发自用、智能运维，绿电直供制造与研发，助力降低产品碳足迹。",
+      "url": "https://www.mentech.cn/mentech-biyang-pv-station-commissioned.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "光通信",
+      "company": "东莞铭普光磁 002902",
+      "kind": "company",
+      "source": "东莞铭普光磁股份有限公司官网",
+      "site": "https://www.mentech.cn/",
+      "title": "公司新闻 感恩有您 | 同心深耕，共筑长期价值 2026-11-26 感恩客户、合作伙伴与员工一路信任相伴。铭普光磁以可靠产品、绿色智造与高效服务持续创造价值，携手共赢长期发展。",
+      "url": "https://www.mentech.cn/mentech-thanksgiving-gratitude-poster.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "网络安全",
+      "company": "绿盟科技集团 300369",
+      "kind": "company",
+      "source": "绿盟科技集团股份有限公司官网",
+      "site": "https://www.nsfocus.com.cn/",
+      "title": "Defender 2000产品下市通告 2008-12-24",
+      "url": "https://www.nsfocus.com.cn/html/2008/74_1224/56.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "网络安全",
+      "company": "绿盟科技集团 300369",
+      "kind": "company",
+      "source": "绿盟科技集团股份有限公司官网",
+      "site": "https://www.nsfocus.com.cn/",
+      "title": "ICEYE 1200P产品下市通告 2008-12-01",
+      "url": "https://www.nsfocus.com.cn/html/2008/74_1201/52.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "网络安全",
+      "company": "绿盟科技集团 300369",
+      "kind": "company",
+      "source": "绿盟科技集团股份有限公司官网",
+      "site": "https://www.nsfocus.com.cn/",
+      "title": "ICEYE 200D、600D、1200D和1600D产品下市通告 2008-12-01",
+      "url": "https://www.nsfocus.com.cn/html/2008/74_1201/51.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "国机精工集团 002046",
+      "kind": "company",
+      "source": "国机精工集团股份有限公司官网",
+      "site": "https://www.sinomach-pi.cn/",
+      "title": "洛阳轴承研究所有限公司 小型精密CNC车床、轴承沟道超精机等设备采购项目04、05、07包（二次） 中标结果公告",
+      "url": "https://www.sinomach-pi.cn/xxgk/zbcgxx/202612/t20261201_664030.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "国机精工集团 002046",
+      "kind": "company",
+      "source": "国机精工集团股份有限公司官网",
+      "site": "https://www.sinomach-pi.cn/",
+      "title": "洛阳轴承研究所有限公司小型精密CNC车床、高精度成形平面磨床采购项目 谈判采购公告",
+      "url": "https://www.sinomach-pi.cn/xxgk/zbcgxx/202612/t20261201_664029.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "国机精工集团 002046",
+      "kind": "company",
+      "source": "国机精工集团股份有限公司官网",
+      "site": "https://www.sinomach-pi.cn/",
+      "title": "洛阳轴承研究所有限公司轴承零件（角接触球轴承70系列内外圈成套粗磨件）采购项目征集公告",
+      "url": "https://www.sinomach-pi.cn/xxgk/zbcgxx/202611/t20261127_663642.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "医疗医药",
+      "company": "江苏澳洋健康产业 002172",
+      "kind": "company",
+      "source": "江苏澳洋健康产业股份有限公司官网",
+      "site": "http://www.ayjk.cn/",
+      "title": "【张家港新闻】黄戟在调研全市养老工作时强调：进一步...",
+      "url": "http://www.ayjk.cn/?news/82.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "医疗医药",
+      "company": "江苏澳洋健康产业 002172",
+      "kind": "company",
+      "source": "江苏澳洋健康产业股份有限公司官网",
+      "site": "http://www.ayjk.cn/",
+      "title": "【第一视线】好人帮-月子会所里的盲人夫妻",
+      "url": "http://www.ayjk.cn/?news/81.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "医疗医药",
+      "company": "江苏澳洋健康产业 002172",
+      "kind": "company",
+      "source": "江苏澳洋健康产业股份有限公司官网",
+      "site": "http://www.ayjk.cn/",
+      "title": "【张家港新闻】阜宁澳洋科技粘胶短纤三期项目正式启动",
+      "url": "http://www.ayjk.cn/?news/80.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "医药",
+      "company": "江苏澳洋健康产业 002172",
+      "kind": "company",
+      "source": "江苏澳洋健康产业股份有限公司官网",
+      "site": "http://www.ayjk.cn/",
+      "title": "【张家港新闻】黄戟在调研全市养老工作时强调：进一步...",
+      "url": "http://www.ayjk.cn/?news/82.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "医药",
+      "company": "江苏澳洋健康产业 002172",
+      "kind": "company",
+      "source": "江苏澳洋健康产业股份有限公司官网",
+      "site": "http://www.ayjk.cn/",
+      "title": "【第一视线】好人帮-月子会所里的盲人夫妻",
+      "url": "http://www.ayjk.cn/?news/81.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "医药",
+      "company": "江苏澳洋健康产业 002172",
+      "kind": "company",
+      "source": "江苏澳洋健康产业股份有限公司官网",
+      "site": "http://www.ayjk.cn/",
+      "title": "【张家港新闻】阜宁澳洋科技粘胶短纤三期项目正式启动",
+      "url": "http://www.ayjk.cn/?news/80.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "江苏润和软件 300339",
+      "kind": "company",
+      "source": "江苏润和软件股份有限公司官网",
+      "site": "https://www.hoperun.com/",
+      "title": "宁聚开源鸿蒙 共谱智联华章——2026开源鸿蒙技术大会南京专场产业交流对接会圆满举行 2026-11-30",
+      "url": "https://www.hoperun.com/news/newDetail/6b0d2f48704fee668605b444",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "江苏润和软件 300339",
+      "kind": "company",
+      "source": "江苏润和软件股份有限公司官网",
+      "site": "https://www.hoperun.com/",
+      "title": "活动预告 | 润和软件与您相约2026开源鸿蒙技术大会 2026-11-30",
+      "url": "https://www.hoperun.com/news/newDetail/6b0ce7916d9b8689e1069274",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "江苏润和软件 300339",
+      "kind": "company",
+      "source": "江苏润和软件股份有限公司官网",
+      "site": "https://www.hoperun.com/",
+      "title": "2026开放原子开发者大会丨润和软件以开源底座共赴AI时代 2026-11-30",
+      "url": "https://www.hoperun.com/news/newDetail/6b0ced9d68210e2c60092455",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "天然气",
+      "company": "沈鼓集团 601091",
+      "kind": "company",
+      "source": "沈鼓集团股份有限公司官网",
+      "site": "https://www.shengu.com.cn/",
+      "title": "我国最长输碳管道全线贯通！沈鼓设备站在最前端！ 2026-11-30",
+      "url": "https://www.shengu.com.cn/zhanhuidongtai/2182.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "天然气",
+      "company": "沈鼓集团 601091",
+      "kind": "company",
+      "source": "沈鼓集团股份有限公司官网",
+      "site": "https://www.shengu.com.cn/",
+      "title": "大国重器再添青年科技生力军！沈鼓3名青年工程师入选中国科协青年科技人才培育工程工程师专项计划 2026-11-27",
+      "url": "https://www.shengu.com.cn/zhanhuidongtai/2180.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "天然气",
+      "company": "沈鼓集团 601091",
+      "kind": "company",
+      "source": "沈鼓集团股份有限公司官网",
+      "site": "https://www.shengu.com.cn/",
+      "title": "党建领航 破浪前行——沈鼓集团十年来加强党的领导和党的建设综述 2026-11-25",
+      "url": "https://www.shengu.com.cn/zhanhuidongtai/2179.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "具身智能",
+      "company": "华达科技 603358",
+      "kind": "company",
+      "source": "华达科技官网",
+      "site": "https://www.hdqckj.com/",
+      "title": "华达科技与埃夫特智能装备 全面建立工业/人形机器人制造研发战略合作",
+      "url": "https://www.hdqckj.com/?list_18/375.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "具身智能",
+      "company": "华达科技 603358",
+      "kind": "company",
+      "source": "华达科技官网",
+      "site": "https://www.hdqckj.com/",
+      "title": "华达科技参观广东海鸥飞行汽车集团有限公司，双方就低空经济、飞行汽车及eVTOL产业发展路径进行了深入交流",
+      "url": "https://www.hdqckj.com/?list_19/231.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "具身智能",
+      "company": "华达科技 603358",
+      "kind": "company",
+      "source": "华达科技官网",
+      "site": "https://www.hdqckj.com/",
+      "title": "省领导来靖调研指导基层主题教育工作",
+      "url": "https://www.hdqckj.com/?list_18/354.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人",
+      "company": "华达科技 603358",
+      "kind": "company",
+      "source": "华达科技官网",
+      "site": "https://www.hdqckj.com/",
+      "title": "华达科技与埃夫特智能装备 全面建立工业/人形机器人制造研发战略合作",
+      "url": "https://www.hdqckj.com/?list_18/375.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人",
+      "company": "华达科技 603358",
+      "kind": "company",
+      "source": "华达科技官网",
+      "site": "https://www.hdqckj.com/",
+      "title": "华达科技参观广东海鸥飞行汽车集团有限公司，双方就低空经济、飞行汽车及eVTOL产业发展路径进行了深入交流",
+      "url": "https://www.hdqckj.com/?list_19/231.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人",
+      "company": "华达科技 603358",
+      "kind": "company",
+      "source": "华达科技官网",
+      "site": "https://www.hdqckj.com/",
+      "title": "省领导来靖调研指导基层主题教育工作",
+      "url": "https://www.hdqckj.com/?list_18/354.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "胜蓝科技 300843",
+      "kind": "company",
+      "source": "胜蓝科技股份有限公司官网",
+      "site": "https://jctc.com.cn/",
+      "title": "M12 编码分组底层逻辑：从电源、数据到信号，选对编码规避选型风险",
+      "url": "https://jctc.com.cn/information/17960039794453.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "胜蓝科技 300843",
+      "kind": "company",
+      "source": "胜蓝科技股份有限公司官网",
+      "site": "https://jctc.com.cn/",
+      "title": "工业高速传输稳定性的核心：屏蔽线束的设计逻辑与选型要点",
+      "url": "https://jctc.com.cn/information/17960006867640.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "胜蓝科技 300843",
+      "kind": "company",
+      "source": "胜蓝科技股份有限公司官网",
+      "site": "https://jctc.com.cn/",
+      "title": "工业高功率场景 M12 防水线束：胜蓝定制参数与落地应用",
+      "url": "https://jctc.com.cn/information/17957471258367.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "胜蓝科技 300843",
+      "kind": "company",
+      "source": "胜蓝科技股份有限公司官网",
+      "site": "https://jctc.com.cn/",
+      "title": "M12 编码分组底层逻辑：从电源、数据到信号，选对编码规避选型风险",
+      "url": "https://jctc.com.cn/information/17960039794453.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "胜蓝科技 300843",
+      "kind": "company",
+      "source": "胜蓝科技股份有限公司官网",
+      "site": "https://jctc.com.cn/",
+      "title": "工业高速传输稳定性的核心：屏蔽线束的设计逻辑与选型要点",
+      "url": "https://jctc.com.cn/information/17960006867640.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "胜蓝科技 300843",
+      "kind": "company",
+      "source": "胜蓝科技股份有限公司官网",
+      "site": "https://jctc.com.cn/",
+      "title": "工业高功率场景 M12 防水线束：胜蓝定制参数与落地应用",
+      "url": "https://jctc.com.cn/information/17957471258367.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "昊华化工科技集团 600378",
+      "kind": "company",
+      "source": "昊华化工科技集团股份有限公司官网",
+      "site": "https://haohua.sinochem.com/",
+      "title": "昊华科技案例入选国务院国资委《中央企业上市公司ESG蓝皮...",
+      "url": "https://haohua.sinochem.com/haohua/xwzx/gsxw/2026/12/I1577360362531979264.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "昊华化工科技集团 600378",
+      "kind": "company",
+      "source": "昊华化工科技集团股份有限公司官网",
+      "site": "https://haohua.sinochem.com/",
+      "title": "昊华科技两案例入选2026年度石油和化工行业全面绿色转型...",
+      "url": "https://haohua.sinochem.com/haohua/xwzx/gsxw/2026/12/I1577252032882933760.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "昊华化工科技集团 600378",
+      "kind": "company",
+      "source": "昊华化工科技集团股份有限公司官网",
+      "site": "https://haohua.sinochem.com/",
+      "title": "昊华气体参研设备入选国家能源局首台（套）重大技术装备...",
+      "url": "https://haohua.sinochem.com/haohua/xwzx/gsxw/2026/11/I1576926312151384064.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体",
+      "company": "有研新材料 600206",
+      "kind": "company",
+      "source": "有研新材料股份有限公司官网",
+      "site": "http://www.griam.cn/",
+      "title": "锚定攻坚目标 聚力冲刺收官——有研新材奋力打好年终攻坚硬仗",
+      "url": "http://www.griam.cn/griam/xwzx/gsxw/2026/12/I1577374635056431104.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体",
+      "company": "有研新材料 600206",
+      "kind": "company",
+      "source": "有研新材料股份有限公司官网",
+      "site": "http://www.griam.cn/",
+      "title": "有研新材党委书记、总经理吕保国宣讲党的二十届五中全会精神 推动落实国有企业党的建设工作座谈会...",
+      "url": "http://www.griam.cn/griam/xwzx/gsxw/2026/11/I1576371914958438400.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体",
+      "company": "有研新材料 600206",
+      "kind": "company",
+      "source": "有研新材料股份有限公司官网",
+      "site": "http://www.griam.cn/",
+      "title": "有研新材党委传达学习党的二十届五中全会精神",
+      "url": "http://www.griam.cn/griam/xwzx/gsxw/2026/11/I1570019137910996992.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体",
+      "company": "广东欧莱高新材料 688530",
+      "kind": "company",
+      "source": "广东欧莱高新材料股份有限公司官网",
+      "site": "https://www.omat.com.cn/",
+      "title": "聚焦粉末冶金新技术｜欧莱新材亮相 2026 华南先进粉末冶金产业发展大会 2026.11.30",
+      "url": "https://www.omat.com.cn/news/973",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "半导体",
+      "company": "广东欧莱高新材料 688530",
+      "kind": "company",
+      "source": "广东欧莱高新材料股份有限公司官网",
+      "site": "https://www.omat.com.cn/",
+      "title": "粤科金融集团2026年“青马工程”培训班到访欧莱新材开展交流学习 2026.11.30",
+      "url": "https://www.omat.com.cn/news/969",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "半导体",
+      "company": "广东欧莱高新材料 688530",
+      "kind": "company",
+      "source": "广东欧莱高新材料股份有限公司官网",
+      "site": "https://www.omat.com.cn/",
+      "title": "欧莱新材随广东科技展团亮相第二十八届高交会，展示集成电路行业用高端材料 2026.11.27",
+      "url": "https://www.omat.com.cn/news/965",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人",
+      "company": "襄阳汽车轴承 000678",
+      "kind": "company",
+      "source": "襄阳汽车轴承股份有限公司官网",
+      "site": "https://www.zxy.com.cn/",
+      "title": "中央预算项目咨询服务询比采购公告",
+      "url": "https://www.zxy.com.cn/details.aspx?id=9350",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人",
+      "company": "襄阳汽车轴承 000678",
+      "kind": "company",
+      "source": "襄阳汽车轴承股份有限公司官网",
+      "site": "https://www.zxy.com.cn/",
+      "title": "投标报名登记表与承诺书.doc",
+      "url": "https://www.zxy.com.cn/bueditor/net/upload/2026-11-30/f5026253-22ab-4254-a620-619d226588e1.doc",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人",
+      "company": "湘潭永达机械制造 001239",
+      "kind": "company",
+      "source": "湘潭永达机械制造股份有限公司官网",
+      "site": "https://www.xtydjx.com/",
+      "title": "伟大的工程，印证着伟大时代的荣耀。飞速的发展，激荡着源源不断的辉煌。大型金属构件作为基建设备的重要组成部分，正迎来爆发式需求增长。",
+      "url": "https://www.xtydjx.com/news/25.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "湘潭永达机械制造 001239",
+      "kind": "company",
+      "source": "湘潭永达机械制造股份有限公司官网",
+      "site": "https://www.xtydjx.com/",
+      "title": "年产17000吨金属结构件扩建项目环境影响评价报批前公示",
+      "url": "https://www.xtydjx.com/news/24.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "湘潭永达机械制造 001239",
+      "kind": "company",
+      "source": "湘潭永达机械制造股份有限公司官网",
+      "site": "https://www.xtydjx.com/",
+      "title": "年产120套盾构机结构件扩建项目环境影响评价报批前公示",
+      "url": "https://www.xtydjx.com/news/23.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "深圳市禾望电气 603063",
+      "kind": "company",
+      "source": "深圳市禾望电气股份有限公司官网",
+      "site": "https://www.hopewind.com/",
+      "title": "2026.11.30 碧海启鹏程 | 禾望电气2026公益净滩活动顺利举行",
+      "url": "https://www.hopewind.com/news-info/934",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "深圳市禾望电气 603063",
+      "kind": "company",
+      "source": "深圳市禾望电气股份有限公司官网",
+      "site": "https://www.hopewind.com/",
+      "title": "2026.11.19 禾望电气助力凯鹏矿业，打造非洲大容量矿用离网光储应用标杆",
+      "url": "https://www.hopewind.com/news-info/933",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI应用",
+      "company": "文投控股 600715",
+      "kind": "company",
+      "source": "文投控股股份有限公司官网",
+      "site": "https://www.600715sh.com/",
+      "title": "热播榜 No.1｜《欢迎来龙餐馆》登陆爱奇艺、腾讯视频、B 站，高分延续院线口碑",
+      "url": "https://www.600715sh.com/newsdetail/516.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI应用",
+      "company": "文投控股 600715",
+      "kind": "company",
+      "source": "文投控股股份有限公司官网",
+      "site": "https://www.600715sh.com/",
+      "title": "《欢迎来龙餐馆》11月27日三大平台同步首播 —龙餐馆准时开席",
+      "url": "https://www.600715sh.com/newsdetail/515.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI影视",
+      "company": "文投控股 600715",
+      "kind": "company",
+      "source": "文投控股股份有限公司官网",
+      "site": "https://www.600715sh.com/",
+      "title": "热播榜 No.1｜《欢迎来龙餐馆》登陆爱奇艺、腾讯视频、B 站，高分延续院线口碑",
+      "url": "https://www.600715sh.com/newsdetail/516.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI影视",
+      "company": "文投控股 600715",
+      "kind": "company",
+      "source": "文投控股股份有限公司官网",
+      "site": "https://www.600715sh.com/",
+      "title": "《欢迎来龙餐馆》11月27日三大平台同步首播 —龙餐馆准时开席",
+      "url": "https://www.600715sh.com/newsdetail/515.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI影视传媒",
+      "company": "文投控股 600715",
+      "kind": "company",
+      "source": "文投控股股份有限公司官网",
+      "site": "https://www.600715sh.com/",
+      "title": "热播榜 No.1｜《欢迎来龙餐馆》登陆爱奇艺、腾讯视频、B 站，高分延续院线口碑",
+      "url": "https://www.600715sh.com/newsdetail/516.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI影视传媒",
+      "company": "文投控股 600715",
+      "kind": "company",
+      "source": "文投控股股份有限公司官网",
+      "site": "https://www.600715sh.com/",
+      "title": "《欢迎来龙餐馆》11月27日三大平台同步首播 —龙餐馆准时开席",
+      "url": "https://www.600715sh.com/newsdetail/515.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI应用",
+      "company": "北京龙软科技 688078",
+      "kind": "company",
+      "source": "北京龙软科技股份有限公司官网",
+      "site": "https://www.longruan.com/",
+      "title": "喜报｜龙软时空大模型赋能大唐能投智能化煤矿成果 成功入选国家能源局“人工智能+”能源试点名单 为加快推动人工智能在能源领域落地应用，促进人工智能与能源双向赋能、深度融合发展，根据《国家能源局综合... 2026年12月01日",
+      "url": "https://www.longruan.com/News/Index/707941922263041",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用",
+      "company": "北京龙软科技 688078",
+      "kind": "company",
+      "source": "北京龙软科技股份有限公司官网",
+      "site": "https://www.longruan.com/",
+      "title": "共建 AI 生态 赋能能源产业 ——龙软科技出席中国平煤神马集团科创大会并签约 2026年11月28日，中国平煤神马集团2026年科技创新开放合作大会于平顶山隆重召开。来自院士专家团队、高等院校、... 2026年11月30日",
+      "url": "https://www.longruan.com/News/Index/707792822695937",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "AI应用",
+      "company": "北京龙软科技 688078",
+      "kind": "company",
+      "source": "北京龙软科技股份有限公司官网",
+      "site": "https://www.longruan.com/",
+      "title": "凡口铅锌矿基于采选大模型的——有色金属地下矿山智能管控平台获非煤矿山赛道一等奖 2026-11-23",
+      "url": "https://www.longruan.com/News/Index/706520802770945",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "大农业",
+      "company": "金健米业 600127",
+      "kind": "company",
+      "source": "金健米业股份有限公司官网",
+      "site": "https://www.jjmy.cn/",
+      "title": "01 2026.12 湖南金健储备粮管理有限公司临澧合口库区0P11、0P12仓东西两侧新增检修楼梯采购项目磋商公告",
+      "url": "https://www.jjmy.cn/news/detail/520",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "大农业",
+      "company": "金健米业 600127",
+      "kind": "company",
+      "source": "金健米业股份有限公司官网",
+      "site": "https://www.jjmy.cn/",
+      "title": "01 2026.12 金健植物油(长沙)有限公司浏阳分公司厂房维修工程采购公告",
+      "url": "https://www.jjmy.cn/news/detail/519",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "大农业",
+      "company": "金健米业 600127",
+      "kind": "company",
+      "source": "金健米业股份有限公司官网",
+      "site": "https://www.jjmy.cn/",
+      "title": "30 2026.11 湖南裕湘食品宁乡有限公司面条车间吨包卸粉装置改造项目（第二次）竞争性磋商公告",
+      "url": "https://www.jjmy.cn/news/detail/518",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "深圳奥尼电子 301189",
+      "kind": "company",
+      "source": "深圳奥尼电子股份有限公司官网",
+      "site": "https://www.aoni.cc/",
+      "title": "把AI工作站搬上桌，企业智能会议有了新解法 2026年12月01日",
+      "url": "https://www.aoni.cc/newsinfo448.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "深圳奥尼电子 301189",
+      "kind": "company",
+      "source": "深圳奥尼电子股份有限公司官网",
+      "site": "https://www.aoni.cc/",
+      "title": "入选工信部“揭榜挂帅”项目！奥尼交出AI智造实战答卷 2026年11月23日",
+      "url": "https://www.aoni.cc/newsinfo447.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "深圳奥尼电子 301189",
+      "kind": "company",
+      "source": "深圳奥尼电子股份有限公司官网",
+      "site": "https://www.aoni.cc/",
+      "title": "Token成为双11新爆款，从消费热潮看算力供给的产业答案 2026年11月10日",
+      "url": "https://www.aoni.cc/newsinfo446.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "盛视科技 002990",
+      "kind": "company",
+      "source": "盛视科技股份有限公司官网",
+      "site": "https://www.maxvision.com.cn/",
+      "title": "NAO回归 经典延续｜NAO机器人精彩亮相2026 RCAP澳门国际邀请赛 2026-11-30 18:40:25",
+      "url": "https://www.maxvision.com.cn/about/news/917832149850149664",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "盛视科技 002990",
+      "kind": "company",
+      "source": "盛视科技股份有限公司官网",
+      "site": "https://www.maxvision.com.cn/",
+      "title": "高交会重磅发布：NAO机器人家族又添新成员，NAO Mini正式发布 2026-11-30 10:47:55",
+      "url": "https://www.maxvision.com.cn/about/news/917731583526458119",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "盛视科技 002990",
+      "kind": "company",
+      "source": "盛视科技股份有限公司官网",
+      "site": "https://www.maxvision.com.cn/",
+      "title": "Fifit菲菲特：盛视科技旗下AI潮玩新势力 2026-11-19 18:33:06",
+      "url": "https://www.maxvision.com.cn/about/news/913862593955779291",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "国产算力",
+      "company": "科华数据 002335",
+      "kind": "company",
+      "source": "科华数据股份有限公司官网",
+      "site": "https://www.kehua.com.cn/",
+      "title": "共赴「芯」征程 | 科华数据芯片行业年度交流论坛成功举办！ 2026.11.28",
+      "url": "https://www.kehua.com.cn/news/detail_two/2127204885122183170",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "国产算力",
+      "company": "科华数据 002335",
+      "kind": "company",
+      "source": "科华数据股份有限公司官网",
+      "site": "https://www.kehua.com.cn/",
+      "title": "亮点前瞻！科华数据中心年度论坛即将启幕 2026.11.26",
+      "url": "https://www.kehua.com.cn/news/detail_two/2126122672657989633",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "国产算力",
+      "company": "科华数据 002335",
+      "kind": "company",
+      "source": "科华数据股份有限公司官网",
+      "site": "https://www.kehua.com.cn/",
+      "title": "亮相CDCC 2026！科华数据以“算电冷协同”筑牢AIDC基础设施底座 2026.11.20",
+      "url": "https://www.kehua.com.cn/news/detail_two/2124682255877996546",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "钢铁",
+      "company": "安阳钢铁 600569",
+      "kind": "company",
+      "source": "安阳钢铁股份有限公司官网",
+      "site": "http://www.aysteel.com.cn/",
+      "title": "程官江在11月份大调会上强调：眼睛向内...",
+      "url": "http://www.aysteel.com.cn/gsxw/370690.shtml",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "钢铁",
+      "company": "安阳钢铁 600569",
+      "kind": "company",
+      "source": "安阳钢铁股份有限公司官网",
+      "site": "http://www.aysteel.com.cn/",
+      "title": "安阳基地前沿快讯（2026年11月30...",
+      "url": "http://www.aysteel.com.cn/gsxw/370683.shtml",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "钢铁",
+      "company": "安阳钢铁 600569",
+      "kind": "company",
+      "source": "安阳钢铁股份有限公司官网",
+      "site": "http://www.aysteel.com.cn/",
+      "title": "捷报！安钢股份公司两团队摘得工业信息安...",
+      "url": "http://www.aysteel.com.cn/gsxw/370680.shtml",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人",
+      "company": "上海起帆电缆 605222",
+      "kind": "company",
+      "source": "上海起帆电缆股份有限公司官网",
+      "site": "https://www.qifancable.com/",
+      "title": "11-28 多芯电缆|什么是多芯电缆",
+      "url": "http://www.qifancable.com/xinwendongtai/dianlanbaike/1186.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "机器人",
+      "company": "上海起帆电缆 605222",
+      "kind": "company",
+      "source": "上海起帆电缆股份有限公司官网",
+      "site": "https://www.qifancable.com/",
+      "title": "11-15 电缆zb|电线电缆zb代表什么？",
+      "url": "http://www.qifancable.com/xinwendongtai/dianlanbaike/1094.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "机器人",
+      "company": "广州达意隆包装机械 002209",
+      "kind": "company",
+      "source": "广州达意隆包装机械股份有限公司官网",
+      "site": "https://www.tech-long.cn/",
+      "title": "聚焦25期 2019年12月01日",
+      "url": "https://www.tech-long.cn/article/65/60.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "广州达意隆包装机械 002209",
+      "kind": "company",
+      "source": "广州达意隆包装机械股份有限公司官网",
+      "site": "https://www.tech-long.cn/",
+      "title": "聚焦24期 2018年03月01日",
+      "url": "https://www.tech-long.cn/article/64/60.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "苏州瑞玛精密工业集团 002976",
+      "kind": "company",
+      "source": "苏州瑞玛精密工业集团股份有限公司官网",
+      "site": "https://www.cheersson.com/",
+      "title": "【公司新闻】瑞玛精密子公司普莱德汽车科技（苏州）有限公司全国首发三腔智能空气悬架产品正式下线",
+      "url": "https://www.cheersson.com/article.php?id=1067#newsxq",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "苏州瑞玛精密工业集团 002976",
+      "kind": "company",
+      "source": "苏州瑞玛精密工业集团股份有限公司官网",
+      "site": "https://www.cheersson.com/",
+      "title": "【公司新闻】瑞玛精密子公司普莱德汽车科技（苏州）有限公司荣获岚图汽车“技术创新奖”",
+      "url": "https://www.cheersson.com/article.php?id=1066#newsxq",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "物理AI",
+      "company": "苏州瑞玛精密工业集团 002976",
+      "kind": "company",
+      "source": "苏州瑞玛精密工业集团股份有限公司官网",
+      "site": "https://www.cheersson.com/",
+      "title": "【公司新闻】瑞玛精密子公司普莱德汽车科技（苏州）有限公司全国首发三腔智能空气悬架产品正式下线",
+      "url": "https://www.cheersson.com/article.php?id=1067#newsxq",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "物理AI",
+      "company": "苏州瑞玛精密工业集团 002976",
+      "kind": "company",
+      "source": "苏州瑞玛精密工业集团股份有限公司官网",
+      "site": "https://www.cheersson.com/",
+      "title": "【公司新闻】瑞玛精密子公司普莱德汽车科技（苏州）有限公司荣获岚图汽车“技术创新奖”",
+      "url": "https://www.cheersson.com/article.php?id=1066#newsxq",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "机器人",
+      "company": "上海移远通信技术 603236",
+      "kind": "company",
+      "source": "上海移远通信技术股份有限公司官网",
+      "site": "https://www.quectel.com/",
+      "title": "Quectel and Canonical partner to accelerate IoT development",
+      "url": "https://www.quectel.com/news-and-pr/quectel-joins-canonical-odm-partner-program/",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "端侧AI",
+      "company": "上海移远通信技术 603236",
+      "kind": "company",
+      "source": "上海移远通信技术股份有限公司官网",
+      "site": "https://www.quectel.com/",
+      "title": "Quectel and Canonical partner to accelerate IoT development",
+      "url": "https://www.quectel.com/news-and-pr/quectel-joins-canonical-odm-partner-program/",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "惠州中京电子科技 002579",
+      "kind": "company",
+      "source": "惠州中京电子科技股份有限公司官网",
+      "site": "https://www.ceepcb.com/",
+      "title": "Good News | CEE Ranked 133rd Among Guangdong's Top 500 Manufacturing Enterprises in 2026!",
+      "url": "https://www.ceepcb.com/blog_detail/108.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "惠州中京电子科技 002579",
+      "kind": "company",
+      "source": "惠州中京电子科技股份有限公司官网",
+      "site": "https://www.ceepcb.com/",
+      "title": "CEE Technology Showcases at IZB 2026 in Germany, Exploring New Opportunities for International Cooperation",
+      "url": "https://www.ceepcb.com/blog_detail/107.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB",
+      "company": "惠州中京电子科技 002579",
+      "kind": "company",
+      "source": "惠州中京电子科技股份有限公司官网",
+      "site": "https://www.ceepcb.com/",
+      "title": "Good News | CEE Ranked 133rd Among Guangdong's Top 500 Manufacturing Enterprises in 2026!",
+      "url": "https://www.ceepcb.com/blog_detail/108.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB",
+      "company": "惠州中京电子科技 002579",
+      "kind": "company",
+      "source": "惠州中京电子科技股份有限公司官网",
+      "site": "https://www.ceepcb.com/",
+      "title": "CEE Technology Showcases at IZB 2026 in Germany, Exploring New Opportunities for International Cooperation",
+      "url": "https://www.ceepcb.com/blog_detail/107.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI散热",
+      "company": "浙江大元泵业 603757",
+      "kind": "company",
+      "source": "浙江大元泵业股份有限公司官网",
+      "site": "https://www.dayuan.com/",
+      "title": "祝贺！浙江大元泵业斩获国家级荣誉称号",
+      "url": "https://www.dayuan.com/IndustryNews/info.aspx?itemid=998",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI散热",
+      "company": "浙江大元泵业 603757",
+      "kind": "company",
+      "source": "浙江大元泵业股份有限公司官网",
+      "site": "https://www.dayuan.com/",
+      "title": "温岭日报：跳出舒适区的大元泵业 瞄准的是全球泵业龙头",
+      "url": "https://www.dayuan.com/IndustryNews/info.aspx?itemid=996",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "浙江大元泵业 603757",
+      "kind": "company",
+      "source": "浙江大元泵业股份有限公司官网",
+      "site": "https://www.dayuan.com/",
+      "title": "祝贺！浙江大元泵业斩获国家级荣誉称号",
+      "url": "https://www.dayuan.com/IndustryNews/info.aspx?itemid=998",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "浙江大元泵业 603757",
+      "kind": "company",
+      "source": "浙江大元泵业股份有限公司官网",
+      "site": "https://www.dayuan.com/",
+      "title": "温岭日报：跳出舒适区的大元泵业 瞄准的是全球泵业龙头",
+      "url": "https://www.dayuan.com/IndustryNews/info.aspx?itemid=996",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "深圳市宝鹰建设控股集团 002047",
+      "kind": "company",
+      "source": "深圳市宝鹰建设控股集团股份有限公司官网",
+      "site": "https://www.szbygf.com/",
+      "title": "深圳市宝鹰建设控股集团股份有限公司-建筑工匠大厦... 2026.11.27 附件1：报名信息登记表 附件2：资格预审文件",
+      "url": "https://www.szbygf.com/recruiting29id287.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "深圳市宝鹰建设控股集团 002047",
+      "kind": "company",
+      "source": "深圳市宝鹰建设控股集团股份有限公司官网",
+      "site": "https://www.szbygf.com/",
+      "title": "2026.06.26 以练筑防 以演促安 | 宝鹰建科主办湖心新城 14 号...",
+      "url": "https://www.szbygf.com/news11id285.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "稀土永磁",
+      "company": "中国稀土集团资源科技 000831",
+      "kind": "company",
+      "source": "中国稀土集团资源科技股份有限公司官网",
+      "site": "http://www.cmreltd.com/",
+      "title": "广州建丰稀土有限公司稀土深加工及新材料制造异地搬迁项目生态环境影响评价第一次信息公示 2026-12-01",
+      "url": "http://www.cmreltd.com/zgxtjtzykjgs/gsxw/202612/e8752b866dd3429cac7e99d0ac2d33e9.shtml",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "稀土永磁",
+      "company": "中国稀土集团资源科技 000831",
+      "kind": "company",
+      "source": "中国稀土集团资源科技股份有限公司官网",
+      "site": "http://www.cmreltd.com/",
+      "title": "中国稀土集团举行2026年工程硕博士入企实践开学典礼 2026-09-10",
+      "url": "http://www.cmreltd.com/zgxtjtzykjgs/gsxw/202609/007483c1a3d64b6883d3c80d662eebcb.shtml",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用",
+      "company": "深圳市维海德技术 301318",
+      "kind": "company",
+      "source": "深圳市维海德技术股份有限公司官网",
+      "site": "https://www.vhd.com.cn/",
+      "title": "BYOM 到底是什么？和 BYOD、Rooms 有什么区别？ 2026-12-01 查看详情",
+      "url": "https://www.vhd.com.cn/newsinfo/11414043.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用",
+      "company": "深圳市维海德技术 301318",
+      "kind": "company",
+      "source": "深圳市维海德技术股份有限公司官网",
+      "site": "https://www.vhd.com.cn/",
+      "title": "医院几十间会议室同时视频会议交班，怎么保证信息不漏、不失真？ 2026-11-30 查看详情",
+      "url": "https://www.vhd.com.cn/newsinfo/11411333.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "大金融",
+      "company": "神州数码信息服务集团 000555",
+      "kind": "company",
+      "source": "神州数码信息服务集团股份有限公司官网",
+      "site": "https://www.dcits.com/",
+      "title": "2026-11-27 神州信息承办智能体金融应用安全与治理工作会，共话金融智能体安全落地 智能体加速进入金融核心业务流程的同时，安全与可信问题随之凸显。",
+      "url": "https://www.dcits.com/news-and-insights/content-269-7445-1.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "大金融",
+      "company": "神州数码信息服务集团 000555",
+      "kind": "company",
+      "source": "神州数码信息服务集团股份有限公司官网",
+      "site": "https://www.dcits.com/",
+      "title": "2026-11-25 快讯｜2026年内，截至目前神州信息已完成10家银行核心系统上线 近日，伴随某全国性股份制银行新一代核心业务系统顺利上线，截至2026年11月，神州信息已经顺利完成10家银行核心业务系统的交付实施工作。",
+      "url": "https://www.dcits.com/news-and-insights/content-269-7443-1.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "公告",
+      "company": "天圣制药集团 002872",
+      "kind": "company",
+      "source": "天圣制药集团股份有限公司官网",
+      "site": "https://www.tszy.com.cn/",
+      "title": "天圣制药集团股份有限公司口服固体制剂GMP技术改造项目环境影响评价公众参与拟报批前公示 2020-08-05",
+      "url": "https://www.tszy.com.cn/aspx/ch/show.aspx?classid=46&id=2023",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "医疗医药",
+      "company": "天圣制药集团 002872",
+      "kind": "company",
+      "source": "天圣制药集团股份有限公司官网",
+      "site": "https://www.tszy.com.cn/",
+      "title": "天圣制药集团股份有限公司口服固体制剂GMP技术改造项目环境影响评价公众参与拟报批前公示 2020-08-05",
+      "url": "https://www.tszy.com.cn/aspx/ch/show.aspx?classid=46&id=2023",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "国产算力",
+      "company": "中贝通信集团 603220",
+      "kind": "company",
+      "source": "中贝通信集团股份有限公司官网",
+      "site": "https://www.chinabester.com/",
+      "title": "董事长专访 | 中贝通信李六兵：1... 在武汉江汉经济开发区，中贝通信总部大厦旁边的武汉园博园草木葱茏。常观此... 11/25",
+      "url": "https://www.chinabester.com/newsView/index/69c930a1-5a66-47fc-8a4f-6ac958c5a1b1",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "恒为科技 603496",
+      "kind": "company",
+      "source": "恒为科技官网",
+      "site": "https://www.embedway.com/",
+      "title": "生态聚力｜恒为科技获飞腾金牌增值经销商授牌，共建国产算力生态 近日，恒为科技受邀参加飞腾嵌入式生态伙伴创新发展大会暨飞腾平台应用设计全国巡讲（上海站）。本次活动中，恒为科技展出依托飞...",
+      "url": "https://www.embedway.com/news/detail/212",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "恒为科技 603496",
+      "kind": "company",
+      "source": "恒为科技官网",
+      "site": "https://www.embedway.com/",
+      "title": "新品首发｜DeskVega桌面智算中心，解锁桌面级私有化大模型算力 11月26日，恒为科技携本地化AI算力系列产品参加第二十八届中国国际高新技术成果交易会，并于展会同期论坛正式对外发布全新...",
+      "url": "https://www.embedway.com/news/detail/210",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "半导体",
+      "company": "成都高新发展 000628",
+      "kind": "company",
+      "source": "成都高新发展股份有限公司官网",
+      "site": "http://www.cdgxfz.com/",
+      "title": "23 2026-11 高新发展“数智虚拟电厂”成功入选2026年上市公司可持续发展优秀实践案例",
+      "url": "http://www.cdgxfz.com/go-a913.htm",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体",
+      "company": "成都高新发展 000628",
+      "kind": "company",
+      "source": "成都高新发展股份有限公司官网",
+      "site": "http://www.cdgxfz.com/",
+      "title": "23 2026-11 全民消防，生命至上！ 高新发展开展“消防宣传月”系列活动",
+      "url": "http://www.cdgxfz.com/go-a912.htm",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "成都高新发展 000628",
+      "kind": "company",
+      "source": "成都高新发展股份有限公司官网",
+      "site": "http://www.cdgxfz.com/",
+      "title": "23 2026-11 高新发展“数智虚拟电厂”成功入选2026年上市公司可持续发展优秀实践案例",
+      "url": "http://www.cdgxfz.com/go-a913.htm",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "成都高新发展 000628",
+      "kind": "company",
+      "source": "成都高新发展股份有限公司官网",
+      "site": "http://www.cdgxfz.com/",
+      "title": "23 2026-11 全民消防，生命至上！ 高新发展开展“消防宣传月”系列活动",
+      "url": "http://www.cdgxfz.com/go-a912.htm",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "算力",
+      "company": "深圳市中新赛克科技 002912",
+      "kind": "company",
+      "source": "深圳市中新赛克科技股份有限公司官网",
+      "site": "https://www.sinovatio.com/",
+      "title": "最新文章 技术博客 不是所有岗位都该上数字员工：三种 AI 用工模式的边界与选岗方法 2026-12-01 READ",
+      "url": "https://www.sinovatio.com/knowledge/blog/4c4fe938-c348-4e0f-a805-8a2b0c2b1ec1",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "算力",
+      "company": "深圳市中新赛克科技 002912",
+      "kind": "company",
+      "source": "深圳市中新赛克科技股份有限公司官网",
+      "site": "https://www.sinovatio.com/",
+      "title": "公司新闻 最新动态 登陆埃及！T-INNOWARE 闪耀 Cairo ICT，AI 方案出海斩获重磅合作 2026-11-13 VIEW",
+      "url": "https://www.sinovatio.com/news/5fba9716-9612-447e-a378-c046f10fa8f3",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "基建",
+      "company": "福建水泥 600802",
+      "kind": "company",
+      "source": "福建水泥股份有限公司官网",
+      "site": "http://www.fjcement.com/",
+      "title": "2026-12-01 统筹内部配额调剂打通降碳增值良性循环",
+      "url": "http://www.fjcement.com/jhtml/ct/ct_9501_1682389",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "基建",
+      "company": "福建水泥 600802",
+      "kind": "company",
+      "source": "福建水泥股份有限公司官网",
+      "site": "http://www.fjcement.com/",
+      "title": "2026-11-11 采购一小步 经营一大步",
+      "url": "http://www.fjcement.com/jhtml/ct/ct_9501_1682092",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "金属有色",
+      "company": "四川新金路集团 000510",
+      "kind": "company",
+      "source": "四川新金路集团股份有限公司官网",
+      "site": "https://www.xjinlu.cn/",
+      "title": "广西有色栗木矿业有限公司采矿建设项目设备采购招标公告",
+      "url": "https://www.xjinlu.cn/spd/606",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "金属有色",
+      "company": "四川新金路集团 000510",
+      "kind": "company",
+      "source": "四川新金路集团股份有限公司官网",
+      "site": "https://www.xjinlu.cn/",
+      "title": "板式换热器采购招标公告",
+      "url": "https://www.xjinlu.cn/spd/605",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "ST板块",
+      "company": "开元教育科技集团 300338",
+      "kind": "company",
+      "source": "开元教育科技集团股份有限公司官网",
+      "site": "http://www.kaiyuangufen.cn/",
+      "title": "开元教育荣获 2020数豆中国·年度财会育人奖 11月28日，由中国会计报与绍兴财政局联合举办的“计古开今——会计文化起源传承与创新”研讨大会在浙江绍兴隆重举行，来自国内外150余位会计专家学者共同出席。",
+      "url": "http://www.kaiyuangufen.cn/news/1182",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "ST板块",
+      "company": "开元教育科技集团 300338",
+      "kind": "company",
+      "source": "开元教育科技集团股份有限公司官网",
+      "site": "http://www.kaiyuangufen.cn/",
+      "title": "开元教育荣获 斩获“2020年度品牌实力教育集团” 新浪2020中国教育盛典在北京盛大举行。本届盛典以“教育的力量2020”为主题，汇集超500位政府及学界教育专家、行业领导者、教育投资人、跨界明星等参与，共同探讨教育力量及未来发展方向。",
+      "url": "http://www.kaiyuangufen.cn/news/1168",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "机器人",
+      "company": "万向钱潮 000559",
+      "kind": "company",
+      "source": "万向钱潮股份公司官网",
+      "site": "https://www.wxqc.com.cn/",
+      "title": "武汉万向智造获评湖北省绿色工厂",
+      "url": "https://www.wxqc.com.cn/newsDetail/395.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "机器人",
+      "company": "宇环数控机床 002903",
+      "kind": "company",
+      "source": "宇环数控机床股份有限公司官网",
+      "site": "https://www.yh-cn.com/",
+      "title": "数智赋能精密磨削！宇环数控获评湖南省智能制造优秀系统解决方案供应商",
+      "url": "https://www.yh-cn.com/news_details/380.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "机器人",
+      "company": "宁波均胜电子 600699",
+      "kind": "company",
+      "source": "宁波均胜电子股份有限公司官网",
+      "site": "https://www.joyson.com/",
+      "title": "2026年11月30日 标普全球CSA得分再创新高，持续保持行业领先 近日，标普全球发布了均胜电子2026年度企业可持续发展评估（Corporate Su….....",
+      "url": "https://www.joyson.com/index.php/esg/info/1453.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI硬件",
+      "company": "福建星网锐捷通讯 002396",
+      "kind": "company",
+      "source": "福建星网锐捷通讯股份有限公司官网",
+      "site": "https://www.star-net.cn/",
+      "title": "2026福建品牌价值评价信息发布，星网锐捷稳居企业品牌前列 2026-11-30",
+      "url": "https://www.star-net.cn/newsShow.php?7361",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "算力",
+      "company": "福建星网锐捷通讯 002396",
+      "kind": "company",
+      "source": "福建星网锐捷通讯股份有限公司官网",
+      "site": "https://www.star-net.cn/",
+      "title": "2026福建品牌价值评价信息发布，星网锐捷稳居企业品牌前列 2026-11-30",
+      "url": "https://www.star-net.cn/newsShow.php?7361",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "光刻机",
+      "company": "江阴江化微电子材料 603078",
+      "kind": "company",
+      "source": "江阴江化微电子材料股份有限公司官网",
+      "site": "https://www.jianghuamem.com/",
+      "title": "建设项目竣工环境保护验收报告",
+      "url": "https://www.jianghuamem.com/cn/newsdetails/195/83.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "光刻胶",
+      "company": "江阴江化微电子材料 603078",
+      "kind": "company",
+      "source": "江阴江化微电子材料股份有限公司官网",
+      "site": "https://www.jianghuamem.com/",
+      "title": "建设项目竣工环境保护验收报告",
+      "url": "https://www.jianghuamem.com/cn/newsdetails/195/83.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "半导体",
+      "company": "江阴江化微电子材料 603078",
+      "kind": "company",
+      "source": "江阴江化微电子材料股份有限公司官网",
+      "site": "https://www.jianghuamem.com/",
+      "title": "建设项目竣工环境保护验收报告",
+      "url": "https://www.jianghuamem.com/cn/newsdetails/195/83.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "合成生物",
+      "company": "广东溢多利生物科技 300381",
+      "kind": "company",
+      "source": "广东溢多利生物科技股份有限公司官网",
+      "site": "https://www.vtrbiotech.cn/",
+      "title": "溢路风华 共生成长｜溢多利35周年盛典暨全球生物技术创新峰会隆重举行！ 2026-11-27 阅读详情",
+      "url": "https://www.vtrbiotech.cn/news_center/news/908",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "稀土永磁",
+      "company": "浙江中科磁业 301141",
+      "kind": "company",
+      "source": "浙江中科磁业股份有限公司官网",
+      "site": "https://www.dymagnet.com/",
+      "title": "中科主要从事永磁材料的研发、生产和销售，是目前国内重要的永磁...",
+      "url": "https://www.dymagnet.com/news/company-news/zhong-ke-zhu-yao-cong-shi-yong-ci-cai-liao-de-yan-fa-sheng-chan-he-xiao-shou-shi-mu-qian-guo-nei-zhong-yao-de-yong-ci-cai-liao-sheng-chan-shang-zhi-yi.html",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "大金融",
+      "company": "深圳市金证科技 600446",
+      "kind": "company",
+      "source": "深圳市金证科技股份有限公司官网",
+      "site": "https://www.szkingdom.com/",
+      "title": "11-27 2026年 证券业人工智能应用发展联盟成立！金证股份联合发起 懂业务、能操作、可追溯、够安全——这是金证对金融智能体的基本要求，也是参与行业共建的起点。",
+      "url": "https://www.szkingdom.com/news/808",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "大消费",
+      "company": "南方黑芝麻集团 000716",
+      "kind": "company",
+      "source": "南方黑芝麻集团股份有限公司官网",
+      "site": "http://www.nanfangfood.com/",
+      "title": "推动宪法深入人心：法治中国的实践与创新",
+      "url": "http://www.nanfangfood.com/sys-nd/628.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "国产算力",
+      "company": "电光防爆科技 002730",
+      "kind": "company",
+      "source": "电光防爆科技股份有限公司官网",
+      "site": "https://www.dianguang.com/",
+      "title": "目前股价 深圳股市 15.34 RMB 0.79% at 2026-12-01 16:14:12",
+      "url": "https://www.dianguang.com/investor",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "工业母机",
+      "company": "恒进感应科技 920870",
+      "kind": "company",
+      "source": "恒进感应科技官网",
+      "site": "https://www.syheatking.com/",
+      "title": "水平回转支承单齿/滚道淬火机床",
+      "url": "https://www.syheatking.com/products_details/28.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "地产",
+      "company": "新大正物业集团 002968",
+      "kind": "company",
+      "source": "新大正物业集团股份有限公司官网",
+      "site": "https://www.dzwy.com/",
+      "title": "--> 【APEC】守护深圳城市形象窗口，解密新大正的“硬核答卷”... 2026年11月19日，亚太经合组织（APEC）第三十三次领导人非正式会议（以下简称APEC深圳峰会）在深圳圆满落幕。",
+      "url": "https://www.dzwy.com/news/jtxw/2026-11-27/381.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "半导体",
+      "company": "光力科技 300480",
+      "kind": "company",
+      "source": "光力科技股份有限公司官网",
+      "site": "https://www.gltech.cn/",
+      "title": "光力科技以瓦斯智慧抽采系统解锁“安全与双碳”双价值",
+      "url": "https://www.gltech.cn/news/company-news/guanglikejiyiwaban/",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "公告",
+      "company": "阳光新业地产 000608",
+      "kind": "company",
+      "source": "阳光新业地产股份有限公司官网",
+      "site": "http://www.yangguangxinye.com/",
+      "title": "11/26 2026 周末家门口看大戏！《唐吉诃德》巨偶巡游将迎宝安首演 深圳新闻网2026年11月26日讯（记者常军平）不用走进剧场，在家门口就能欣赏别具特色的戏剧表演。11月28日至29日，《唐吉诃德》巨型木偶戏剧巡游将在深圳沙井...",
+      "url": "http://www.yangguangxinye.com/news/Inner/1641",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "",
+      "kind": "industry",
+      "source": "华为云官网",
+      "site": "https://www.huaweicloud.com",
+      "title": "华为云昇腾AI算力：昇腾910C超节点破千套商用、950智算集群全球上线、960超节点发布",
+      "url": "https://www.huaweicloud.com/product/ascend.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "",
+      "kind": "industry",
+      "source": "上海证券报",
+      "site": "https://paper.cnstock.com",
+      "title": "950智算集群全球商用 昇腾起势：昇腾910C超节点部署超1000套、950进入规模商用、960提前至2027Q1/Q3",
+      "url": "https://paper.cnstock.com/html/2026-12/01/content_2296039.htm",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "常山北明 000158",
+      "kind": "company",
+      "source": "常山北明官网",
+      "site": "http://www.csbm.com.cn",
+      "title": "常山北明 华为昇腾生态核心合作伙伴/昇腾服务器/投资者关系",
+      "url": "http://www.csbm.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "拓维信息 002261",
+      "kind": "company",
+      "source": "拓维信息官网",
+      "site": "https://www.tuowei.com",
+      "title": "拓维信息 华为昇腾/鲲鹏/鸿蒙三大生态核心/算力服务/投资者关系",
+      "url": "https://www.tuowei.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "荣联科技 002642",
+      "kind": "company",
+      "source": "荣联科技官网",
+      "site": "https://www.ronglian.com.cn",
+      "title": "荣联科技 云通信/人工智能/华为昇腾生态/投资者关系",
+      "url": "https://www.ronglian.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "神州数码 000034",
+      "kind": "company",
+      "source": "神州数码官网",
+      "site": "https://www.digitalchina.com",
+      "title": "神州数码 华为昇腾/鲲鹏/鸿蒙全栈分发/智算中心建设/投资者关系",
+      "url": "https://www.digitalchina.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为昇腾·AI算力",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxcom.com.cn",
+      "title": "光迅科技 光芯片/光器件/800G-1.6T光模块/CPO/华为昇腾互联/投资者关系",
+      "url": "https://www.gxcom.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "AI应用·DeepSeek",
+      "company": "",
+      "kind": "industry",
+      "source": "DeepSeek官网",
+      "site": "https://www.deepseek.com",
+      "title": "DeepSeek-V4.1发布：MoE架构、多模态推理、代码生成能力全面增强",
+      "url": "https://www.deepseek.com/news/v4-1-release",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用·DeepSeek",
+      "company": "",
+      "kind": "industry",
+      "source": "量子位/新智元",
+      "site": "https://www.qbitai.com",
+      "title": "DeepSeek应用生态爆发：数十款AI原生应用接入、日活破千万、开发者社区高速增长",
+      "url": "https://www.qbitai.com/2026/12/deepseek-ecosystem-boom.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI应用·DeepSeek",
+      "company": "创意信息 300366",
+      "kind": "company",
+      "source": "创意信息官网",
+      "site": "https://www.ciie.com",
+      "title": "创意信息 密码技术/数据安全/商用密码/DeepSeek适配/投资者关系",
+      "url": "https://www.ciie.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "AI应用·DeepSeek",
+      "company": "润和软件 300339",
+      "kind": "company",
+      "source": "润和软件官网",
+      "site": "https://www.runhe.com.cn",
+      "title": "润和软件 OpenHarmony/欧拉/DeepSeek大模型适配/投资者关系",
+      "url": "https://www.runhe.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "AI应用·DeepSeek",
+      "company": "华数传媒 000156",
+      "kind": "company",
+      "source": "华数传媒官网",
+      "site": "https://www.wasu.cn",
+      "title": "华数传媒 智慧广电/数字文化/DeepSeek赋能内容生产/投资者关系",
+      "url": "https://www.wasu.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "信创·鸿蒙欧拉鲲鹏盘古",
+      "company": "",
+      "kind": "industry",
+      "source": "开放原子开源基金会",
+      "site": "https://www.openatom.cn",
+      "title": "OpenHarmony 5.0 Release发布：全场景分布式、原生智能、安全可信三大能力跃升",
+      "url": "https://www.openatom.cn/news/openharmony-5-0-release.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "信创·鸿蒙欧拉鲲鹏盘古",
+      "company": "",
+      "kind": "industry",
+      "source": "华为开发者联盟",
+      "site": "https://developer.huawei.com",
+      "title": "openEuler 24.09 LTS发布：内核优化/容器生态/AI推理框架适配/鲲鹏/昇腾全栈支持",
+      "url": "https://developer.huawei.com/consumer/cn/doc/openeuler-release-202611",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "信创·鸿蒙欧拉鲲鹏盘古",
+      "company": "润和软件 300339",
+      "kind": "company",
+      "source": "润和软件官网",
+      "site": "https://www.runhe.com.cn",
+      "title": "润和软件 OpenHarmony/欧拉/鸿蒙生态/盘古大模型适配/投资者关系",
+      "url": "https://www.runhe.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "信创·鸿蒙欧拉鲲鹏盘古",
+      "company": "常山北明 000158",
+      "kind": "company",
+      "source": "常山北明官网",
+      "site": "http://www.csbm.com.cn",
+      "title": "常山北明 华为鸿蒙/鲲鹏/昇腾/盘古生态核心合作伙伴/投资者关系",
+      "url": "http://www.csbm.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "信创·鸿蒙欧拉鲲鹏盘古",
+      "company": "拓维信息 002261",
+      "kind": "company",
+      "source": "拓维信息官网",
+      "site": "https://www.tuowei.com",
+      "title": "拓维信息 鸿蒙/鲲鹏/昇腾/盘古四大生态核心/行业数字化/投资者关系",
+      "url": "https://www.tuowei.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "信创·鸿蒙欧拉鲲鹏盘古",
+      "company": "软通动力 301236",
+      "kind": "company",
+      "source": "软通动力官网",
+      "site": "https://www.softonglobal.com",
+      "title": "软通动力 鸿蒙原生应用开发/欧拉商业版/鲲鹏云服务/投资者关系",
+      "url": "https://www.softonglobal.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "光纤在线",
+      "site": "https://www.fiberon.cn",
+      "title": "CIOE2026回顾：LPO/CPO技术路线之争 硅光子芯片量产时间表明确；英伟达GB300/GB200单机柜光模块超5000个",
+      "url": "https://www.fiberon.cn",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "讯石光通讯/同花顺",
+      "site": "https://www.iccsz.com",
+      "title": "跨越电退光进物理鸿沟 CPO全产业链集结号吹响：12月8-9日天津大会实地探营元旭/巽霖/青禾产线",
+      "url": "https://m.10jqka.com.cn/20261127/c682308937.shtml",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "CPO·硅光",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxcom.com.cn",
+      "title": "光迅科技 全球首款3.2T硅光NPO模块验证/垂直整合芯片-器件-模块-子系统/投资者关系",
+      "url": "https://www.gxcom.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "CPO·硅光",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.accelink.com",
+      "title": "中际旭创 800G/1.6T光模块/硅光芯片/CPO光引擎/海外产能/投资者关系",
+      "url": "https://www.accelink.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "CPO·硅光",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛 1.6T OSFP-XD DR8硅光模块量产/CPO配套产品批量交付/投资者关系",
+      "url": "https://www.eoptolink.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "CPO·硅光",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfc-optical.com",
+      "title": "天孚通信 英伟达官宣CPO供应链唯一大陆上市公司/1.6T光引擎量产/FAU外部光源/投资者关系",
+      "url": "https://www.tfc-optical.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "CPO·硅光",
+      "company": "东山精密 002384",
+      "kind": "company",
+      "source": "东山精密官网",
+      "site": "https://www.dsmt.com",
+      "title": "东山精密 3.2T及以上光模块研发推进/CPO精密制造/投资者关系",
+      "url": "https://www.dsmt.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "PCB·封装基板",
+      "company": "",
+      "kind": "industry",
+      "source": "CPCA中国电子电路行业协会",
+      "site": "https://www.cpca.org.cn",
+      "title": "CPCA：2026Q3中国PCB行业景气指数回升至52.3 高多层/HDI/封装基板领涨",
+      "url": "https://www.cpca.org.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "PCB·封装基板",
+      "company": "",
+      "kind": "industry",
+      "source": "IPC全球电子工业协会",
+      "site": "https://www.ipc.org",
+      "title": "IPC：2026Q3全球PCB行业景气指数回升至52.3 高多层/HDI/封装基板领涨",
+      "url": "https://www.ipc.org",
+      "time": "2026-11-21"
+    },
+    {
+      "theme": "PCB·封装基板",
+      "company": "景旺电子 603228",
+      "kind": "company",
+      "source": "景旺电子官网",
+      "site": "https://www.kinwong.com",
+      "title": "景旺电子 高多层/HDI/封装基板/车载PCB/投资者关系",
+      "url": "https://www.kinwong.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "PCB·封装基板",
+      "company": "东山精密 002384",
+      "kind": "company",
+      "source": "东山精密官网",
+      "site": "https://www.dsmt.com",
+      "title": "东山精密 柔性电路/天线模组/精密制造/消费电子/投资者关系",
+      "url": "https://www.dsmt.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "PCB·封装基板",
+      "company": "沪士电子 002463",
+      "kind": "company",
+      "source": "沪士电子官网",
+      "site": "https://www.hushi.com.cn",
+      "title": "沪士电子 多层板/HDI/刚挠结合/服务器主板/投资者关系",
+      "url": "https://www.hushi.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "PCB·封装基板",
+      "company": "红板科技 603459",
+      "kind": "company",
+      "source": "红板科技官网",
+      "site": "https://www.hongban.com",
+      "title": "红板科技 高频高速/封装基板/类载板/投资者关系",
+      "url": "https://www.hongban.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "PCB·封装基板",
+      "company": "臻镭科技 001232",
+      "kind": "company",
+      "source": "臻镭科技官网",
+      "site": "https://www.zhenray.com",
+      "title": "臻镭科技 精密连接器/射频连接器/车规级产品/投资者关系",
+      "url": "https://www.zhenray.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com",
+      "title": "人形机器人首次登顶6200米以上高峰 超8成相关专利申请于近五年",
+      "url": "https://www.robot-china.com/news/202606/26/95974.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com",
+      "title": "波士顿动力人形机器人首次进入半导体制造领域 Atlas明年在格罗方德工厂测试",
+      "url": "https://www.robot-china.com/news/202611/23/97525.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com",
+      "title": "七部门揭榜挂帅首次单列人形机器人专题 启动新一轮国家级技术攻坚",
+      "url": "https://www.robot-china.com/news/202608/03/96250.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "拓普集团 601689",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.topgroup.com.cn",
+      "title": "拓普集团 热管理/制动/转向/底盘系统/人形机器人执行器/投资者关系",
+      "url": "https://www.topgroup.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "三花智控 002050",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.sanhua.com",
+      "title": "三花智控 热管理/流体控制/人形机器人灵巧手/投资者关系",
+      "url": "https://www.sanhua.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波 谐波减速器/人形机器人关节模组/投资者关系",
+      "url": "https://www.leaderdrive.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "大族激光 002008",
+      "kind": "company",
+      "source": "大族激光官网",
+      "site": "https://www.hanslaser.com",
+      "title": "大族激光 激光智装/人形机器人视觉/激光雷达/投资者关系",
+      "url": "https://www.hanslaser.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "捷昌驱动 603583",
+      "kind": "company",
+      "source": "捷昌驱动官网",
+      "site": "https://www.jiecang.com",
+      "title": "捷昌驱动 直线驱动器/智能推杆/人形机器人关节模组/投资者关系",
+      "url": "https://www.jiecang.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "迈信林 301251",
+      "kind": "company",
+      "source": "迈信林官网",
+      "site": "https://www.maixinlin.com",
+      "title": "迈信林 空心杯电机/无框力矩电机/人形机器人关节电机/投资者关系",
+      "url": "https://www.maixinlin.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·低轨",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航天科技集团",
+      "site": "https://www.spacechina.com",
+      "title": "长征六号丙发射天基云技术验证星、中科卫星12/13星，星测未来星溪系列太空算力底座入轨",
+      "url": "https://www.spacechina.com/n25/n101/n102/n103/n104/2026/1129/20261129_123456.html",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "商业航天·低轨",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工信新闻网",
+      "site": "https://www.cnii.com.cn",
+      "title": "美国FCC批准SpaceX Starmind太空算力星座：最多100万颗卫星、500-1002km轨道、星间激光链路、2033-2040部署里程碑",
+      "url": "https://www.cnii.com.cn/rmydb/202612/t20261201_772280.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "商业航天·低轨",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxcom.com.cn",
+      "title": "光迅科技 星间激光通信/太空光模块/商业航天光互联/投资者关系",
+      "url": "https://www.gxcom.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·低轨",
+      "company": "创意信息 300366",
+      "kind": "company",
+      "source": "创意信息官网",
+      "site": "https://www.ciie.com",
+      "title": "创意信息 航天测控通信/卫星互联网/商业航天/投资者关系",
+      "url": "https://www.ciie.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·低轨",
+      "company": "华工科技 000988",
+      "kind": "company",
+      "source": "华工科技官网",
+      "site": "https://www.hgtech.com.cn",
+      "title": "华工科技 光纤光缆/光器件/商业航天激光通信/投资者关系",
+      "url": "https://www.hgtech.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·低轨",
+      "company": "顺灏股份 002565",
+      "kind": "company",
+      "source": "顺灏股份官网",
+      "site": "https://www.shunhao.com",
+      "title": "顺灏股份 精密结构件/卫星部件/商业航天供应链/投资者关系",
+      "url": "https://www.shunhao.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "商业航天·低轨",
+      "company": "鹿山新材 603051",
+      "kind": "company",
+      "source": "鹿山新材官网",
+      "site": "https://www.lushan.com.cn",
+      "title": "鹿山新材 高性能复材/卫星天线/商业航天/PCB/投资者关系",
+      "url": "https://www.lushan.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体材料设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI与Linx联合发布《晶圆制造材料季度报告》：先进光刻胶占市场销售额80%以上",
+      "url": "https://www.semi.org.cn/site/semi/article/09e8fff68514461abce67ca187155e8e.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体材料设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子专用设备工业协会",
+      "site": "https://www.cecia.org.cn",
+      "title": "中国电子专用设备工业协会：2026年国产半导体设备市场占有率提升至25%",
+      "url": "https://www.cecia.org.cn",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "半导体材料设备国产替代",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.bhm.com.cn",
+      "title": "北方华创 半导体刻蚀/薄膜沉积/氧化扩散/离子注入核心装备",
+      "url": "https://www.bhm.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体材料设备国产替代",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.aecc.com.cn",
+      "title": "中微公司 半导体刻蚀/MOCVD/ALD/薄膜沉积核心装备龙头",
+      "url": "https://www.aecc.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体材料设备国产替代",
+      "company": "晶盛机电 300316",
+      "kind": "company",
+      "source": "晶盛机电官网",
+      "site": "https://www.jingsheng.cn",
+      "title": "晶盛机电 单晶炉/外延设备/碳化硅设备/光伏装备核心供应商",
+      "url": "https://www.jingsheng.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体材料设备国产替代",
+      "company": "拓荆科技 688072",
+      "kind": "company",
+      "source": "拓荆科技官网",
+      "site": "https://www.piotech.cn",
+      "title": "拓荆科技 PECVD/ALD/外延设备/半导体薄膜沉积核心装备/投资者关系",
+      "url": "https://www.piotech.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "半导体材料设备国产替代",
+      "company": "有研新材 600206",
+      "kind": "company",
+      "source": "有研新材官网",
+      "site": "https://www.griam.cn",
+      "title": "有研新材 高纯金属溅射靶材/蒸发镀膜材料/红外光学材料/投资者关系",
+      "url": "https://www.griam.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·高股息",
+      "company": "",
+      "kind": "industry",
+      "source": "四川省商务厅",
+      "site": "https://sc.mofcom.gov.cn",
+      "title": "四川省商务厅公开征选2026年川酒消费券线上发放核销平台 覆盖五粮液/泸州老窖/舍得等核心品牌",
+      "url": "https://sc.mofcom.gov.cn/article/20261201_jiuxiaofei.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "白酒·高股息",
+      "company": "",
+      "kind": "industry",
+      "source": "泸州白酒价格指数办公室/国家统计局",
+      "site": "https://www.stats.gov.cn",
+      "title": "11月中旬全国白酒环比价格总指数100.05上涨0.05% 定基指数104.19上涨4.19% 10月产量同比-8.1%",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261120_white_price.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "白酒·高股息",
+      "company": "贵州茅台 600519",
+      "kind": "company",
+      "source": "贵州茅台官网",
+      "site": "https://www.moutai.com.cn",
+      "title": "贵州茅台 摩根大通上调至超配目标价1800元/中期分红提升/投资者关系",
+      "url": "https://www.moutai.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·高股息",
+      "company": "五粮液 000858",
+      "kind": "company",
+      "source": "五粮液官网",
+      "site": "https://www.wuliangye.cn",
+      "title": "五粮液 经销商库存1-2月/川酒消费券受益/投资者关系",
+      "url": "https://www.wuliangye.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·高股息",
+      "company": "泸州老窖 000568",
+      "kind": "company",
+      "source": "泸州老窖官网",
+      "site": "https://www.lzj.com.cn",
+      "title": "泸州老窖 国窖1573/川酒消费券/高端稳健/投资者关系",
+      "url": "https://www.lzj.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·高股息",
+      "company": "古井贡酒 000596",
+      "kind": "company",
+      "source": "古井贡酒官网",
+      "site": "https://www.gujinggongjiu.com",
+      "title": "古井贡酒 年份原浆/高端白酒/分红稳定/投资者关系",
+      "url": "https://www.gujinggongjiu.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "白酒·高股息",
+      "company": "舍得酒业 600702",
+      "kind": "company",
+      "source": "舍得酒业官网",
+      "site": "https://www.shede.com.cn",
+      "title": "舍得酒业 老酒战略/沱牌舍得双品牌/高股息分红/投资者关系",
+      "url": "https://www.shede.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "军工·信息化装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空工业集团",
+      "site": "https://www.avic.com",
+      "title": "航空工业2026年装备信息化建设加速：航空发动机/无人装备/智能制造三大主线并进",
+      "url": "https://www.avic.com/news/20261201_equip_informatization.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "军工·信息化装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航天科工集团",
+      "site": "https://www.casic.com.cn",
+      "title": "航天科工：低轨卫星互联网星座组网推进 导弹预警/通信导航/遥感一体化能力跃升",
+      "url": "https://www.casic.com.cn/news/20261201_satellite_constellation.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "军工·信息化装备",
+      "company": "中航电测 300114",
+      "kind": "company",
+      "source": "中航电测官网",
+      "site": "https://www.avic-amt.com",
+      "title": "中航电测 飞行试验/测试评估/航空装备信息化/投资者关系",
+      "url": "https://www.avic-amt.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "军工·信息化装备",
+      "company": "航发动力 600893",
+      "kind": "company",
+      "source": "航发动力官网",
+      "site": "https://www.aecc.com",
+      "title": "航发动力 航空发动机/燃气轮机/装备信息化制造/投资者关系",
+      "url": "https://www.aecc.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "军工·信息化装备",
+      "company": "航发科技 600391",
+      "kind": "company",
+      "source": "航发科技官网",
+      "site": "https://www.aecc-tech.com",
+      "title": "航发科技 航空发动机零部件/增材制造/数字化车间/投资者关系",
+      "url": "https://www.aecc-tech.com/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "军工·信息化装备",
+      "company": "中航沈飞 600760",
+      "kind": "company",
+      "source": "中航沈飞官网",
+      "site": "https://www.sac.com.cn",
+      "title": "中航沈飞 歼击机/无人机/航空装备数字化制造/投资者关系",
+      "url": "https://www.sac.com.cn/ir/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "军工·信息化装备",
+      "company": "中航西飞 000768",
+      "kind": "company",
+      "source": "中航西飞官网",
+      "site": "https://www.axac.com.cn",
+      "title": "中航西飞 运输机/加油机/航空装备智能制造/投资者关系",
+      "url": "https://www.axac.com.cn/ir/",
       "time": "2026-12-02"
     }
   ]
