@@ -1,7 +1,7 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-02 16:31",
+  "updated_at": "2026-12-03 11:15",
   "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加",
   "items": [
     {
@@ -6233,6 +6233,97 @@
       "title": "中航西飞 运输机/加油机/航空装备智能制造/投资者关系",
       "url": "https://www.axac.com.cn/ir/",
       "time": "2026-12-02"
+  },
+    {
+      "theme": "半导体·设备材料",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "中微公司 高端半导体刻蚀/沉积/CMP/MOCVD设备 投资者关系",
+      "url": "https://www.amec-inc.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "澜起科技 688008",
+      "kind": "company",
+      "source": "澜起科技官网",
+      "site": "https://www.montage-tech.com",
+      "title": "澜起科技 内存接口/模组配套/PCIe Retimer/JinDi服务器CPU 投资者关系",
+      "url": "https://www.montage-tech.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "华为·昇腾算力",
+      "company": "常山北明 000158",
+      "kind": "company",
+      "source": "常山北明官网",
+      "site": "https://www.csbmkj.com",
+      "title": "常山北明 华为昇腾/鸿蒙生态/软件服务/系统集成 投资者关系",
+      "url": "https://www.csbmkj.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "网络安全·量子通信",
+      "company": "常山北明 000158",
+      "kind": "company",
+      "source": "常山北明官网",
+      "site": "https://www.csbmkj.com",
+      "title": "常山北明 国密算法/量子通信/网络安全业务布局",
+      "url": "https://www.csbmkj.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "华为·昇腾算力",
+      "company": "拓维信息 002261",
+      "kind": "company",
+      "source": "拓维信息官网",
+      "site": "https://www.talkweb.com.cn",
+      "title": "拓维信息 华为昇腾/鸿蒙/人工智能/教育数字化 投资者关系",
+      "url": "https://www.talkweb.com.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "网络安全·量子通信",
+      "company": "拓维信息 002261",
+      "kind": "company",
+      "source": "拓维信息官网",
+      "site": "https://www.talkweb.com.cn",
+      "title": "拓维信息 网络安全/国密应用/数据安全业务进展",
+      "url": "https://www.talkweb.com.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "固态电池·新型储能",
+      "company": "国轩高科 002074",
+      "kind": "company",
+      "source": "国轩高科官网",
+      "site": "https://www.gotion.com.cn",
+      "title": "国轩高科 固态电池/钠离子/液流电池/储能系统 投资者关系",
+      "url": "https://www.gotion.com.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "有色·铜金稀土",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zjky.cn",
+      "title": "紫金矿业 铜金稀土全产业链/海外矿山/绿色智能矿山 投资者关系",
+      "url": "https://www.zjky.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "网络安全·量子通信",
+      "company": "三未信安 688489",
+      "kind": "company",
+      "source": "三未信安官网",
+      "site": "https://www.sansec.com.cn",
+      "title": "三未信安 商用密码芯片/模块/整机/系统 国密算法迁移核心标的 投资者关系",
+      "url": "https://www.sansec.com.cn",
+      "time": "2026-12-03"
     }
   ]
+}
 }

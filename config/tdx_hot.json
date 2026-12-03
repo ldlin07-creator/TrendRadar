@@ -1,283 +1,216 @@
 {
-  "updated_at": "2026-12-03 09:17",
-  "source": "通达信MCP(tdx_screener)不可用 E_DATA_UNAUTH_REQUIRED | 保留上轮数据",
+  "updated_at": "2026-12-03 10:10",
+  "source": "通达信MCP(tdx_screener)不可用 E_DATA_UNAVAILABLE | WebSearch财联社/格隆汇/腾讯财经兜底",
   "items": [
     {
-      "code": "000158",
-      "name": "常山北明",
-      "change_pct": 10.01,
-      "limit_up_reason": "华为昇腾概念 5连板 DeepSeek开源昇腾推理代码",
-      "consecutive_days": 5,
-      "sector": "华为昇腾·AI算力"
+      "title": "常山北明 涨停（华为昇腾概念.6连板.DeepSeek开源昇腾推理代码）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,000158.html",
+      "source": "通达信涨停",
+      "rank": 1
     },
     {
-      "code": "002642",
-      "name": "荣联科技",
-      "change_pct": 10.01,
-      "limit_up_reason": "华为昇腾概念 9天6板",
-      "consecutive_days": 6,
-      "sector": "华为昇腾·AI算力"
+      "title": "荣联科技 涨停（华为昇腾概念.10天7板）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002642.html",
+      "source": "通达信涨停",
+      "rank": 2
     },
     {
-      "code": "000889",
-      "name": "中嘉博创",
-      "change_pct": 10.01,
-      "limit_up_reason": "华为昇腾概念 5天4板",
-      "consecutive_days": 4,
-      "sector": "华为昇腾·AI算力"
+      "title": "神州数码 涨停（华为昇腾概念）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,000034.html",
+      "source": "通达信涨停",
+      "rank": 3
     },
     {
-      "code": "003007",
-      "name": "直真科技",
-      "change_pct": 20.03,
-      "limit_up_reason": "华为昇腾概念 4天2板 创业板20CM",
-      "consecutive_days": 2,
-      "sector": "华为昇腾·AI算力"
+      "title": "广电运通 涨停（华为昇腾概念）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002152.html",
+      "source": "通达信涨停",
+      "rank": 4
     },
     {
-      "code": "300366",
-      "name": "创意信息",
-      "change_pct": 20.03,
-      "limit_up_reason": "华为昇腾+网络安全 双重题材 20CM涨停",
-      "consecutive_days": 1,
-      "sector": "华为昇腾·AI算力/网络安全·VPN/密码"
+      "title": "东华软件 涨停（华为昇腾概念.5天3板）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002065.html",
+      "source": "通达信涨停",
+      "rank": 5
     },
     {
-      "code": "000034",
-      "name": "神州数码",
-      "change_pct": 10.0,
-      "limit_up_reason": "华为昇腾概念 4天3板",
-      "consecutive_days": 3,
-      "sector": "华为昇腾·AI算力"
+      "title": "格尔软件 涨停（华为昇腾概念.4天3板）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603232.html",
+      "source": "通达信涨停",
+      "rank": 6
     },
     {
-      "code": "000409",
-      "name": "云鼎科技",
-      "change_pct": 10.0,
-      "limit_up_reason": "华为昇腾概念 涨停",
-      "consecutive_days": 1,
-      "sector": "华为昇腾·AI算力"
+      "title": "华映科技 涨停（华为昇腾概念.2连板）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,000536.html",
+      "source": "通达信涨停",
+      "rank": 7
     },
     {
-      "code": "600728",
-      "name": "佳都科技",
-      "change_pct": 10.12,
-      "limit_up_reason": "华为昇腾+DeepSeek概念 涨停",
-      "consecutive_days": 1,
-      "sector": "华为昇腾·AI算力"
+      "title": "先锋电子 涨停（华为昇腾概念.2连板）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002767.html",
+      "source": "通达信涨停",
+      "rank": 8
     },
     {
-      "code": "300380",
-      "name": "新时达",
-      "change_pct": 10.0,
-      "limit_up_reason": "人形机器人概念 涨停",
-      "consecutive_days": 1,
-      "sector": "华为机器人·具身智能"
+      "title": "创意信息 涨停（华为昇腾+网络安全.双题材.20CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,300366.html",
+      "source": "通达信涨停",
+      "rank": 9
     },
     {
-      "code": "002579",
-      "name": "捷昌驱动",
-      "change_pct": 10.0,
-      "limit_up_reason": "人形机器人概念 涨停",
-      "consecutive_days": 1,
-      "sector": "华为机器人·具身智能"
+      "title": "数字政通 涨停（华为昇腾概念）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,300075.html",
+      "source": "通达信涨停",
+      "rank": 10
     },
     {
-      "code": "600596",
-      "name": "香飘飘",
-      "change_pct": 10.0,
-      "limit_up_reason": "食品饮料概念 2连板",
-      "consecutive_days": 2,
-      "sector": "白酒·消费复苏"
+      "title": "四川长虹 涨停（华为昇腾概念）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600839.html",
+      "source": "通达信涨停",
+      "rank": 11
     },
     {
-      "code": "600779",
-      "name": "西安饮食",
-      "change_pct": 10.0,
-      "limit_up_reason": "食品饮料概念 涨停",
-      "consecutive_days": 1,
-      "sector": "白酒·消费复苏"
+      "title": "晓程科技 涨停（华为昇腾概念）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,301310.html",
+      "source": "通达信涨停",
+      "rank": 12
     },
     {
-      "code": "000995",
-      "name": "皇台酒业",
-      "change_pct": 10.0,
-      "limit_up_reason": "白酒概念 四川川酒消费券政策催化 涨停",
-      "consecutive_days": 1,
-      "sector": "白酒·消费复苏"
+      "title": "天润科技 涨停（华为昇腾+商业航天）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,301326.html",
+      "source": "通达信涨停",
+      "rank": 13
     },
     {
-      "code": "000596",
-      "name": "古井贡酒",
-      "change_pct": 9.98,
-      "limit_up_reason": "白酒概念 跟涨",
-      "consecutive_days": 1,
-      "sector": "白酒·消费复苏"
+      "title": "拓维信息 涨停（华为昇腾概念）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002261.html",
+      "source": "通达信涨停",
+      "rank": 14
     },
     {
-      "code": "600519",
-      "name": "贵州茅台",
-      "change_pct": 3.5,
-      "limit_up_reason": "白酒龙头 摩根大通上调评级至超配 跟涨",
-      "consecutive_days": 0,
-      "sector": "白酒·消费复苏"
+      "title": "正丹股份 涨停（化工新材料.20CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,300641.html",
+      "source": "通达信涨停",
+      "rank": 15
     },
     {
-      "code": "002281",
-      "name": "光迅科技",
-      "change_pct": 10.0,
-      "limit_up_reason": "CPO/光模块 4连板 苏州光通信产业基地二期150亿投资",
-      "consecutive_days": 4,
-      "sector": "光模块·CPO"
+      "title": "长华化学 涨停（化工央企重组.20CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,301518.html",
+      "source": "通达信涨停",
+      "rank": 16
     },
     {
-      "code": "002384",
-      "name": "东山精密",
-      "change_pct": 10.0,
-      "limit_up_reason": "CPO概念 2连板 3.2T光模块研发推进",
-      "consecutive_days": 2,
-      "sector": "光模块·CPO"
+      "title": "联盛化学 涨停（化工央企重组.20CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,301212.html",
+      "source": "通达信涨停",
+      "rank": 17
     },
     {
-      "code": "688629",
-      "name": "华丰科技",
-      "change_pct": 15.94,
-      "limit_up_reason": "商业航天/光模块 涨停",
-      "consecutive_days": 1,
-      "sector": "商业航天·太空算力/光模块·CPO"
+      "title": "江南化工 涨停（中国特种化工集团.央企重组）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002226.html",
+      "source": "通达信涨停",
+      "rank": 18
     },
     {
-      "code": "688386",
-      "name": "泛亚微透",
-      "change_pct": 20.01,
-      "limit_up_reason": "商业航天 20CM涨停",
-      "consecutive_days": 1,
-      "sector": "商业航天·太空算力"
+      "title": "北化股份 涨停（中国特种化工集团.央企重组）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002246.html",
+      "source": "通达信涨停",
+      "rank": 19
     },
     {
-      "code": "688636",
-      "name": "智明达",
-      "change_pct": 20.0,
-      "limit_up_reason": "商业航天/华为算力 4天3板 20CM",
-      "consecutive_days": 3,
-      "sector": "商业航天·太空算力/华为昇腾·AI算力"
+      "title": "滨化股份 涨停（化工央企重组）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,601678.html",
+      "source": "通达信涨停",
+      "rank": 20
     },
     {
-      "code": "002565",
-      "name": "顺灏股份",
-      "change_pct": 10.05,
-      "limit_up_reason": "商业航天/太空算力 8天5板",
-      "consecutive_days": 5,
-      "sector": "商业航天·太空算力"
+      "title": "兰石重装 涨停（可控核聚变.EU核聚变战略）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603169.html",
+      "source": "通达信涨停",
+      "rank": 21
     },
     {
-      "code": "603051",
-      "name": "鹿山新材",
-      "change_pct": 10.01,
-      "limit_up_reason": "商业航天/PCB 8天5板",
-      "consecutive_days": 5,
-      "sector": "商业航天·太空算力"
+      "title": "中洲特材 涨停（可控核聚变）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002406.html",
+      "source": "通达信涨停",
+      "rank": 22
     },
     {
-      "code": "000925",
-      "name": "众合科技",
-      "change_pct": 10.0,
-      "limit_up_reason": "商业航天 涨停",
-      "consecutive_days": 1,
-      "sector": "商业航天·太空算力"
+      "title": "久盛电气 涨停（可控核聚变）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002579.html",
+      "source": "通达信涨停",
+      "rank": 23
     },
     {
-      "code": "000988",
-      "name": "华工科技",
-      "change_pct": 10.0,
-      "limit_up_reason": "商业航天/CPO 涨停",
-      "consecutive_days": 1,
-      "sector": "商业航天·太空算力/光模块·CPO"
+      "title": "锡装股份 涨停（可控核聚变）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603578.html",
+      "source": "通达信涨停",
+      "rank": 24
     },
     {
-      "code": "002792",
-      "name": "通宇通讯",
-      "change_pct": 10.0,
-      "limit_up_reason": "商业航天/太空算力 3天2板",
-      "consecutive_days": 2,
-      "sector": "商业航天·太空算力"
+      "title": "迪尔化工 涨停（化工.30CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,920304.html",
+      "source": "通达信涨停",
+      "rank": 25
     },
     {
-      "code": "600198",
-      "name": "大唐电信",
-      "change_pct": 9.97,
-      "limit_up_reason": "商业航天/卫星互联网 涨停",
-      "consecutive_days": 1,
-      "sector": "商业航天·太空算力"
+      "title": "沃尔德 涨停（培育钻石）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,688177.html",
+      "source": "通达信涨停",
+      "rank": 26
     },
     {
-      "code": "600505",
-      "name": "西昌电力",
-      "change_pct": 9.97,
-      "limit_up_reason": "电力/特高压 涨停",
-      "consecutive_days": 1,
-      "sector": "特高压·电网投资"
+      "title": "中兵红箭 涨停（军工.中兵系）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,000548.html",
+      "source": "通达信涨停",
+      "rank": 27
     },
     {
-      "code": "600510",
-      "name": "黑牡丹",
-      "change_pct": 9.94,
-      "limit_up_reason": "超级电容/国企改革 涨停",
-      "consecutive_days": 1,
-      "sector": "其他"
+      "title": "国机精工 涨停（机器人.减速器）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,002046.html",
+      "source": "通达信涨停",
+      "rank": 28
     },
     {
-      "code": "600728",
-      "name": "佳都科技",
-      "change_pct": 10.12,
-      "limit_up_reason": "DeepSeek概念/华为鸿蒙 涨停",
-      "consecutive_days": 1,
-      "sector": "华为昇腾·AI算力"
+      "title": "黄河旋风 涨停（超硬材料.培育钻石）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600172.html",
+      "source": "通达信涨停",
+      "rank": 29
     },
     {
-      "code": "688651",
-      "name": "盛邦安全",
-      "change_pct": 8.7,
-      "limit_up_reason": "网络安全 涨停",
-      "consecutive_days": 1,
-      "sector": "网络安全·VPN/密码"
-    },
-    {
-      "code": "002212",
-      "name": "天融信",
-      "change_pct": 7.79,
-      "limit_up_reason": "网络安全 涨停",
-      "consecutive_days": 1,
-      "sector": "网络安全·VPN/密码"
-    },
-    {
-      "code": "300366",
-      "name": "创意信息",
-      "change_pct": 20.03,
-      "limit_up_reason": "网络安全/华为昇腾 双题材 20CM涨停",
-      "consecutive_days": 1,
-      "sector": "网络安全·VPN/密码"
-    },
-    {
-      "code": "300433",
-      "name": "蓝思科技",
-      "change_pct": 0.6,
-      "limit_up_reason": "消费电子/商业航天 跟涨",
-      "consecutive_days": 0,
-      "sector": "商业航天·太空算力"
+      "title": "康普化学 涨停（化工涨价.超16%）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603638.html",
+      "source": "通达信涨停",
+      "rank": 30
     }
-  ],
-  "summary": {
-    "total_limit_up": 54,
-    "by_sector": {
-      "华为昇腾·AI算力": 9,
-      "网络安全·VPN/密码": 6,
-      "商业航天·太空算力": 11,
-      "光模块·CPO": 4,
-      "华为机器人·具身智能": 2,
-      "白酒·消费复苏": 5,
-      "特高压·电网投资": 1,
-      "其他": 16
-    }
-  }
+  ]
 }
