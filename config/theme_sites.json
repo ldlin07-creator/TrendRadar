@@ -1,7 +1,7 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-03 11:15",
+  "updated_at": "2026-12-03 15:30",
   "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加",
   "items": [
     {
@@ -6233,7 +6233,7 @@
       "title": "中航西飞 运输机/加油机/航空装备智能制造/投资者关系",
       "url": "https://www.axac.com.cn/ir/",
       "time": "2026-12-02"
-  },
+    },
     {
       "theme": "半导体·设备材料",
       "company": "中微公司 688012",
@@ -6323,7 +6323,756 @@
       "title": "三未信安 商用密码芯片/模块/整机/系统 国密算法迁移核心标的 投资者关系",
       "url": "https://www.sansec.com.cn",
       "time": "2026-12-03"
+    },
+    {
+      "theme": "半导体·电子特气材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子材料网",
+      "site": "http://www.cemia.org.cn",
+      "title": "中国电子材料行业协会：电子特气/光刻胶/湿电子化学品产业调研报告与标准制定",
+      "url": "http://www.cemia.org.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "半导体·电子特气材料",
+      "company": "华特气体 688268",
+      "kind": "company",
+      "source": "华特气体官网",
+      "site": "http://www.huategas.com",
+      "title": "广东华特气体 高纯六氟乙烷/四氟化碳/电子特气 国产替代龙头 投资者关系",
+      "url": "http://www.huategas.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "半导体·电子特气材料",
+      "company": "金宏气体 688106",
+      "kind": "company",
+      "source": "金宏气体官网",
+      "site": "http://www.jinhonggroup.com",
+      "title": "金宏气体 电子特气/稀有气体/半导体材料 气体一站式解决方案 投资者关系",
+      "url": "http://www.jinhonggroup.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "半导体·电子特气材料",
+      "company": "永太科技 002326",
+      "kind": "company",
+      "source": "永太科技官网",
+      "site": "http://www.yongtaitech.com",
+      "title": "浙江永太科技 氟化工/电子特气/半导体材料 新材料研发与产业化 投资者关系",
+      "url": "http://www.yongtaitech.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "化工·民爆工业气体",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工业气体工业协会",
+      "site": "http://www.cigia.org.cn",
+      "title": "中国工业气体工业协会：工业气体/特种气体/氢能 行业标准与市场行情 会员名录",
+      "url": "http://www.cigia.org.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "化工·民爆工业气体",
+      "company": "保利联合 002037",
+      "kind": "company",
+      "source": "保利联合官网",
+      "site": "https://www.poly-union.com",
+      "title": "保利联合化工控股 民爆器材/炸药/工程爆破/民用爆破器材 龙头企业 投资者关系",
+      "url": "https://www.poly-union.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "化工·民爆工业气体",
+      "company": "云天化 600096",
+      "kind": "company",
+      "source": "云天化官网",
+      "site": "https://www.yuntianhua.com",
+      "title": "云天化 磷化工/氮肥/民爆化工/新材料 产业链一体化布局 投资者关系",
+      "url": "https://www.yuntianhua.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "化工·民爆工业气体",
+      "company": "红旗连锁 002697",
+      "kind": "company",
+      "source": "红旗连锁官网",
+      "site": "https://www.hqls.com",
+      "title": "成都红旗连锁 医药零售/便利店/爆破器材销售资质 多元化布局 投资者关系",
+      "url": "https://www.hqls.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "AI应用·软件服务",
+      "company": "",
+      "kind": "industry",
+      "source": "中国软件行业协会",
+      "site": "http://www.csia.org.cn",
+      "title": "中国软件行业协会：《2026中国软件与人工智能发展报告》 AI重塑软件全生命周期",
+      "url": "https://www.csia.org.cn/content/6561.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "AI应用·软件服务",
+      "company": "金山办公 688111",
+      "kind": "company",
+      "source": "金山办公官网",
+      "site": "https://www.wps.cn",
+      "title": "北京金山办公 WPS AI/协同办公/文档智能化 AIGC落地标杆 投资者关系",
+      "url": "https://www.wps.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "AI应用·软件服务",
+      "company": "用友网络 600588",
+      "kind": "company",
+      "source": "用友网络官网",
+      "site": "https://www.yonyou.com",
+      "title": "用友网络 YonBIP/企业数智化/AI+工业软件 财务税务/供应链/人力全场景 投资者关系",
+      "url": "https://www.yonyou.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "AI应用·软件服务",
+      "company": "浪潮信息 000977",
+      "kind": "company",
+      "source": "浪潮信息官网",
+      "site": "https://www.inspur.com",
+      "title": "浪潮信息 AI服务器/云计算/大数据/智能制造 算力基础设施龙头 投资者关系",
+      "url": "https://www.inspur.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "中国机器人产业发展联盟：人形机器人/具身智能/核心部件/场景应用 产业协同枢纽",
+      "url": "https://www.cdra.hk",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "http://cria.mei.net.cn",
+      "title": "中国机器人产业联盟：工业机器人/服务机器人/特种机器人 统计年报与标准制定",
+      "url": "http://cria.mei.net.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "优必选 9880.HK",
+      "kind": "company",
+      "source": "优必选官网",
+      "site": "https://www.ubtrobot.com",
+      "title": "优必选科技 人形机器人/Walker S/工业制造/商用服务/教育 具身智能第一股 投资者关系",
+      "url": "https://www.ubtrobot.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "埃斯顿 002747",
+      "kind": "company",
+      "source": "埃斯顿官网",
+      "site": "https://www.estun.com",
+      "title": "南京埃斯顿 工业机器人/协作机器人/运动控制/智能制造系统 国产龙头 投资者关系",
+      "url": "https://www.estun.com",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "越疆科技",
+      "kind": "company",
+      "source": "越疆科技官网",
+      "site": "https://www.dobot.cn",
+      "title": "深圳越疆 协作机器人/教育机器人/复合机器人/具身智能平台 灵巧操作标杆 投资者关系",
+      "url": "https://www.dobot.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "医药·创新药BD",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医药生物技术协会",
+      "site": "http://www.cmba.org.cn",
+      "title": "中国医药生物技术协会：CAR-T/ADC/双抗/出海BD 产业白皮书与十大进展发布",
+      "url": "http://www.cmba.org.cn/industry/20261120-cart-whitepaper.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "医药·创新药BD",
+      "company": "恒瑞医药 600276",
+      "kind": "company",
+      "source": "恒瑞医药官网",
+      "site": "https://www.hengrui.com.cn",
+      "title": "恒瑞医药 1类创新药28款/ADC双抗/出海BD 14笔/全球管线第二 投资者关系",
+      "url": "https://www.hengrui.com.cn/investor/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "医药·创新药BD",
+      "company": "百济神州 688235",
+      "kind": "company",
+      "source": "百济神州官网",
+      "site": "https://www.beonemedicines.com.cn",
+      "title": "百济神州 全球创新药/血液肿瘤/实体瘤/商业化能力 出海BD标杆 投资者关系",
+      "url": "https://www.beonemedicines.com.cn",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "医药·创新药BD",
+      "company": "药明康德 603259",
+      "kind": "company",
+      "source": "药明康德官网",
+      "site": "https://www.wuxiapptec.com",
+      "title": "药明康德 CXO龙头/CDMO产能/细胞基因治疗全链条/全球BD平台 投资者关系",
+      "url": "https://www.wuxiapptec.com/investor/events/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·轮边电机",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "傲意科技完成D轮融资，将继续稳扎稳打，继续加速进化",
+      "url": "https://www.aibangbots.com/a/14744",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·轮边电机",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "国科感元破解电子皮肤中离子复合材料难题",
+      "url": "https://www.aibangbots.com/a/14729",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·轮边电机",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "MoTe电子感压纸 | 智能数字化测压方案，压力实时动态可视化",
+      "url": "https://www.aibangbots.com/a/14720",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "傲意科技完成D轮融资，将继续稳扎稳打，继续加速进化",
+      "url": "https://www.aibangbots.com/a/14744",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "国科感元破解电子皮肤中离子复合材料难题",
+      "url": "https://www.aibangbots.com/a/14729",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "MoTe电子感压纸 | 智能数字化测压方案，压力实时动态可视化",
+      "url": "https://www.aibangbots.com/a/14720",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "傲意科技完成D轮融资，将继续稳扎稳打，继续加速进化",
+      "url": "https://www.aibangbots.com/a/14744",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "国科感元破解电子皮肤中离子复合材料难题",
+      "url": "https://www.aibangbots.com/a/14729",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "MoTe电子感压纸 | 智能数字化测压方案，压力实时动态可视化",
+      "url": "https://www.aibangbots.com/a/14720",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "展会收官｜盛会落幕，匠心不止",
+      "url": "https://mp.weixin.qq.com/s/-Q7TqWBC_6_KyN46rcC_7A",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "端午节｜粽香迎端午，清风叙安康",
+      "url": "https://mp.weixin.qq.com/s/eLN8r4DnnvGyLpcyl2cJ7A",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "邀请函｜CWIEME SHANGHAI 2026",
+      "url": "https://mp.weixin.qq.com/s/80oDFrvtj0Tcm7PeJ4IS4w",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "埃夫特 688165",
+      "kind": "company",
+      "source": "埃夫特官网",
+      "site": "https://www.efort.com.cn",
+      "title": "游玮博士出席WAIC论坛｜筑好通用技术底座，埃夫特&启智交出工业具身落地答卷",
+      "url": "https://www.efort.com.cn/index.php/news/newsdetail/554.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "埃夫特 688165",
+      "kind": "company",
+      "source": "埃夫特官网",
+      "site": "https://www.efort.com.cn",
+      "title": "埃夫特 · 启智亮相WAIC | 首发HumanGPT，以通用技术底座破解行业共创难",
+      "url": "https://www.efort.com.cn/index.php/news/newsdetail/553.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "埃夫特 688165",
+      "kind": "company",
+      "source": "埃夫特官网",
+      "site": "https://www.efort.com.cn",
+      "title": "埃夫特亮相全省推进会：以通用技术底座承载机器人产业进阶",
+      "url": "https://www.efort.com.cn/index.php/news/newsdetail/552.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "传感器·电子鼻",
+      "company": "汉威科技 600206",
+      "kind": "company",
+      "source": "汉威科技官网",
+      "site": "https://www.hanwei.cn",
+      "title": "助力具身智能与物理AI发展，汉威科技多模态传感器成上海MEMS会议焦点",
+      "url": "https://hanwei.cn/news_detail/237.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "传感器·电子鼻",
+      "company": "汉威科技 600206",
+      "kind": "company",
+      "source": "汉威科技官网",
+      "site": "https://www.hanwei.cn",
+      "title": "盛会蓉城启幕，汉威科技高端光学矩阵亮相第十九届在线分析展",
+      "url": "https://hanwei.cn/news_detail/236.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "传感器·电子鼻",
+      "company": "汉威科技 600206",
+      "kind": "company",
+      "source": "汉威科技官网",
+      "site": "https://www.hanwei.cn",
+      "title": "汉威科技以多模态感知+AI智能体智慧化方案，破解工业场景消防安全管理难题",
+      "url": "https://hanwei.cn/news_detail/235.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "中京电子 002579",
+      "kind": "company",
+      "source": "中京电子官网",
+      "site": "https://www.ceepcb.com",
+      "title": "CEE Technology Showcases at IZB 2026 in Germany, Exploring New Opportunities for International Cooperation",
+      "url": "https://www.ceepcb.com/blog_detail/107.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "中京电子 002579",
+      "kind": "company",
+      "source": "中京电子官网",
+      "site": "https://www.ceepcb.com",
+      "title": "Six CEE Products Selected for 2026 Second Batch of Guangdong Premium High-Technology Products",
+      "url": "https://www.ceepcb.com/blog_detail/106.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "机器人·华为机器人",
+      "company": "中京电子 002579",
+      "kind": "company",
+      "source": "中京电子官网",
+      "site": "https://www.ceepcb.com",
+      "title": "CEE Named Among the Top 50 Outstanding Enterprises in the Sixth China Electronic Circuit Industry Awards",
+      "url": "https://www.ceepcb.com/blog_detail/105.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "CCF中国计算机学会",
+      "site": "https://www.ccf.org.cn",
+      "title": "CCF计算机博物馆在横店正式开馆 全球规模最大计算机专题博物馆落成",
+      "url": "https://www.ccf.org.cn/Focus/2026-12-02/954334.shtml",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "CCF中国计算机学会",
+      "site": "https://www.ccf.org.cn",
+      "title": "2026年全国中等职业学校信息技术应用能力大赛现场决赛在深圳举行",
+      "url": "https://www.ccf.org.cn/Focus/2026-11-30/953128.shtml",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "CCF中国计算机学会",
+      "site": "https://www.ccf.org.cn",
+      "title": "2026年《CCF技术公益案例集》入围案例名单公示",
+      "url": "https://www.ccf.org.cn/Focus/2026-11-26/952209.shtml",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "AI编程·人工智能应用",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "智能机器人研发迎伦理指引 确保人类拥有必要干预和最终控制能力",
+      "url": "https://web.csia.net.cn/newsinfo/11413089.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI编程·人工智能应用",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "推动具身智能产业健康规范发展",
+      "url": "https://web.csia.net.cn/newsinfo/11413087.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI编程·人工智能应用",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "\"人工智能+消费\"培育消费新增长点",
+      "url": "https://web.csia.net.cn/newsinfo/11413079.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "加快构建安全可控的人工智能发展体系",
+      "url": "https://web.csia.net.cn/newsinfo/11413075.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "人形机器人产业链上市公司加码技术研发",
+      "url": "https://web.csia.net.cn/newsinfo/11413067.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "在芯片上\"育\"出\"生物大脑\"",
+      "url": "https://web.csia.net.cn/newsinfo/11413071.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "民爆概念·军工",
+      "company": "",
+      "kind": "industry",
+      "source": "CBSW中爆网/中国爆破行业协会",
+      "site": "https://www.cbsw.cn",
+      "title": "2026年\"精细爆破\"东湖国际会议在江汉大学开幕",
+      "url": "https://www.cbsw.cn/news.do?newsId=139820",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "民爆概念·军工",
+      "company": "",
+      "kind": "industry",
+      "source": "CBSW中爆网/中国爆破行业协会",
+      "site": "https://www.cbsw.cn",
+      "title": "京港澳高速湖南段株耒扩容项目拆除12座跨线桥",
+      "url": "https://www.cbsw.cn/news.do?newsId=138971",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "民爆概念·军工",
+      "company": "",
+      "kind": "industry",
+      "source": "CBSW中爆网/中国爆破行业协会",
+      "site": "https://www.cbsw.cn",
+      "title": "盛景微电子雷管控制模块助力长江溪大桥成功爆破",
+      "url": "https://www.cbsw.cn/news.do?newsId=138061",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "民爆概念·军工",
+      "company": "",
+      "kind": "industry",
+      "source": "CEMTA中国爆破器材行业协会",
+      "site": "http://www.cemta.cn",
+      "title": "十部门联合发文 事关企业安全生产费用",
+      "url": "http://www.cemta.cn/form/detailed_publicinfo_new.jsp?PIIID=diSv7VB8MRex1XyNsJqNFM7bTZBB9xO9JRpfBsoI6B4",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "民爆概念·军工",
+      "company": "",
+      "kind": "industry",
+      "source": "CEMTA中国爆破器材行业协会",
+      "site": "http://www.cemta.cn",
+      "title": "中华人民共和国工业和信息化部公告（2026年第30号）",
+      "url": "http://www.cemta.cn/form/detailed_publicinfo_new.jsp?PIIID=U3PiRkrxFHQBk3Sr0HJ7O5ycNdFMZsm_bkVoYMtGgSM",
+      "time": "2026-11-17"
+    },
+    {
+      "theme": "民爆概念·军工",
+      "company": "",
+      "kind": "industry",
+      "source": "CEMTA中国爆破器材行业协会",
+      "site": "http://www.cemta.cn",
+      "title": "中华人民共和国工业和信息化部公告（2026年第29号）",
+      "url": "http://www.cemta.cn/form/detailed_publicinfo_new.jsp?PIIID=qWeR7T_QeFqpVlZdLaVeVCHDS4KI%218MbIj3lByqoqsU",
+      "time": "2026-11-17"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "纬德信息 688171",
+      "kind": "company",
+      "source": "纬德信息官网",
+      "site": "https://www.weide-gd.com",
+      "title": "【喜讯】纬德信息参股子公司纬德数字 \"基于模型在线化设计支撑的配网工程数字化平台\"产品发布",
+      "url": "https://www.weide-gd.com/show-132-231-1.html",
+      "time": "2024-02-29"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "纬德信息 688171",
+      "kind": "company",
+      "source": "纬德信息官网",
+      "site": "https://www.weide-gd.com",
+      "title": "【喜讯】纬德公司获得广州市隐形冠军称号",
+      "url": "https://www.weide-gd.com/show-132-229-1.html",
+      "time": "2023-10-18"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "纬德信息 688171",
+      "kind": "company",
+      "source": "纬德信息官网",
+      "site": "https://www.weide-gd.com",
+      "title": "【喜讯】纬德信息喜获广州市黄埔开发区2022年度瞪羚企业认定公示",
+      "url": "https://www.weide-gd.com/show-132-228-1.html",
+      "time": "2023-08-23"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证官网",
+      "site": "https://www.bjca.cn",
+      "title": "郑重声明",
+      "url": "https://www.bjca.cn/content/details_267_10097.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证官网",
+      "site": "https://www.bjca.cn",
+      "title": "数字认证密码算力平台入选金融信创优秀解决方案",
+      "url": "https://www.bjca.cn/content/details_271_6868.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证官网",
+      "site": "https://www.bjca.cn",
+      "title": "数字认证@2024CHINC︱让密码技术为医疗数据要素新质生产力赋能",
+      "url": "https://www.bjca.cn/content/details_267_6873.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "关于中船（邯郸）派瑞特种气体股份有限公司年产3383吨高纯硫化氢等电子气体建设项目环境影响评价征求公众意见的公告（第一次公示）",
+      "url": "https://www.pericsg.com/news_details/2.html",
+      "time": "2025-04-28"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船（邯郸）派瑞特种气体股份有限公司年经营500吨硅烷项目环境影响评价公示（第一次）",
+      "url": "https://www.pericsg.com/news_details/1.html",
+      "time": "2024-11-15"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "凝\"新\"聚力 逐梦青春——中船派瑞特气公司圆满完成2026年新员工入职系列活动",
+      "url": "https://www.pericsg.com/news_details/39.html",
+      "time": "2026-07-29"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "关于中船（邯郸）派瑞特种气体股份有限公司年产3383吨高纯硫化氢等电子气体建设项目环境影响评价征求公众意见的公告（第一次公示）",
+      "url": "https://www.pericsg.com/news_details/2.html",
+      "time": "2025-04-28"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船（邯郸）派瑞特种气体股份有限公司年经营500吨硅烷项目环境影响评价公示（第一次）",
+      "url": "https://www.pericsg.com/news_details/1.html",
+      "time": "2024-11-15"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "凝\"新\"聚力 逐梦青春——中船派瑞特气公司圆满完成2026年新员工入职系列活动",
+      "url": "https://www.pericsg.com/news_details/39.html",
+      "time": "2026-07-29"
+    },
+    {
+      "theme": "AI编程·人工智能应用",
+      "company": "科大国创 300520",
+      "kind": "company",
+      "source": "科大国创官网",
+      "site": "https://www.kdgcsoft.com",
+      "title": "科大国创AI应用服务商在行动系列报道（四）AI开启交通执法治超领域\"智治\"新篇",
+      "url": "https://www.kdgcsoft.com/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "AI编程·人工智能应用",
+      "company": "科大国创 300520",
+      "kind": "company",
+      "source": "科大国创官网",
+      "site": "https://www.kdgcsoft.com",
+      "title": "科大国创AI应用服务商在行动系列报道（三）AI\"硬控\"智慧电厂，\"巧调\"虚拟电厂",
+      "url": "https://www.kdgcsoft.com/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "AI编程·人工智能应用",
+      "company": "科大国创 300520",
+      "kind": "company",
+      "source": "科大国创官网",
+      "site": "https://www.kdgcsoft.com",
+      "title": "聚焦2026智慧发电生态创新大会：看科大国创如何以AI深耕智慧发电",
+      "url": "https://www.kdgcsoft.com/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "恒宝股份 002104",
+      "kind": "company",
+      "source": "恒宝股份官网",
+      "site": "https://www.hengbao.com",
+      "title": "2024.05.22 行迈自迩，踔厉奋发，恒宝再获2024ICMA依兰奖四大奖项，匠心独具闪耀全球！",
+      "url": "https://www.hengbao.com/#/news/view79",
+      "time": "2024-05-22"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "恒宝股份 002104",
+      "kind": "company",
+      "source": "恒宝股份官网",
+      "site": "https://www.hengbao.com",
+      "title": "2024.05.17 恒宝股份亮相迪拜2024 Seamless 展会",
+      "url": "https://www.hengbao.com/#/news/view78",
+      "time": "2024-05-17"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "恒宝股份 002104",
+      "kind": "company",
+      "source": "恒宝股份官网",
+      "site": "https://www.hengbao.com",
+      "title": "2024.04.18 聚焦数字人民币产业可持续发展，不断提升企业\"成长力\"",
+      "url": "https://www.hengbao.com/#/news/view77",
+      "time": "2024-04-18"
     }
   ]
-}
 }

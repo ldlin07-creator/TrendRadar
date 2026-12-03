@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-03 10:10",
-  "source": "通达信MCP(tdx_screener)不可用 E_DATA_UNAVAILABLE | WebSearch财联社/格隆汇/腾讯财经兜底",
+  "updated_at": "2026-12-03 15:00",
+  "source": "通达信MCP(tdx_screener)不可用 E_DATA_UNAUTH | 保留上轮数据",
   "items": [
     {
-      "title": "常山北明 涨停（华为昇腾概念.6连板.DeepSeek开源昇腾推理代码）",
+      "title": "迪尔化工 涨停（化工.30CM涨停.北交所）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,000158.html",
+      "url": "https://guba.eastmoney.com/list,920304.html",
       "source": "通达信涨停",
       "rank": 1
     },
     {
-      "title": "荣联科技 涨停（华为昇腾概念.10天7板）",
+      "title": "常山北明 涨停（华为昇腾概念.6连板.DeepSeek开源昇腾推理代码）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,002642.html",
+      "url": "https://guba.eastmoney.com/list,000158.html",
       "source": "通达信涨停",
       "rank": 2
     },
@@ -24,191 +24,191 @@
       "rank": 3
     },
     {
-      "title": "广电运通 涨停（华为昇腾概念）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,002152.html",
-      "source": "通达信涨停",
-      "rank": 4
-    },
-    {
-      "title": "东华软件 涨停（华为昇腾概念.5天3板）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,002065.html",
-      "source": "通达信涨停",
-      "rank": 5
-    },
-    {
-      "title": "格尔软件 涨停（华为昇腾概念.4天3板）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,603232.html",
-      "source": "通达信涨停",
-      "rank": 6
-    },
-    {
-      "title": "华映科技 涨停（华为昇腾概念.2连板）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,000536.html",
-      "source": "通达信涨停",
-      "rank": 7
-    },
-    {
-      "title": "先锋电子 涨停（华为昇腾概念.2连板）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,002767.html",
-      "source": "通达信涨停",
-      "rank": 8
-    },
-    {
-      "title": "创意信息 涨停（华为昇腾+网络安全.双题材.20CM涨停）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,300366.html",
-      "source": "通达信涨停",
-      "rank": 9
-    },
-    {
-      "title": "数字政通 涨停（华为昇腾概念）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,300075.html",
-      "source": "通达信涨停",
-      "rank": 10
-    },
-    {
-      "title": "四川长虹 涨停（华为昇腾概念）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,600839.html",
-      "source": "通达信涨停",
-      "rank": 11
-    },
-    {
-      "title": "晓程科技 涨停（华为昇腾概念）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,301310.html",
-      "source": "通达信涨停",
-      "rank": 12
-    },
-    {
-      "title": "天润科技 涨停（华为昇腾+商业航天）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,301326.html",
-      "source": "通达信涨停",
-      "rank": 13
-    },
-    {
-      "title": "拓维信息 涨停（华为昇腾概念）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,002261.html",
-      "source": "通达信涨停",
-      "rank": 14
-    },
-    {
-      "title": "正丹股份 涨停（化工新材料.20CM涨停）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,300641.html",
-      "source": "通达信涨停",
-      "rank": 15
-    },
-    {
-      "title": "长华化学 涨停（化工央企重组.20CM涨停）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,301518.html",
-      "source": "通达信涨停",
-      "rank": 16
-    },
-    {
-      "title": "联盛化学 涨停（化工央企重组.20CM涨停）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,301212.html",
-      "source": "通达信涨停",
-      "rank": 17
-    },
-    {
       "title": "江南化工 涨停（中国特种化工集团.央企重组）",
       "pub": "2026-12-03",
       "url": "https://guba.eastmoney.com/list,002226.html",
       "source": "通达信涨停",
-      "rank": 18
+      "rank": 4
     },
     {
       "title": "北化股份 涨停（中国特种化工集团.央企重组）",
       "pub": "2026-12-03",
       "url": "https://guba.eastmoney.com/list,002246.html",
       "source": "通达信涨停",
-      "rank": 19
+      "rank": 5
+    },
+    {
+      "title": "正丹股份 涨停（化工新材料.20CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,300641.html",
+      "source": "通达信涨停",
+      "rank": 6
+    },
+    {
+      "title": "长华化学 涨停（化工央企重组.20CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,301518.html",
+      "source": "通达信涨停",
+      "rank": 7
+    },
+    {
+      "title": "联盛化学 涨停（化工央企重组.20CM涨停）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,301212.html",
+      "source": "通达信涨停",
+      "rank": 8
+    },
+    {
+      "title": "中盐化工 涨停（液氯概念.化工涨价）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600328.html",
+      "source": "通达信涨停",
+      "rank": 9
+    },
+    {
+      "title": "昊华科技 涨停（氦气/工业气体.特种化工）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600378.html",
+      "source": "通达信涨停",
+      "rank": 10
+    },
+    {
+      "title": "六国化工 涨停（化工涨价）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600470.html",
+      "source": "通达信涨停",
+      "rank": 11
+    },
+    {
+      "title": "中化国际 涨停（化工涨价）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600500.html",
+      "source": "通达信涨停",
+      "rank": 12
+    },
+    {
+      "title": "金牛化工 涨停（化工涨价）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600722.html",
+      "source": "通达信涨停",
+      "rank": 13
     },
     {
       "title": "滨化股份 涨停（化工央企重组）",
       "pub": "2026-12-03",
       "url": "https://guba.eastmoney.com/list,601678.html",
       "source": "通达信涨停",
-      "rank": 20
+      "rank": 14
     },
     {
-      "title": "兰石重装 涨停（可控核聚变.EU核聚变战略）",
+      "title": "联创电子 涨停（智能驾驶.华为昇腾）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,603169.html",
+      "url": "https://guba.eastmoney.com/list,002036.html",
       "source": "通达信涨停",
-      "rank": 21
+      "rank": 15
     },
     {
-      "title": "中洲特材 涨停（可控核聚变）",
+      "title": "合众思壮 涨停（智能驾驶.华为昇腾）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,002406.html",
+      "url": "https://guba.eastmoney.com/list,002383.html",
       "source": "通达信涨停",
-      "rank": 22
+      "rank": 16
     },
     {
-      "title": "久盛电气 涨停（可控核聚变）",
+      "title": "启明信息 涨停（智能驾驶.华为昇腾）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,002579.html",
+      "url": "https://guba.eastmoney.com/list,002232.html",
       "source": "通达信涨停",
-      "rank": 23
+      "rank": 17
     },
     {
-      "title": "锡装股份 涨停（可控核聚变）",
+      "title": "紫竹高科 涨停（固态电池.北京绿色低碳方案）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,603578.html",
+      "url": "https://guba.eastmoney.com/list,002058.html",
       "source": "通达信涨停",
-      "rank": 24
-    },
-    {
-      "title": "迪尔化工 涨停（化工.30CM涨停）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,920304.html",
-      "source": "通达信涨停",
-      "rank": 25
-    },
-    {
-      "title": "沃尔德 涨停（培育钻石）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,688177.html",
-      "source": "通达信涨停",
-      "rank": 26
-    },
-    {
-      "title": "中兵红箭 涨停（军工.中兵系）",
-      "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,000548.html",
-      "source": "通达信涨停",
-      "rank": 27
+      "rank": 18
     },
     {
       "title": "国机精工 涨停（机器人.减速器）",
       "pub": "2026-12-03",
       "url": "https://guba.eastmoney.com/list,002046.html",
       "source": "通达信涨停",
+      "rank": 19
+    },
+    {
+      "title": "格尔软件 涨停（华为昇腾概念.4天3板）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603232.html",
+      "source": "通达信涨停",
+      "rank": 20
+    },
+    {
+      "title": "浪潮软件 涨停（算力服务器.华为昇腾）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,600756.html",
+      "source": "通达信涨停",
+      "rank": 21
+    },
+    {
+      "title": "捷昌驱动 涨停（机器人.执行器）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603583.html",
+      "source": "通达信涨停",
+      "rank": 22
+    },
+    {
+      "title": "泰晶科技 涨停（石英晶体.可穿戴设备）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603738.html",
+      "source": "通达信涨停",
+      "rank": 23
+    },
+    {
+      "title": "国泰集团 涨停（商贸零售）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,603977.html",
+      "source": "通达信涨停",
+      "rank": 24
+    },
+    {
+      "title": "罗曼股份 涨停（纺织服装）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,605289.html",
+      "source": "通达信涨停",
+      "rank": 25
+    },
+    {
+      "title": "荣丰控股 涨停（化工.央企重组预期）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,000668.html",
+      "source": "通达信涨停",
+      "rank": 26
+    },
+    {
+      "title": "供销大集 涨停（供销社概念）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,000564.html",
+      "source": "通达信涨停",
+      "rank": 27
+    },
+    {
+      "title": "华映科技 涨停（华为昇腾概念.2连板）",
+      "pub": "2026-12-03",
+      "url": "https://guba.eastmoney.com/list,000536.html",
+      "source": "通达信涨停",
       "rank": 28
     },
     {
-      "title": "黄河旋风 涨停（超硬材料.培育钻石）",
+      "title": "易普力 涨停（新材料.化工）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,600172.html",
+      "url": "https://guba.eastmoney.com/list,002096.html",
       "source": "通达信涨停",
       "rank": 29
     },
     {
-      "title": "康普化学 涨停（化工涨价.超16%）",
+      "title": "保利联合 涨停（化工央企重组）",
       "pub": "2026-12-03",
-      "url": "https://guba.eastmoney.com/list,603638.html",
+      "url": "https://guba.eastmoney.com/list,002037.html",
       "source": "通达信涨停",
       "rank": 30
     }
