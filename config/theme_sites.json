@@ -1,7 +1,7 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-03 15:30",
+  "updated_at": "2026-12-03 16:00",
   "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加",
   "items": [
     {
@@ -7073,6 +7073,256 @@
       "title": "2024.04.18 聚焦数字人民币产业可持续发展，不断提升企业\"成长力\"",
       "url": "https://www.hengbao.com/#/news/view77",
       "time": "2024-04-18"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com",
+      "title": "Sparrow Quantum Demonstrates Deterministic Spin–Photon Entanglement Above 90% Fidelity Across All Key Device Metrics",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-demonstrates-deterministic-spin-photon-entanglement-above-90-fidelity-across-all-key-device-metrics/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com",
+      "title": "Sparrow Quantum and Welinq Partner to Integrate Photonic Processors into Multi-Platform Quantum Clusters",
+      "url": "https://quantumcomputingreport.com/sparrow-quantum-and-welinq-partner-to-integrate-photonic-processors-into-multi-platform-quantum-clusters/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com",
+      "title": "Welinq Benchmarks Fault-Tolerant Distributed Lattice Surgery and 10x Faster GPU Error Sampling with NVIDIA CUDA-Q",
+      "url": "https://quantumcomputingreport.com/welinq-benchmarks-fault-tolerant-distributed-lattice-surgery-and-10x-faster-gpu-error-sampling-with-nvidia-cuda-q/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com",
+      "title": "Quantinuum Demonstrates Real-Time GPU-Decoded Universal Fault-Tolerant Computation on 98-Qubit Helios Processor",
+      "url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com",
+      "title": "Haiqu Launches Orqid Toolkit and Open QECX Exchange Standard for Early Fault-Tolerant Quantum Applications Research",
+      "url": "https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research/",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantum-info.com",
+      "title": "国盾参与4项量子密钥分发（QKD）网络协议相关标准，并牵头其中一项",
+      "url": "https://www.quantum-info.com/News/qy/2026nian/2026/1120/975.html",
+      "time": "2026-10-21"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantum-info.com",
+      "title": "国盾量子获合创场景大赛获一等奖与场景解决方案人气奖",
+      "url": "https://www.quantum-info.com/News/qy/2026nian/2026/1023/973.html",
+      "time": "2026-09-23"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantum-info.com",
+      "title": "合肥国盾量子入选星火科技馆试点名单",
+      "url": "https://www.quantum-info.com/News/qy/2026nian/2026/1023/972.html",
+      "time": "2026-09-17"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "山石网科 688030",
+      "kind": "company",
+      "source": "山石网科官网",
+      "site": "https://www.hillstonenet.com.cn",
+      "title": "党建引领，“E” 路同行｜山石网科受邀出席2026苏州市MCN产业发展会议",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxMDE4MTAzMQ%3D%3D&mid=2661309721&idx=1&sn=6531300976f87983a581d56ada509c43&chksm=8000bdd1b77734c74eb5cb045033a04453347d3a7507414a40b35fae8d2fa23b758598f37e63#rd",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "山石网科 688030",
+      "kind": "company",
+      "source": "山石网科官网",
+      "site": "https://www.hillstonenet.com.cn",
+      "title": "山石网科亮相“金融信创·AI安全”主题研讨会，分享双A战略与金融信创实践",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxMDE4MTAzMQ%3D%3D&mid=2661309677&idx=1&sn=fda3685d448247471ad734a69228fb58&chksm=8000bc25b7773533d99ce648b431ed98bbaee913f0ccdafd944094fbce0a5c2200b1f8d0028c#rd",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "山石网科 688030",
+      "kind": "company",
+      "source": "山石网科官网",
+      "site": "https://www.hillstonenet.com.cn",
+      "title": "从芯片到数据｜山石网科亮相2026电力行业信息化年会",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxMDE4MTAzMQ%3D%3D&mid=2661309659&idx=1&sn=d08e6b7bf72c524977c2bb360ab49b32&chksm=8000bc13b7773505b0f1808507cc294be5d96c3fe233b51d84bda4d00d4491f372d6e6de1955#rd",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船派瑞特种气体（呼和浩特）有限公司高纯电子气体项目（一期） 环境影响评价公众参与第一次公告",
+      "url": "https://www.pericsg.com/news/69.html",
+      "time": "2024-02-23"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船派瑞特种气体（呼和浩特）有限公司高纯电子气体项目（一期）环境影响评价征求意见稿公示",
+      "url": "https://www.pericsg.com/news/70.html",
+      "time": "2024-03-27"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "划重点 | 一图读懂中船集团2026年半年工作会报告",
+      "url": "https://www.pericsg.com/news_details/56.html",
+      "time": "2026-07-25"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船集团召开2026年半年工作会暨“十五五”发展规划发布会",
+      "url": "https://www.pericsg.com/news_details/55.html",
+      "time": "2026-07-25"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船派瑞特气公司召开2026年半年工作会",
+      "url": "https://www.pericsg.com/news_details/40.html",
+      "time": "2026-07-24"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "喜报！中船派瑞特气公司肥乡分公司党支部获评“中央企业先进基层党组织”",
+      "url": "https://www.pericsg.com/news_details/41.html",
+      "time": "2026-07-16"
+    },
+    {
+      "theme": "电子特气·半导体材料",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "喜报！公司获评国务院国资委2025年度“双百企业”改革成效“标杆”评价",
+      "url": "https://www.pericsg.com/news_details/57.html",
+      "time": "2026-07-03"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船派瑞特种气体（呼和浩特）有限公司高纯电子气体项目（一期） 环境影响评价公众参与第一次公告",
+      "url": "https://www.pericsg.com/news/69.html",
+      "time": "2024-02-23"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船派瑞特种气体（呼和浩特）有限公司高纯电子气体项目（一期）环境影响评价征求意见稿公示",
+      "url": "https://www.pericsg.com/news/70.html",
+      "time": "2024-03-27"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "划重点 | 一图读懂中船集团2026年半年工作会报告",
+      "url": "https://www.pericsg.com/news_details/56.html",
+      "time": "2026-07-25"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船集团召开2026年半年工作会暨“十五五”发展规划发布会",
+      "url": "https://www.pericsg.com/news_details/55.html",
+      "time": "2026-07-25"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "中船派瑞特气公司召开2026年半年工作会",
+      "url": "https://www.pericsg.com/news_details/40.html",
+      "time": "2026-07-24"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "喜报！中船派瑞特气公司肥乡分公司党支部获评“中央企业先进基层党组织”",
+      "url": "https://www.pericsg.com/news_details/41.html",
+      "time": "2026-07-16"
+    },
+    {
+      "theme": "氦气·稀缺资源",
+      "company": "中船派瑞 688146",
+      "kind": "company",
+      "source": "中船派瑞官网",
+      "site": "https://www.pericsg.com",
+      "title": "喜报！公司获评国务院国资委2025年度“双百企业”改革成效“标杆”评价",
+      "url": "https://www.pericsg.com/news_details/57.html",
+      "time": "2026-07-03"
     }
   ]
 }

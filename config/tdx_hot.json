@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 15:00",
-  "source": "通达信MCP(tdx_screener)不可用 E_DATA_UNAUTH | 保留上轮数据",
+  "updated_at": "2026-12-03 16:00",
+  "source": "TR热点多源抓取(jiuyan_hot_theme.py --multi-source) | 通达信涨停30条 | 通达信MCP(tdx_screener)不可用 E_DATA_UNAUTH",
   "items": [
     {
       "title": "迪尔化工 涨停（化工.30CM涨停.北交所）",
