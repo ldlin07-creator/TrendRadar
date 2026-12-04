@@ -1,34 +1,13 @@
 {
-  "updated_at": "2026-12-04 13:06:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点2026-12-04 10:51:16-13:00:17窗口(间隔129分，早于2小时被夹到2小时) | 返回4条",
+  "updated_at": "2026-12-04 16:15:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点2026-12-04 15:21:30-16:15:00窗口(间隔54分) | 返回1条",
   "items": [
     {
-      "title": "午评：主要指数放量回调 白酒、农业板块涨幅居前",
-      "pub": "2026-12-04 11:52:37",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553617405264912384/1",
+      "title": "收评：三大指数集体调整 白酒、银行板块逆市上涨",
+      "pub": "2026-12-04 15:25:21",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553667922309521408/1",
       "source": "新华财经",
       "rank": 1
-    },
-    {
-      "title": "AI涨价与资本开支减速将长期共存 需关注产业核心变量验证结果",
-      "pub": "2026-12-04 11:21:29",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553608583183966208/1",
-      "source": "新华财经",
-      "rank": 2
-    },
-    {
-      "title": "美元指数刷新21个月高点 印尼卢比与菲律宾比索双双跌至历史低位",
-      "pub": "2026-12-04 11:16:44",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553608926324187136/1",
-      "source": "新华财经",
-      "rank": 3
-    },
-    {
-      "title": "把脉趋势、指向未来 2026新华指数博鳌生态伙伴大会在琼举办",
-      "pub": "2026-12-04 10:19:20",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553587909564129280/1",
-      "source": "新华财经",
-      "rank": 4
     }
   ]
 }
