@@ -1,5 +1,20 @@
 {
-  "updated_at": "2026-12-04 11:09:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点10:31:45-11:09:00窗口(间隔37分) | 返回空数组",
-  "items": []
+  "updated_at": "2026-12-04 12:07:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点11:09:00-12:06:00窗口(间隔57分) | 返回2条",
+  "items": [
+    {
+      "title": "AI涨价与资本开支减速将长期共存 需关注产业核心变量验证结果",
+      "pub": "2026-12-04 11:21:29",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553608583183966208/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "美元指数刷新21个月高点 印尼卢比与菲律宾比索双双跌至历史低位",
+      "pub": "2026-12-04 11:16:44",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553608926324187136/1",
+      "source": "新华财经",
+      "rank": 2
+    }
+  ]
 }

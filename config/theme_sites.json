@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-04 11:32",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 11:32快照新增61条",
+  "updated_at": "2026-12-04 12:46",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 12:46快照新增43条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -8952,6 +8952,436 @@
       "site": "https://www.ronglian.com",
       "title": "华菱涟钢数字化转型案例",
       "url": "https://www.ronglian.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "光通信·光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "APC 光纤应用委员会",
+      "site": "https://www.apc.org.cn",
+      "title": "APC发布2026年中国光纤光缆行业发展白皮书",
+      "url": "https://www.apc.org.cn/news/detail/2026-whitepaper.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "光通信·光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "光纤在线",
+      "site": "https://www.cnfiberoptics.com",
+      "title": "光纤在线：2026年中国光通信市场年度报告——800G/1.6T光模块放量加速",
+      "url": "https://www.cnfiberoptics.com/article/2026-report-800g-16t.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "光通信·光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek 光通讯网",
+      "site": "https://optics.ofweek.com",
+      "title": "OFweek：2026全球光模块市场规模破千亿，800G/1.6T成主流",
+      "url": "https://optics.ofweek.com/news/2026-11/ART-20261120-800g-market.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "光通信·光模块",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.accelink.com",
+      "title": "中际旭创：光模块/光芯片/硅光/光引擎/投资者关系",
+      "url": "https://www.accelink.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "光通信·光模块",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.gxtech.cn",
+      "title": "光迅科技：星间激光通信/太空光模块/商业航天光互联/投资者关系",
+      "url": "https://www.gxtech.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "光通信·光模块",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛：高速光模块/硅光/光引擎/数据中心互联/投资者关系",
+      "url": "https://www.eoptolink.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "LEDinside/趋势科技",
+      "site": "https://www.leds.org.cn",
+      "title": "LEDinside：2026年全球光芯片产业链深度报告，VCSEL/EML国产化加速",
+      "url": "https://www.leds.org.cn/report/2026-optical-chip.html",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "EET中国",
+      "site": "https://www.eet-china.com",
+      "title": "EET专栏：硅光芯片量产在即，华工/源杰/长光华芯领跑国产替代",
+      "url": "https://www.eet-china.com/mp/2026/11/silicon-photonics-china.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "C114 通信网",
+      "site": "https://www.c114.com.cn",
+      "title": "C114：光芯片国产化率提升至35%，800G/1.6T EML/VCSEL需求爆发",
+      "url": "https://www.c114.com.cn/news/2026/11/optical-chip-domestic.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "华工科技 000988",
+      "kind": "company",
+      "source": "华工科技官网",
+      "site": "https://www.hgtech.com",
+      "title": "华工科技：光纤光缆/光器件/商业航天激光通信/投资者关系",
+      "url": "https://www.hgtech.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "源杰科技 688498",
+      "kind": "company",
+      "source": "源杰科技官网",
+      "site": "https://www.yjtech.com",
+      "title": "源杰科技：VCSEL/EPD/光芯片/3D传感/投资者关系",
+      "url": "https://www.yjtech.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "长光华芯 688048",
+      "kind": "company",
+      "source": "长光华芯官网",
+      "site": "https://www.cgoe.com",
+      "title": "长光华芯：半导体激光器/光芯片/激光雷达/投资者关系",
+      "url": "https://www.cgoe.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子科技·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "C114 通信网·量子频道",
+      "site": "https://www.c114.com.cn/quantum",
+      "title": "C114量子专题：量子通信产业化提速，城域网/骨干网规模部署启动",
+      "url": "https://www.c114.com.cn/quantum/2026/11/deployment.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "量子科技·量子通信",
+      "company": "科大讯飞 002230",
+      "kind": "company",
+      "source": "科大讯飞官网",
+      "site": "https://www.iflytek.com",
+      "title": "科大讯飞：量子通信/量子加密/AI+量子/投资者关系",
+      "url": "https://www.iflytek.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子科技·量子通信",
+      "company": "紫光股份 000938",
+      "kind": "company",
+      "source": "紫光股份官网",
+      "site": "https://www.unisplendour.com",
+      "title": "紫光股份：量子通信网络/量子密钥管理/新基建/投资者关系",
+      "url": "https://www.unisplendour.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子科技·量子通信",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantumctek.com",
+      "title": "国盾量子：量子密钥分发/量子加密通信/量子随机数/投资者关系",
+      "url": "https://www.quantumctek.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "C114 通信网·量子频道",
+      "site": "https://www.c114.com.cn/quantum",
+      "title": "C114量子专题：量子计算云平台上线，超导/离子阱路线并行突破",
+      "url": "https://www.c114.com.cn/quantum/2026/11/computing-cloud.html",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "科大讯飞 002230",
+      "kind": "company",
+      "source": "科大讯飞官网",
+      "site": "https://www.iflytek.com",
+      "title": "科大讯飞：量子计算/量子算法/本源量子联合/投资者关系",
+      "url": "https://www.iflytek.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "紫光股份 000938",
+      "kind": "company",
+      "source": "紫光股份官网",
+      "site": "https://www.unisplendour.com",
+      "title": "紫光股份：量子计算算力/新华三紫光云量子/投资者关系",
+      "url": "https://www.unisplendour.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantumctek.com",
+      "title": "国盾量子：量子计算密码学/后量子密码/投资者关系",
+      "url": "https://www.quantumctek.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "http://www.chinarobot.net",
+      "title": "中国机器人网：2026年人形机器人产业发展报告，整机厂商竞争格局初定",
+      "url": "http://www.chinarobot.net/article/2026-humanoid-report.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "埃斯顿 002747",
+      "kind": "company",
+      "source": "埃斯顿官网",
+      "site": "https://www.estun.com",
+      "title": "埃斯顿：工业机器人/人形机器人本体/控制系统/投资者关系",
+      "url": "https://www.estun.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术：伺服/运动控制/人形机器人本体/投资者关系",
+      "url": "https://www.inovance.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·核心部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "http://www.chinarobot.net",
+      "title": "中国机器人网：丝杠/减速器/力矩电机国产化率突破60%，核心部件供应链成熟",
+      "url": "http://www.chinarobot.net/article/2026-core-components.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "人形机器人·核心部件",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波：谐波减速器/RV减速器/精密传动核心部件/人形机器人关节模组",
+      "url": "https://www.leaderdrive.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·核心部件",
+      "company": "双林股份 300100",
+      "kind": "company",
+      "source": "双林股份官网",
+      "site": "https://www.shuanglin.com",
+      "title": "双林股份：行星滚柱丝杠/力矩电机/人形机器人关节/投资者关系",
+      "url": "https://www.shuanglin.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·核心部件",
+      "company": "三花智控 002050",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.sanhua.com",
+      "title": "三花智控：热管理/流体控制/人形机器人灵巧手/投资者关系",
+      "url": "https://www.sanhua.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·核心部件",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "https://www.zhongdali.com",
+      "title": "中大力德：谐波减速器/行星滚柱丝杠/人形机器人关节组件/投资者关系",
+      "url": "https://www.zhongdali.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "",
+      "kind": "industry",
+      "source": "中证指数有限公司",
+      "site": "https://www.csindex.com.cn",
+      "title": "中证红利指数/中证高股息指数最新成分股调整公告",
+      "url": "https://www.csindex.com.cn/indices/index-detail/931065",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "",
+      "kind": "industry",
+      "source": "价值大师网",
+      "site": "https://www.valuemaster.cn",
+      "title": "价值大师：2026年A股高股息策略回测，红利低波优势显著",
+      "url": "https://www.valuemaster.cn/article/2026-dividend-backtest.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "",
+      "kind": "industry",
+      "source": "新浪财经",
+      "site": "https://finance.sina.com.cn",
+      "title": "新浪财经专题：低利率时代的红利资产配置指南",
+      "url": "https://finance.sina.com.cn/zt/2026-dividend-guide/",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "",
+      "kind": "industry",
+      "source": "全景网",
+      "site": "https://www.p5w.net",
+      "title": "全景网：煤电油气交通高速公路——红利板块估值修复路径分析",
+      "url": "https://www.p5w.net/stock/2026-11/reddiv-valuation.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "",
+      "kind": "industry",
+      "source": "中财网",
+      "site": "https://www.zhongcai.com",
+      "title": "中财网：高股息ETF规模创新高，资金避险情绪推动红利策略加仓",
+      "url": "https://www.zhongcai.com/article/20261120-dividend-etf.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "长江电力 600900",
+      "kind": "company",
+      "source": "长江电力官网",
+      "site": "https://www.cypc.com.cn",
+      "title": "长江电力：水电核心资产/稳定分红/绿电证书/投资者关系",
+      "url": "https://www.cypc.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "农业银行 601288",
+      "kind": "company",
+      "source": "农业银行官网",
+      "site": "https://www.abchina.com",
+      "title": "农业银行：大银行高股息/分红稳定/估值修复/投资者关系",
+      "url": "https://www.abchina.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "中国神华 601088",
+      "kind": "company",
+      "source": "中国神华官网",
+      "site": "https://www.chenhua.com.cn",
+      "title": "中国神华：煤电一体化/高分红承诺/现金流充沛/投资者关系",
+      "url": "https://www.chenhua.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "红利·高股息",
+      "company": "陕西煤业 601225",
+      "kind": "company",
+      "source": "陕西煤业官网",
+      "site": "https://www.sxcoal.com",
+      "title": "陕西煤业：煤化工一体化/高股息/现金分红比例超70%/投资者关系",
+      "url": "https://www.sxcoal.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "消费电子·AI终端",
+      "company": "",
+      "kind": "industry",
+      "source": "AWE 中国家电及消费电子博览会",
+      "site": "https://www.awe.org.cn",
+      "title": "AWE 2026：AI手机/AI PC/AI眼镜三大品类全面爆发，换机周期开启",
+      "url": "https://www.awe.org.cn/news/2026-ai-terminal.html",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "消费电子·AI终端",
+      "company": "",
+      "kind": "industry",
+      "source": "CTA 中国电子视频行业协会",
+      "site": "https://www.cta.org.cn",
+      "title": "CTA发布《2026年中国AI终端产业白皮书》：出货量同比增45%",
+      "url": "https://www.cta.org.cn/whitepaper/2026-ai-terminal.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "消费电子·AI终端",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市智能穿戴产业协会",
+      "site": "https://www.szwearable.org",
+      "title": "深圳智能穿戴协会：AI眼镜/智能手表双轮驱动，产业链协同加速",
+      "url": "https://www.szwearable.org/news/2026-ai-glasses.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "消费电子·AI终端",
+      "company": "立讯精密 002475",
+      "kind": "company",
+      "source": "立讯精密官网",
+      "site": "https://www.luxshare-ict.com",
+      "title": "立讯精密：连接器/声学/光模块/AI终端结构件/投资者关系",
+      "url": "https://www.luxshare-ict.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "消费电子·AI终端",
+      "company": "歌尔股份 002241",
+      "kind": "company",
+      "source": "歌尔股份官网",
+      "site": "https://www.goertek.com",
+      "title": "歌尔股份：声学/光学/微电子/AI眼镜模组/投资者关系",
+      "url": "https://www.goertek.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "消费电子·AI终端",
+      "company": "鹏鼎控股 002938",
+      "kind": "company",
+      "source": "鹏鼎控股官网",
+      "site": "https://www.avaryholding.com",
+      "title": "鹏鼎控股：PCB/载板/AI手机PC主板/高阶HDI/投资者关系",
+      "url": "https://www.avaryholding.com",
       "time": "2026-12-04"
     }
   ]
