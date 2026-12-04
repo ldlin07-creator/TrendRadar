@@ -1,146 +1,206 @@
 {
-  "updated_at": "2026-12-04 09:38",
-  "source": "WebSearch(财联社/中证网/腾讯新闻) | 通达信MCP(tdx_screener)不可用 E_DATA_UNAVAILABLE | 2026-12-04早盘涨停",
+  "updated_at": "2026-12-04 10:15",
+  "source": "WebSearch补全(通达信MCP不可用 E_DATA_UNAVAILABLE) | 查询日期2026-12-04 | 涨停股汇总来自概念板块表+财联社/新浪/证券网实时报道",
   "items": [
     {
-      "title": "三未信安 涨停（量子通信.20CM涨停.八大科技巨头呼吁抗量子密码）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,688489.html",
-      "source": "通达信涨停",
-      "rank": 1
+      "code": "300367.SZ",
+      "name": "格尔软件",
+      "pct_change": 9.99,
+      "limit_up_type": "5天4板",
+      "concepts": ["量子科技", "网络安全", "抗量子密码", "TMT"],
+      "note": "量子网安情绪核心龙头"
     },
     {
-      "title": "格尔软件 涨停（网络安全/量子科技.5天4板.抗量子密码催化）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,603232.html",
-      "source": "通达信涨停",
-      "rank": 2
+      "code": "003029.SZ",
+      "name": "吉大正元",
+      "pct_change": 10.00,
+      "limit_up_type": "5天4板",
+      "concepts": ["量子科技", "网络安全", "电子签名", "数据要素", "CIPS", "DeepSeek", "东数西算"],
+      "note": "量子+数据要素双主线 龙头"
     },
     {
-      "title": "吉大正元 涨停（电子签名/量子/数据要素.5天4板.抗量子密码）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,003029.html",
-      "source": "通达信涨停",
-      "rank": 3
+      "code": "688709.SH",
+      "name": "成都华微",
+      "pct_change": 20.02,
+      "limit_up_type": "20cm涨停",
+      "concepts": ["量子通信", "AI算力芯片", "MCU芯片", "东数西算", "TMT"],
+      "note": "量子通信+国产算力双题材 领涨"
     },
     {
-      "title": "神州信息 涨停（网络安全/量子科技.一字涨停）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000555.html",
-      "source": "通达信涨停",
-      "rank": 4
+      "code": "688262.SH",
+      "name": "国芯科技",
+      "pct_change": 20.01,
+      "limit_up_type": "20cm涨停",
+      "concepts": ["CPU概念", "量子计算", "国产算力", "半导体"],
+      "note": "CPU+量子计算双题材 20cm涨停"
     },
     {
-      "title": "电科网安 涨停（网络安全/量子科技.涨停）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002268.html",
-      "source": "通达信涨停",
-      "rank": 5
+      "code": "002268.SZ",
+      "name": "电科网安",
+      "pct_change": 10.02,
+      "limit_up_type": "涨停",
+      "concepts": ["量子科技", "网络安全", "5G概念", "EDR", "IPV6", "VPN", "数据要素", "TMT"],
+      "note": "军工网安+数据要素"
     },
     {
-      "title": "大唐电信 涨停（量子通信/网络安全.一字涨停）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600198.html",
-      "source": "通达信涨停",
-      "rank": 6
+      "code": "000555.SZ",
+      "name": "神州信息",
+      "pct_change": 9.97,
+      "limit_up_type": "涨停",
+      "concepts": ["量子科技", "网络安全", "5G概念", "CIPS", "DeepSeek", "ERP", "TMT", "数据要素"],
+      "note": "数据要素+量子网安"
     },
     {
-      "title": "恒宝股份 涨停（稳定币/金融科技.数字货币政策预期）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002104.html",
-      "source": "通达信涨停",
-      "rank": 7
+      "code": "600198.SH",
+      "name": "大唐电信",
+      "pct_change": 10.03,
+      "limit_up_type": "涨停",
+      "concepts": ["量子通信", "5G概念", "IPV6", "MCU芯片", "TMT", "昨日连板"],
+      "note": "量子通信龙头 连板"
     },
     {
-      "title": "江南化工 涨停（中国特化集团概念.央企重组）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002226.html",
-      "source": "通达信涨停",
-      "rank": 8
+      "code": "300570.SZ",
+      "name": "太辰光",
+      "pct_change": 13.73,
+      "limit_up_type": "大涨非涨停",
+      "concepts": ["CPO", "光模块", "博通概念", "800G", "1.6T", "PCB", "昨日高换手"],
+      "note": "CPO光模块核心 博通概念"
     },
     {
-      "title": "北化股份 涨停（防护服/应急物资.量比33.8居首）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002246.html",
-      "source": "通达信涨停",
-      "rank": 9
+      "code": "603893.SH",
+      "name": "瑞芯微",
+      "pct_change": 7.46,
+      "limit_up_type": "大涨非涨停",
+      "concepts": ["AI算力芯片", "MCU芯片", "智能电视", "OpenClaw", "TMT"],
+      "note": "国产AI算力芯片龙头"
     },
     {
-      "title": "上海贝岭 涨停（集成电路/半导体）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600171.html",
-      "source": "通达信涨停",
-      "rank": 10
+      "code": "000066.SZ",
+      "name": "中国长城",
+      "pct_change": 10.02,
+      "limit_up_type": "涨停",
+      "concepts": ["AIPC", "AI算力芯片", "CPU概念", "ChatGPT", "DeepSeek", "Gemini", "MCU", "TMT", "MSCI", "5G"],
+      "note": "华为算力+AIPC+多题材共振"
     },
     {
-      "title": "浙江东方 涨停（传媒/数字货币）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600120.html",
-      "source": "通达信涨停",
-      "rank": 11
+      "code": "603956.SH",
+      "name": "威派格",
+      "pct_change": 10.00,
+      "limit_up_type": "涨停",
+      "concepts": ["DeepSeek", "PCB概念", "数据要素"],
+      "note": "PCB+数据要素+DeepSeek"
     },
     {
-      "title": "四通股份 涨停（通信/数据要素）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,603838.html",
-      "source": "通达信涨停",
-      "rank": 12
+      "code": "002213.SZ",
+      "name": "大为股份",
+      "pct_change": 10.00,
+      "limit_up_type": "涨停",
+      "concepts": ["PCB概念", "TMT"],
+      "note": "PCB概念涨停"
     },
     {
-      "title": "长华集团 涨停（化工/央企重组预期）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,605018.html",
-      "source": "通达信涨停",
-      "rank": 13
+      "code": "002708.SZ",
+      "name": "光洋股份",
+      "pct_change": 10.00,
+      "limit_up_type": "涨停",
+      "concepts": ["PCB概念"],
+      "note": "PCB概念涨停"
     },
     {
-      "title": "罗曼股份 涨停（纺织服装/消费复苏）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,605289.html",
-      "source": "通达信涨停",
-      "rank": 14
+      "code": "002104.SZ",
+      "name": "恒宝股份",
+      "pct_change": 10.03,
+      "limit_up_type": "涨停",
+      "concepts": ["稳定币概念", "RWA", "5G概念", "ChatGPT", "ETC", "TMT"],
+      "note": "金融科技/稳定币龙头"
     },
     {
-      "title": "长虹美菱 涨停（白色家电/消费复苏）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000521.html",
-      "source": "通达信涨停",
-      "rank": 15
+      "code": "002226.SZ",
+      "name": "江南化工",
+      "pct_change": 10.03,
+      "limit_up_type": "涨停",
+      "concepts": ["中国特化集团", "AI语料", "ChatGPT", "Gemini多模态"],
+      "note": "央企重组 中国特化集团"
     },
     {
-      "title": "东方海洋 涨停（水产/预制菜）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002086.html",
-      "source": "通达信涨停",
-      "rank": 16
+      "code": "002246.SZ",
+      "name": "北化股份",
+      "pct_change": 5.58,
+      "limit_up_type": "非涨停",
+      "concepts": ["中国特化集团", "防护服"],
+      "note": "央企重组 量比榜首"
     },
     {
-      "title": "博菲电气 涨停（电气设备/智能电网）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,001255.html",
-      "source": "通达信涨停",
-      "rank": 17
+      "code": "688081.SH",
+      "name": "兴图新科",
+      "pct_change": 10.01,
+      "limit_up_type": "涨停",
+      "concepts": ["AI算力芯片", "DeepSeek", "Gemini多模态"],
+      "note": "AI算力+大模型"
     },
     {
-      "title": "獐子岛 涨停（水产/深海养殖）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002069.html",
-      "source": "通达信涨停",
-      "rank": 18
+      "code": "603626.SH",
+      "name": "科森科技",
+      "pct_change": 10.00,
+      "limit_up_type": "涨停",
+      "concepts": ["AIPC", "智能音箱", "TMT"],
+      "note": "AIPC+智能硬件"
     },
     {
-      "title": "中电鑫龙 涨停（军工/电子信息）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002298.html",
-      "source": "通达信涨停",
-      "rank": 19
+      "code": "605289.SH",
+      "name": "罗曼股份",
+      "pct_change": 10.01,
+      "limit_up_type": "涨停",
+      "concepts": ["MR头显", "东数西算"],
+      "note": "MR头显+算力"
     },
     {
-      "title": "普利特 涨停（新材料/功能性薄膜）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002324.html",
-      "source": "通达信涨停",
-      "rank": 20
+      "code": "002298.SZ",
+      "name": "中电鑫龙",
+      "pct_change": 10.00,
+      "limit_up_type": "涨停",
+      "concepts": ["5G概念", "6G", "PPP模式", "东数西算", "数据要素"],
+      "note": "通信+算力+数据要素"
+    },
+    {
+      "code": "000628.SZ",
+      "name": "高新发展",
+      "pct_change": 9.99,
+      "limit_up_type": "涨停",
+      "concepts": ["IGBT", "PPP模式", "数据要素"],
+      "note": "IGBT+数据要素"
+    },
+    {
+      "code": "603083.SH",
+      "name": "剑桥科技",
+      "pct_change": 0.0,
+      "limit_up_type": "盘前公告",
+      "concepts": ["光模块", "磷化铟", "CPO", "1.6T"],
+      "note": "拟15.2亿购光芯片资产 盘前利好"
+    },
+    {
+      "code": "600105.SH",
+      "name": "永鼎股份",
+      "pct_change": 0.0,
+      "limit_up_type": "盘前公告",
+      "concepts": ["光通信", "光模块"],
+      "note": "拟收购胜创光电51%"
+    },
+    {
+      "code": "603838.SH",
+      "name": "四通股份",
+      "pct_change": 0.0,
+      "limit_up_type": "盘前公告",
+      "concepts": ["光通信", "光模块"],
+      "note": "拟收购胜创光电51%"
+    },
+    {
+      "code": "603881.SH",
+      "name": "数据港",
+      "pct_change": 0.0,
+      "limit_up_type": "盘前公告",
+      "concepts": ["智算中心", "数据要素", "定增"],
+      "note": "拟定增25亿投智算中心"
     }
   ]
 }

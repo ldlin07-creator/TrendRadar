@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-04 09:38",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加",
+  "updated_at": "2026-12-04 10:18",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 10:02快照新增34条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -7663,6 +7663,576 @@
       "title": "新大陆星驿支付荣膺美国运通荣誉合作伙伴称号，携手共建全球支付创新生态",
       "url": "https://dt.newland.com.cn/news/xwzx/2026/11/7f573ca2f24942b6b52b7def524af7d3.htm",
       "time": "2026-11-16"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "量子通信产业发展白皮书/标准推进",
+      "url": "http://www.caict.ac.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "量子科技产业网",
+      "site": "https://www.quantum-info.com",
+      "title": "量子计算/通信产业链全景图谱",
+      "url": "https://www.quantum-info.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "2026年中国量子计算产业深度研究报告",
+      "url": "https://www.ccidnet.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "国芯科技 688262",
+      "kind": "company",
+      "source": "国芯科技官网",
+      "site": "http://www.guoxin-ic.com",
+      "title": "国芯科技CPU/量子计算/信创核心产品",
+      "url": "http://www.guoxin-ic.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "成都华微 688709",
+      "kind": "company",
+      "source": "成都华微官网",
+      "site": "https://www.cdet.com.cn",
+      "title": "成都华微量子通信芯片/特种集成电路",
+      "url": "https://www.cdet.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "三未信安 300567",
+      "kind": "company",
+      "source": "三未信安官网",
+      "site": "https://www.sanweisoft.com",
+      "title": "三未信安量子密码/抗量子密码产品",
+      "url": "https://www.sanweisoft.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantumctek.com",
+      "title": "国盾量子量子通信网络/量子密钥管理",
+      "url": "https://www.quantumctek.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "科大国创 300520",
+      "kind": "company",
+      "source": "科大国创官网",
+      "site": "https://www.ustcinnovation.com",
+      "title": "科大国创量子信息/智慧城市解决方案",
+      "url": "https://www.ustcinnovation.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子计算·量子通信",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.grs.com.cn",
+      "title": "格尔软件网络安全/量子密码/数据安全",
+      "url": "https://www.grs.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "信创产业/国产CPU生态白皮书",
+      "url": "http://www.caict.ac.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "2026年中国国产CPU芯片产业深度报告",
+      "url": "https://www.ccidnet.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网",
+      "site": "https://www.ijiwei.com",
+      "title": "国产CPU/GPU/DPU芯片产业链图谱",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "国芯科技 688262",
+      "kind": "company",
+      "source": "国芯科技官网",
+      "site": "http://www.guoxin-ic.com",
+      "title": "国芯科技GPU/CPU/信创核心芯片",
+      "url": "http://www.guoxin-ic.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "寒武纪 688256",
+      "kind": "company",
+      "source": "寒武纪官网",
+      "site": "https://www.cambricon.com",
+      "title": "寒武纪AI芯片/训练推理加速卡",
+      "url": "https://www.cambricon.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "海光信息 688041",
+      "kind": "company",
+      "source": "海光信息官网",
+      "site": "https://www.hygon.cn",
+      "title": "海光信息高性能CPU/服务器处理器",
+      "url": "https://www.hygon.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "龙芯中科 688047",
+      "kind": "company",
+      "source": "龙芯中科官网",
+      "site": "https://www.loongson.cn",
+      "title": "龙芯中科通用CPU/指令系统LoongArch",
+      "url": "https://www.loongson.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "景嘉微 300474",
+      "kind": "company",
+      "source": "景嘉微官网",
+      "site": "https://www.jingjiawei.com",
+      "title": "景嘉微国产GPU/图形渲染芯片",
+      "url": "https://www.jingjiawei.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "国产CPU·算力自主",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.ifi.com.cn",
+      "title": "工业富联AI服务器/算力基础设施",
+      "url": "https://www.ifi.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "数据要素流通/电子签名标准白皮书",
+      "url": "http://www.caict.ac.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "2026年中国电子签名/数据要素产业报告",
+      "url": "https://www.ccidnet.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "数字经济产业网",
+      "site": "https://www.digitaleconomy.org.cn",
+      "title": "数据要素x电子签名应用场景图谱",
+      "url": "https://www.digitaleconomy.org.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "吉大正元 003029",
+      "kind": "company",
+      "source": "吉大正元官网",
+      "site": "https://www.gdst.com",
+      "title": "吉大正元电子签名/CA认证/数据要素",
+      "url": "https://www.gdst.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "神州信息 000555",
+      "kind": "company",
+      "source": "神州信息官网",
+      "site": "https://www.digitalchina.com",
+      "title": "神州信息电子签章/数据要素流通平台",
+      "url": "https://www.digitalchina.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "电科网安 002268",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccyber.com",
+      "title": "电科网安网络安全/电子签名/数据安全",
+      "url": "https://www.cetccyber.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "中电鑫龙 002298",
+      "kind": "company",
+      "source": "中电鑫龙官网",
+      "site": "https://www.cetczx.com",
+      "title": "中电鑫龙通信网络/数据要素/智慧城市",
+      "url": "https://www.cetczx.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "威派格 603956",
+      "kind": "company",
+      "source": "威派格官网",
+      "site": "https://www.winpg.com",
+      "title": "威派格PCB/电子签名/数据要素设备",
+      "url": "https://www.winpg.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "高新发展 000628",
+      "kind": "company",
+      "source": "高新发展官网",
+      "site": "https://www.gaoxinkaifa.com",
+      "title": "高新发展IGBT/数据要素/智慧能源",
+      "url": "https://www.gaoxinkaifa.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "",
+      "kind": "industry",
+      "source": "光通信产业网",
+      "site": "https://www.opticnet.com.cn",
+      "title": "800G/1.6T光模块/硅光/光芯片产业",
+      "url": "https://www.opticnet.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "2026年中国光模块/CPO产业深度报告",
+      "url": "https://www.ccidnet.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网",
+      "site": "https://www.ijiwei.com",
+      "title": "AI算力光互连/硅光/光芯片产业链",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "太辰光 300570",
+      "kind": "company",
+      "source": "太辰光官网",
+      "site": "https://www.tc-opt.com",
+      "title": "太辰光800G/1.6T光模块/硅光芯片",
+      "url": "https://www.tc-opt.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.innolight.com",
+      "title": "中际旭创高速光模块/硅光/光芯片",
+      "url": "https://www.innolight.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛400G/800G/1.6T光模块",
+      "url": "https://www.eoptolink.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "剑桥科技 603083",
+      "kind": "company",
+      "source": "剑桥科技官网",
+      "site": "https://www.cambridgetech.cn",
+      "title": "剑桥科技光模块/光芯片/15.2亿购鼎芯",
+      "url": "https://www.cambridgetech.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "永鼎股份 600105",
+      "kind": "company",
+      "source": "永鼎股份官网",
+      "site": "https://www.yongding.com",
+      "title": "永鼎股份光通信/光缆/收购胜创光电",
+      "url": "https://www.yongding.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "四通股份 603838",
+      "kind": "company",
+      "source": "四通股份官网",
+      "site": "https://www.stcable.com",
+      "title": "四通股份光通信器件/收购胜创光电51%",
+      "url": "https://www.stcable.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "仕佳光子 688303",
+      "kind": "company",
+      "source": "仕佳光子官网",
+      "site": "https://www.sciophoton.com",
+      "title": "仕佳光子AWG/硅光/1.6T小批量出货",
+      "url": "https://www.sciophoton.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·光模块·博通",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.accelink.com",
+      "title": "光迅科技光模块/光器件/芯片封装",
+      "url": "https://www.accelink.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子通信·独立主线",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "量子通信骨干网/城域网建设标准",
+      "url": "http://www.caict.ac.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子通信·独立主线",
+      "company": "",
+      "kind": "industry",
+      "source": "三大运营商官网",
+      "site": "https://www.chinamobile.com",
+      "title": "中国移动/联通/电信量子通信干线建设",
+      "url": "https://www.chinamobile.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子通信·独立主线",
+      "company": "成都华微 688709",
+      "kind": "company",
+      "source": "成都华微官网",
+      "site": "https://www.cdet.com.cn",
+      "title": "成都华微量子通信专用芯片/量子密钥",
+      "url": "https://www.cdet.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子通信·独立主线",
+      "company": "大唐电信 600198",
+      "kind": "company",
+      "source": "大唐电信官网",
+      "site": "https://www.datangmobile.com",
+      "title": "大唐电信量子通信/量子密钥管理平台",
+      "url": "https://www.datangmobile.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子通信·独立主线",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantumctek.com",
+      "title": "国盾量子量子通信网络设备/密钥管理",
+      "url": "https://www.quantumctek.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子通信·独立主线",
+      "company": "三未信安 300567",
+      "kind": "company",
+      "source": "三未信安官网",
+      "site": "https://www.sanweisoft.com",
+      "title": "三未信安量子密码/抗量子VPN/密钥管理",
+      "url": "https://www.sanweisoft.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "中国金融认证中心",
+      "site": "https://www.cfca.com.cn",
+      "title": "数字货币/稳定币/金融基础设施标准",
+      "url": "https://www.cfca.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "金色财经",
+      "site": "https://www.jinse.com",
+      "title": "稳定币/RWA/数字资产产业动态",
+      "url": "https://www.jinse.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "区块链产业网",
+      "site": "https://www.blockchain-industry.com",
+      "title": "RWA真实资产上链/稳定币应用场景",
+      "url": "https://www.blockchain-industry.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "恒宝股份 002104",
+      "kind": "company",
+      "source": "恒宝股份官网",
+      "site": "https://www.hengbao.com",
+      "title": "恒宝股份数字货币/稳定币/金融终端",
+      "url": "https://www.hengbao.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "新大陆 000997",
+      "kind": "company",
+      "source": "新大陆官网",
+      "site": "https://dt.newland.com.cn",
+      "title": "新大陆数字货币/移动支付/星驿支付",
+      "url": "https://dt.newland.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com",
+      "title": "广电运通智慧网点/数字人民币/金融科技",
+      "url": "https://www.grgbanking.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "稳定币·金融科技",
+      "company": "楚天龙 003040",
+      "kind": "company",
+      "source": "楚天龙官网",
+      "site": "https://www.chutianlong.com",
+      "title": "楚天龙金融终端/数字人民币/税务设备",
+      "url": "https://www.chutianlong.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "微信小程序·数字经济",
+      "company": "",
+      "kind": "industry",
+      "source": "微信开放社区",
+      "site": "https://developers.weixin.qq.com",
+      "title": "微信小程序/视频号/生态最新能力",
+      "url": "https://developers.weixin.qq.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "微信小程序·数字经济",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "2026年中国小程序/数字经济产业报告",
+      "url": "https://www.ccidnet.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "微信小程序·数字经济",
+      "company": "",
+      "kind": "industry",
+      "source": "36氪",
+      "site": "https://36kr.com",
+      "title": "微信生态/小程序/视频号商业化动态",
+      "url": "https://36kr.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "微信小程序·数字经济",
+      "company": "新国都 300130",
+      "kind": "company",
+      "source": "新国都官网",
+      "site": "https://www.newland.com.cn",
+      "title": "新国都微信支付/数字货币/移动支付终端",
+      "url": "https://www.newland.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "微信小程序·数字经济",
+      "company": "科森科技 603626",
+      "kind": "company",
+      "source": "科森科技官网",
+      "site": "https://www.kesen.com.cn",
+      "title": "科森科技智能音箱/AIPC/微信生态硬件",
+      "url": "https://www.kesen.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "微信小程序·数字经济",
+      "company": "瑞芯微 603893",
+      "kind": "company",
+      "source": "瑞芯微官网",
+      "site": "https://www.rock-chips.com",
+      "title": "瑞芯微AIoT芯片/智能硬件/小程序生态",
+      "url": "https://www.rock-chips.com",
+      "time": "2026-12-04"
     }
   ]
 }
