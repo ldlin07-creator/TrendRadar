@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-04 12:46",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 12:46快照新增43条",
+  "updated_at": "2026-12-04 13:15",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 13:15快照新增33条（固态电池/量子计算/人形机器人行业站+大北农/大湖/獐子岛/兆威公司站）",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -9383,6 +9383,336 @@
       "title": "鹏鼎控股：PCB/载板/AI手机PC主板/高阶HDI/投资者关系",
       "url": "https://www.avaryholding.com",
       "time": "2026-12-04"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "北极星电池网",
+      "site": "https://battery.bjx.com.cn/",
+      "title": "北京：加快推进钠离子电池、固态电池制造落地 开展高安全储能技术示范应用",
+      "url": "https://news.bjx.com.cn/html/20261203/1522627.shtml",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "北极星电池网",
+      "site": "https://battery.bjx.com.cn/",
+      "title": "当升科技拟超3亿元投建年产2000吨固态电解质产线！",
+      "url": "https://news.bjx.com.cn/html/20261202/1522528.shtml",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "北极星电池网",
+      "site": "https://battery.bjx.com.cn/",
+      "title": "远东电池牵手陕西瑞智新能源，深化固态电池产业布局",
+      "url": "https://news.bjx.com.cn/html/20261130/1522078.shtml",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek锂电网",
+      "site": "https://libattery.m.ofweek.com/",
+      "title": "2000吨！又一固态项目落户常州",
+      "url": "https://libattery.ofweek.com/2026-12/ART-36008-8120-30714615.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek锂电网",
+      "site": "https://libattery.m.ofweek.com/",
+      "title": "砸下3.04亿元，当升科技抢跑固态电池下半场",
+      "url": "https://libattery.ofweek.com/2026-12/ART-36002-12003-30714467.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek锂电网",
+      "site": "https://libattery.m.ofweek.com/",
+      "title": "新的长征：固态电池引领万米深海动力与万亿蓝海市场",
+      "url": "https://libattery.ofweek.com/2026-11/ART-36001-8120-30710698.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电池工业协会",
+      "site": "http://www.chinabattery.org/",
+      "title": "滁州市委书记吴劲会见中国电池工业协会副理事长朱龙翔一行",
+      "url": "http://www.chinabattery.org/content2/11/1102/1057218.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电池工业协会",
+      "site": "http://www.chinabattery.org/",
+      "title": "中国电池工业协会组织召开欧盟电池护照规则解读与企业落地实操专题会",
+      "url": "http://www.chinabattery.org/content2/11/1102/1057216.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "固态电池·新能源",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电池工业协会",
+      "site": "http://www.chinabattery.org/",
+      "title": "共建储能生态 智创能源未来！INES2026新型储能发展大会",
+      "url": "http://www.chinabattery.org/content2/11/1102/1057180.html",
+      "time": "2026-11-02"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com/",
+      "title": "Silent Waves Raises €8 Million to Expand Cryogenic Quantum Amplifier Production Capacity by 5×",
+      "url": "https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com/",
+      "title": "DevCo Partners Raises €1.1 Billion Continuation Fund to Back Bluefors Expansion",
+      "url": "https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "Quantum Computing Report",
+      "site": "https://quantumcomputingreport.com/",
+      "title": "Bluefors Integrates YQuantum 12-Channel Cryogenic Filter Arrays into Quantum I/O Wiring",
+      "url": "https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "中国计算机学会量子计算专业委员会",
+      "site": "https://www.ccf.org.cn/Chapters/TC/TC_Listing/QC/",
+      "title": "智汇量子 科创未来——第四届CCF量子计算大会在深圳盛大开幕",
+      "url": "https://www.ccf.org.cn/Chapters/TC/TC_Listing/QC/hyxw/2025-07-25/846887.shtml",
+      "time": "2025-07-25"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "中国计算机学会量子计算专业委员会",
+      "site": "https://www.ccf.org.cn/Chapters/TC/TC_Listing/QC/",
+      "title": "开幕倒计时——第四届CCF量子计算大会参会指南",
+      "url": "https://www.ccf.org.cn/Chapters/TC/TC_Listing/QC/hyxw/2025-07-15/846453.shtml",
+      "time": "2025-07-15"
+    },
+    {
+      "theme": "量子科技·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "中国计算机学会量子计算专业委员会",
+      "site": "https://www.ccf.org.cn/Chapters/TC/TC_Listing/QC/",
+      "title": "量子纠错前沿进展 | CQCC2025专题分会",
+      "url": "https://www.ccf.org.cn/Chapters/TC/TC_Listing/QC/hyxw/2025-07-14/846411.shtml",
+      "time": "2025-07-14"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.m.ofweek.com/",
+      "title": "离谱！特朗普儿子创业人形机器人，誓言打败中国，半年后发不出工资",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30714982.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.m.ofweek.com/",
+      "title": "具身智能的下半场：用户、生态和应用",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8500-30714976.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.m.ofweek.com/",
+      "title": "无条件获批！中石油不当甲方，和宇树合开一家进装置的机器人公司",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30714557.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com/",
+      "title": "冰川无人区，首个四足机器人上岗",
+      "url": "https://www.robot-china.com/news/202612/04/97663.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com/",
+      "title": "乐享科技官宣完成数亿元Pre-A+轮融资，长线技术布局+真实产品交付",
+      "url": "https://www.robot-china.com/news/202612/03/97658.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com/",
+      "title": "VLAI Robotics未来动力连续完成三轮融资",
+      "url": "https://www.robot-china.com/news/202612/02/97638.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "大北农 002385",
+      "kind": "company",
+      "source": "大北农官网",
+      "site": "https://www.dbn.com.cn/",
+      "title": "潮海三农 引领未来 | 农业科技企业AI4S创新发展探讨会在京成功举办",
+      "url": "https://www.dbn.com.cn/",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "大北农 002385",
+      "kind": "company",
+      "source": "大北农官网",
+      "site": "https://www.dbn.com.cn/",
+      "title": "农业科技企业AI4S硬核场景构建探讨会在京成功举办",
+      "url": "https://www.dbn.com.cn/",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "大北农 002385",
+      "kind": "company",
+      "source": "大北农官网",
+      "site": "https://www.dbn.com.cn/",
+      "title": "先锋之后 极客登场|大北农首届AI黑客松大赛初赛圆满落幕",
+      "url": "https://www.dbn.com.cn/",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "大湖股份 600257",
+      "kind": "company",
+      "source": "大湖股份官网",
+      "site": "http://www.dhszgf.com/",
+      "title": "传奇赴湘，双向奔赴！足坛巨星欧文打卡大湖股份、德山酒业",
+      "url": "http://www.dhszgf.com/news/company/677.html",
+      "time": "2026-06-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "大湖股份 600257",
+      "kind": "company",
+      "source": "大湖股份官网",
+      "site": "http://www.dhszgf.com/",
+      "title": "洪水无情 大湖有爱｜大湖股份驰援石门，同心聚力共渡难关",
+      "url": "http://www.dhszgf.com/news/company/676.html",
+      "time": "2026-05-29"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "大湖股份 600257",
+      "kind": "company",
+      "source": "大湖股份官网",
+      "site": "http://www.dhszgf.com/",
+      "title": "常德市人大常委会蒋锋主任一行莅临大湖健康产业股份有限公司走访调研",
+      "url": "http://www.dhszgf.com/news/company/674.html",
+      "time": "2026-05-14"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://zhangzidao.cn/",
+      "title": "獐子岛源刺参：北纬39°国家级海洋牧场示范区，六个原标准",
+      "url": "https://zhangzidao.cn/webChinese/guanyuzzd/chanyebuju#chanye1",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://zhangzidao.cn/",
+      "title": "海洋食品研发与加工：预制菜四大系列近300个品种",
+      "url": "https://zhangzidao.cn/webChinese/guanyuzzd/chanyebuju#chanye2",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://zhangzidao.cn/",
+      "title": "全球化市场网络：国内外多渠道多层次销售体系",
+      "url": "https://zhangzidao.cn/webChinese/guanyuzzd/chanyebuju#chanye3",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net/",
+      "title": "2026 | ZWHAND × 世界机器人博览会（WRC）参展",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-shi-jie-ji-qi-ren-bo-lan-hui-wrc.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net/",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "time": "2026-04-21"
+    },
+    {
+      "theme": "人形机器人·整机",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net/",
+      "title": "2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-ru-zhu-guang-zhou-mei-xin-sha-xian-xia-ti-yan.html",
+      "time": "2026-04-04"
     }
   ]
 }
