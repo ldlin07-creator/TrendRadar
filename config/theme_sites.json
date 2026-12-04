@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-04 10:18",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 10:02快照新增34条",
+  "updated_at": "2026-12-04 11:32",
+  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 11:32快照新增61条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -8232,6 +8232,726 @@
       "site": "https://www.rock-chips.com",
       "title": "瑞芯微AIoT芯片/智能硬件/小程序生态",
       "url": "https://www.rock-chips.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI报告：2026年第三季度全球硅晶圆出货量同比增长13.4%",
+      "url": "https://www.semi.org.cn/news_details.html?id=9936",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "国芯科技 688262",
+      "kind": "company",
+      "source": "国芯科技官网",
+      "site": "https://www.china-core.com",
+      "title": "国芯科技与芯昇科技达成战略合作，共推量子/抗量子及RISC-V技术应用",
+      "url": "https://www.china-core.com/News_show-208-88.html",
+      "time": "2026-02-05"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网-量子信息",
+      "site": "https://www.c114.com.cn/quantum/",
+      "title": "量子信息标准委任命各工作组组长、副组长",
+      "url": "https://www.c114.com.cn/quantum/5285/a1322101.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantum-info.com",
+      "title": "国盾参与4项量子密钥分发（QKD）网络协议相关标准，并牵头其中一项",
+      "url": "https://www.quantum-info.com/News/qy/2026nian/2026/1120/975.html",
+      "time": "2026-10-21"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业农村信息网",
+      "site": "https://www.agri.cn",
+      "title": "12月3日：农产品批发价格200指数比昨天下降0.03个点",
+      "url": "https://www.agri.cn/zx/zxfb/202612/t20261203_8888242.htm",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "荃银高科 300087",
+      "kind": "company",
+      "source": "荃银高科官网",
+      "site": "http://www.winallseed.com",
+      "title": "荃银高科携手中国农业大学共启旱稻产业发展新篇",
+      "url": "http://www.winallseed.com/article/11515/52.html",
+      "time": "2026-09-21"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "荃银高科 300087",
+      "kind": "company",
+      "source": "荃银高科官网",
+      "site": "http://www.winallseed.com",
+      "title": "荃银高科携手中国农业大学共启旱稻产业发展新篇",
+      "url": "http://www.winallseed.com/article/11515/52.html",
+      "time": "2026-09-21"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "华孚时尚 002042",
+      "kind": "company",
+      "source": "华孚时尚官网",
+      "site": "https://www.e-huafu.com",
+      "title": "华孚科技推出Token工厂解决方案：从算力交付到价值交付",
+      "url": "https://www.e-huafu.com/huafu_news/1382.html",
+      "time": "2026-06-11"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "新疆天业 600075",
+      "kind": "company",
+      "source": "新疆天业官网",
+      "site": "https://www.xj-tianye.com",
+      "title": "天业集团与工行新疆分行签署战略合作协议",
+      "url": "https://www.xj-tianye.com/c/www/xwzl/10512.jhtml",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "",
+      "kind": "industry",
+      "source": "电科金仓官网",
+      "site": "https://www.kingbase.com.cn",
+      "title": "金仓数据库央企严选：产业央企板块客户覆盖率达97%，累计部署20000+套",
+      "url": "https://www.kingbase.com.cn/news/details_584_215654.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "荣联科技 300659",
+      "kind": "company",
+      "source": "荣联科技官网",
+      "site": "https://www.ronglian.com",
+      "title": "苏州智慧博物馆数字化建设案例",
+      "url": "https://www.ronglian.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "先锋芯科总部暨高端靶材生产基地在苏州开业",
+      "url": "https://www.semi.org.cn/news_details.html?id=10342",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "富士胶片将向ArF光刻胶公司投资180亿日元",
+      "url": "https://www.semi.org.cn/news_details.html?id=10340",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网",
+      "site": "https://www.ijiwei.com",
+      "title": "光模块放量、AI PCB扩产，东山精密前三季度净利润同比增长332%",
+      "url": "https://www.ijiwei.com/n/1149402",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网",
+      "site": "https://www.ijiwei.com",
+      "title": "PCB警报再响！明年材料缺口约20%，部分设备交期超30个月",
+      "url": "https://www.ijiwei.com/n/1148868",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "2026中国信通院深度观察报告会主报告会在京举办",
+      "url": "https://mp.weixin.qq.com/s/rm8-YNW67GrNA20meadFBw",
+      "time": "2026-12-13"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "中国信通院发布深度观察十大趋势",
+      "url": "https://mp.weixin.qq.com/s/NmZzsKCs_nNchu57oxYnkA",
+      "time": "2026-12-13"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "中国信通院发布《量子信息技术发展与应用研究报告（2025年）》",
+      "url": "https://mp.weixin.qq.com/s/EaWMYtBcn5Lw5xLzUENciw",
+      "time": "2026-12-13"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "双向赋能 算电协同 | 《人工智能+能源行业发展研究报告（2026）》在企业家博鳌论坛发布",
+      "url": "https://www.ccidnet.com/syjdt/1134347.jhtml",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "2026企业家博鳌论坛第二届“人工智能+”生态范式论坛在海南博鳌举行",
+      "url": "https://www.ccidnet.com/syjdt/1134298.jhtml",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "国芯科技 688262",
+      "kind": "company",
+      "source": "国芯科技官网",
+      "site": "https://www.china-core.com",
+      "title": "国芯科技RAID系列产品实现多领域量产出货，助力磁盘阵列存储国产化加速",
+      "url": "https://www.china-core.com/News_show-207-88.html",
+      "time": "2026-01-29"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "国芯科技 688262",
+      "kind": "company",
+      "source": "国芯科技官网",
+      "site": "https://www.china-core.com",
+      "title": "国芯科技携手中云信安打造新一代金融POS机芯片，为金融打造抗量子密码安全底座",
+      "url": "https://www.china-core.com/News_show-206-88.html",
+      "time": "2025-12-10"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "中国长城 000066",
+      "kind": "company",
+      "source": "中国长城官网",
+      "site": "https://www.greatwall.com.cn",
+      "title": "赴约2026世界计算大会，中国长城全栈信创成果集中亮相",
+      "url": "https://www.greatwall.com.cn/11942.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "中国长城 000066",
+      "kind": "company",
+      "source": "中国长城官网",
+      "site": "https://www.greatwall.com.cn",
+      "title": "中国长城“AI阵容”亮相APEC会议周，外媒现场打卡！",
+      "url": "https://www.greatwall.com.cn/11930.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "中国长城 000066",
+      "kind": "company",
+      "source": "中国长城官网",
+      "site": "https://www.greatwall.com.cn",
+      "title": "逐梦天宫 智护苍穹 | 湘计海盾配套产品护航神舟二十四号载人飞行任务",
+      "url": "https://www.greatwall.com.cn/11943.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "成都华微 688709",
+      "kind": "company",
+      "source": "成都华微官网",
+      "site": "https://www.csmsc.com",
+      "title": "“宝藏芯”CSD1281: 推出多年仍持续热销，一键解码成都",
+      "url": "https://www.csmsc.com/Company_News/67.html",
+      "time": "2026-09-11"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "成都华微 688709",
+      "kind": "company",
+      "source": "成都华微官网",
+      "site": "https://www.csmsc.com",
+      "title": "成都华微亮相 MICONEX 2026 全国产信号链产品阵容",
+      "url": "https://www.csmsc.com/Company_News/66.html",
+      "time": "2026-09-11"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "成都华微 688709",
+      "kind": "company",
+      "source": "成都华微官网",
+      "site": "https://www.csmsc.com",
+      "title": "CSD7Z020和CSD9361的宽带SDR平台设计与实现",
+      "url": "https://www.csmsc.com/Company_News/58.html",
+      "time": "2026-09-09"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "大唐电信 600198",
+      "kind": "company",
+      "source": "大唐电信官网",
+      "site": "https://www.datang.com",
+      "title": "大唐微电子受邀参加2026身份识别技术大会 分享抗量子安全实践",
+      "url": "https://www.datang.com/gsyw/20261118/40727.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "大唐电信 600198",
+      "kind": "company",
+      "source": "大唐电信官网",
+      "site": "https://www.datang.com",
+      "title": "大唐电信亮相2026中国国际信息通信展览会 安全芯片赋能万物可信连接",
+      "url": "https://www.datang.com/gsyw/20260922/40696.html",
+      "time": "2026-09-22"
+    },
+    {
+      "theme": "CPU·算力",
+      "company": "大唐电信 600198",
+      "kind": "company",
+      "source": "大唐电信官网",
+      "site": "https://www.datang.com",
+      "title": "大唐电信亮相2026空天信息和卫星互联网创新发展大会 展示卫星通信终端与安全可信技术成果",
+      "url": "https://www.datang.com/gsyw/20260922/40697.html",
+      "time": "2026-09-22"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网-量子信息",
+      "site": "https://www.c114.com.cn/quantum/",
+      "title": "美国八大科技巨头联合声明：加快后量子密码学迁移！",
+      "url": "https://www.c114.com.cn/quantum/5285/a1322086.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网-量子信息",
+      "site": "https://www.c114.com.cn/quantum/",
+      "title": "越南：从现阶段开始积极布局量子技术",
+      "url": "https://www.c114.com.cn/quantum/5285/a1322070.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网-量子信息",
+      "site": "https://www.c114.com.cn/quantum/",
+      "title": "法国光量子计算公司Quandela完成1.3亿欧元融资",
+      "url": "https://www.c114.com.cn/quantum/5285/a1322068.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网-量子信息",
+      "site": "https://www.c114.com.cn/quantum/",
+      "title": "英伟达参与量子计算公司Riverlane 1.4亿美元D轮融资",
+      "url": "https://www.c114.com.cn/quantum/5285/a1321992.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantum-info.com",
+      "title": "国盾量子获合创场景大赛获一等奖与场景解决方案人气奖",
+      "url": "https://www.quantum-info.com/News/qy/2026nian/2026/1023/973.html",
+      "time": "2026-09-23"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantum-info.com",
+      "title": "合肥国盾量子入选星火科技馆试点名单",
+      "url": "https://www.quantum-info.com/News/qy/2026nian/2026/1023/972.html",
+      "time": "2026-09-17"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "成都华微 688709",
+      "kind": "company",
+      "source": "成都华微官网",
+      "site": "https://www.csmsc.com",
+      "title": "“宝藏芯”CSD1281: 推出多年仍持续热销，一键解码成都",
+      "url": "https://www.csmsc.com/Company_News/67.html",
+      "time": "2026-09-11"
+    },
+    {
+      "theme": "量子通信·量子科技",
+      "company": "成都华微 688709",
+      "kind": "company",
+      "source": "成都华微官网",
+      "site": "https://www.csmsc.com",
+      "title": "成都华微亮相 MICONEX 2026 全国产信号链产品阵容",
+      "url": "https://www.csmsc.com/Company_News/66.html",
+      "time": "2026-09-11"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业农村信息网",
+      "site": "https://www.agri.cn",
+      "title": "金秋好“丰”景！智能农机助力多地秋收跑出“加速度”",
+      "url": "https://www.agri.cn/xxh/zhny/202611/t20261102_8880835.htm",
+      "time": "2026-11-02"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业农村信息网",
+      "site": "https://www.agri.cn",
+      "title": "近千项数智成果集中展示！2026智慧农业博览会在南宁开幕",
+      "url": "https://www.agri.cn/xxh/zhny/202610/t20261027_8879174.htm",
+      "time": "2026-10-27"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业科学院",
+      "site": "https://www.caas.cn",
+      "title": "第10期“农科讲坛”举办 解码RNA修饰密码 赋能作物分子设计育种",
+      "url": "https://www.caas.cn/xwzx/nkyw/03dea801260e40d1a6d59bc37a8134e2.htm",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业科学院",
+      "site": "https://www.caas.cn",
+      "title": "【人民日报】“让农业科技浸入泥土里”（权威发布）",
+      "url": "https://www.caas.cn/xwzx/mtxw/6a2a40afde4648d88a1cbf1ba554b0f7.htm",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业科学院",
+      "site": "https://www.caas.cn",
+      "title": "【科技日报】从试验田到万里沃野，农业科技跑出“加速度”",
+      "url": "https://www.caas.cn/xwzx/mtxw/32fc4a71adfa4b898a86023fe9fab89e.htm",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "东方海洋 002086",
+      "kind": "company",
+      "source": "东方海洋官网",
+      "site": "https://www.dfhy.cc",
+      "title": "山东省委书记刘家义调研海洋经济发展视察东方海洋",
+      "url": "https://www.dfhy.cc/dfhyxw/39.html",
+      "time": "2021-09-15"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "东方海洋 002086",
+      "kind": "company",
+      "source": "东方海洋官网",
+      "site": "https://www.dfhy.cc",
+      "title": "再获新证！儿茶酚胺及其代谢物校准品获批",
+      "url": "https://mp.weixin.qq.com/s/6rYWq2fWkKNN7THSI1tmuA",
+      "time": "2025-02-18"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "东方海洋 002086",
+      "kind": "company",
+      "source": "东方海洋官网",
+      "site": "https://www.dfhy.cc",
+      "title": "【新品上市】质谱生物连获两证，东方海洋大健康持续发力",
+      "url": "https://mp.weixin.qq.com/s/bKxo10iCSRpsUyU70LKJSg",
+      "time": "2025-02-18"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "荃银高科 300087",
+      "kind": "company",
+      "source": "荃银高科官网",
+      "site": "http://www.winallseed.com",
+      "title": "2026中种・荃银优质稻合作伙伴营销峰会在赣举办",
+      "url": "http://www.winallseed.com/article/11513/52.html",
+      "time": "2026-09-20"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "荃银高科 300087",
+      "kind": "company",
+      "source": "荃银高科官网",
+      "site": "http://www.winallseed.com",
+      "title": "中种・荃银2026年度核心经销商营销峰会合肥启幕",
+      "url": "http://www.winallseed.com/article/11514/52.html",
+      "time": "2026-09-20"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "登海种业 002041",
+      "kind": "company",
+      "source": "登海种业官网",
+      "site": "http://www.sddhzy.com",
+      "title": "登海种业官网暂时无法访问（阿里云万网虚机IP访问报错）",
+      "url": "http://www.sddhzy.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "万向德农 600371",
+      "kind": "company",
+      "source": "万向德农官网",
+      "site": "http://www.wxdoneed.com",
+      "title": "万向德农官网暂时无法访问",
+      "url": "http://www.wxdoneed.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "水产·种业",
+      "company": "百洋股份 002696",
+      "kind": "company",
+      "source": "百洋股份官网",
+      "site": "http://www.baiyang.com",
+      "title": "百洋股份官网暂时无法访问",
+      "url": "http://www.baiyang.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "荃银高科 300087",
+      "kind": "company",
+      "source": "荃银高科官网",
+      "site": "http://www.winallseed.com",
+      "title": "覃衡德率先正达集团全球种子团队调研荃银高科，提速水稻种业国际化布局",
+      "url": "http://www.winallseed.com/article/11512/52.html",
+      "time": "2026-09-17"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "登海种业 002041",
+      "kind": "company",
+      "source": "登海种业官网",
+      "site": "http://www.sddhzy.com",
+      "title": "登海种业官网暂时无法访问（阿里云万网虚机IP访问报错）",
+      "url": "http://www.sddhzy.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "万向德农 600371",
+      "kind": "company",
+      "source": "万向德农官网",
+      "site": "http://www.wxdoneed.com",
+      "title": "万向德农官网暂时无法访问",
+      "url": "http://www.wxdoneed.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业农村信息网",
+      "site": "https://www.agri.cn",
+      "title": "关于公开征求《无人飞机-无人车协作施药防治病虫害作业规程（送审稿）》行业标准意见的公告",
+      "url": "https://www.agri.cn/xxh/xxhbz/202611/t20261117_8884185.htm",
+      "time": "2026-11-17"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业科学院",
+      "site": "https://www.caas.cn",
+      "title": "【中国科学报】基因组语言模型可预测植物双向启动子表达规律",
+      "url": "https://www.caas.cn/xwzx/mtxw/50a4550ef23e419b9cc13ff8bfe13d50.htm",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "转基因·生物育种",
+      "company": "",
+      "kind": "industry",
+      "source": "中国农业科学院",
+      "site": "https://www.caas.cn",
+      "title": "【中国科学报】番茄风味检测团体标准正式发布",
+      "url": "https://www.caas.cn/xwzx/mtxw/3f0ced303f5b44c39dc0b3df79e8e696.htm",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "",
+      "kind": "industry",
+      "source": "新疆天业官网-新闻资讯",
+      "site": "https://www.xj-tianye.com",
+      "title": "天业集团与工行新疆分行签署战略合作协议",
+      "url": "https://www.xj-tianye.com/c/www/xwzl/10512.jhtml",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "",
+      "kind": "industry",
+      "source": "新疆天业官网-新闻资讯",
+      "site": "https://www.xj-tianye.com",
+      "title": "天业集团召开党委会议传达学习贯彻党的二十届五中全会精神",
+      "url": "https://www.xj-tianye.com/c/www/xwzl/10511.jhtml",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "",
+      "kind": "industry",
+      "source": "新疆天业官网-新闻资讯",
+      "site": "https://www.xj-tianye.com",
+      "title": "天业集团智能生态光伏耦合绿色特种树脂低碳转型升级示范工程",
+      "url": "https://www.xj-tianye.com/c/www/xwzl/10500.jhtml",
+      "time": "2026-10-19"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "华孚时尚 002042",
+      "kind": "company",
+      "source": "华孚时尚官网",
+      "site": "https://www.e-huafu.com",
+      "title": "华孚时尚赋能2026伞艺时尚周：解构流行色密码与材料革命",
+      "url": "https://www.e-huafu.com/huafu_news/1381.html",
+      "time": "2026-05-25"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "华孚时尚 002042",
+      "kind": "company",
+      "source": "华孚时尚官网",
+      "site": "https://www.e-huafu.com",
+      "title": "致敬劳动者！华孚时尚荣膺全国五一劳动奖双项殊荣",
+      "url": "https://www.e-huafu.com/huafu_news/1380.html",
+      "time": "2026-04-30"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "新疆天业 600075",
+      "kind": "company",
+      "source": "新疆天业官网",
+      "site": "https://www.xj-tianye.com",
+      "title": "天业集团智能生态光伏耦合绿色特种树脂低碳转型升级示范工程",
+      "url": "https://www.xj-tianye.com/c/www/xwzl/10500.jhtml",
+      "time": "2026-10-19"
+    },
+    {
+      "theme": "棉花·纺织原料",
+      "company": "鲁泰A 000729",
+      "kind": "company",
+      "source": "鲁泰A官网",
+      "site": "http://www.lttc.com.cn",
+      "title": "鲁泰A官网暂时返回Hello World页面",
+      "url": "http://www.lttc.com.cn",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "",
+      "kind": "industry",
+      "source": "电科金仓官网",
+      "site": "https://www.kingbase.com.cn",
+      "title": "KingbaseES企业级大型通用融合数据库产品发布",
+      "url": "https://www.kingbase.com.cn/product/details_549_476.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息安全测评中心",
+      "site": "https://www.itsec.gov.cn",
+      "title": "中国信息安全测评中心授权澳门科技大学成为澳门首家CISP培训机构",
+      "url": "https://www.itsec.gov.cn/zxxw/202611/t20261125_282203.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息安全测评中心",
+      "site": "https://www.itsec.gov.cn",
+      "title": "关于举办第二十届全国大学生信息安全竞赛暨第四届“长城杯”网数智安全大赛的通知",
+      "url": "https://www.itsec.gov.cn/zxxw/202611/t20261112_282181.html",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息安全测评中心",
+      "site": "https://www.itsec.gov.cn",
+      "title": "第十六届VARA大会信息安全企业家论坛在重庆举办 首批人工智能安全资质正式发布",
+      "url": "https://www.itsec.gov.cn/zxxw/202609/t20260924_275292.html",
+      "time": "2026-09-24"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "荣联科技 300659",
+      "kind": "company",
+      "source": "荣联科技官网",
+      "site": "https://www.ronglian.com",
+      "title": "四川能耗在线监测平台建设案例",
+      "url": "https://www.ronglian.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "荣联科技 300659",
+      "kind": "company",
+      "source": "荣联科技官网",
+      "site": "https://www.ronglian.com",
+      "title": "中国移动IT云资源池建设案例",
+      "url": "https://www.ronglian.com",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "信创·数据库",
+      "company": "荣联科技 300659",
+      "kind": "company",
+      "source": "荣联科技官网",
+      "site": "https://www.ronglian.com",
+      "title": "华菱涟钢数字化转型案例",
+      "url": "https://www.ronglian.com",
       "time": "2026-12-04"
     }
   ]
