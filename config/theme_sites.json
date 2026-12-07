@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-07 12:41",
-  "source": "WebSearch+WebFetch | 2026-12-07 12:41快照新增35条(公司站，覆盖10大题材)",
+  "updated_at": "2026-12-07 14:30",
+  "source": "WebSearch+WebFetch | 2026-12-07 14:30快照新增31条(覆盖6大正式题材：黄酒·消费防御4条、昨日连板·情绪修复3条、醋酸·化工周期6条、中概股回归·政策预期3条、O2O·消费复苏4条、CPU·国产替代11条)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -11172,6 +11172,316 @@
       "site": "https://www.chuanrun.com",
       "title": "川润股份官网 - 流体控制与液冷温控整体解决方案",
       "url": "https://www.chuanrun.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc",
+      "title": "传承经典 智酿未来丨2026中国酒业协会白酒产业技术创新交流会在淮安成功举办",
+      "url": "https://www.cada.cc/contents/8/745.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc",
+      "title": "“风味创新·场景焕新”中国酒业协会第五届露酒T7圆桌会议在湖北黄石成功召开",
+      "url": "https://www.cada.cc/contents/8/744.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc",
+      "title": "2026中国国际黄酒产业博览会暨黄酒嘉年华盛大开幕",
+      "url": "https://www.cada.cc/contents/8/730.html",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuaijishanwine.com",
+      "title": "会稽山绍兴酒股份有限公司 官网",
+      "url": "https://www.kuaijishanwine.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com",
+      "title": "华映科技党委召开树立和践行正确政绩观学习教育总结会",
+      "url": "https://www.huayingtg.com/news/view/14125",
+      "time": "2026-09-07"
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com",
+      "title": "以考促学强本领 以评促技砺精兵 ——福建华佳彩有限公司技能人才培养工作纪实",
+      "url": "https://www.huayingtg.com/news/view/14102",
+      "time": "2026-09-07"
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com",
+      "title": "聚力提质增效，华映科技持续减亏",
+      "url": "https://www.huayingtg.com/news/view/14101",
+      "time": "2026-09-07"
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油和化学工业联合会",
+      "site": "https://www.cpcif.org.cn",
+      "title": "我国稠油开发领域首个ISO国际技术规范成功立项",
+      "url": "https://www.cpcif.org.cn",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油和化学工业联合会",
+      "site": "https://www.cpcif.org.cn",
+      "title": "石化联合会专家参加塑料污染政府间谈判委员会第五次会议",
+      "url": "https://www.cpcif.org.cn",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油和化学工业联合会",
+      "site": "https://www.cpcif.org.cn",
+      "title": "关于举办“2027（第二十四届）中国国际化工展览会”的通知",
+      "url": "https://www.cpcif.org.cn/list/40288043661dc14701661dc6183b0002",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华谊集团 600623",
+      "kind": "company",
+      "source": "华谊集团官网",
+      "site": "https://www.shhuayi.com",
+      "title": "集团召开2026年中工作会议",
+      "url": "https://www.shhuayi.com/news_xq.aspx?nID=SHHY20260723102853610651",
+      "time": "2026-07-16"
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华谊集团 600623",
+      "kind": "company",
+      "source": "华谊集团官网",
+      "site": "https://www.shhuayi.com",
+      "title": "广西华谊两家企业斩获自治区重要荣誉",
+      "url": "https://www.shhuayi.com/news_xq.aspx?nID=SHHY20261204104106503340",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华谊集团 600623",
+      "kind": "company",
+      "source": "华谊集团官网",
+      "site": "https://www.shhuayi.com",
+      "title": "集团举办企业双碳管理能力提升培训班",
+      "url": "https://www.shhuayi.com/news_xq.aspx?nID=SHHY20261204103942668131",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "中概股回归·政策预期",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "重磅！长沙爱尔眼科医院获评三级甲等眼科专科医院",
+      "url": "https://www.aierchina.com/jituanxinwen/1601.html",
+      "time": "2026-09-02"
+    },
+    {
+      "theme": "中概股回归·政策预期",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "爱尔眼科正式收购南美洲最大眼科连锁集团OPT",
+      "url": "https://www.aierchina.com/jituanxinwen/1324.html",
+      "time": "2026-06-11"
+    },
+    {
+      "theme": "中概股回归·政策预期",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "《中国老视矫正多专科管理专家共识》发布，爱尔眼科主导制定",
+      "url": "https://www.aierchina.com/jituanxinwen/1573.html",
+      "time": "2026-08-07"
+    },
+    {
+      "theme": "O2O·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国连锁经营协会",
+      "site": "https://www.ccfa.org.cn",
+      "title": "2026零售CEO闭门会在沪举行",
+      "url": "https://mp.weixin.qq.com/s/X21hMGgqG4ZHg49oaYvpgw",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "O2O·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国连锁经营协会",
+      "site": "https://www.ccfa.org.cn",
+      "title": "2026 CCFA零售创新大会在沪召开",
+      "url": "https://mp.weixin.qq.com/s/mI3DaAr1AxK5oc1XkZrfXg",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "O2O·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国连锁经营协会",
+      "site": "https://www.ccfa.org.cn",
+      "title": "《价值共生：中国连锁零售业高质量增长白皮书》发布",
+      "url": "https://www.ccfa.org.cn/portal/cn/xiangxi.jsp?id=447587&type=33",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "O2O·消费复苏",
+      "company": "家家悦 603708",
+      "kind": "company",
+      "source": "家家悦官网",
+      "site": "https://www.jiajiayue.com.cn",
+      "title": "家家悦官网（WAF 防护，暂无法获取首页新闻）",
+      "url": "https://www.jiajiayue.com.cn",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中华上市公司协会",
+      "site": "https://www.chinalca.org",
+      "title": "中华上市公司协会 - 连接资本与实体经济，立足香港、布局全球",
+      "url": "https://www.chinalca.org",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "信创产业网",
+      "site": "https://www.xinchan.cn",
+      "title": "纵横山海 破界而生 | 华弘数科全液冷·AI智核岛正式启幕",
+      "url": "https://www.xinchan.cn/news/202612/3858.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "信创产业网",
+      "site": "https://www.xinchan.cn",
+      "title": "国产工作站迎来“破零时刻”，联想开天P5h首获国际主流建筑软件官方认证",
+      "url": "https://www.xinchan.cn/news/202611/3855.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "信创产业网",
+      "site": "https://www.xinchan.cn",
+      "title": "乌镇现场｜AI 时代的安全底座怎么建？紫光恒越交出 “全栈国产化”答卷",
+      "url": "https://www.xinchan.cn/news/202611/3852.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "中国长城 000066",
+      "kind": "company",
+      "source": "中国长城官网",
+      "site": "https://www.greatwall.com.cn",
+      "title": "赴约2026世界计算大会，中国长城全栈信创成果集中亮相",
+      "url": "https://www.greatwall.com.cn/11942.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "中国长城 000066",
+      "kind": "company",
+      "source": "中国长城官网",
+      "site": "https://www.greatwall.com.cn",
+      "title": "中国长城“AI阵容”亮相APEC会议周，外媒现场打卡！",
+      "url": "https://www.greatwall.com.cn/11930.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "中国长城 000066",
+      "kind": "company",
+      "source": "中国长城官网",
+      "site": "https://www.greatwall.com.cn",
+      "title": "逐梦天宫 智护苍穹 | 湘计海盾配套产品护航神舟二十四号载人飞行任务",
+      "url": "https://www.greatwall.com.cn/11943.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "龙芯中科 688047",
+      "kind": "company",
+      "source": "龙芯中科官网",
+      "site": "https://www.loongson.cn",
+      "title": "赓续科学家精神，共筑自主之基 | 龙芯中科与麒麟软件联合开展国产创新生态党建活动",
+      "url": "https://www.loongson.cn/news/show?id=865",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "龙芯中科 688047",
+      "kind": "company",
+      "source": "龙芯中科官网",
+      "site": "https://www.loongson.cn",
+      "title": "打卡CCF计算机博物馆：龙芯“无处不在的芯片”科普展项精彩亮相",
+      "url": "https://www.loongson.cn/news/show?id=864",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "龙芯中科 688047",
+      "kind": "company",
+      "source": "龙芯中科官网",
+      "site": "https://www.loongson.cn",
+      "title": "龙芯9-10月适配动态：新增164款产品，桌面与服务器生态“双轮”提速",
+      "url": "https://www.loongson.cn/news/show?id=863",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "CPU·国产替代",
+      "company": "海光信息 688041",
+      "kind": "company",
+      "source": "海光信息官网",
+      "site": "https://www.hygon.cn",
+      "title": "海光信息技术股份有限公司 - 高端处理器、加速器等计算芯片产品",
+      "url": "https://www.hygon.cn",
       "time": "2026-12-07"
     }
   ]

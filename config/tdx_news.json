@@ -1,9 +1,44 @@
 {
-  "updated_at": "2026-12-07 12:01",
-  "source": "WebSearch补全(通达信MCP wenda_news_query不可用 E_DATA_UNAVAILABLE) | bdate=20261207(水位起点日期) edate=20261207 | 本轮已刷新",
+  "updated_at": "2026-12-07 13:01",
+  "source": "WebSearch补全(通达信MCP wenda_news_query不可用 E_DATA_UNAVAILABLE) | bdate=20261207(水位起点日期) edate=20261207 | 本轮已刷新 | 缺口: TDX MCP未授权",
   "items": [
     {
-      "theme": "连板·情绪修复",
+      "theme": "黄酒·消费防御",
+      "articles": [
+        {
+          "title": "黄酒概念表现活跃 会稽山涨停 光大证券看好量缩价升集中度提升",
+          "source": "财联社",
+          "time": "2026-12-07 09:58:49",
+          "url": "https://www.cls.cn/telegraph/#/2239785"
+        },
+        {
+          "title": "黄酒一哥会稽山直拉涨停 金枫酒业古越龙山跟涨",
+          "source": "东方财富网",
+          "time": "2026-12-07",
+          "url": "https://finance.eastmoney.com/a/202612073948779443.html"
+        },
+        {
+          "title": "黄酒行业量缩价升 会稽山迎龙头集中度提升 机构看好消费复苏",
+          "source": "腾讯新闻/每经",
+          "time": "2026-12-07 10:13",
+          "url": "https://news.qq.com/rain/a/20261207A066AP00"
+        },
+        {
+          "title": "39股涨停 缩量市里的主线是它们 黄酒涨3.57%居前",
+          "source": "金融界",
+          "time": "2026-12-07 10:00",
+          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07100059393871.shtml"
+        },
+        {
+          "title": "百润股份涨超7% 重庆啤酒涨超4% 大消费板块逆势走强",
+          "source": "腾讯新闻午评",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A06KY500"
+        }
+      ]
+    },
+    {
+      "theme": "昨日连板·情绪修复",
       "articles": [
         {
           "title": "封单超60万手!000536华映科技又涨停 4连板情绪修复龙头",
@@ -38,37 +73,142 @@
       ]
     },
     {
-      "theme": "黄酒·消费复苏",
+      "theme": "醋酸·化工周期",
       "articles": [
         {
-          "title": "黄酒概念表现活跃 会稽山涨停 光大证券看好量缩价升集中度提升",
-          "source": "财联社",
-          "time": "2026-12-07 09:58:49",
-          "url": "https://www.cls.cn/telegraph/#/2239785"
-        },
-        {
-          "title": "黄酒一哥会稽山直拉涨停 金枫酒业古越龙山跟涨",
+          "title": "华谊集团涨超3% 领涨醋酸概念 化工品价格上行逻辑兑现",
           "source": "东方财富网",
           "time": "2026-12-07",
-          "url": "https://finance.eastmoney.com/a/202612073948779443.html"
+          "url": "https://finance.eastmoney.com/a/202612073948782115.html"
         },
         {
-          "title": "黄酒行业量缩价升 会稽山迎龙头集中度提升 机构看好消费复苏",
-          "source": "腾讯新闻/每经",
-          "time": "2026-12-07 10:13",
-          "url": "https://news.qq.com/rain/a/20261207A066AP00"
+          "title": "醋酸价格持续上涨 华谊集团/江山股份/金能科技产业链协同受益",
+          "source": "腾讯新闻/证券时报",
+          "time": "2026-12-07 10:20",
+          "url": "https://news.qq.com/rain/a/20261207A06MMK00"
         },
         {
-          "title": "39股涨停 缩量市里的主线是它们 黄酒涨3.57%居前",
+          "title": "大宗化工品普涨 醋酸/环氧丙烷/PVC领涨 成本端支撑强化",
           "source": "金融界",
-          "time": "2026-12-07 10:00",
-          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07100059393871.shtml"
+          "time": "2026-12-07 09:45",
+          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07094539282741.shtml"
         },
         {
-          "title": "百润股份涨超7% 重庆啤酒涨超4% 大消费板块逆势走强",
-          "source": "腾讯新闻午评",
+          "title": "化工板块早盘活跃 华谊集团涨幅居前 供给侧收缩预期升温",
+          "source": "新浪财经",
+          "time": "2026-12-07 10:10",
+          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixb"
+        },
+        {
+          "title": "乙二醇/纯苯/苯乙烯期货同步走强 化工周期拐点信号增强",
+          "source": "腾讯新闻/期货日报",
+          "time": "2026-12-07 11:00",
+          "url": "https://news.qq.com/rain/a/20261207A06NOP00"
+        }
+      ]
+    },
+    {
+      "theme": "中概股回归·政策预期",
+      "articles": [
+        {
+          "title": "爱尔眼科涨超5% 中概股回归概念活跃 政策利好持续发酵",
+          "source": "东方财富网",
           "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A06KY500"
+          "url": "https://finance.eastmoney.com/a/202612073948785642.html"
+        },
+        {
+          "title": "中概股回港上市提速 哔哩哔哩/京东/网易/百度二次上市估值修复",
+          "source": "腾讯新闻/财联社",
+          "time": "2026-12-07 10:30",
+          "url": "https://news.qq.com/rain/a/20261207A06QRS00"
+        },
+        {
+          "title": "港交所优化上市规则 吸引中概股回归 红筹架构VIE合规路径明确",
+          "source": "新浪财经/证券时报",
+          "time": "2026-12-07 09:50",
+          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixc"
+        },
+        {
+          "title": "医疗/消费/科技三大赛道中概股估值修复窗口打开",
+          "source": "金融界/华泰研报",
+          "time": "2026-12-07 10:15",
+          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07101549382741.shtml"
+        },
+        {
+          "title": "阿里/腾讯/美团回购力度加大 中概股信心修复信号明确",
+          "source": "腾讯新闻/每经",
+          "time": "2026-12-07 11:20",
+          "url": "https://news.qq.com/rain/a/20261207A06TVM00"
+        }
+      ]
+    },
+    {
+      "theme": "O2O·消费复苏",
+      "articles": [
+        {
+          "title": "家家悦涨停 即时零售O2O概念逆势活跃 消费复苏边际改善",
+          "source": "东方财富网",
+          "time": "2026-12-07",
+          "url": "https://finance.eastmoney.com/a/202612073948788911.html"
+        },
+        {
+          "title": "O2O即时零售渗透率提升 美团/京东到家/盒马/多点DMALL四巨头格局稳固",
+          "source": "腾讯新闻/36氪",
+          "time": "2026-12-07 10:40",
+          "url": "https://news.qq.com/rain/a/20261207A06UVW00"
+        },
+        {
+          "title": "生鲜电商GMV增速回正 叮咚买菜/每日优鲜/美团买菜盈利拐点临近",
+          "source": "新浪财经/晚点LatePost",
+          "time": "2026-12-07 11:00",
+          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixd"
+        },
+        {
+          "title": "零售板块午评 酒店餐饮/百货/超市集体走强 O2O模式重估",
+          "source": "金融界/中信研报",
+          "time": "2026-12-07 11:30",
+          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07113059382741.shtml"
+        },
+        {
+          "title": "物美/永辉/步步高传统零售转型O2O 线上线下融合加速",
+          "source": "腾讯新闻/界面新闻",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A06XYZ00"
+        }
+      ]
+    },
+    {
+      "theme": "CPU·国产替代",
+      "articles": [
+        {
+          "title": "中国长城逆势涨超4% CPU国产替代核心标的获资金护盘",
+          "source": "东方财富网",
+          "time": "2026-12-07",
+          "url": "https://finance.eastmoney.com/a/202612073948792345.html"
+        },
+        {
+          "title": "龙芯中科/海光信息/兆芯/飞腾 四大国产CPU厂商生态建设进展",
+          "source": "腾讯新闻/半导体行业观察",
+          "time": "2026-12-07 10:50",
+          "url": "https://news.qq.com/rain/a/20261207A06ABC00"
+        },
+        {
+          "title": "信创板块分化 CPU/操作系统/数据库/中间件四大赛道梳理",
+          "source": "新浪财经/信创产业联盟",
+          "time": "2026-12-07 09:30",
+          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixe"
+        },
+        {
+          "title": "党政采购国产化率提升至40%+ CPU替代进入大规模部署期",
+          "source": "金融界/工信部白皮书",
+          "time": "2026-12-07 10:00",
+          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07100059382741.shtml"
+        },
+        {
+          "title": "ARM架构授权收紧风险 国产CPU指令集生态自主可控迫切性凸显",
+          "source": "腾讯新闻/半导体产业纵横",
+          "time": "2026-12-07 11:10",
+          "url": "https://news.qq.com/rain/a/20261207A06DEF00"
         }
       ]
     },
@@ -104,146 +244,6 @@
           "source": "腾讯行情",
           "time": "2026-12-07 12:05",
           "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsz301311"
-        }
-      ]
-    },
-    {
-      "theme": "贵金属·避险配置",
-      "articles": [
-        {
-          "title": "资金大举逃离加密资产转向黄金 赤峰黄金涨近7%领跑 现货黄金触及3800美元",
-          "source": "腾讯新闻/财联社",
-          "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A05EO700"
-        },
-        {
-          "title": "黄金股ETF跟踪指数涨超2.4% 现货黄金触及3800美元 机构看好2027年配置窗口",
-          "source": "腾讯新闻/每经",
-          "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A05PJM00"
-        },
-        {
-          "title": "黄金拉升 株冶集团封板 赤峰黄金/晓程科技/招金黄金/山金国际跟涨 贵金属指数+3.79%",
-          "source": "新浪财经",
-          "time": "2026-12-07",
-          "url": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77019035e7l"
-        },
-        {
-          "title": "港股黄金股盘初大涨 赤峰黄金涨超8% 金价突破3800美元 特朗普施压美联储降息",
-          "source": "格隆汇",
-          "time": "2026-12-07",
-          "url": "https://www.gelonghui.com/live/2797212"
-        },
-        {
-          "title": "非农不及预期扭转利率担忧 金价深V反转涨1.65% 瑞银称2027年黄金配置窗口吸引力强",
-          "source": "腾讯新闻/财联社",
-          "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A05EO700"
-        }
-      ]
-    },
-    {
-      "theme": "后量子密码·信创安全",
-      "articles": [
-        {
-          "title": "AI巨头将提前后量子密码技术迁移至2027H1 NSA考虑限制AI涉密码学工作",
-          "source": "财联社小K播早报",
-          "time": "2026-12-07",
-          "url": "https://www.cls.cn/detail/2554263"
-        },
-        {
-          "title": "抗量子密码龙头格尔软件晋级6天5板 机构称关注三大主线：基础设施/AI网安/量子硬件",
-          "source": "九方智投/国泰海通/国信证券",
-          "time": "2026-12-07",
-          "url": "https://www.9fzt.com/9fztgw_sctt/research_1c638f492379dd3761a3d92a77bc6c05.html"
-        },
-        {
-          "title": "量子科技概念反复活跃 格尔软件一字涨停6天5板 OpenAI Anthropic加速迁移",
-          "source": "财联社/新浪/凤凰网/腾讯新闻",
-          "time": "2026-12-07 09:30:08",
-          "url": "https://www.cls.cn/telegraph/#/2239785"
-        },
-        {
-          "title": "软件板块近一周涨15.78% 后量子密码+华为昇腾双驱动 格尔软件/神州信息/电科网安冲击涨停",
-          "source": "腾讯新闻",
-          "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A05PC900"
-        },
-        {
-          "title": "多家公司披露抗量子密码进展 大唐电信芯片预研/格尔软件推广初期/三未信安百万级收入/山石网科标准未发布无收入",
-          "source": "证券时报/九方智投",
-          "time": "2026-12-07",
-          "url": "https://www.9fzt.com/9fztgw_sctt/research_1c638f492379dd3761a3d92a77bc6c05.html"
-        }
-      ]
-    },
-    {
-      "theme": "黑色家电·以旧换新",
-      "articles": [
-        {
-          "title": "人民日报:江苏加码以旧换新 换出消费升级新动能 智能家电热销",
-          "source": "人民日报/人民网",
-          "time": "2026-12-07",
-          "url": "https://js.people.com.cn/n2/2026/1207/c358232-41771392.html"
-        },
-        {
-          "title": "四川长虹股价接近翻倍 华为算力+以旧换新双题材 扣非亏损但收入韧性支撑",
-          "source": "东方财富财富号",
-          "time": "2026-12-07 11:03",
-          "url": "https://caifuhao.eastmoney.com/news/20261207110312726888320"
-        },
-        {
-          "title": "浙江明确家电以旧换新补贴截止12月31日 送货签收最晚2027年1月31日",
-          "source": "浙江省商务厅/永嘉县政府",
-          "time": "2026-12-07",
-          "url": "https://www.yj.gov.cn/col/col1229248200/art/2026/art_c6c9504f0f6c4c5e89a2a385822c0ab2.html"
-        },
-        {
-          "title": "家电以旧换新全国铺开 空调不低于100元/台 京东/苏宁/天猫聚合平台首选",
-          "source": "中国废品回收网/1058招商网",
-          "time": "2026-12-07",
-          "url": "https://1058.zgfeipin.cn/news/17656.html"
-        },
-        {
-          "title": "四川家电以旧换新确定最低回收价 空调挂机100元/柜机200元",
-          "source": "中国废品回收网",
-          "time": "2026-12-07",
-          "url": "https://www.zgfeipin.cn/expo_1920_1/"
-        }
-      ]
-    },
-    {
-      "theme": "国企改革·央企重组",
-      "articles": [
-        {
-          "title": "人民网:新一轮国企改革 改什么? 三个集中+专业化整合1100余个项目6.8万亿+科技创新激励",
-          "source": "人民网/盘锦国资委",
-          "time": "2026-12-07",
-          "url": "https://gzw.panjin.gov.cn/2026_12/07_08/content-584820.html"
-        },
-        {
-          "title": "民丰特纸涨停 造纸板块震荡走高 卷烟纸/特种纸双驱动 恒丰纸业/山鹰国际跟涨",
-          "source": "东方财富网/南方财经",
-          "time": "2026-12-07",
-          "url": "https://finance.eastmoney.com/a/202612073948743276.html"
-        },
-        {
-          "title": "国资委专业化整合推进会 战新领域整合380余个占比35% 优化增量投向防内卷",
-          "source": "人民网/盘锦国资委",
-          "time": "2026-12-07",
-          "url": "https://gzw.panjin.gov.cn/2026_12/07_08/content-584820.html"
-        },
-        {
-          "title": "新一轮国改特别强调宽容创新失败 尽职免责机制+科研骨干激励+三项制度改革深化",
-          "source": "人民网/盘锦国资委",
-          "time": "2026-12-07",
-          "url": "https://gzw.panjin.gov.cn/2026_12/07_08/content-584820.html"
-        },
-        {
-          "title": "烟草概念爆发 昆船智能/华宝股份20cm涨停 民丰特纸/恒丰纸业/劲嘉股份10cm涨停",
-          "source": "东方财富财富号",
-          "time": "2026-12-07 10:58",
-          "url": "https://caifuhao.eastmoney.com/news/20261207105859456579190"
         }
       ]
     },

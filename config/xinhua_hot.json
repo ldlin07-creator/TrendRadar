@@ -1,13 +1,27 @@
 {
-  "updated_at": "2026-12-07 12:01",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点2026-12-07 11:01:21-12:01:27窗口(间隔60分) | 返回空数据，保留旧条目",
+  "updated_at": "2026-12-07 13:01",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点2026-12-07 11:01:21-13:01:00窗口(间隔120分) | 返回3条",
   "items": [
     {
-      "title": "收评：三大指数集体调整 白酒、银行板块逆市上涨",
-      "pub": "2026-12-04 15:25:21",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/553667922309521408/1",
+      "title": "医保钱包2.0上线新功能 全面支持跨省使用",
+      "pub": "2026-12-07 12:08:38",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554708335334105088/1",
       "source": "新华财经",
       "rank": 1
+    },
+    {
+      "title": "【央行圆桌汇】美联储年内最后一次决议来袭（2026.12.07）",
+      "pub": "2026-12-07 12:03:31",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554695526634348544/1",
+      "source": "新华财经",
+      "rank": 2
+    },
+    {
+      "title": "午评：沪指跌0.46% 消费领域相关板块多有显著上涨 军贸概念跌幅靠前",
+      "pub": "2026-12-07 11:43:50",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554700802661933056/1",
+      "source": "新华财经",
+      "rank": 3
     }
   ]
 }
