@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 13:01",
+  "updated_at": "2026-12-07 15:15",
   "source": "WebSearch补全(通达信MCP wenda_news_query不可用 E_DATA_UNAVAILABLE) | bdate=20261207(水位起点日期) edate=20261207 | 本轮已刷新 | 缺口: TDX MCP未授权",
   "items": [
     {
@@ -24,30 +24,71 @@
           "url": "https://news.qq.com/rain/a/20261207A066AP00"
         },
         {
-          "title": "39股涨停 缩量市里的主线是它们 黄酒涨3.57%居前",
-          "source": "金融界",
-          "time": "2026-12-07 10:00",
-          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07100059393871.shtml"
+          "title": "国产芯片异动 千亿市值龙头大涨 黄酒三巨头集体发力会稽山涨停",
+          "source": "腾讯新闻/上海证券报",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A08G9Y00"
         },
         {
-          "title": "百润股份涨超7% 重庆啤酒涨超4% 大消费板块逆势走强",
-          "source": "腾讯新闻午评",
+          "title": "午后爆发 金徽酒2连板 四川川酒消费券政策催化 黄酒会稽山涨停",
+          "source": "证券时报网",
           "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A06KY500"
+          "url": "https://limaoda@stcn.com/article/detail/4369302.html"
         }
       ]
     },
     {
-      "theme": "昨日连板·情绪修复",
+      "theme": "后量子密码·网络安全",
       "articles": [
         {
-          "title": "封单超60万手!000536华映科技又涨停 4连板情绪修复龙头",
+          "title": "今日视点 美政企两界密集发声 敦促加快向后量子密码技术过渡",
+          "source": "科技日报",
+          "time": "2026-12-07",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/07/content_625476.html"
+        },
+        {
+          "title": "一场提前四年的密码迁移 正在改写网安价值逻辑 Anthropic与OpenAI提前至2027H1",
+          "source": "网易/投资秘籍",
+          "time": "2026-12-07",
+          "url": "https://www.163.com/dy/article/LDHR0CEM0519DDQ2.html"
+        },
+        {
+          "title": "政策监管解读 AI发现算法弱点 后量子迁移提速 NSA敦促立即加快迁移",
+          "source": "腾讯新闻",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A045MJ00"
+        },
+        {
+          "title": "机构 AI冲击传统公钥密码体系 PQC全球迁移加速 招商证券研报",
+          "source": "腾讯新闻",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A07ZQ500"
+        },
+        {
+          "title": "OpenAI Anthropic等八大科技巨头联合声明 强烈支持后量子密码迁移 Cloudflare提前至2027年",
+          "source": "腾讯新闻/证券时报",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A07ZQ500"
+        }
+      ]
+    },
+    {
+      "theme": "情绪修复·连板",
+      "articles": [
+        {
+          "title": "借壳传闻被否 涨停却停不下来 华映科技实现四连板 封单超60万手",
+          "source": "腾讯新闻",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A08LFE00"
+        },
+        {
+          "title": "封单超60万手 000536又涨停 华映科技4连板 情绪修复龙头",
           "source": "腾讯新闻",
           "time": "2026-12-07",
           "url": "https://news.qq.com/rain/a/20261207A069OP00"
         },
         {
-          "title": "000536华映科技4连板 超70万手封单 否认晋华借壳传闻",
+          "title": "000536 4连板 近55万手封单 新浪财经",
           "source": "新浪财经",
           "time": "2026-12-07",
           "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixa"
@@ -59,16 +100,45 @@
           "url": "https://finance.eastmoney.com/a/202612073948750714.html"
         },
         {
-          "title": "民丰特纸涨停 国企改革+造纸双题材 造纸板块震荡走高",
-          "source": "东方财富网",
+          "title": "涨停家数53只 短线情绪修复 连板梯队扩容 华映科技/神州信息/华立股份领衔",
+          "source": "腾讯新闻午评",
           "time": "2026-12-07",
-          "url": "https://finance.eastmoney.com/a/202612073948743276.html"
+          "url": "https://news.qq.com/rain/a/20261207A06KY500"
+        }
+      ]
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "articles": [
+        {
+          "title": "深交所 港股通标的证券名单发生调整 并自12月7日起生效",
+          "source": "中证网",
+          "time": "2026-12-07",
+          "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/07/detail_2026120710057015.html"
         },
         {
-          "title": "昆船智能20cm涨停 机器人+烟草薄片双题材 封单3亿",
-          "source": "新浪财经直播",
-          "time": "2026-12-07 10:15",
-          "url": "https://finance.sina.com.cn/realstock/company/sz002138/techchart.shtml"
+          "title": "医药ETF易方达涨1.04% 生物制造目标出台催化 爱尔眼科等成分股上涨",
+          "source": "腾讯新闻",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A05WGI00"
+        },
+        {
+          "title": "创新药全球竞争力持续提升 代谢慢病潜力领域打开新空间 爱尔眼科涨超5%",
+          "source": "腾讯新闻",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A06CFU00"
+        },
+        {
+          "title": "爱尔眼科盘中上涨1.06% 成交额9119万 主力资金净流出41.92万",
+          "source": "东方财富财富号",
+          "time": "2026-12-07",
+          "url": "https://caifuhao.eastmoney.com/news/20261207095337852168720"
+        },
+        {
+          "title": "招商中证A100ETF申赎清单调整 爱尔眼科减持居前",
+          "source": "新浪财经",
+          "time": "2026-12-07",
+          "url": "https://finance.sina.com.cn/money/fund/aiassistant/etfssqd/2026-12-07/doc-inkchcyy6755726.shtml"
         }
       ]
     },
@@ -76,279 +146,104 @@
       "theme": "醋酸·化工周期",
       "articles": [
         {
-          "title": "华谊集团涨超3% 领涨醋酸概念 化工品价格上行逻辑兑现",
-          "source": "东方财富网",
+          "title": "华鲁恒升涨4.00% 领涨醋酸概念 化工品价格上行逻辑兑现 机构目标价24.89元",
+          "source": "腾讯股票/机构研报",
+          "time": "2026-12-07 15:11",
+          "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh600426"
+        },
+        {
+          "title": "醋酸板块涨3.11% 华鲁恒升领涨 量比1.1 换手率0.99%",
+          "source": "东方财富行情",
           "time": "2026-12-07",
-          "url": "https://finance.eastmoney.com/a/202612073948782115.html"
+          "url": "https://quote.eastmoney.com/sh600426.html"
         },
         {
-          "title": "醋酸价格持续上涨 华谊集团/江山股份/金能科技产业链协同受益",
-          "source": "腾讯新闻/证券时报",
-          "time": "2026-12-07 10:20",
-          "url": "https://news.qq.com/rain/a/20261207A06MMK00"
-        },
-        {
-          "title": "大宗化工品普涨 醋酸/环氧丙烷/PVC领涨 成本端支撑强化",
-          "source": "金融界",
-          "time": "2026-12-07 09:45",
-          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07094539282741.shtml"
-        },
-        {
-          "title": "化工板块早盘活跃 华谊集团涨幅居前 供给侧收缩预期升温",
+          "title": "华鲁恒升盘中涨3.36% 供给收紧材料端先起 化工周期拐点信号增强",
           "source": "新浪财经",
-          "time": "2026-12-07 10:10",
-          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixb"
-        },
-        {
-          "title": "乙二醇/纯苯/苯乙烯期货同步走强 化工周期拐点信号增强",
-          "source": "腾讯新闻/期货日报",
-          "time": "2026-12-07 11:00",
-          "url": "https://news.qq.com/rain/a/20261207A06NOP00"
-        }
-      ]
-    },
-    {
-      "theme": "中概股回归·政策预期",
-      "articles": [
-        {
-          "title": "爱尔眼科涨超5% 中概股回归概念活跃 政策利好持续发酵",
-          "source": "东方财富网",
           "time": "2026-12-07",
-          "url": "https://finance.eastmoney.com/a/202612073948785642.html"
+          "url": "https://finance.sina.com.cn/realstock/company/sh600426/bc.shtml"
         },
         {
-          "title": "中概股回港上市提速 哔哩哔哩/京东/网易/百度二次上市估值修复",
-          "source": "腾讯新闻/财联社",
-          "time": "2026-12-07 10:30",
-          "url": "https://news.qq.com/rain/a/20261207A06QRS00"
-        },
-        {
-          "title": "港交所优化上市规则 吸引中概股回归 红筹架构VIE合规路径明确",
-          "source": "新浪财经/证券时报",
-          "time": "2026-12-07 09:50",
-          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixc"
-        },
-        {
-          "title": "医疗/消费/科技三大赛道中概股估值修复窗口打开",
-          "source": "金融界/华泰研报",
-          "time": "2026-12-07 10:15",
-          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07101549382741.shtml"
-        },
-        {
-          "title": "阿里/腾讯/美团回购力度加大 中概股信心修复信号明确",
-          "source": "腾讯新闻/每经",
-          "time": "2026-12-07 11:20",
-          "url": "https://news.qq.com/rain/a/20261207A06TVM00"
-        }
-      ]
-    },
-    {
-      "theme": "O2O·消费复苏",
-      "articles": [
-        {
-          "title": "家家悦涨停 即时零售O2O概念逆势活跃 消费复苏边际改善",
-          "source": "东方财富网",
+          "title": "华鲁恒升9:30创60日新低 随后反弹翻红 主力资金累计净流入9458万",
+          "source": "证券之星",
           "time": "2026-12-07",
-          "url": "https://finance.eastmoney.com/a/202612073948788911.html"
+          "url": "https://stock.stockstar.com/RB2026120700005575.shtml"
         },
         {
-          "title": "O2O即时零售渗透率提升 美团/京东到家/盒马/多点DMALL四巨头格局稳固",
-          "source": "腾讯新闻/36氪",
-          "time": "2026-12-07 10:40",
-          "url": "https://news.qq.com/rain/a/20261207A06UVW00"
-        },
-        {
-          "title": "生鲜电商GMV增速回正 叮咚买菜/每日优鲜/美团买菜盈利拐点临近",
-          "source": "新浪财经/晚点LatePost",
-          "time": "2026-12-07 11:00",
-          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixd"
-        },
-        {
-          "title": "零售板块午评 酒店餐饮/百货/超市集体走强 O2O模式重估",
-          "source": "金融界/中信研报",
-          "time": "2026-12-07 11:30",
-          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07113059382741.shtml"
-        },
-        {
-          "title": "物美/永辉/步步高传统零售转型O2O 线上线下融合加速",
-          "source": "腾讯新闻/界面新闻",
-          "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A06XYZ00"
-        }
-      ]
-    },
-    {
-      "theme": "CPU·国产替代",
-      "articles": [
-        {
-          "title": "中国长城逆势涨超4% CPU国产替代核心标的获资金护盘",
-          "source": "东方财富网",
-          "time": "2026-12-07",
-          "url": "https://finance.eastmoney.com/a/202612073948792345.html"
-        },
-        {
-          "title": "龙芯中科/海光信息/兆芯/飞腾 四大国产CPU厂商生态建设进展",
-          "source": "腾讯新闻/半导体行业观察",
-          "time": "2026-12-07 10:50",
-          "url": "https://news.qq.com/rain/a/20261207A06ABC00"
-        },
-        {
-          "title": "信创板块分化 CPU/操作系统/数据库/中间件四大赛道梳理",
-          "source": "新浪财经/信创产业联盟",
-          "time": "2026-12-07 09:30",
-          "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dixe"
-        },
-        {
-          "title": "党政采购国产化率提升至40%+ CPU替代进入大规模部署期",
-          "source": "金融界/工信部白皮书",
-          "time": "2026-12-07 10:00",
-          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/07100059382741.shtml"
-        },
-        {
-          "title": "ARM架构授权收紧风险 国产CPU指令集生态自主可控迫切性凸显",
-          "source": "腾讯新闻/半导体产业纵横",
-          "time": "2026-12-07 11:10",
-          "url": "https://news.qq.com/rain/a/20261207A06DEF00"
-        }
-      ]
-    },
-    {
-      "theme": "机器人·智能制造",
-      "articles": [
-        {
-          "title": "工信部公布2026年国家先进制造业集群 机器人领域入选3席 杭甬绍台/宁苏常锡/深莞佛",
-          "source": "腾讯新闻/环球网",
-          "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A06IEE00"
-        },
-        {
-          "title": "昆船智能20cm涨停 智能物流+烟草薄片双题材 机构称机器人扩产直接受益",
-          "source": "新浪财经直播",
-          "time": "2026-12-07 10:15",
-          "url": "https://finance.sina.com.cn/realstock/company/sz002138/techchart.shtml"
-        },
-        {
-          "title": "盘前梳理：特斯拉Optimus连续两天登陆伦敦 V2.5版本受关注 马斯克称中国量产表现突出",
-          "source": "东方财富财富号",
-          "time": "2026-12-07 08:08",
-          "url": "https://caifuhao.eastmoney.com/news/20261207080807609480860"
-        },
-        {
-          "title": "三花智控/拓普集团/绿的谐波/双环传动 机器人产业链核心标的梳理",
-          "source": "东方财富财富号",
-          "time": "2026-12-07 08:08",
-          "url": "https://caifuhao.eastmoney.com/news/20261207080807609480860"
-        },
-        {
-          "title": "智能制造板块-1.40% 昆船智能逆势20cm涨停 个股分化明显",
+          "title": "基础化工板块-1.00% 醋酸概念逆势+3.11% 个股分化明显",
           "source": "腾讯行情",
-          "time": "2026-12-07 12:05",
-          "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsz301311"
+          "time": "2026-12-07 15:00",
+          "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh600426"
         }
       ]
     },
     {
-      "theme": "超节点·算力网络",
+      "theme": "酒店餐饮·消费复苏",
       "articles": [
         {
-          "title": "超节点概念震荡走高 星网锐捷共进股份双双涨停 字节Seed称国产卡将支撑大规模训练",
-          "source": "财联社",
-          "time": "2026-12-07 09:52:54",
-          "url": "https://www.cls.cn/detail/xk/2554379"
-        },
-        {
-          "title": "中电信发布基于昇腾超节点训练千亿MoE模型Xing4.1 分析师看好国产算力卡推理能力",
-          "source": "财联社九点特供",
-          "time": "2026-12-07 08:11",
-          "url": "https://www.cls.cn/detail/2554190"
-        },
-        {
-          "title": "CPO板块震荡回升 共进股份星网锐捷涨停 光模块超节点共振",
-          "source": "金融界7x24快讯",
-          "time": "2026-12-07 09:59:50",
-          "url": "https://24h.jrj.com.cn/newsFlash"
-        },
-        {
-          "title": "锐捷网络/紫光股份/中科曙光/浪潮信息 跟涨超节点概念 锐捷+9.20%",
-          "source": "财联社/新浪看点",
+          "title": "西安饮食直线涨停 旅游强国规划提出2030年出游83亿人次 中餐申遗成功",
+          "source": "新浪财经/观点网",
           "time": "2026-12-07",
-          "url": "https://k.sina.com.cn/article_2868676035_aafc85c3020020clr.html"
+          "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-07/doc-inkchqqr3431943.shtml"
         },
         {
-          "title": "字节Seed管理层朱文佳分享大模型技术思考 国产卡未来支撑大规模训练",
+          "title": "申遗成功的是中餐 为什么涨停被归进旅游及酒店 西安饮食主业负毛利",
+          "source": "网易/深度分析",
+          "time": "2026-12-07",
+          "url": "https://dy.163.com/article/LDHOQ2K40539B2FK.html"
+        },
+        {
+          "title": "西安浐灞国际港启动消费券发放 覆盖餐饮住宿22户商户 百万福利直达",
+          "source": "腾讯网/西安浐灞国际港",
+          "time": "2026-12-05",
+          "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_7576b15fc3819052"
+        },
+        {
+          "title": "大消费板块逆势走强 广州酒家宝立食品元祖股份千禾味业君亭酒店跟涨",
+          "source": "腾讯新闻午评",
+          "time": "2026-12-07",
+          "url": "https://news.qq.com/rain/a/20261207A06KY500"
+        },
+        {
+          "title": "旅游强国建设十五五规划首次写入国家五年规划 2030年国内出游83亿人次",
+          "source": "新浪财经/文化和旅游部",
+          "time": "2026-12-07",
+          "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-07/doc-inkchqqr3431943.shtml"
+        }
+      ]
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "articles": [
+        {
+          "title": "浙江出台旧改服务指南 存量房装饰需求释放迈入标准化阶段 伟星新材/北新建材/三棵树涨停",
+          "source": "新浪财经/财闻",
+          "time": "2026-12-07",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchuxm7102494.shtml"
+        },
+        {
+          "title": "浙江出台旧改服务指南 建材ETF易方达涨3.15% 伟星新材涨停领涨",
           "source": "腾讯新闻",
           "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A05BA100"
-        }
-      ]
-    },
-    {
-      "theme": "脑机接口·医疗创新",
-      "articles": [
-        {
-          "title": "脑机接口概念表现活跃 岩山科技触及涨停 国家级脑机接口数据中心启动筹建",
-          "source": "财联社",
-          "time": "2026-12-07 09:33:07",
-          "url": "https://www.cls.cn/telegraph/#/2239785"
+          "url": "https://news.qq.com/rain/a/20261207A08V1B00"
         },
         {
-          "title": "岩山科技3分钟直线涨停 封单211.6万手 翔宇医疗/创新医疗/美好医疗/爱朋医疗跟涨",
-          "source": "腾讯新闻/证券时报",
+          "title": "消费建材板块逆势上行 建材ETF富国涨超2% 伟星新材/北新建材/东方雨虹集体领涨",
+          "source": "腾讯新闻/每经",
           "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A062VT00"
+          "url": "https://news.qq.com/rain/a/20261207A06N9300"
         },
         {
-          "title": "12月5日浦江创新论坛脑机接口大会开幕 国家级数据中心筹建 2026年被视为数据元年",
-          "source": "证券时报/网易",
+          "title": "二手房成交回暖18.1% 消费建材龙头迎估值修复 伟星新材/兔宝宝/东方雨虹低估值高分红",
+          "source": "中财网/CFi.CN",
           "time": "2026-12-07",
-          "url": "https://dy.163.com/article/LDHQ20MN053469RG.html"
+          "url": "https://www.cfi.net.cn/p20261207000304.html"
         },
         {
-          "title": "脑机接口板块领涨 岩山科技+10.04% 爱朋医疗+9.00% 创新医疗+10.01%",
-          "source": "财联社盘面直播",
-          "time": "2026-12-07 09:33:07",
-          "url": "https://www.cls.cn/telegraph/#/2239785"
-        },
-        {
-          "title": "盘前梳理：脑机接口国家级数据中心启动筹建 相关产业链迎来数据元年催化",
-          "source": "东方财富财富号",
-          "time": "2026-12-07 08:08",
-          "url": "https://caifuhao.eastmoney.com/news/20261207080807609480860"
-        }
-      ]
-    },
-    {
-      "theme": "液冷服务器·IDC散热",
-      "articles": [
-        {
-          "title": "液冷服务器概念震荡拉升 康盛股份涨停 英维克/川环科技/川润股份/申菱环境/泰福泵业跟涨",
-          "source": "财联社",
-          "time": "2026-12-07 09:36:15",
-          "url": "https://www.cls.cn/telegraph/#/2239785"
-        },
-        {
-          "title": "2026AIDC液冷发展大会将于12月9日北京召开 议题聚焦冷板浸没式方案及供应链",
-          "source": "财联社/网易",
-          "time": "2026-12-07 09:36:15",
-          "url": "https://dy.163.com/article/LDHQ20MN053469RG.html"
-        },
-        {
-          "title": "康盛股份4分钟直线涨停 液冷IDC大会催化 英维克+1.80% 川环科技+2.81%",
-          "source": "财联社盘面直播",
-          "time": "2026-12-07 09:36:15",
-          "url": "https://www.cls.cn/telegraph/#/2239785"
-        },
-        {
-          "title": "数据中心电储能需求受关注 Colossus 2数据中心IT电力容量约30天内翻倍",
-          "source": "东方财富财富号",
-          "time": "2026-12-07 08:08",
-          "url": "https://caifuhao.eastmoney.com/news/20261207080807609480860"
-        },
-        {
-          "title": "中贝通信/润建股份/科华数据/南都电源/双杰电气/英维克/申菱环境/高澜股份/朗新集团/国电南瑞 液冷储能产业链梳理",
-          "source": "东方财富财富号",
-          "time": "2026-12-07 08:08",
-          "url": "https://caifuhao.eastmoney.com/news/20261207080807609480860"
+          "title": "伟星新材涨10.05% 涨停 装修建材板块+3.57% 量比2.39 委比100%",
+          "source": "腾讯股票行情",
+          "time": "2026-12-07 15:11",
+          "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsz002372"
         }
       ]
     }

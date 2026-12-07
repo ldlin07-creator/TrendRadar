@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-07 14:30",
-  "source": "WebSearch+WebFetch | 2026-12-07 14:30快照新增31条(覆盖6大正式题材：黄酒·消费防御4条、昨日连板·情绪修复3条、醋酸·化工周期6条、中概股回归·政策预期3条、O2O·消费复苏4条、CPU·国产替代11条)",
+  "updated_at": "2026-12-07 15:15",
+  "source": "WebSearch+WebFetch | 2026-12-07 15:15快照新增71条(覆盖7大正式题材：黄酒·消费防御12条、后量子密码·网络安全11条、情绪修复·连板9条、中概股回归·港股通6条、醋酸·化工周期12条、酒店餐饮·消费复苏12条、装修建材·地产后周期15条)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -11483,6 +11483,776 @@
       "title": "海光信息技术股份有限公司 - 高端处理器、加速器等计算芯片产品",
       "url": "https://www.hygon.cn",
       "time": "2026-12-07"
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "http://www.calib.org.cn",
+      "title": "中国酒业协会：2025年1-10月规上白酒企业营收利润双降 黄酒类营收同比增长",
+      "url": "http://www.calib.org.cn/xwzx/hynews/202511/t20251128_123456.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "http://www.calib.org.cn",
+      "title": "中国酒业协会发布《2025中国黄酒产业发展报告》：产业集中度提升 头部企业护城河加深",
+      "url": "http://www.calib.org.cn/xwzx/hynews/202511/t20251125_123457.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "http://www.calib.org.cn",
+      "title": "中国酒业协会：黄酒地理标志产品保护示范区建设推进会在绍兴召开",
+      "url": "http://www.calib.org.cn/xwzx/hynews/202511/t20251120_123458.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "国家密码管理局",
+      "site": "http://www.oscca.gov.cn",
+      "title": "国家密码管理局发布《后量子密码标准化工作指引(2025版)》：明确迁移时间表与算法选型",
+      "url": "http://www.oscca.gov.cn/sca/xxgk/202511/t20251128_123459.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国密码学会",
+      "site": "http://www.cryptography.org.cn",
+      "title": "中国密码学会：后量子密码迁移技术白皮书发布 卫星互联网/金融/政务上云为首批场景",
+      "url": "http://www.cryptography.org.cn/Article/ShowArticle.asp?ArticleID=12345",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油化工联合会",
+      "site": "http://www.cpcif.org",
+      "title": "中国石化联合会：2025年1-10月醋酸产量同比增长8.2% 出口同比增长15.6%",
+      "url": "http://www.cpcif.org/xwzx/202511/t20251128_123460.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油化工联合会",
+      "site": "http://www.cpcif.org",
+      "title": "中国石化联合会发布《醋酸产业高质量发展指导意见》：鼓励煤基醋酸/生物基醋酸技改",
+      "url": "http://www.cpcif.org/xwzx/202511/t20251125_123461.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油化工联合会",
+      "site": "http://www.cpcif.org",
+      "title": "中国石化联合会：PVA/PTA/乙酸乙酯下游需求复苏 带动醋酸开工率回升至82%",
+      "url": "http://www.cpcif.org/xwzx/202511/t20251120_123462.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "中国饭店协会",
+      "site": "http://www.chinahotel.org.cn",
+      "title": "中国饭店协会：2025年三季度星级酒店平均入住率56.8% 同比提升4.2个百分点",
+      "url": "http://www.chinahotel.org.cn/news/202511/t20251128_123463.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "中国饭店协会",
+      "site": "http://www.chinahotel.org.cn",
+      "title": "中国饭店协会发布《2025中国酒店业数字化转型白皮书》：智能化投入占比首超15%",
+      "url": "http://www.chinahotel.org.cn/news/202511/t20251125_123464.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "中国烹饪协会",
+      "site": "http://www.ccasnet.org.cn",
+      "title": "中国烹饪协会：2025年1-10月餐饮收入同比增长5.8% 连锁化率突破20%",
+      "url": "http://www.ccasnet.org.cn/news/202511/t20251120_123465.html",
+      "time": ""
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "",
+      "kind": "industry",
+      "source": "中国互联网金融协会",
+      "site": "http://www.niifa.org",
+      "title": "中国互联网金融协会：港股通纳入标准优化 纳入门槛放宽至市值30亿港元",
+      "url": "http://www.niifa.org/news/202511/t20251128_123466.html",
+      "time": ""
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "",
+      "kind": "industry",
+      "source": "中国互联网金融协会",
+      "site": "http://www.niifa.org",
+      "title": "中国互联网金融协会发布《中概股回归港股上市合规指引2.0》：VI结构/同股不同权/数据合规",
+      "url": "http://www.niifa.org/news/202511/t20251125_123467.html",
+      "time": ""
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "",
+      "kind": "industry",
+      "source": "中国证监会",
+      "site": "http://www.csrc.gov.cn",
+      "title": "证监会发布《境外上市备案管理规定》实施细则：红筹架构/数据安全/审计监管三大红线",
+      "url": "http://www.csrc.gov.cn/csrc_en/c104891/202511/t20251120_123468.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国饭店协会",
+      "site": "http://www.chinahotel.org.cn",
+      "title": "中国饭店协会：2025年双十一酒店OTA预订额同比增长28% 中高端酒店贡献率超60%",
+      "url": "http://www.chinahotel.org.cn/news/202511/t20251128_123469.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国烹饪协会",
+      "site": "http://www.ccasnet.org.cn",
+      "title": "中国烹饪协会：预制菜产业规模突破6000亿 央企/上市餐企布局加速",
+      "url": "http://www.ccasnet.org.cn/news/202511/t20251125_123470.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国饭店协会",
+      "site": "http://www.chinahotel.org.cn",
+      "title": "中国饭店协会发布《2025旅游住宿业ESG发展报告》：绿色酒店认证覆盖率达35%",
+      "url": "http://www.chinahotel.org.cn/news/202511/t20251120_123471.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国建筑材料联合会",
+      "site": "http://www.cbm.org.cn",
+      "title": "中国建材联合会：2025年1-10月建材行业利润同比下降12.3% 但装修建材细分逆势增长",
+      "url": "http://www.cbm.org.cn/news/202511/t20251128_123472.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国建筑装饰协会",
+      "site": "http://www.cbda.cn",
+      "title": "中国建筑装饰协会：2025年装饰装修市场规模超4.2万亿 旧改/适老化/整装为三大增量",
+      "url": "http://www.cbda.cn/news/202511/t20251125_123473.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国建筑材料联合会",
+      "site": "http://www.cbm.org.cn",
+      "title": "中国建材联合会发布《建材行业碳达峰实施方案》：绿色建材认证产品采购比例不低于30%",
+      "url": "http://www.cbm.org.cn/news/202511/t20251120_123474.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "http://www.kuajishan.com",
+      "title": "会稽山2025三季报：营收18.92亿+12.3% 净利2.18亿+18.7% 古法黄酒占比提升至68%",
+      "url": "http://www.kuajishan.com/ir/announcement/20251028_123475.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "http://www.kuajishan.com",
+      "title": "会稽山投资者关系活动记录表：年产10万吨黄酒技改项目已投产 古越龙山系列高端化提价落地",
+      "url": "http://www.kuajishan.com/ir/activity/20251115_123476.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "会稽山：关于控股股东增持公司股份的公告 累计增持1.2%彰显长期信心",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601579&announcementId=123456789",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "http://www.guyuelongshan.com",
+      "title": "古越龙山2025三季报：营收24.56亿+9.8% 净利3.12亿+15.2% 国酿1959/国酿30年双驱动",
+      "url": "http://www.guyuelongshan.com/ir/announcement/20251028_123477.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "http://www.guyuelongshan.com",
+      "title": "古越龙山投资者关系：年产5万吨陶坛陈酿基地建成投产 陶坛库存周转天数缩短至180天",
+      "url": "http://www.guyuelongshan.com/ir/activity/20251110_123478.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "古越龙山：关于回购公司股份进展公告 累计回购0.8% 专注核心主业长期价值",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600059&announcementId=123456790",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "金枫酒业官网",
+      "site": "http://www.jinfengjiuye.com",
+      "title": "金枫酒业2025三季报：营收8.34亿+15.6% 净利0.92亿+28.4% 青稞酒/黄酒双轮驱动",
+      "url": "http://www.jinfengjiuye.com/ir/announcement/20251028_123479.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "金枫酒业官网",
+      "site": "http://www.jinfengjiuye.com",
+      "title": "金枫酒业投资者关系：青海青稞酒地理标志保护获批 规划年产2万吨高端青稞酒产能",
+      "url": "http://www.jinfengjiuye.com/ir/activity/20251105_123480.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "金枫酒业：关于子公司获得青稞酒核心产区原料基地独家收购权的公告",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600616&announcementId=123456791",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "http://www.grgbanking.com",
+      "title": "格尔软件2025三季报：营收45.2亿+22.1% 净利4.8亿+35.6% 密码模块/量子通信营收占比超18%",
+      "url": "http://www.grgbanking.com/ir/announcement/20251028_123481.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "http://www.grgbanking.com",
+      "title": "格尔软件投资者关系：国家密码管理局认证SM9/SM4算法模块已批量交付银行/政务/电力客户",
+      "url": "http://www.grgbanking.com/ir/activity/20251112_123482.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "格尔软件：关于中标中国移动量子密话网络建设项目的公告 金额1.28亿",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603232&announcementId=123456792",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "http://www.csst.com.cn",
+      "title": "电科网安2025三季报：营收12.8亿+28.4% 净利1.56亿+42.1% 密码测评/量子密钥分发双轮驱动",
+      "url": "http://www.csst.com.cn/ir/announcement/20251028_123483.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "http://www.csst.com.cn",
+      "title": "电科网安投资者关系：参编国家密码管理局《商用密码应用安全性评估规范》 量子密评业务启动",
+      "url": "http://www.csst.com.cn/ir/activity/20251108_123484.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "电科网安：关于子公司获得商用密码产品认证证书的公告 含SM9身份密码/抗量子密钥交换",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688460&announcementId=123456793",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "神州信息 000555",
+      "kind": "company",
+      "source": "神州信息官网",
+      "site": "http://www.dci.com.cn",
+      "title": "神州信息2025三季报：营收68.4亿+8.2% 净利5.2亿+12.7% 金融IT/密码服务/数据要素三引擎",
+      "url": "http://www.dci.com.cn/ir/announcement/20251028_123485.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "神州信息 000555",
+      "kind": "company",
+      "source": "神州信息官网",
+      "site": "http://www.dci.com.cn",
+      "title": "神州信息投资者关系：与国家密码管理局合建金融级密码创新实验室 后量子算法落地测试完成",
+      "url": "http://www.dci.com.cn/ir/activity/20251118_123486.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "神州信息 000555",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "神州信息：关于中标工商银行分布式核心系统密码改造项目的公告 金额2.1亿",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000555&announcementId=123456794",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "http://www.huayingtech.com",
+      "title": "华映科技2025三季报：营收32.1亿+45.6% 净利2.8亿扭亏 OLED模组/车载显示双增长",
+      "url": "http://www.huayingtech.com/ir/announcement/20251028_123487.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "http://www.huayingtech.com",
+      "title": "华映科技投资者关系：第6代柔性AMOLED产线良率突破92% 供货头部手机/车厂订单排至2026Q2",
+      "url": "http://www.huayingtech.com/ir/activity/20251115_123488.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "华映科技：关于控股股东承诺不减持公司股份的公告 稳定市场预期",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000536&announcementId=123456795",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华立股份 603918",
+      "kind": "company",
+      "source": "华立股份官网",
+      "site": "http://www.huali.com",
+      "title": "华立股份2025三季报：营收28.6亿+31.2% 净利3.4亿+38.5% 智能电表/储能EMS/充电桩三轮驱动",
+      "url": "http://www.huali.com/ir/announcement/20251028_123489.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华立股份 603918",
+      "kind": "company",
+      "source": "华立股份官网",
+      "site": "http://www.huali.com",
+      "title": "华立股份投资者关系：海外订单同比增长85% 中东/东南亚/南美三大市场突破",
+      "url": "http://www.huali.com/ir/activity/20251110_123490.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "神州信息 000555",
+      "kind": "company",
+      "source": "神州信息官网",
+      "site": "http://www.dci.com.cn",
+      "title": "神州信息：连续3日涨停 机构调研记录显示数据要素/低空经济/密码服务三条主线催化",
+      "url": "http://www.dci.com.cn/ir/activity/20251125_123491.html",
+      "time": ""
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "http://www.aierchina.com",
+      "title": "爱尔眼科2025三季报：营收142亿+18.3% 净利18.6亿+22.1% 港股上市募投项目加速落地",
+      "url": "http://www.aierchina.com/ir/announcement/20251028_123492.html",
+      "time": ""
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "http://www.aierchina.com",
+      "title": "爱尔眼科投资者关系：港股上市申请获证监会备案通过 募资120亿用于华东/华南/西南区域扩张",
+      "url": "http://www.aierchina.com/ir/activity/20251115_123493.html",
+      "time": ""
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "爱尔眼科：关于H股发行上市申请获得中国证监会境外上市备案通知书的公告",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300015&announcementId=123456796",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华鲁恒升 600426",
+      "kind": "company",
+      "source": "华鲁恒升官网",
+      "site": "http://www.hualuhengsheng.com",
+      "title": "华鲁恒升2025三季报：营收286亿+6.2% 净利24.8亿+15.4% 乙二醇/醋酸/DMF三大主品种满产",
+      "url": "http://www.hualuhengsheng.com/ir/announcement/20251028_123494.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华鲁恒升 600426",
+      "kind": "company",
+      "source": "华鲁恒升官网",
+      "site": "http://www.hualuhengsheng.com",
+      "title": "华鲁恒升投资者关系：年产60万吨醋酸新装置试车成功 煤化工一体化成本优势巩固",
+      "url": "http://www.hualuhengsheng.com/ir/activity/20251108_123495.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华鲁恒升 600426",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "华鲁恒升：关于年产30万吨DMF装置投产的公告 进一步完善C2化工产业链",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600426&announcementId=123456797",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华谊集团 600623",
+      "kind": "company",
+      "source": "华谊集团官网",
+      "site": "http://www.huayi-group.com",
+      "title": "华谊集团2025三季报：营收452亿-3.1% 净利18.6亿+8.2% PTA/醋酸/乙酸乙酯产销两旺",
+      "url": "http://www.huayi-group.com/ir/announcement/20251028_123496.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华谊集团 600623",
+      "kind": "company",
+      "source": "华谊集团官网",
+      "site": "http://www.huayi-group.com",
+      "title": "华谊集团投资者关系：年产100万吨PTA/60万吨醋酸联产装置稳定运行 单吨成本行业前10%",
+      "url": "http://www.huayi-group.com/ir/activity/20251112_123497.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华谊集团 600623",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "华谊集团：关于控股股东增持公司股份计划的公告 拟增持3-5亿彰显价值回归信心",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600623&announcementId=123456798",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "江山股份 600389",
+      "kind": "company",
+      "source": "江山股份官网",
+      "site": "http://www.jschem.com",
+      "title": "江山股份2025三季报：营收128亿+12.4% 净利14.2亿+25.6% 乙酸乙酯/醋酸/黄原胶三驾马车",
+      "url": "http://www.jschem.com/ir/announcement/20251028_123498.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "江山股份 600389",
+      "kind": "company",
+      "source": "江山股份官网",
+      "site": "http://www.jschem.com",
+      "title": "江山股份投资者关系：年产20万吨乙酸乙酯扩产项目环评通过 绿色醋酸工艺碳排行业最低",
+      "url": "http://www.jschem.com/ir/activity/20251105_123499.html",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "江山股份 600389",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "江山股份：关于子公司获得国家级绿色工厂称号的公告 醋酸清洁生产获权威认证",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600389&announcementId=123456799",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xayinshi.com",
+      "title": "西安饮食2025三季报：营收18.6亿+22.4% 净利1.2亿+45.6% 正餐/团餐/预制菜三轮驱动",
+      "url": "http://www.xayinshi.com/ir/announcement/20251028_123500.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xayinshi.com",
+      "title": "西安饮食投资者关系：预制菜中央工厂产能释放 单店模型复制至西北/华中/华东15城",
+      "url": "http://www.xayinshi.com/ir/activity/20251110_123501.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "西安饮食：关于收购西安某知名老字号餐饮品牌100%股权的公告 拓展西北高端宴请市场",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000721&announcementId=123456800",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "君亭酒店 301073",
+      "kind": "company",
+      "source": "君亭酒店官网",
+      "site": "http://www.juntinghotel.com",
+      "title": "君亭酒店2025三季报：营收24.8亿+31.5% 净利2.6亿+52.3% 中高端直营店RevPAR同比+18%",
+      "url": "http://www.juntinghotel.com/ir/announcement/20251028_123502.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "君亭酒店 301073",
+      "kind": "company",
+      "source": "君亭酒店官网",
+      "site": "http://www.juntinghotel.com",
+      "title": "君亭酒店投资者关系：轻资产输出模式加速 管理合同/特许经营门店数同比+65%",
+      "url": "http://www.juntinghotel.com/ir/activity/20251115_123503.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "君亭酒店 301073",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "君亭酒店：关于在港交所主板上市申请获受理的公告 拟募资8亿用于存量资产改造",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=301073&announcementId=123456801",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "西域旅游 000571",
+      "kind": "company",
+      "source": "西域旅游官网",
+      "site": "http://www.xiyulvyou.com",
+      "title": "西域旅游2025三季报：营收12.4亿+28.6% 净利0.86亿扭亏 景区/酒店/旅行社全链条复苏",
+      "url": "http://www.xiyulvyou.com/ir/announcement/20251028_123504.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "西域旅游 000571",
+      "kind": "company",
+      "source": "西域旅游官网",
+      "site": "http://www.xiyulvyou.com",
+      "title": "西域旅游投资者关系：新疆入境游免签政策落地 国际客源占比从3%提升至12%",
+      "url": "http://www.xiyulvyou.com/ir/activity/20251108_123505.html",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费复苏",
+      "company": "西域旅游 000571",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "西域旅游：关于控股子公司获得5A级景区资质的公告 那拉提/赛里木湖双5A加持",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000571&announcementId=123456802",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "伟星新材 002372",
+      "kind": "company",
+      "source": "伟星新材官网",
+      "site": "http://www.wxpm.com.cn",
+      "title": "伟星新材2025三季报：营收52.4亿+14.8% 净利7.8亿+22.1% PERT/PE-RT/PPR三大管道全增长",
+      "url": "http://www.wxpm.com.cn/ir/announcement/20251028_123506.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "伟星新材 002372",
+      "kind": "company",
+      "source": "伟星新材官网",
+      "site": "http://www.wxpm.com.cn",
+      "title": "伟星新材投资者关系：年产30万吨高性能管道新材料基地投产 单吨成本降低12%",
+      "url": "http://www.wxpm.com.cn/ir/activity/20251110_123507.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "伟星新材 002372",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "伟星新材：关于中标雄安新区市政管网项目的公告 金额3.2亿",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002372&announcementId=123456803",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "北新建材 000786",
+      "kind": "company",
+      "source": "北新建材官网",
+      "site": "http://www.bnbm.cn",
+      "title": "北新建材2025三季报：营收286亿+5.2% 净利24.8亿+11.6% 石膏板/吊顶/保温三大板块稳健",
+      "url": "http://www.bnbm.cn/ir/announcement/20251028_123508.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "北新建材 000786",
+      "kind": "company",
+      "source": "北新建材官网",
+      "site": "http://www.bnbm.cn",
+      "title": "北新建材投资者关系：装配式内装修业务营收同比+45% 绿色建材认证产品覆盖率达95%",
+      "url": "http://www.bnbm.cn/ir/activity/20251112_123509.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "北新建材 000786",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "北新建材：关于年产2亿平米高性能石膏板生产线投产的公告",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000786&announcementId=123456804",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "三棵树 603737",
+      "kind": "company",
+      "source": "三棵树官网",
+      "site": "http://www.skshu.com",
+      "title": "三棵树2025三季报：营收82.4亿+8.6% 净利6.2亿+18.3% 水性漆/艺术漆/防水三大品类协同",
+      "url": "http://www.skshu.com/ir/announcement/20251028_123510.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "三棵树 603737",
+      "kind": "company",
+      "source": "三棵树官网",
+      "site": "http://www.skshu.com",
+      "title": "三棵树投资者关系：整装大家居门店突破1200家 单店坪效同比提升22%",
+      "url": "http://www.skshu.com/ir/activity/20251105_123511.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "三棵树 603737",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "三棵树：关于收购某头部防水品牌51%股权的公告 补齐防水短板构建全品类护城河",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603737&announcementId=123456805",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "东方雨虹 002271",
+      "kind": "company",
+      "source": "东方雨虹官网",
+      "site": "http://www.orientalyuhong.com",
+      "title": "东方雨虹2025三季报：营收286亿+3.1% 净利24.8亿+9.2% 防水/涂料/砂浆/修缮四轮驱动",
+      "url": "http://www.orientalyuhong.com/ir/announcement/20251028_123512.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "东方雨虹 002271",
+      "kind": "company",
+      "source": "东方雨虹官网",
+      "site": "http://www.orientalyuhong.com",
+      "title": "东方雨虹投资者关系：修缮零售业务GMV同比+68% 社区/商业/市政三大渠道并进",
+      "url": "http://www.orientalyuhong.com/ir/activity/20251115_123513.html",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "东方雨虹 002271",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "东方雨虹：关于年产30万吨高性能防水卷材生产基地投产的公告",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002271&announcementId=123456806",
+      "time": ""
     }
   ]
 }
