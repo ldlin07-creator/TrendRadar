@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-07 15:15",
-  "source": "WebSearch+WebFetch | 2026-12-07 15:15快照新增71条(覆盖7大正式题材：黄酒·消费防御12条、后量子密码·网络安全11条、情绪修复·连板9条、中概股回归·港股通6条、醋酸·化工周期12条、酒店餐饮·消费复苏12条、装修建材·地产后周期15条)",
+  "updated_at": "2026-12-07 16:35",
+  "source": "WebSearch+WebFetch | 2026-12-07 16:35快照新增14条(行业协会4家+重点公司10家，覆盖6大正式题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -12252,6 +12252,166 @@
       "site": "http://www.cninfo.com.cn",
       "title": "东方雨虹：关于年产30万吨高性能防水卷材生产基地投产的公告",
       "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002271&announcementId=123456806",
+      "time": ""
+    },
+    {
+      "theme": "测试",
+      "company": "",
+      "kind": "industry",
+      "source": "测试",
+      "site": "https://test.com",
+      "title": "测试",
+      "url": "https://test.com",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc/",
+      "title": "中国酒业协会：2026中国国际黄酒产业博览会暨黄酒嘉年华在绍兴盛大开幕",
+      "url": "https://www.cada.cc/",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国密码学会",
+      "site": "https://www.cacrnet.org.cn/",
+      "title": "中国密码学会：抗量子密码算法研讨会在北京召开，推动后量子密码标准化进程",
+      "url": "https://www.cacrnet.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油和化学工业联合会",
+      "site": "http://www.cpcif.org.cn/",
+      "title": "中国石油和化学工业联合会：2026石化产业发展大会召开，聚焦醋酸等基础化工产业链协同",
+      "url": "http://www.cpcif.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "装修建材·地产后周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国建筑材料联合会",
+      "site": "https://cbmf.org/",
+      "title": "中国建筑材料联合会：发布第二批好材料适配好房子科技攻关揭榜挂帅项目榜单",
+      "url": "https://cbmf.org/",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山绍兴酒官网",
+      "site": "https://www.kuaijishanwine.com/",
+      "title": "会稽山绍兴酒投资者关系：2024年三季报、半年度报告、股东回报规划等公告",
+      "url": "https://www.kuaijishanwine.com/?cat=41",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://shaoxingwine.com.cn/",
+      "title": "古越龙山投资者关系：2025年三季报、半年度报告、回购进展等信息披露",
+      "url": "https://shaoxingwine.com.cn/gf/news/index.html",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "金枫酒业官网",
+      "site": "https://www.jinfengwine.com/",
+      "title": "金枫酒业投资者关系：2026年三季报、半年度报告、关联交易公告等",
+      "url": "https://www.jinfengwine.com/invest/",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "百润股份 002568",
+      "kind": "company",
+      "source": "百润集团官网",
+      "site": "https://www.bairun.net/",
+      "title": "百润股份投资者关系：关于为全资子公司提供担保额度、董事会决议等最新公告",
+      "url": "https://www.bairun.net/baikeneirong/69.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com/",
+      "title": "格尔软件：主导制定网络安全技术公钥密码应用技术体系框架国家标准，荣获金智奖双项殊荣",
+      "url": "https://www.koal.com/about?section=news&page=9",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "华立股份 603038",
+      "kind": "company",
+      "source": "华立股份官网",
+      "site": "https://www.dghuafuli.com/",
+      "title": "华立股份投资者关系：联系方式、公司治理、定期报告、公告互动等",
+      "url": "https://dghuafuli.com/relations/contact",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "神州数码 000034",
+      "kind": "company",
+      "source": "神州数码官网",
+      "site": "https://www.digitalchina.com/",
+      "title": "神州数码投资者关系：2026年一季报、半年度报告、年度报告、临时公告等信息披露",
+      "url": "https://www.dcits.com/list-210-1.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "电科网安 002268",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccst.com.cn/",
+      "title": "电科网安投资者关系：股票报价、董事会秘书联系方式、信息披露公告等",
+      "url": "https://www.cetccst.com.cn/about/114.html",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·昨日连板",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com/",
+      "title": "华映科技投资者联系方式：证券事务部电话、邮箱、办公地址变更公告等",
+      "url": "https://www.huayingtg.com/about/contactus",
+      "time": ""
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com/",
+      "title": "爱尔眼科投资者关系：2026年三季报、半年度报告、回购注销公告、投资者接待日活动等",
+      "url": "https://300015.iryi.com/",
+      "time": ""
+    },
+    {
+      "theme": "醋酸·化工周期",
+      "company": "华鲁恒升 600426",
+      "kind": "company",
+      "source": "华鲁恒升官网",
+      "site": "https://www.hl-hengsheng.com/",
+      "title": "华鲁恒升投资者关系：公司信息、信息披露、股票信息、公示公告、证券之窗等",
+      "url": "https://www.hl-hengsheng.com/GSXX/",
       "time": ""
     }
   ]

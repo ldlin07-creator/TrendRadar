@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:15",
+  "updated_at": "2026-12-07 16:01",
   "source": "WebSearch补全(通达信MCP wenda_news_query不可用 E_DATA_UNAVAILABLE) | bdate=20261207(水位起点日期) edate=20261207 | 本轮已刷新 | 缺口: TDX MCP未授权",
   "items": [
     {
@@ -174,41 +174,6 @@
           "source": "腾讯行情",
           "time": "2026-12-07 15:00",
           "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh600426"
-        }
-      ]
-    },
-    {
-      "theme": "酒店餐饮·消费复苏",
-      "articles": [
-        {
-          "title": "西安饮食直线涨停 旅游强国规划提出2030年出游83亿人次 中餐申遗成功",
-          "source": "新浪财经/观点网",
-          "time": "2026-12-07",
-          "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-07/doc-inkchqqr3431943.shtml"
-        },
-        {
-          "title": "申遗成功的是中餐 为什么涨停被归进旅游及酒店 西安饮食主业负毛利",
-          "source": "网易/深度分析",
-          "time": "2026-12-07",
-          "url": "https://dy.163.com/article/LDHOQ2K40539B2FK.html"
-        },
-        {
-          "title": "西安浐灞国际港启动消费券发放 覆盖餐饮住宿22户商户 百万福利直达",
-          "source": "腾讯网/西安浐灞国际港",
-          "time": "2026-12-05",
-          "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_7576b15fc3819052"
-        },
-        {
-          "title": "大消费板块逆势走强 广州酒家宝立食品元祖股份千禾味业君亭酒店跟涨",
-          "source": "腾讯新闻午评",
-          "time": "2026-12-07",
-          "url": "https://news.qq.com/rain/a/20261207A06KY500"
-        },
-        {
-          "title": "旅游强国建设十五五规划首次写入国家五年规划 2030年国内出游83亿人次",
-          "source": "新浪财经/文化和旅游部",
-          "time": "2026-12-07",
-          "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-07/doc-inkchqqr3431943.shtml"
         }
       ]
     },

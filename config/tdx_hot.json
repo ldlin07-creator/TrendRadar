@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 15:15",
-  "source": "通达信涨停(WebSearch财联社/新浪/腾讯/网易/东方财富兜底) | TDX MCP不可用(auth-required) | 2026-12-07盘后复盘 | 本轮已刷新 | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-07 16:01",
+  "source": "WebSearch(财联社/新浪财经/东方财富/腾讯新闻兜底) | TDX MCP tdx_screener不可用(auth-required) | 2026-12-07盘后复盘 | 本轮已刷新 | 缺口: TDX MCP未授权",
   "items": [
     {
       "title": "格尔软件 涨停（量子科技·后量子密码迁移提前至2027H1，6天5板，OpenAI/Anthropic加速迁移）",
@@ -24,7 +24,7 @@
       "rank": 3
     },
     {
-      "title": "华映科技 涨停（昨日连板·4连板，封单超70万手，情绪修复龙头，5日涨幅40.97%）",
+      "title": "华映科技 涨停（昨日连板·4连板，封单超60万手，情绪修复龙头，5日涨幅40.97%）",
       "pub": "2026-12-07",
       "url": "https://guba.eastmoney.com/list,000536.html",
       "source": "通达信涨停",
