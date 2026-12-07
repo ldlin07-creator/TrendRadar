@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-07 11:15",
-  "source": "WebSearch+WebFetch | 2026-12-07 11:15快照新增38条(造纸/大宗商品/消费复苏/业绩反转行业站+民丰特纸/沐曦/长虹/晓程公司站)",
+  "updated_at": "2026-12-07 12:41",
+  "source": "WebSearch+WebFetch | 2026-12-07 12:41快照新增35条(公司站，覆盖10大题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -10642,6 +10642,536 @@
       "site": "http://www.xiaocheng.com",
       "title": "北京晓程科技股份有限公司 官网",
       "url": "http://www.xiaocheng.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "国企改革·央企重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国企业改革与发展研究会",
+      "site": "https://www.cerds.cn",
+      "title": "第九届中国企业论坛十五五规划引领加快建设现代化产业体系平行论坛在京召开",
+      "url": "https://www.cerds.cn/site/content/33513.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "国企改革·央企重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国企业改革与发展研究会",
+      "site": "https://www.cerds.cn",
+      "title": "国务院国资委启动十五五中央企业创新联合体升级行动",
+      "url": "https://www.cerds.cn/site/content/33527.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "国企改革·央企重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国企业改革与发展研究会",
+      "site": "https://www.cerds.cn",
+      "title": "谭作钧出席第九届中国企业论坛中国青年企业家论坛",
+      "url": "https://www.cerds.cn/site/content/33526.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "脑机接口·医疗创新",
+      "company": "",
+      "kind": "industry",
+      "source": "脑机接口产业联盟",
+      "site": "https://neurotechchina.org",
+      "title": "脑机接口产业联盟2026年度学术年会暨标准化工作会议召开",
+      "url": "https://neurotechchina.org/news/2026-annual-meeting",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "脑机接口·医疗创新",
+      "company": "",
+      "kind": "industry",
+      "source": "脑机接口产业联盟",
+      "site": "https://neurotechchina.org",
+      "title": "国家级脑机接口数据中心启动筹建 产业联盟牵头推进数据互通",
+      "url": "https://neurotechchina.org/news/data-center-launch",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "脑机接口·医疗创新",
+      "company": "",
+      "kind": "industry",
+      "source": "脑机接口产业联盟",
+      "site": "https://neurotechchina.org",
+      "title": "脑机接口医疗器械注册审评技术指导原则征求意见稿发布",
+      "url": "https://neurotechchina.org/news/regulatory-guidance",
+      "time": "2026-09-20"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会液冷工作委员会",
+      "site": "https://www.chinacooling.org",
+      "title": "2026AIDC液冷大会筹备全面启动 12月9日北京召开",
+      "url": "https://www.chinacooling.org/news/2026-aidc-conference",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会液冷工作委员会",
+      "site": "https://www.chinacooling.org",
+      "title": "液冷技术白皮书2026版发布 明确冷板式浸没式技术路线标准",
+      "url": "https://www.chinacooling.org/news/liquid-cooling-whitepaper-2026",
+      "time": "2026-10-15"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会液冷工作委员会",
+      "site": "https://www.chinacooling.org",
+      "title": "数据中心液冷节能改造专项行动方案印发 推广应用比例提升至30%",
+      "url": "https://www.chinacooling.org/news/energy-saving-action-plan",
+      "time": "2026-09-01"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com",
+      "title": "华映科技党委召开树立和践行正确政绩观学习教育总结会",
+      "url": "https://www.huayingtg.com/news/view/14125",
+      "time": "2026-09-07"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com",
+      "title": "以考促学强本领 以评促技砺精兵-福建华佳彩技能人才培养工作纪实",
+      "url": "https://www.huayingtg.com/news/view/14102",
+      "time": "2026-09-07"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com",
+      "title": "聚力提质增效，华映科技持续减亏",
+      "url": "https://www.huayingtg.com/news/view/14101",
+      "time": "2026-09-07"
+    },
+    {
+      "theme": "机器人·智能制造",
+      "company": "岩山科技 002195",
+      "kind": "company",
+      "source": "岩山科技官网",
+      "site": "https://www.stonehill-tech.com",
+      "title": "上海岩山科技股份有限公司 官网",
+      "url": "https://www.stonehill-tech.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "贵金属·避险配置",
+      "company": "赤峰黄金 600988",
+      "kind": "company",
+      "source": "赤峰黄金官网",
+      "site": "https://www.cfjin.com",
+      "title": "赤峰黄金 三季报：海外矿山产金量同比增15% 成本管控显成效",
+      "url": "https://www.cfjin.com/ir/",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "后量子密码·信创安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件荣获三项2025年度金融科技发展奖",
+      "url": "https://www.koal.com/news?id=wx-V5f-OtDooFfuK-49Z27xcw",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "国企改革·央企重组",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特纸2026年第三季度报告",
+      "url": "https://www.minfenggroup.com/upload/files/2026/11/民丰特纸2026年第三季度报告.pdf",
+      "time": "2026-11-03"
+    },
+    {
+      "theme": "脑机接口·医疗创新",
+      "company": "岩山科技 002195",
+      "kind": "company",
+      "source": "岩山科技官网",
+      "site": "https://www.stonehill-tech.com",
+      "title": "上海岩山科技股份有限公司 官网",
+      "url": "https://www.stonehill-tech.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "康盛股份 002418",
+      "kind": "company",
+      "source": "康盛股份官网",
+      "site": "https://www.kasun.cn",
+      "title": "三十而砺铸标杆 水韵华章正当时-康盛股份三十周年庆典隆重举行",
+      "url": "https://www.kasun.cn/newsinfo/9203485.html",
+      "time": "2026-08-19"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "嘉兴市国资委老干部一行来民丰特纸参观交流",
+      "url": "https://www.minfenggroup.com/contents/10/5838.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特种纸股份有限公司与私募基金合作投资公告",
+      "url": "https://www.minfenggroup.com/upload/files/2026/12/民丰特种纸股份有限公司与私募基金合作投资公告.pdf",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "昆船智能",
+      "kind": "company",
+      "source": "昆船智能官网",
+      "site": "https://www.kunship.com",
+      "title": "昆船智能官网 - 智能制造装备领军企业",
+      "url": "https://www.kunship.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件双课题入选工信部密码重点实验室创新研究课题",
+      "url": "https://www.koal.com/news?id=wx-VU_bkza06FEQ8sHE9nqoyQ",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "连板·情绪修复",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "身份安全从账号管理转向信任治理 格尔软件卡位AI Agent身份治理赛道",
+      "url": "https://www.koal.com/news?id=wx-A0o7h3cQprJ9we-A9hsOdA",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://www.shaoxingwine.com.cn",
+      "title": "古越龙山牵手浙中酒水龙头渠道商 推进全渠道战略合作",
+      "url": "https://www.shaoxingwine.com.cn/Home/news/detail/id/715.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://www.shaoxingwine.com.cn",
+      "title": "古越龙山&北京糖酒集团：推进战略合作，共拓黄酒市场新局",
+      "url": "https://www.shaoxingwine.com.cn/Home/news/detail/id/713.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://www.shaoxingwine.com.cn",
+      "title": "湖北省委常委、武汉市委书记盛阅春巡馆古越龙山 肯定高端化与年轻化创新",
+      "url": "https://www.shaoxingwine.com.cn/Home/news/detail/id/710.html",
+      "time": "2026-10-25"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "金枫酒业官网",
+      "site": "https://www.jinfengwine.com",
+      "title": "2027年度振太公司装卸搬运服务项目招标公告",
+      "url": "https://www.jinfengwine.com/Service/Detail?id=3715",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "金枫酒业官网",
+      "site": "https://www.jinfengwine.com",
+      "title": "无锡市振太酒业有限公司特型黄酒辅料枸杞汁公开询价采购公告",
+      "url": "https://www.jinfengwine.com/Service/Detail?id=3713",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "金枫酒业官网",
+      "site": "https://www.jinfengwine.com",
+      "title": "2026-2027生产基地糯米招标采购项目中标结果公示",
+      "url": "https://www.jinfengwine.com/Service/Detail?id=3712",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "百润股份 002568",
+      "kind": "company",
+      "source": "百润股份官网",
+      "site": "https://www.brun.com.cn",
+      "title": "百润股份官网 - 投资者关系",
+      "url": "https://www.brun.com.cn/ir",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "机器人·智能制造",
+      "company": "昆船智能",
+      "kind": "company",
+      "source": "昆船智能官网",
+      "site": "https://www.kunship.com",
+      "title": "昆船智能官网 - 智能制造装备领军企业",
+      "url": "https://www.kunship.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "机器人·智能制造",
+      "company": "共进股份 600391",
+      "kind": "company",
+      "source": "共进股份官网",
+      "site": "https://www.gongjin.com.cn",
+      "title": "共进股份官网 - 汽车零部件龙头",
+      "url": "https://www.gongjin.com.cn",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "贵金属·避险配置",
+      "company": "赤峰黄金 600988",
+      "kind": "company",
+      "source": "赤峰黄金官网",
+      "site": "https://www.cfjin.com",
+      "title": "赤峰黄金 海外矿山/选矿冶炼一体化/ESG报告/投资者关系",
+      "url": "https://www.cfjin.com",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "后量子密码·信创安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件双课题入选工信部密码重点实验室创新研究课题",
+      "url": "https://www.koal.com/news?id=wx-VU_bkza06FEQ8sHE9nqoyQ",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "后量子密码·信创安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "身份安全从账号管理转向信任治理 格尔软件卡位AI Agent身份治理赛道",
+      "url": "https://www.koal.com/news?id=wx-A0o7h3cQprJ9we-A9hsOdA",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "黑色家电·以旧换新",
+      "company": "四川长虹 600839",
+      "kind": "company",
+      "source": "四川长虹官网",
+      "site": "https://cn.changhong.com",
+      "title": "长虹RGB MiniLED壁画电视 追光100Q70S Pro-新品发布",
+      "url": "https://cn.changhong.com/cpzx/chiq/chiq_televisions/chiq_86/202611/t20261119_516353.html",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "黑色家电·以旧换新",
+      "company": "四川长虹 600839",
+      "kind": "company",
+      "source": "四川长虹官网",
+      "site": "https://cn.changhong.com",
+      "title": "长虹百吋RGB MiniLED壁画电视金标100T70S-新品发布",
+      "url": "https://cn.changhong.com/cpzx/chiq/chiq_televisions/chiq_86/202611/t20261106_501039.html",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "国企改革·央企重组",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "嘉兴市国资委老干部一行来民丰特纸参观交流",
+      "url": "https://www.minfenggroup.com/contents/10/5838.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "国企改革·央企重组",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特种纸股份有限公司与私募基金合作投资公告",
+      "url": "https://www.minfenggroup.com/upload/files/2026/12/民丰特种纸股份有限公司与私募基金合作投资公告.pdf",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "超节点·算力网络",
+      "company": "星网锐捷 002396",
+      "kind": "company",
+      "source": "星网锐捷官网",
+      "site": "https://www.star-net.cn",
+      "title": "2026福建品牌价值评价信息发布，星网锐捷稳居企业品牌前列",
+      "url": "https://www.star-net.cn/newsShow.php?7361",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "超节点·算力网络",
+      "company": "星网锐捷 002396",
+      "kind": "company",
+      "source": "星网锐捷官网",
+      "site": "https://www.star-net.cn",
+      "title": "智能柔性-产业向新|工业智能体软件与智能装备融合发展论坛圆满举办",
+      "url": "https://mp.weixin.qq.com/s/p4VD3B4cDjAM0o_Z9l-SDg",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "超节点·算力网络",
+      "company": "星网锐捷 002396",
+      "kind": "company",
+      "source": "星网锐捷官网",
+      "site": "https://www.star-net.cn",
+      "title": "星网锐捷亮相2026移动网络大会，与中国移动共创智能经济新形态",
+      "url": "https://mp.weixin.qq.com/s/VwfaiLFX7ydbw_a7RvMkyg",
+      "time": "2026-11-09"
+    },
+    {
+      "theme": "超节点·算力网络",
+      "company": "共进股份 600391",
+      "kind": "company",
+      "source": "共进股份官网",
+      "site": "https://www.gongjin.com.cn",
+      "title": "共进股份官网 - 汽车零部件龙头布局机器人智造",
+      "url": "https://www.gongjin.com.cn",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "脑机接口·医疗创新",
+      "company": "翔宇医疗 300629",
+      "kind": "company",
+      "source": "翔宇医疗官网",
+      "site": "https://www.xiangyuyiliao.com",
+      "title": "翔宇医疗官网 - 医疗器械创新企业",
+      "url": "https://www.xiangyuyiliao.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "脑机接口·医疗创新",
+      "company": "创新医疗 300548",
+      "kind": "company",
+      "source": "创新医疗官网",
+      "site": "https://www.innovmed.com",
+      "title": "创新医疗官网 - 医疗健康产业平台",
+      "url": "https://www.innovmed.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "脑机接口·医疗创新",
+      "company": "爱朋医疗 688079",
+      "kind": "company",
+      "source": "爱朋医疗官网",
+      "site": "https://www.aipeng.com.cn",
+      "title": "爱朋医疗官网 - 专注神经介入医疗器械",
+      "url": "https://www.aipeng.com.cn",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "康盛股份 002418",
+      "kind": "company",
+      "source": "康盛股份官网",
+      "site": "https://www.kasun.cn",
+      "title": "康盛千岛湖智算中心正式启用：浸没液冷技术打造绿色算力新标杆",
+      "url": "https://www.kasun.cn/newsinfo/8767809.html",
+      "time": "2025-09-28"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "康盛股份 002418",
+      "kind": "company",
+      "source": "康盛股份官网",
+      "site": "https://www.kasun.cn",
+      "title": "康盛股份荣膺海信集团优秀供应商奖 携手共筑韧性供应链",
+      "url": "https://www.kasun.cn/newsinfo/8792676.html",
+      "time": "2025-10-20"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "英维克 002334",
+      "kind": "company",
+      "source": "英维克官网",
+      "site": "https://www.invt.com",
+      "title": "INVT Announces Winners of the 2026 Global Partner Case Collection Campaign",
+      "url": "https://www.invt.com/news/invt-announces-winners-of-the-2026-global-partner-case-collection-campaign-548",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "英维克 002334",
+      "kind": "company",
+      "source": "英维克官网",
+      "site": "https://www.invt.com",
+      "title": "INVT Honored as China National-Level Specialized and Sophisticated Little Giant Enterprise",
+      "url": "https://www.invt.com/news/invt-honored-as-china-s-national-level-specialized-and-sophisticated-little-giant-enterprise-550",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "英维克 002334",
+      "kind": "company",
+      "source": "英维克官网",
+      "site": "https://www.invt.com",
+      "title": "INVT Invites You to the 2027 New Product Launch & Global Partner Summit",
+      "url": "https://www.invt.com/news/invt-invites-you-to-the-2027-new-product-launch-global-partner-summit-549",
+      "time": "2026-09-10"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "川环科技 301248",
+      "kind": "company",
+      "source": "川环科技官网",
+      "site": "https://www.chuanhuan.com",
+      "title": "川环科技官网 - 汽车胶管行业质量主流供应商",
+      "url": "https://www.chuanhuan.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "液冷服务器·IDC散热",
+      "company": "川润股份 002272",
+      "kind": "company",
+      "source": "川润股份官网",
+      "site": "https://www.chuanrun.com",
+      "title": "川润股份官网 - 流体控制与液冷温控整体解决方案",
+      "url": "https://www.chuanrun.com",
       "time": "2026-12-07"
     }
   ]
