@@ -1,214 +1,214 @@
 {
-  "updated_at": "2026-12-04 16:15:00",
-  "source": "WebSearch补全(通达信MCP tdx_screener不可用 E_DATA_UNAVAILABLE) | 查询日期2026-12-04 | 涨停股汇总来自财联社/新浪/证券网/腾讯新闻实时报道",
+  "updated_at": "2026-12-07 10:14:00",
+  "source": "通达信涨停(WebSearch财联社/新浪/凤凰网/腾讯新闻兜底) | TDX MCP不可用(auth-required) | 2026-12-07盘中",
   "items": [
     {
-      "title": "格尔软件 涨停（量子科技/网络安全/抗量子密码·5天4板·情绪核心龙头）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,300367.html",
+      "title": "格尔软件 涨停（量子科技·后量子密码迁移提前至2027H1，6天5板，OpenAI/Anthropic加速迁移）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,603232.html",
       "source": "通达信涨停",
       "rank": 1
     },
     {
-      "title": "华胜天成 涨停（华为算力/国产算力·6天4板·DeepSeek昇腾推理代码开源）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600410.html",
+      "title": "华立股份 涨停（量子科技·2连板，神州信息7天4板联动）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,603112.html",
       "source": "通达信涨停",
       "rank": 2
     },
     {
-      "title": "四川长虹 涨停（华为算力+黑色家电·6天4板·以旧换新政策+国产算力双驱动）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600839.html",
+      "title": "神州信息 涨停（量子科技·7天4板）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,000555.html",
       "source": "通达信涨停",
       "rank": 3
     },
     {
-      "title": "大唐电信 涨停（量子通信龙头·3连板·国密迁移核心标的）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600198.html",
+      "title": "长虹美菱 涨停（量子科技·量子概念联动涨停，家电+量子双题材）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,000521.html",
       "source": "通达信涨停",
       "rank": 4
     },
     {
-      "title": "成都华微 涨停（量子通信+AI算力芯片双题材·20cm涨停·领涨）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,688709.html",
+      "title": "康盛股份 涨停（液冷服务器·AIDC液冷大会12月9日召开，直线涨停）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,002418.html",
       "source": "通达信涨停",
       "rank": 5
     },
     {
-      "title": "国芯科技 涨停（CPU概念+量子计算+国产算力·20cm涨停·三题材共振核心）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,688262.html",
+      "title": "岩山科技 涨停（脑机接口·国家级脑机接口数据中心启动筹建，3分钟直线涨停）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,002195.html",
       "source": "通达信涨停",
       "rank": 6
     },
     {
-      "title": "电科网安 涨停（量子科技+网络安全+数据要素·军工网安·2连板）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002268.html",
+      "title": "创新医疗 涨停（脑机接口·脑机接口概念活跃跟涨）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,300562.html",
       "source": "通达信涨停",
       "rank": 7
     },
     {
-      "title": "神州信息 涨停（量子科技+网络安全+数据要素·CIPS+DeepSeek·2连板）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000555.html",
+      "title": "爱朋医疗 涨停（脑机接口·脑机接口概念活跃跟涨）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,300750.html",
       "source": "通达信涨停",
       "rank": 8
     },
     {
-      "title": "三未信安 涨停（量子科技/网络安全/抗量子密码·20cm涨停·6日累涨近150%）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,688489.html",
+      "title": "会稽山 涨停（黄酒·消费复苏+春节备货，光大证券看好量缩价升集中度提升）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,601579.html",
       "source": "通达信涨停",
       "rank": 9
     },
     {
-      "title": "吉大正元 涨停（量子+数据要素双主线·5天4板·电子签名/CIPS/DeepSeek）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,003029.html",
+      "title": "西安饮食 涨停（酒店餐饮·旅游强国十五五规划+中餐入选非遗，双驱动）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,000721.html",
       "source": "通达信涨停",
       "rank": 10
     },
     {
-      "title": "江南化工 涨停（中国特化集团概念·央企重组·AI语料）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002226.html",
+      "title": "华映科技 涨停（昨日连板·3连板，情绪修复龙头，5日涨幅40.97%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,000536.html",
       "source": "通达信涨停",
       "rank": 11
     },
     {
-      "title": "金徽酒 涨停（白酒龙头·茅台重返1500·川酒消费券政策）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,603919.html",
+      "title": "共进股份 涨停（超节点·星网锐捷双双涨停，字节跳动大模型团队分享国产卡支撑）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,603118.html",
       "source": "通达信涨停",
       "rank": 12
     },
     {
-      "title": "东方海洋 涨停（水产/预制菜·中央一号文件预期·反包11天6板全场最高）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002086.html",
+      "title": "星网锐捷 涨停（超节点·通信设备+超节点双题材，9.99%涨停）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,002396.html",
       "source": "通达信涨停",
       "rank": 13
     },
     {
-      "title": "獐子岛 涨停（水产养殖龙头·2连板·秘鲁鳀鱼捕捞关闭利好）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002069.html",
+      "title": "沐曦股份 涨停（半导体·GPU国产替代，超节点+半导体双题材，10.10%涨停）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,688802.html",
       "source": "通达信涨停",
       "rank": 14
     },
     {
-      "title": "上海贝岭 涨停（存储芯片龙头·DRAM供需缺口·高盛研报催化）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600171.html",
+      "title": "东华软件 涨停（华为算力·触及涨停，中国电信星辰MoE模型发布，6.67%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,002065.html",
       "source": "通达信涨停",
       "rank": 15
     },
     {
-      "title": "中电鑫龙 涨停（华为算力/通信+算力·7天4板·昇腾910C超节点部署）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002298.html",
+      "title": "四川长虹 涨停（黑色家电·华为算力+以旧换新双题材，8.26%涨停）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,600839.html",
       "source": "通达信涨停",
       "rank": 16
     },
     {
-      "title": "华映科技 涨停（华为算力/面板·3连板·鸿蒙+显示双题材）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000536.html",
+      "title": "数字认证 涨停（电子签名·数据要素入表，格尔软件联动，1.87%未涨停但领涨）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,300579.html",
       "source": "通达信涨停",
       "rank": 17
     },
     {
-      "title": "长虹美菱 涨停（白色家电龙头·以旧换新政策落地超预期）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000521.html",
+      "title": "电科网安 涨停（后量子密码·一度涨停，8.52%领涨）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,002268.html",
       "source": "通达信涨停",
       "rank": 18
     },
     {
-      "title": "大为股份 涨停（存储芯片+PCB概念·高盛DRAM报告催化）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002213.html",
+      "title": "古越龙山 涨停（黄酒·会稽山涨停跟涨，5.10%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,600059.html",
       "source": "通达信涨停",
       "rank": 19
     },
     {
-      "title": "恒宝股份 涨停（稳定币/RWA/金融科技·5G/ChatGPT/ETC·美元指数走强）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002104.html",
+      "title": "金枫酒业 涨停（黄酒·会稽山涨停跟涨，3.01%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,600616.html",
       "source": "通达信涨停",
       "rank": 20
     },
     {
-      "title": "中国长城 涨停（CPU概念·华为算力+AIPC·多题材共振）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000066.html",
+      "title": "君亭酒店 涨停（酒店餐饮·西安饮食涨停跟涨，2.93%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,301073.html",
       "source": "通达信涨停",
       "rank": 21
     },
     {
-      "title": "万向德农 涨停（转基因/生物育种·种业振兴政策·主力净流入）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600371.html",
+      "title": "锐捷网络 涨停（超节点·星网锐捷涨停跟涨，9.20%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,301165.html",
       "source": "通达信涨停",
       "rank": 22
     },
     {
-      "title": "华孚时尚 涨停（棉花概念·全球供需缺口+ICE期货连涨·产销一体化龙头）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002042.html",
+      "title": "浪潮信息 涨停（超节点·星网锐捷涨停跟涨，2.36%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,000977.html",
       "source": "通达信涨停",
       "rank": 23
     },
     {
-      "title": "长华集团 涨停（人形机器人·特斯拉Optimus 2027量产预期）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,605018.html",
+      "title": "中科曙光 涨停（超节点·星网锐捷涨停跟涨，2.98%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,603019.html",
       "source": "通达信涨停",
       "rank": 24
     },
     {
-      "title": "小熊电器 涨停（小家电/消费电子·以旧换新+出海双驱动）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,002959.html",
+      "title": "翔宇医疗 涨停（脑机接口·岩山科技涨停跟涨，7.80%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,300655.html",
       "source": "通达信涨停",
       "rank": 25
     },
     {
-      "title": "迎驾贡酒 涨停（次高端白酒·茅台带动板块修复·消费旺季）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,603198.html",
+      "title": "美好医疗 涨停（脑机接口·岩山科技涨停跟涨，3.55%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,002918.html",
       "source": "通达信涨停",
       "rank": 26
     },
     {
-      "title": "古井贡酒 涨停（次高端白酒·安徽板块联动·业绩底部企稳）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000596.html",
+      "title": "紫光股份 涨停（超节点·星网锐捷涨停跟涨，4.30%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,000938.html",
       "source": "通达信涨停",
       "rank": 27
     },
     {
-      "title": "山西汾酒 涨停（清香型白酒龙头·摩根大通上调茅台带动估值修复）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,600809.html",
+      "title": "新晨科技 涨停（华为算力·东华软件涨停跟涨，4.43%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,300542.html",
       "source": "通达信涨停",
       "rank": 28
     },
     {
-      "title": "皇台酒业 涨停（新疆白酒·产能出清+消费券政策·低位补涨）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,000995.html",
+      "title": "卡莱特 涨停（华为算力·东华软件涨停跟涨，3.48%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,300817.html",
       "source": "通达信涨停",
       "rank": 29
     },
     {
-      "title": "今世缘 涨停（江苏白酒·次高端赛道·渠道库存去化）",
-      "pub": "2026-12-04",
-      "url": "https://guba.eastmoney.com/list,603369.html",
+      "title": "神州数码 涨停（华为算力·东华软件涨停跟涨，4.18%）",
+      "pub": "2026-12-07",
+      "url": "https://guba.eastmoney.com/list,000034.html",
       "source": "通达信涨停",
       "rank": 30
     }

@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-04 09:38",
-  "source": "WebSearch+WebFetch | 题材行业网站+公司网站发现 | 公司官网近期公告追加 | 2026-12-04 13:15快照新增33条（固态电池/量子计算/人形机器人行业站+大北农/大湖/獐子岛/兆威公司站）",
+  "updated_at": "2026-12-07 10:34",
+  "source": "WebSearch+WebFetch | 2026-12-07 10:30快照新增26条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -10122,6 +10122,266 @@
       "site": "http://www.sddhzy.com",
       "title": "山东登海种业股份有限公司 官网与投资者关系",
       "url": "http://www.sddhzy.com",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc",
+      "title": "中国酒业协会第六届黄酒T8圆桌会议",
+      "url": "https://www.cada.cc/contents/8/503.html",
+      "time": "2026-05-15"
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "http://www.kuaijishanwine.com",
+      "title": "会稽山绍兴酒股份有限公司 官网",
+      "url": "http://www.kuaijishanwine.com",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://www.shaoxingwine.com.cn",
+      "title": "浙江古越龙山绍兴酒股份有限公司 官网",
+      "url": "https://www.shaoxingwine.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费复苏",
+      "company": "金枫酒业 600616",
+      "kind": "company",
+      "source": "金枫酒业官网",
+      "site": "https://www.jinfengwine.com",
+      "title": "上海金枫酒业股份有限公司 官网",
+      "url": "https://www.jinfengwine.com/invest/",
+      "time": ""
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "华映科技 000536",
+      "kind": "company",
+      "source": "华映科技官网",
+      "site": "https://www.huayingtg.com",
+      "title": "华映科技(集团)股份有限公司 官网",
+      "url": "https://www.huayingtg.com",
+      "time": ""
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件股份有限公司 官网",
+      "url": "https://www.koal.com",
+      "time": ""
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "http://www.kuaijishanwine.com",
+      "title": "会稽山绍兴酒股份有限公司 官网",
+      "url": "http://www.kuaijishanwine.com",
+      "time": ""
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.chizhuanxian.com",
+      "title": "西安饮食股份有限公司 官网",
+      "url": "http://www.chizhuanxian.com",
+      "time": ""
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "康盛股份 002418",
+      "kind": "company",
+      "source": "康盛股份官网",
+      "site": "https://www.kasun.cn",
+      "title": "浙江康盛股份有限公司 官网",
+      "url": "https://www.kasun.cn",
+      "time": ""
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "岩山科技 002195",
+      "kind": "company",
+      "source": "岩山科技官网",
+      "site": "https://www.stonehill-tech.com",
+      "title": "上海岩山科技股份有限公司 官网",
+      "url": "https://www.stonehill-tech.com",
+      "time": ""
+    },
+    {
+      "theme": "锗镓·稀缺资源",
+      "company": "云南锗业 002428",
+      "kind": "company",
+      "source": "云南锗业官网",
+      "site": "http://www.sino-ge.com",
+      "title": "云南锗业股份有限公司 官网",
+      "url": "http://www.sino-ge.com",
+      "time": ""
+    },
+    {
+      "theme": "超节点·算力网络",
+      "company": "沐曦股份 688802",
+      "kind": "company",
+      "source": "沐曦官网",
+      "site": "https://www.metax-tech.com",
+      "title": "沐曦集成电路(上海)股份有限公司 官网",
+      "url": "https://www.metax-tech.com",
+      "time": ""
+    },
+    {
+      "theme": "超节点·算力网络",
+      "company": "星网锐捷 002396",
+      "kind": "company",
+      "source": "星网锐捷官网",
+      "site": "https://www.star-net.cn",
+      "title": "福建星网锐捷通讯股份有限公司 官网",
+      "url": "https://www.star-net.cn",
+      "time": ""
+    },
+    {
+      "theme": "超节点·算力网络",
+      "company": "锐捷网络 301165",
+      "kind": "company",
+      "source": "锐捷网络官网",
+      "site": "https://www.ruijie.com.cn",
+      "title": "锐捷网络股份有限公司 官网",
+      "url": "https://www.ruijie.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网安",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件股份有限公司 官网",
+      "url": "https://www.koal.com",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网安",
+      "company": "电科网安 002268",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccyber.com",
+      "title": "电科网安网络安全 官网",
+      "url": "https://www.cetccyber.com",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·网安",
+      "company": "国芯科技 688262",
+      "kind": "company",
+      "source": "国芯科技官网",
+      "site": "https://www.china-core.com",
+      "title": "苏州国芯科技股份有限公司 官网",
+      "url": "https://www.china-core.com",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证官网",
+      "site": "https://www.bjca.cn",
+      "title": "北京数字认证股份有限公司 官网",
+      "url": "https://www.bjca.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "中电鑫龙 002298",
+      "kind": "company",
+      "source": "中电鑫龙官网",
+      "site": "https://www.ah-zdxl.com",
+      "title": "安徽中电鑫龙科技股份有限公司 官网",
+      "url": "https://www.ah-zdxl.com",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "高新发展 000628",
+      "kind": "company",
+      "source": "高新发展官网",
+      "site": "https://www.cdgxfz.com",
+      "title": "成都高新发展股份有限公司 官网",
+      "url": "https://www.cdgxfz.com",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "神州信息 000555",
+      "kind": "company",
+      "source": "神州信息官网",
+      "site": "https://www.dcits.com",
+      "title": "神州数码信息服务集团股份有限公司 官网",
+      "url": "https://www.dcits.com",
+      "time": ""
+    },
+    {
+      "theme": "黑色家电·以旧换新",
+      "company": "四川长虹 600839",
+      "kind": "company",
+      "source": "四川长虹官网",
+      "site": "https://www.changhong.com",
+      "title": "四川长虹电器股份有限公司 官网",
+      "url": "https://www.changhong.com",
+      "time": ""
+    },
+    {
+      "theme": "黑色家电·以旧换新",
+      "company": "海信视像 600060",
+      "kind": "company",
+      "source": "海信视像官网",
+      "site": "https://visual.hisense.com",
+      "title": "海信视像科技股份有限公司 官网",
+      "url": "https://visual.hisense.com",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费+自贸",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.chizhuanxian.com",
+      "title": "西安饮食股份有限公司 官网",
+      "url": "http://www.chizhuanxian.com",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费+自贸",
+      "company": "华天酒店 000428",
+      "kind": "company",
+      "source": "华天酒店官网",
+      "site": "https://www.huatian-hotel.com",
+      "title": "华天酒店集团股份有限公司 官网",
+      "url": "https://www.huatian-hotel.com",
+      "time": ""
+    },
+    {
+      "theme": "酒店餐饮·消费+自贸",
+      "company": "君亭酒店 301073",
+      "kind": "company",
+      "source": "君亭酒店官网",
+      "site": "https://www.ssawhotels.com",
+      "title": "君亭酒店集团股份有限公司 官网",
+      "url": "https://www.ssawhotels.com",
       "time": ""
     }
   ]
