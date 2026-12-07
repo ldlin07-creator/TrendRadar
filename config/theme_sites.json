@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-07 10:34",
-  "source": "WebSearch+WebFetch | 2026-12-07 10:30快照新增26条",
+  "updated_at": "2026-12-07 11:15",
+  "source": "WebSearch+WebFetch | 2026-12-07 11:15快照新增38条(造纸/大宗商品/消费复苏/业绩反转行业站+民丰特纸/沐曦/长虹/晓程公司站)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -10383,6 +10383,266 @@
       "title": "君亭酒店集团股份有限公司 官网",
       "url": "https://www.ssawhotels.com",
       "time": ""
+    },
+    {
+      "theme": "造纸",
+      "company": "",
+      "kind": "industry",
+      "source": "中国造纸协会",
+      "site": "http://www.chinappi.org",
+      "title": "关于2026中国造纸和装备博览会暨全国纸张订货交易会的通知",
+      "url": "http://www.chinappi.org/infs/20260716143551362052.html",
+      "time": "2026-07-16"
+    },
+    {
+      "theme": "造纸",
+      "company": "",
+      "kind": "industry",
+      "source": "中国造纸协会",
+      "site": "http://www.chinappi.org",
+      "title": "关于发布《中国造纸协会关于造纸行业“十五五”发展指导意见》的通知",
+      "url": "http://www.chinappi.org/infs/20261116155408564097.html",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "造纸",
+      "company": "",
+      "kind": "industry",
+      "source": "中国造纸协会",
+      "site": "http://www.chinappi.org",
+      "title": "2026 年全国生态日绿色低碳行动倡议",
+      "url": "http://www.chinappi.org/infs/20260817083111491041.html",
+      "time": "2026-08-17"
+    },
+    {
+      "theme": "大宗商品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国物流与采购联合会",
+      "site": "https://www.cflp.org.cn",
+      "title": "蔡进：聚势破局、合规向新、智链未来、重塑价值",
+      "url": "https://www.cflp.org.cn/lhhzq/202612/05/670139.shtml",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "大宗商品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国物流与采购联合会",
+      "site": "https://www.cflp.org.cn",
+      "title": "2026第十三届化工物流行业年会在合肥召开",
+      "url": "https://www.cflp.org.cn/lhhzq/202612/05/670136.shtml",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "大宗商品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国物流与采购联合会",
+      "site": "https://www.cflp.org.cn",
+      "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
+      "url": "https://www.cflp.org.cn/lhhzq/202612/05/670133.shtml",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国连锁经营协会",
+      "site": "http://www.ccfa.org.cn",
+      "title": "2026零售CEO闭门会在沪举行",
+      "url": "http://www.ccfa.org.cn/portal/cn/xiangxi.jsp?id=447542&type=1",
+      "time": "2026-11"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国连锁经营协会",
+      "site": "http://www.ccfa.org.cn",
+      "title": "关于开展2027年度CCFA新消费论坛系列会议服务招标工作的通知",
+      "url": "http://www.ccfa.org.cn/portal/cn/xiangxi.jsp?id=447552&type=1&sharetype=1",
+      "time": "2026-11"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国连锁经营协会",
+      "site": "http://www.ccfa.org.cn",
+      "title": "关于调整中国连锁经营协会分支机构的公告",
+      "url": "http://www.ccfa.org.cn/portal/cn/xiangxi.jsp?id=447549&type=1&sharetype=1",
+      "time": "2026-11"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "商务部",
+      "site": "https://www.mofcom.gov.cn",
+      "title": "关于绿色消费试点评审结果的公示",
+      "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_1e648915d0d14724880a0b19579d077e.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "商务部",
+      "site": "https://www.mofcom.gov.cn",
+      "title": "商务部服贸司负责人解读《服务贸易发展“十五五”规划》",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcjd/art/2026/art_92331c3d6bf04655936d5e4b221bbdd6.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "商务部",
+      "site": "https://www.mofcom.gov.cn",
+      "title": "凌激副部长出席国新办发布会介绍第十四届中国中部投资贸易博览会有关情况",
+      "url": "http://interview.mofcom.gov.cn/detail/202612/ff808081a22aa39901a22f1556390018.html",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "",
+      "kind": "industry",
+      "source": "全景路演",
+      "site": "https://rs.p5w.net",
+      "title": "全景路演平台——上市公司业绩说明会/投资者集体接待日汇总",
+      "url": "https://rs.p5w.net/roadshow?dicCode=4",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特纸召开庆祝建党105周年暨创先争优总结大会",
+      "url": "https://www.minfenggroup.com/contents/10/5734.html",
+      "time": "2026-07"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "嘉兴市国资委老干部一行来民丰特纸参观交流",
+      "url": "https://www.minfenggroup.com/contents/10/5838.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特纸2026年第三季度报告",
+      "url": "https://www.minfenggroup.com/upload/files/2026/11/%E6%B0%91%E4%B8%B0%E7%89%B9%E7%BA%B82026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf",
+      "time": "2026-11-03"
+    },
+    {
+      "theme": "造纸",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特纸2026年第三季度报告",
+      "url": "https://www.minfenggroup.com/upload/files/2026/11/%E6%B0%91%E4%B8%B0%E7%89%B9%E7%BA%B82026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf",
+      "time": "2026-11-03"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特种纸股份有限公司与私募基金合作投资公告",
+      "url": "https://www.minfenggroup.com/upload/files/2026/12/%E6%B0%91%E4%B8%B0%E7%89%B9%E7%A7%8D%E7%BA%B8%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E4%B8%8E%E7%A7%81%E5%8B%9F%E5%9F%BA%E9%87%91%E5%90%88%E4%BD%9C%E6%8A%95%E8%B5%84%E5%85%AC%E5%91%8A.pdf",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "造纸",
+      "company": "民丰特纸 600235",
+      "kind": "company",
+      "source": "民丰特纸官网",
+      "site": "https://www.minfenggroup.com",
+      "title": "民丰特种纸股份有限公司与私募基金合作投资公告",
+      "url": "https://www.minfenggroup.com/upload/files/2026/12/%E6%B0%91%E4%B8%B0%E7%89%B9%E7%A7%8D%E7%BA%B8%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E4%B8%8E%E7%A7%81%E5%8B%9F%E5%9F%BA%E9%87%91%E5%90%88%E4%BD%9C%E6%8A%95%E8%B5%84%E5%85%AC%E5%91%8A.pdf",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "沐曦 688802",
+      "kind": "company",
+      "source": "沐曦官网",
+      "site": "https://www.metax-tech.com",
+      "title": "“揭榜挂帅”人工智能擂台赛收官｜沐曦发榜，广聚青年英才",
+      "url": "https://www.metax-tech.com/ndetail/12702.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "沐曦 688802",
+      "kind": "company",
+      "source": "沐曦官网",
+      "site": "https://www.metax-tech.com",
+      "title": "沐曦陈维良：算力价值要在产业应用中检验",
+      "url": "https://www.metax-tech.com/ndetail/12674.html",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "沐曦 688802",
+      "kind": "company",
+      "source": "沐曦官网",
+      "site": "https://www.metax-tech.com",
+      "title": "【智算芯闻】从仿真到智能设计：沐曦 GPU 驱动物理 AI 探索工业研发新范式",
+      "url": "https://www.metax-tech.com/ndetail/12700.html",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "四川长虹 600839",
+      "kind": "company",
+      "source": "四川长虹官网",
+      "site": "https://cn.changhong.com",
+      "title": "长虹百吋RGB MiniLED壁画电视金标100T70S——新品发布",
+      "url": "https://cn.changhong.com/cpzx/chiq/chiq_televisions/chiq_86/202611/t20261106_501039.html",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "黑色家电",
+      "company": "四川长虹 600839",
+      "kind": "company",
+      "source": "四川长虹官网",
+      "site": "https://cn.changhong.com",
+      "title": "长虹RGB MiniLED壁画电视 追光100Q70S Pro——新品发布",
+      "url": "https://cn.changhong.com/cpzx/chiq/chiq_televisions/chiq_86/202611/t20261119_516353.html",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "消费复苏",
+      "company": "晓程科技 300139",
+      "kind": "company",
+      "source": "晓程科技官网",
+      "site": "http://www.xiaocheng.com",
+      "title": "北京晓程科技股份有限公司 官网",
+      "url": "http://www.xiaocheng.com",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "业绩反转",
+      "company": "晓程科技 300139",
+      "kind": "company",
+      "source": "晓程科技官网",
+      "site": "http://www.xiaocheng.com",
+      "title": "北京晓程科技股份有限公司 官网",
+      "url": "http://www.xiaocheng.com",
+      "time": "2026-12-07"
     }
   ]
 }
