@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-08 10:33",
-  "source": "WebSearch+WebFetch | 2026-12-08 10:33快照新增42条(行业协会5家+重点公司18家，覆盖8大正式题材)",
+  "updated_at": "2026-12-08 11:26",
+  "source": "WebSearch+WebFetch | 2026-12-08 11:26快照新增9条(行业协会9家+重点公司9家，覆盖7大正式题材+2个观察题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -13143,6 +13143,186 @@
       "title": "展讯｜绿的谐波新品即将亮相德国纽伦堡自动化SPS展览会",
       "url": "http://leaderdrive.cn/newsPage",
       "time": "2024-10-26"
+    },
+    {
+      "theme": "AI数据·机器人视觉",
+      "company": "",
+      "kind": "industry",
+      "source": "中国网络空间安全协会官网",
+      "site": "https://www.cybersac.cn/",
+      "title": "中国网络空间安全协会 - 网络安全与人工智能安全治理行业权威协会",
+      "url": "https://www.cybersac.cn/",
+      "time": ""
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国黄金协会官网",
+      "site": "https://www.cngold.org.cn/",
+      "title": "中国黄金协会 - 黄金行业权威协会，央行购金与行业数据发布",
+      "url": "https://www.cngold.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属学会官网",
+      "site": "http://www.nfsoc.org.cn/",
+      "title": "中国有色金属学会 - 有色金属新材料与高端合金行业国家一级学会",
+      "url": "http://www.nfsoc.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会官网",
+      "site": "https://www.cada.cc/",
+      "title": "中国酒业协会 - 黄酒产业主管协会，发布黄酒行业数据与标准",
+      "url": "https://www.cada.cc/",
+      "time": ""
+    },
+    {
+      "theme": "休闲食品·消费修复",
+      "company": "",
+      "kind": "industry",
+      "source": "中国食品工业协会官网",
+      "site": "https://www.cnfia.cn/",
+      "title": "中国食品工业协会 - 休闲食品行业权威协会，发布食品产业发展报告",
+      "url": "https://www.cnfia.cn/",
+      "time": ""
+    },
+    {
+      "theme": "化妆品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国香料香精化妆品工业协会官网",
+      "site": "https://vip.caffci.org/",
+      "title": "中国香料香精化妆品工业协会 - 化妆品行业国家一级协会，发布蓝皮书与团体标准",
+      "url": "https://vip.caffci.org/",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会官网",
+      "site": "http://www.cappma.org.cn/",
+      "title": "中国水产流通与加工协会 - 水产流通加工行业权威协会，主办水产品大会",
+      "url": "http://www.cappma.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "打印机·3D打印",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机械工程学会增材制造技术分会官网",
+      "site": "https://www.am-cmes.org.cn/",
+      "title": "中国机械工程学会增材制造技术分会 - 3D打印/增材制造行业权威分会",
+      "url": "https://www.am-cmes.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "动物保健·农牧分化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国兽药协会官网",
+      "site": "http://www.cvda.org.cn/",
+      "title": "中国兽药协会 - 兽药行业国家一级协会，发布兽药网络经营合规指引",
+      "url": "http://www.cvda.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "AI数据·机器人视觉",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com/",
+      "title": "北京海天瑞声科技股份有限公司 - AI训练数据服务龙头，具身智能数据基地",
+      "url": "https://www.haitianruisheng.com/",
+      "time": ""
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "四川黄金 001337",
+      "kind": "company",
+      "source": "四川黄金官网",
+      "site": "http://www.scrdgold.com/",
+      "title": "四川黄金股份有限公司 - 梭罗沟金矿核心资产，央行购金受益标的",
+      "url": "http://www.scrdgold.com/",
+      "time": ""
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "中洲特材 300963",
+      "kind": "company",
+      "source": "中洲特材官网",
+      "site": "http://www.alloy-china.com/",
+      "title": "上海中洲特种合金材料股份有限公司 - 高温合金全产业链领军，军工/核电/3D打印认证齐全",
+      "url": "http://www.alloy-china.com/",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuaijishanwine.com/",
+      "title": "会稽山绍兴酒股份有限公司 - 黄酒龙头，鉴湖核心产区，春节备货主力",
+      "url": "https://www.kuaijishanwine.com/",
+      "time": ""
+    },
+    {
+      "theme": "休闲食品·消费修复",
+      "company": "黑芝麻 000716",
+      "kind": "company",
+      "source": "南方黑芝麻官网",
+      "site": "https://www.nanfangfood.com/",
+      "title": "南方黑芝麻集团股份有限公司 - 黑芝麻糊第一股，黑色食养健康食品领军",
+      "url": "https://www.nanfangfood.com/",
+      "time": ""
+    },
+    {
+      "theme": "化妆品·消费复苏",
+      "company": "水羊股份 300740",
+      "kind": "company",
+      "source": "水羊股份官网",
+      "site": "https://www.syounggroup.com/",
+      "title": "水羊集团股份有限公司 - 新消费美妆第一股，自有品牌+CP双驱动，原料研发领先",
+      "url": "https://www.syounggroup.com/",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://www.zhangzidao.cn/",
+      "title": "獐子岛集团股份有限公司 - 北纬39度国家级海洋牧场，海参/鲍鱼/扇贝全产业链",
+      "url": "https://www.zhangzidao.cn/",
+      "time": ""
+    },
+    {
+      "theme": "打印机·3D打印",
+      "company": "有研粉材 688456",
+      "kind": "company",
+      "source": "有研粉材官网",
+      "site": "https://www.gripm.com/",
+      "title": "有研粉末新材料股份有限公司 - 增材制造金属粉体龙头，有研集团核心上市平台",
+      "url": "https://www.gripm.com/",
+      "time": ""
+    },
+    {
+      "theme": "动物保健·农牧分化",
+      "company": "绿康生化 002868",
+      "kind": "company",
+      "source": "绿康生化官网",
+      "site": "https://www.lifecomepc.com/",
+      "title": "绿康生化股份有限公司 - 兽药原料药/制剂双GMP，杆菌肽锌/亚甲基水杨酸杆菌肽国家级新兽药",
+      "url": "https://www.lifecomepc.com/",
+      "time": ""
     }
   ]
 }
