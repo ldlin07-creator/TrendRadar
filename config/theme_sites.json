@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-08 11:26",
-  "source": "WebSearch+WebFetch | 2026-12-08 11:26快照新增9条(行业协会9家+重点公司9家，覆盖7大正式题材+2个观察题材)",
+  "updated_at": "2026-12-08 12:15",
+  "source": "WebSearch+WebFetch | 2026-12-08 12:15快照新增9条(行业协会5家+重点公司4家，覆盖10大正式题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -13322,6 +13322,426 @@
       "site": "https://www.lifecomepc.com/",
       "title": "绿康生化股份有限公司 - 兽药原料药/制剂双GMP，杆菌肽锌/亚甲基水杨酸杆菌肽国家级新兽药",
       "url": "https://www.lifecomepc.com/",
+      "time": ""
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "关于召开2026机器人国际交流对接活动的通知",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4246",
+      "time": ""
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com/",
+      "title": "连续中标国有大行智慧网点核心集采",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2420",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "关于开展2025年度数据信息填报的通知",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4243",
+      "time": ""
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "《2025中国工业机器人产业市场报告》订阅通知",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4242",
+      "time": ""
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com/",
+      "title": "超1200万美元！运通国际再签孟加拉国采购合同",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2419",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com/",
+      "title": "实力加冕！广电运通荣获2025年度广东省科技进步一等奖",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2417",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "工信部等十七部门联合印发《机器人+应用行动实施方案》",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4026",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "一图读懂《工业机器人行业规范条件（2024版）》",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4152",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "关于召开2026机器人国际交流对接活动的通知",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4246",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电机工程学会官网",
+      "site": "https://www.csee.org.cn/",
+      "title": "中国电机工程学会启用新标识",
+      "url": "https://www.csee.org.cn/front/content/40016",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电机工程学会官网",
+      "site": "https://www.csee.org.cn/",
+      "title": "中国电机工程学会电力机器人专业委员会年会通知",
+      "url": "https://csee.org.cn/front/content/39911",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电机工程学会官网",
+      "site": "https://www.csee.org.cn/",
+      "title": "2026年能源数字技术领域技术经理人能力评价通过名单公示",
+      "url": "https://www.csee.org.cn/front/content/40308",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com/",
+      "title": "连续中标国有大行智慧网点核心集采！广电运通持续引领银行网点数智化升级",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2420",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com/",
+      "title": "超1200万美元！运通国际再签孟加拉国采购合同，助力当地网点数字化转型",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2419",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com/",
+      "title": "实力加冕！广电运通荣获2025年度广东省科技进步一等奖",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2417",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "",
+      "kind": "industry",
+      "source": "中国香料香精化妆品工业协会官网",
+      "site": "https://www.caffci.org/",
+      "title": "关于征集中国化妆品原料安全评估工作组下一批评估原料信息",
+      "url": "https://www.caffci.org/feed/QeZ65B5e",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "",
+      "kind": "industry",
+      "source": "中国香料香精化妆品工业协会官网",
+      "site": "https://www.caffci.org/",
+      "title": "关于公示《2-甲基-2,4-戊二醇》等44项团体标准复审结果的通知",
+      "url": "https://www.caffci.org/feed/BeXD3zge",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "",
+      "kind": "industry",
+      "source": "中国香料香精化妆品工业协会官网",
+      "site": "https://www.caffci.org/",
+      "title": "国家药监局关于将4项标准纳入化妆品安全技术规范的公告",
+      "url": "https://www.caffci.org/feed/NbW62yxa",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "水羊股份 300740",
+      "kind": "company",
+      "source": "水羊股份官网",
+      "site": "https://www.syounggroup.com/",
+      "title": "水羊二十周年人才答卷：创始人谈员工收入、接班人计划与人才方向",
+      "url": "https://www.syounggroup.com/about/profile#top",
+      "time": ""
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "水羊股份 300740",
+      "kind": "company",
+      "source": "水羊股份官网",
+      "site": "https://www.syounggroup.com/",
+      "title": "王俊寿一行莅临水羊调研生物医药产业高质量发展工作",
+      "url": "https://www.syounggroup.com/about/profile#top",
+      "time": ""
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "水羊股份 300740",
+      "kind": "company",
+      "source": "水羊股份官网",
+      "site": "https://www.syounggroup.com/",
+      "title": "水羊荣获2025年化妆品企业TOP50强",
+      "url": "https://www.syounggroup.com/about/profile#top",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会官网",
+      "site": "http://www.cappma.org.cn/",
+      "title": "联学全会精神 党建业务共促 三方联合开展主题党日",
+      "url": "https://www.cappma.org.cn/view.php?id=7882",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会官网",
+      "site": "http://www.cappma.org.cn/",
+      "title": "农业农村部渔业渔政管理局郭睿二级巡视员一行来我会调研",
+      "url": "https://www.cappma.org.cn/view.php?id=7881",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会官网",
+      "site": "http://www.cappma.org.cn/",
+      "title": "关于撤销合并部分分支机构和代表机构的公告",
+      "url": "https://www.cappma.org.cn/view.php?id=7879",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://www.zhangzidao.cn/",
+      "title": "獐子岛源刺参 冠军的选择",
+      "url": "https://www.zhangzidao.cn/practices",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://www.zhangzidao.cn/",
+      "title": "喜报 獐子岛口口虾夷全贝系列产品成功获评辽宁优品",
+      "url": "https://www.zhangzidao.cn/practices",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://www.zhangzidao.cn/",
+      "title": "獐子岛集团亮相2026中国国际渔业博览会",
+      "url": "https://www.zhangzidao.cn/practices",
+      "time": ""
+    },
+    {
+      "theme": "数字媒体·消费电商",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子商务协会官网",
+      "site": "http://www.ec.org.cn/",
+      "title": "中国电子商务协会 - 全国性电子商务行业组织",
+      "url": "http://www.ec.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "数字媒体·消费电商",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子商务协会官网",
+      "site": "http://www.ec.org.cn/",
+      "title": "8部门联合打击网络售假 短视频平台查删视频超800个",
+      "url": "https://www.cecc.org.cn/m/201806/527367.html",
+      "time": ""
+    },
+    {
+      "theme": "数字媒体·消费电商",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子商务协会官网",
+      "site": "http://www.ec.org.cn/",
+      "title": "2023中国国际电子商务博览会在义乌举办",
+      "url": "https://www.cecc.org.cn/headline-detail/id/21084.html",
+      "time": ""
+    },
+    {
+      "theme": "数字媒体·消费电商",
+      "company": "值得买 300785",
+      "kind": "company",
+      "source": "值得买科技官网",
+      "site": "https://zhidemai.com/",
+      "title": "值得买科技斩获2026见实年度大会多项荣誉 AI原生产品获认可",
+      "url": "http://mbd.baidu.com/newspage/data/landingsuper?nid=news_8854659599743673040",
+      "time": ""
+    },
+    {
+      "theme": "数字媒体·消费电商",
+      "company": "值得买 300785",
+      "kind": "company",
+      "source": "值得买科技官网",
+      "site": "https://zhidemai.com/",
+      "title": "值得买科技刘峰亮相第九届中国企业论坛 分享AI赋能产业实践",
+      "url": "https://cn.chinadaily.com.cn/a/202612/04/WS6b121dbce4b0e14252fcf425.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "数字媒体·消费电商",
+      "company": "值得买 300785",
+      "kind": "company",
+      "source": "值得买科技官网",
+      "site": "https://zhidemai.com/",
+      "title": "值得买科技OpenHubs入选2026人工智能+应用案例 企业级Token治理获认可",
+      "url": "https://www.iyiou.com/analysis/202612031147999",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "工信部等十七部门联合印发《机器人+应用行动实施方案》",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4026",
+      "time": ""
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "一图读懂《工业机器人行业规范条件（2024版）》",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4152",
+      "time": ""
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "关于召开2026机器人国际交流对接活动的通知",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4246",
+      "time": ""
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "机器人+矿山典型应用场景案例52 露天矿电铲智能远程控制",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4158",
+      "time": ""
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "机器视觉与AI的整合推动工业优化与自动化",
+      "url": "http://cria.mei.net.cn/news.asp?vid=3809",
+      "time": ""
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟官网",
+      "site": "http://cria.mei.net.cn/",
+      "title": "关于召开2026机器人国际交流对接活动的通知",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4246",
+      "time": ""
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会官网",
+      "site": "http://www.calib.org.cn/",
+      "title": "中国酒业协会 - 白酒/黄酒/啤酒/葡萄酒全品类行业协会",
+      "url": "http://www.calib.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国黄金协会官网",
+      "site": "https://www.cngold.org.cn/",
+      "title": "中国黄金协会 - 黄金行业国家一级协会 发布黄金市场报告",
+      "url": "https://www.cngold.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业协会官网",
+      "site": "http://www.cnmia.org.cn/",
+      "title": "中国有色金属工业协会 - 有色金属行业国家一级协会",
+      "url": "http://www.cnmia.org.cn/",
       "time": ""
     }
   ]
