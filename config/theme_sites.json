@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-08 12:15",
-  "source": "WebSearch+WebFetch | 2026-12-08 12:15快照新增9条(行业协会5家+重点公司4家，覆盖10大正式题材)",
+  "updated_at": "2026-12-08 14:30",
+  "source": "WebSearch+WebFetch | 2026-12-08 14:30快照新增38条(行业协会6家+重点公司32家，覆盖10大正式题材，行业协会：csia/cinic/jszn/ce/cngold/zgjlxh，公司：海天瑞声/奥比中光/华依科技/凡拓/索辰/汉威/图南/有研粉材/西部超导/凌云光/天准/奥普特/禾川/绿的谐波/兆威/金龙羽/中大力德/四川黄金/招金黄金/赤峰黄金/山金国际/中国铀业)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -13743,6 +13743,316 @@
       "title": "中国有色金属工业协会 - 有色金属行业国家一级协会",
       "url": "http://www.cnmia.org.cn/",
       "time": ""
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会官网",
+      "site": "https://www.csia.net.cn/",
+      "title": "CSIA : 中国半导体行业协会 - 团体标准立项公告、中露科技首款仿生智能机器人样机完成研发、物理AI加速落地具身智能闯进真实场景",
+      "url": "https://web.csia.net.cn/xhgg",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国产业经济信息网官网",
+      "site": "https://www.cinic.org.cn/",
+      "title": "中国产业经济信息网 - 领航级智能工厂扩容、算力金属爆发价格大涨350%、自然资源领域AI应用加快落地",
+      "url": "https://www.cinic.org.cn/hy/yw/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "全球具身智能开发者社区官网",
+      "site": "https://jszn.csdn.net/",
+      "title": "全球具身智能开发者社区 - 首届全球具身智能应用创新挑战赛暨2026中国机器人大赛闭幕、开源聚势具身启智杭州沙龙、具身智能时代安防突围",
+      "url": "https://jszn.csdn.net/column",
+      "time": "2026-10-27"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国经济网官网",
+      "site": "https://www.ce.cn/",
+      "title": "中国经济网 - 中共中央政治局召开会议分析研究2027年经济工作、前11个月货物贸易进出口增长20.8%、中国航展30年正在发生怎样的改变",
+      "url": "https://www.ce.cn/xwzx/gnsz/gdxw/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "",
+      "kind": "industry",
+      "source": "全球具身智能开发者社区官网",
+      "site": "https://jszn.csdn.net/",
+      "title": "全球具身智能开发者社区 - 机器人+矿山典型应用场景案例52露天矿电铲智能远程控制、机器视觉与AI整合推动工业优化与自动化",
+      "url": "https://jszn.csdn.net/column",
+      "time": "2026-10-27"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国黄金协会官网",
+      "site": "https://www.cngold.org.cn/",
+      "title": "中国黄金协会 - 2026中国国际黄金大会在兰州开幕、贵金属周报681期、2026年前三季度我国黄金产量220.935吨同比下降18.71%",
+      "url": "https://www.cngold.org.cn/news-329.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒类流通协会官网",
+      "site": "https://www.zgjlxh.org.cn/",
+      "title": "中国酒类流通协会 - 十五五发展规划(2026-2030)正式发布、第八届第三次常务理事会召开、研究报告《中国白酒国际化白皮书(2025)》完整版发布",
+      "url": "https://www.zgjlxh.org.cn/article/13_1352_0_0.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com/",
+      "title": "海天瑞声亮相2026声音探索者系列论坛方言数据集入选实践案例、入选2026北京民营企业专精特新百强、获颁国家首批数据产权登记凭证",
+      "url": "https://www.haitianruisheng.com/aboutus/news/catid-23.htm",
+      "time": "2026-10-30"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "奥比中光 688322",
+      "kind": "company",
+      "source": "奥比中光官网",
+      "site": "https://www.orbbec.com.cn/",
+      "title": "印度机器人龙头搭载奥比中光深度相机提升500+座自动化仓库感知能力、多家行业客户验证无本体数据采集硬件平台再进阶、奥比中光与大晓机器人达成全面战略合作",
+      "url": "https://www.orbbec.com.cn/index/News/index.html?cate=31",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "华依科技 688487",
+      "kind": "company",
+      "source": "华依科技官网",
+      "site": "https://www.w-ibeda.com/",
+      "title": "华依科技德国测试中心：立足欧洲不止于车、华依科技IMU产品落地四足机器狗持续拓宽物理AI感知边界、华依科技2026汽车测试展精彩回顾",
+      "url": "https://www.w-ibeda.com/",
+      "time": "2026-09-29"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "凡拓数创",
+      "kind": "company",
+      "source": "凡拓数创官网",
+      "site": "https://www.frontop.cn/",
+      "title": "凡拓数创-工业物理AI具身智能机器人产品全栈服务商、工业物理仿真与推演、AI 3D数字孪生、工业Agent智能体、具身机器人软硬件一体化",
+      "url": "https://www.frontop.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "索辰科技",
+      "kind": "company",
+      "source": "索辰科技官网",
+      "site": "https://www.demxs.com/",
+      "title": "上海索辰信息科技股份有限公司-探索物理人工智能成就虚实平行世界、开物系列世界物理模型、合成数据、低空安全物理AI平台",
+      "url": "https://www.demxs.com/products",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "汉威科技",
+      "kind": "company",
+      "source": "汉威科技官网",
+      "site": "https://www.hanwei.cn/",
+      "title": "汉威科技工商业超声波燃气表守住燃气计量公平与用气安全底线、行业领先发布在线气体分析仪MIGAS800系列新品、从感知到运维为地下管网更新改造构建智慧监管闭环",
+      "url": "https://hanwei.cn/news_detail/240.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "图南股份",
+      "kind": "company",
+      "source": "图南股份官网",
+      "site": "https://www.toland-alloy.com/",
+      "title": "江苏图南合金股份有限公司-专注于高温合金特种不锈钢等高性能合金材料及其制品的研发制造、航空航天燃气轮机石油天然气核电船舶海洋半导体应用、成功在深圳证券交易所创业板上市",
+      "url": "https://www.toland-alloy.com/news_center.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "有研粉材 688456",
+      "kind": "company",
+      "source": "有研粉材官网",
+      "site": "https://www.gripm.com/",
+      "title": "有研粉材2026年职工技能大赛圆满落幕、有研粉末新材料股份有限公司召开党员大会、有研粉材组织开展信息披露专题培训、康普锡威受邀参加中国电子材料行业协会电子锡焊料材料分会年会",
+      "url": "https://www.gripm.com/gripm/xwzx/jtdt/A009003001Gone1.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "西部超导 688122",
+      "kind": "company",
+      "source": "西部超导官网",
+      "site": "https://www.c-wst.com/",
+      "title": "西部超导材料科技股份有限公司-全球领先的铌钛锭棒超导线材超导磁体全流程研发生产企业、高端钛合金材料技术引领者、高性能高温合金质量引领者",
+      "url": "https://www.c-wst.com/default",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "凌云光 688400",
+      "kind": "company",
+      "source": "凌云光官网",
+      "site": "https://www.lusterinc.com/",
+      "title": "凌云聚智AI赋能新型显示产业绿色未来、为机器植入眼睛和大脑AI+VISION助力锂电极限制造、从检测到智造凌云光以AI+视觉助力新型显示全链路质量升级",
+      "url": "https://www.lusterinc.com/about-lusterinc/article/company-news/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "天准科技",
+      "kind": "company",
+      "source": "天准科技官网",
+      "site": "https://www.tztek.com/",
+      "title": "天准CME三坐标破解电机支架复杂结构测量难题、天准VMU影像仪引线框架二维尺寸与三维高度复合测量、天准星智入选江苏省2026年第一批高新技术企业备案公示名单",
+      "url": "https://www.tztek.com/news",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "奥普特",
+      "kind": "company",
+      "source": "奥普特官网",
+      "site": "https://www.optmv.com/",
+      "title": "视界启新选型有据OPT 2027全新官网正式上线、以实业助力燃篮坛热血奥普特正式冠名广东女篮、小身形大作为IDT1智能读码器从产线到终端全面适配",
+      "url": "https://www.optmv.com/journalism/activity.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hcfa.cn/",
+      "title": "禾心聚力共驰新川禾川科技2026年全国经销商大会圆满召开、禾川科技荣膺CMCD2025年度运动控制领域创新产品奖、励新共战禾力赢未来2025年全国经销商大会圆满召开",
+      "url": "https://www.hcfa.cn/news/index.html",
+      "time": "2026-03-24"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.cn/",
+      "title": "展讯金秋十月共赴工博2026、展讯绿的谐波新品即将亮相底特律AUTOMATE展会、展讯绿的谐波新品即将亮相德国纽伦堡自动化SPS展览会",
+      "url": "https://www.leaderdrive.cn/newsPage",
+      "time": "2026-09-23"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net/",
+      "title": "2026 ZWHAND × 世界机器人博览会(WRC)、承远志拓新天兆威机电二十五载智造之路、2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.net/inzhaowei/news",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hcfa.cn/",
+      "title": "禾川科技人形机器人高仿生高负载高感知强算力、工业机器人全臂展覆盖智控每一程、直驱系统全流程高性价比直驱解决方案",
+      "url": "https://www.hcfa.cn/product/lists/spid/10160/cid/10161.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "金龙羽",
+      "kind": "company",
+      "source": "金龙羽官网",
+      "site": "https://www.szjly.com/",
+      "title": "智造引领聚势强链金龙羽亮相2026国际智能建造产业博览会、霜降霜凝千山静缆牵灯火明、重阳九九重阳久久为芯",
+      "url": "https://www.szjly.com/",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "中大力德",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "https://www.zd-motor.com/",
+      "title": "宁波中大力德智能传动股份有限公司-机器人减速器事业部蝉联慈溪市年度企业二十强、机器人专利集中获批拓展核心零部件技术储备、泰国智造产业项目奠基典礼暨开工仪式",
+      "url": "https://www.zd-motor.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "四川黄金 001337",
+      "kind": "company",
+      "source": "四川黄金官网",
+      "site": "https://www.scrdgold.com/",
+      "title": "四川黄金与利欧集团签署团山金铜矿探矿权转让协议、四川黄金与中国职业安全健康协会座谈交流、抢抓中吉合作黄金期赋能矿业合作跨越发展喜报获批国家级博士后科研工作站",
+      "url": "https://www.scrdgold.com/news/777191172668915712.html",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "招金黄金 600489",
+      "kind": "company",
+      "source": "招金黄金官网",
+      "site": "https://www.zjhj-gold.com/",
+      "title": "中国驻斐大使馆刘克参赞莅临瓦图科拉金矿考察调研、守底线强根基谋布局招金黄金赴斐济瓦图科拉金矿调研、瓦图科拉金矿SPL1519A地质勘查项目野外工作顺利通过验收",
+      "url": "https://www.zjhj-gold.com/news/index.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "赤峰黄金 600988",
+      "kind": "company",
+      "source": "赤峰黄金官网",
+      "site": "https://www.cfgold.com/",
+      "title": "国家宪法日推动习近平法治思想深入人心大力弘扬宪法精神、赤峰黄金万象矿业荣获2026年东盟企业社会责任大奖、赤峰黄金完成第十届董事会换届选举及高管团队聘任",
+      "url": "https://www.cfgold.com/col36/list",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "山金国际 601859",
+      "kind": "company",
+      "source": "山金国际官网",
+      "site": "https://www.sji-gold.com/",
+      "title": "法润国企宪在行动弘扬宪法精神护航国企发展、山金半月谈第18期一路同行山海同频、山金国际再获信息披露A级评价连续第二年保持",
+      "url": "https://www.sji-gold.com/news-details/369.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "中国铀业 001280",
+      "kind": "company",
+      "source": "中国铀业官网",
+      "site": "https://www.cnuc.cn/",
+      "title": "天然铀第一股中国铀业在深交所挂牌上市、中核新疆矿业召开安全生产专题会、中国铀业荣获集团公司2023年度法治工作先进集体荣誉称号、整体发力高效协同组织召开2024年综合矿业产业发展研讨会",
+      "url": "https://www.cnuc.cn/zgyy/zhzx5/gsxw57/index.html",
+      "time": "2025-12-03"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "中国酒类流通协会",
+      "kind": "industry",
+      "source": "中国酒类流通协会官网",
+      "site": "https://www.zgjlxh.org.cn/",
+      "title": "国务院发文降低进口关税利好烈酒市场配制酒大幅下调51%白兰地威士忌下调5%、中国酒类流通协会十五五发展规划(2026-2030)正式发布、研究报告《中国白酒国际化白皮书(2025)》完整版发布",
+      "url": "https://www.zgjlxh.org.cn/article/67_6750_0_0.html",
+      "time": "2026-12-08"
     }
   ]
 }
