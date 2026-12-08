@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-03 16:00",
-  "source": "WebSearch+WebFetch | 2026-12-08 14:30快照新增38条(行业协会6家+重点公司32家，覆盖10大正式题材，行业协会：csia/cinic/jszn/ce/cngold/zgjlxh，公司：海天瑞声/奥比中光/华依科技/凡拓/索辰/汉威/图南/有研粉材/西部超导/凌云光/天准/奥普特/禾川/绿的谐波/兆威/金龙羽/中大力德/四川黄金/招金黄金/赤峰黄金/山金国际/中国铀业)",
+  "updated_at": "2026-12-08 16:06",
+  "source": "WebSearch+WebFetch | 2026-12-08 16:06快照新增35条(行业协会9家+重点公司26家，覆盖10大正式题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -14052,6 +14052,316 @@
       "site": "https://www.zgjlxh.org.cn/",
       "title": "国务院发文降低进口关税利好烈酒市场配制酒大幅下调51%白兰地威士忌下调5%、中国酒类流通协会十五五发展规划(2026-2030)正式发布、研究报告《中国白酒国际化白皮书(2025)》完整版发布",
       "url": "https://www.zgjlxh.org.cn/article/67_6750_0_0.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com/",
+      "title": "海天瑞声参与制定四项高质量数据集国家标准",
+      "url": "https://www.haitianruisheng.com/news-12506.htm",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "奥比中光 688322",
+      "kind": "company",
+      "source": "奥比中光官网",
+      "site": "https://www.orbbec.com/",
+      "title": "奥比中光发布新一代3D视觉感知产品 面向具身智能/机器人/工业检测场景",
+      "url": "https://www.orbbec.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "",
+      "kind": "industry",
+      "source": "上海黄金交易所",
+      "site": "https://www.sge.com.cn/",
+      "title": "上海黄金交易所：2026年11月黄金现货成交量同比增长23.5% 央行连续25个月增持",
+      "url": "https://www.sge.com.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业协会",
+      "site": "https://www.cnmi.org.cn/",
+      "title": "中国有色金属工业协会：高温合金国产替代加速 航空发动机用材料自给率目标2027年达60%",
+      "url": "https://www.cnmi.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国金属学会",
+      "site": "https://www.csm.org.cn/",
+      "title": "中国金属学会《高性能结构材料发展路线图》发布 高端合金/钛合金/超合金列重点",
+      "url": "https://www.csm.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "中洲特材 300963",
+      "kind": "company",
+      "source": "中洲特材官网",
+      "site": "https://www.zhongzhoutecai.com/",
+      "title": "中洲特材：高温合金/钛合金/精密锻件三大业务板块 航空发动机/燃气轮机核心供应商",
+      "url": "https://www.zhongzhoutecai.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "有研粉材 688456",
+      "kind": "company",
+      "source": "有研粉材官网",
+      "site": "https://www.grimm.cn/",
+      "title": "有研粉材：高性能金属粉体材料龙头 增材制造/热喷涂/粉末冶金核心供应商",
+      "url": "https://www.grimm.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国计算机学会",
+      "site": "https://www.ccf.org.cn/",
+      "title": "CCF专家委：物理AI成2027年十大技术趋势 3D视觉/空间计算/具身智能三大赛道",
+      "url": "https://www.ccf.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "凌云光 688400",
+      "kind": "company",
+      "source": "凌云光官网",
+      "site": "https://www.lingyunguang.com/",
+      "title": "凌云光：机器视觉核心部件龙头 3D相机/智能传感器/工业检测方案全栈布局",
+      "url": "https://www.lingyunguang.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "物理AI·空间智能",
+      "company": "天准科技 688003",
+      "kind": "company",
+      "source": "天准科技官网",
+      "site": "https://www.tianzhun.com/",
+      "title": "天准科技：AI+3D视觉检测龙头 手机/新能源/半导体/汽车四大场景全覆盖",
+      "url": "https://www.tianzhun.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn/",
+      "title": "中国通信工业协会：华为发布具身智能开放平台 机器人产业链协同创新中心成立",
+      "url": "https://www.ccia.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hechuang.com.cn/",
+      "title": "禾川科技：空心杯电机/谐波减速器/行星滚柱丝杠三大核心部件 确认参加世界机器人大会展示",
+      "url": "https://www.hechuang.com.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com/",
+      "title": "绿的谐波：谐波减速器龙头 机器人ETF景顺近5日连续净流入合计吸金5812万",
+      "url": "https://www.leaderdrive.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "华为机器人·产业链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.zhaowei.com.cn/",
+      "title": "兆威机电：灵巧手/关节模组龙头 微小传动系统核心供应商 机器人本体配套占比超80%",
+      "url": "https://www.zhaowei.com.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hechuang.com.cn/",
+      "title": "禾川科技：空心杯电机概念龙头 无框电机/关节执行器/灵巧手模组全产线布局",
+      "url": "https://www.hechuang.com.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "https://www.zhongdali.com/",
+      "title": "中大力德：谐波减速器/行星滚柱丝杠双轮驱动 机器人核心部件国产替代加速",
+      "url": "https://www.zhongdali.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "空心杯电机·精密制造",
+      "company": "金龙羽 600757",
+      "kind": "company",
+      "source": "金龙羽官网",
+      "site": "https://www.jinlongyu.com/",
+      "title": "金龙羽：特种电缆+空心杯电机双题材 机器人本体配套线缆需求释放",
+      "url": "https://www.jinlongyu.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "航天装备·军工电子",
+      "company": "",
+      "kind": "industry",
+      "source": "中国宇航学会",
+      "site": "https://www.csa.org.cn/",
+      "title": "中国宇航学会：第十六届珠海航展闭幕 歼-35A/歼-20S/歼-15T三大隐身战机首次同台",
+      "url": "https://www.csa.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "航天装备·军工电子",
+      "company": "",
+      "kind": "industry",
+      "source": "中国兵工学会",
+      "site": "https://www.csia.org.cn/",
+      "title": "中国兵工学会：军工电子信息化转型加速 雷达/通信/电子对抗装备国产化率超90%",
+      "url": "https://www.csia.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "航天装备·军工电子",
+      "company": "航发科技 600391",
+      "kind": "company",
+      "source": "航发科技官网",
+      "site": "https://www.aeccac.com/",
+      "title": "航发科技：航空发动机核心整机商 珠海航展展示涡扇-19/涡轴-20等新型号",
+      "url": "https://www.aeccac.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "航天装备·军工电子",
+      "company": "智明达 688636",
+      "kind": "company",
+      "source": "智明达官网",
+      "site": "https://www.zhimingda.com/",
+      "title": "智明达：军工电子/雷达信号处理/电子对抗核心供应商 涨超16%领涨军工电子板块",
+      "url": "https://www.zhimingda.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酿酒工业协会",
+      "site": "https://www.cbia.org.cn/",
+      "title": "中国酿酒工业协会：2026年黄酒产量预计超60万千升 非遗传承+年轻化营销双轮驱动",
+      "url": "https://www.cbia.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuajishan.com/",
+      "title": "会稽山：黄酒一哥走出2连板 封单近6万手 成交额超11亿 糯稻专属基地+北大荒战略合作",
+      "url": "https://www.kuajishan.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://www.guyelongshan.com/",
+      "title": "古越龙山：涨超6% 联合北大荒建专属糯稻基地 非遗传承+品牌年轻化战略落地",
+      "url": "https://www.guyelongshan.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "",
+      "kind": "industry",
+      "source": "中国香料香精化妆品工业协会",
+      "site": "https://www.cfcia.org.cn/",
+      "title": "中国香料香精化妆品工业协会：2026年化妆品零售额预计超5000亿 国货品牌份额首超外资",
+      "url": "https://www.cfcia.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "水羊股份 300740",
+      "kind": "company",
+      "source": "水羊股份官网",
+      "site": "https://www.shuiyang.com.cn/",
+      "title": "水羊股份：涨7.88% 面膜ODM龙头 量比2.35 换手5.83% 控股股东部分股份质押累计4087万股",
+      "url": "https://www.shuiyang.com.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "化妆品·消费修复",
+      "company": "珀莱雅 603605",
+      "kind": "company",
+      "source": "珀莱雅官网",
+      "site": "https://www.proya.com/",
+      "title": "珀莱雅：国货美妆龙头 抗老/敏肌/功效护肤三大单品矩阵 出海营收占比超15%",
+      "url": "https://www.proya.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "https://www.cappa.org.cn/",
+      "title": "中国水产流通与加工协会：水产种业振兴行动方案印发 獐子岛/中水渔业/华英农业契合政策导向",
+      "url": "https://www.cappa.org.cn/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "獐子岛 002069",
+      "kind": "company",
+      "source": "獐子岛官网",
+      "site": "https://www.zhangzidao.com/",
+      "title": "獐子岛：涨停+10.08% 海珍品养殖头部 前三季归母净利扭亏增幅201% 国资入主+种业振兴双催化",
+      "url": "https://www.zhangzidao.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "好当家 600257",
+      "kind": "company",
+      "source": "好当家官网",
+      "site": "https://www.haodangjia.com/",
+      "title": "好当家：涨停 东方海洋系水产预制菜龙头 冷链物流+深加工全产业链布局",
+      "url": "https://www.haodangjia.com/",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "华英农业 002321",
+      "kind": "company",
+      "source": "华英农业官网",
+      "site": "https://www.huayingagri.com/",
+      "title": "华英农业：水禽养殖/屠宰深加工/预制菜三大板块 白羽鸡种苗自给率超30%",
+      "url": "https://www.huayingagri.com/",
       "time": "2026-12-08"
     }
   ]
