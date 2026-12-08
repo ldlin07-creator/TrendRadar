@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-07 16:35",
-  "source": "WebSearch+WebFetch | 2026-12-07 16:35快照新增14条(行业协会4家+重点公司10家，覆盖6大正式题材)",
+  "updated_at": "2026-12-08 09:26",
+  "source": "WebSearch+WebFetch | 2026-12-08 09:26快照新增31条(行业协会4家+重点公司10家，覆盖6大正式题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -12413,6 +12413,316 @@
       "title": "华鲁恒升投资者关系：公司信息、信息披露、股票信息、公示公告、证券之窗等",
       "url": "https://www.hl-hengsheng.com/GSXX/",
       "time": ""
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "财联社",
+      "site": "https://www.cls.cn",
+      "title": "食品饮料行业+2.05% 古越龙山+10.06% 百润股份+10.00%",
+      "url": "https://www.cls.cn/plate?code=cls82091",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "同花顺",
+      "site": "https://www.10jqka.com.cn",
+      "title": "逆市拉升！A股大消费领域普遍回暖，酒类股走强",
+      "url": "https://news.10jqka.com.cn/20261207/c682599011.shtml",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "黄酒·消费防御",
+      "company": "",
+      "kind": "industry",
+      "source": "同花顺",
+      "site": "https://www.10jqka.com.cn",
+      "title": "央行出手！连续第25个月增持黄金！",
+      "url": "https://news.10jqka.com.cn/20261207/c682610849.shtml",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "财联社",
+      "site": "https://www.cls.cn",
+      "title": "盘前题材挖掘：科技巨头联合推动后量子密码迁移，网络安全迎安全重构周期",
+      "url": "https://www.cls.cn/detail/2555572",
+      "time": "2026-12-08 08:16"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "财联社",
+      "site": "https://www.cls.cn",
+      "title": "科技巨头联合推动后量子密码迁移 网络安全迎安全重构周期",
+      "url": "https://www.cls.cn/detail/2555547",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "财联社",
+      "site": "https://www.cls.cn",
+      "title": "中信证券：AI密码学进展引发安全担忧 关注前沿模型监管收紧风险",
+      "url": "https://www.cls.cn/detail/2555580",
+      "time": "2026-12-08 08:21"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "同花顺",
+      "site": "https://www.10jqka.com.cn",
+      "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
+      "url": "https://t.10jqka.com.cn/pid_739069678.shtml",
+      "time": "2026-12-07 08:36"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 002152",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.grgbanking.com",
+      "title": "连续中标国有大行智慧网点核心集采！广电运通持续引领银行网点数智化升级",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2420",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 002152",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.grgbanking.com",
+      "title": "超1200万美元！运通国际再签孟加拉国采购合同，助力当地网点数字化转型",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2419",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 002152",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.grgbanking.com",
+      "title": "实力加冕！广电运通荣获2025年度广东省科技进步一等奖",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2417",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "后量子密码·网络安全",
+      "company": "格尔软件 002152",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.grgbanking.com",
+      "title": "2026广东软件风云录发布，广电运通斩获多项荣誉",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2416",
+      "time": "2026-10-23"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "同花顺题材挖掘",
+      "site": "https://www.10jqka.com.cn",
+      "title": "双创指数震荡走低均跌超2%，市场缩量超4500亿元",
+      "url": "https://news.10jqka.com.cn/20261207/c682601824.shtml",
+      "time": "2026-12-07 15:00"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "同花顺题材挖掘",
+      "site": "https://www.10jqka.com.cn",
+      "title": "2只宽基ETF尾盘放量成交！创业板ETF易方达成交额为148亿",
+      "url": "https://news.10jqka.com.cn/20261207/c682601642.shtml",
+      "time": "2026-12-07 14:47"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "同花顺题材挖掘",
+      "site": "https://www.10jqka.com.cn",
+      "title": "开盘3分钟涨停！商业航天投资热度高涨，机构密集调研概念股揭晓",
+      "url": "https://t.10jqka.com.cn/pid_739406964.shtml",
+      "time": "2026-12-07 12:17"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "东方财富港股频道",
+      "site": "http://hk.eastmoney.com",
+      "title": "早报丨年内最后一次议息决议临近，大摩料政策表态趋于温和；英伟达叫停超微多项潜在交易",
+      "url": "https://finance.eastmoney.com/a/202612083949594189.html",
+      "time": "2026-12-08 08:10"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "东方财富港股频道",
+      "site": "http://hk.eastmoney.com",
+      "title": "正式易主！太盟投资40亿港元拿下恒大物业",
+      "url": "https://finance.eastmoney.com/a/202612083949585435.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "东方财富港股频道",
+      "site": "http://hk.eastmoney.com",
+      "title": "多家券商上线23小时美股交易！分析师：上午10点可能成为新的观察节点",
+      "url": "https://finance.eastmoney.com/a/202612083949378850.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华映科技 688350",
+      "kind": "company",
+      "source": "TCL官网(母公司)",
+      "site": "https://www.tcl.com",
+      "title": "TCL酒店电视市占率再夺第一，携四大智慧场景亮相浙江文旅创新展",
+      "url": "https://www.tcl.com/cn/zh/news/tcl-retains-top-market-share-in-hotel-tvs",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华映科技 688350",
+      "kind": "company",
+      "source": "TCL官网(母公司)",
+      "site": "https://www.tcl.com",
+      "title": "2026 TCL SQD-MiniLED 电视春季新品发布会",
+      "url": "https://www.tcl.com/cn/zh/event/2026-tcl-sqd-miniled-tv-spring-new-product-launch",
+      "time": "2026-03-17"
+    },
+    {
+      "theme": "情绪修复·连板",
+      "company": "华映科技 688350",
+      "kind": "company",
+      "source": "TCL官网(母公司)",
+      "site": "https://www.tcl.com",
+      "title": "SQD-Mini LED是什么？一文读懂新一代显示技术",
+      "url": "https://www.tcl.com/cn/zh/blog/playbook/what-is-sqd-mini-led",
+      "time": "2026-08-31"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "",
+      "kind": "industry",
+      "source": "财联社港股早报",
+      "site": "https://www.cls.cn",
+      "title": "港股早报｜港交所拟推出人民币黄金期货合约 隔夜美股AI概念股继续调整",
+      "url": "https://www.cls.cn/detail/2555443",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "",
+      "kind": "industry",
+      "source": "财联社港股早报",
+      "site": "https://www.cls.cn",
+      "title": "美股收盘：英伟达阴霾不散三大指数集体收跌 中概股逆势走强",
+      "url": "https://www.cls.cn/detail/2555518",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "",
+      "kind": "industry",
+      "source": "东方财富港股频道",
+      "site": "http://hk.eastmoney.com",
+      "title": "早报丨年内最后一次议息决议临近，大摩料政策表态趋于温和；英伟达叫停超微多项潜在交易",
+      "url": "https://finance.eastmoney.com/a/202612083949594189.html",
+      "time": "2026-12-08 08:10"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "重磅！长沙爱尔眼科医院获评三级甲等眼科专科医...",
+      "url": "https://www.aierchina.com/jituanxinwen/1601.html",
+      "time": "2026-09-02"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "爱尔眼科正式收购南美洲最大眼科连锁集团OPT...",
+      "url": "https://www.aierchina.com/jituanxinwen/1324.html",
+      "time": "2026-06-11"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "《中国老视矫正多专科管理专家共识》发布，爱尔...",
+      "url": "https://www.aierchina.com/jituanxinwen/1573.html",
+      "time": "2026-08-07"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "爱尔眼科200余家糖尿病眼病门诊启动“全程管...",
+      "url": "https://www.aierchina.com/jituanxinwen/1703.html",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "【澎湃新闻】从AI干眼智能体到人工角膜移植，...",
+      "url": "https://www.aierchina.com/meitibaodao/1607.html",
+      "time": "2026-09-04"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "【新华社】跨越山海的“光明守望”：爱尔眼科以...",
+      "url": "https://www.aierchina.com/meitibaodao/1256.html",
+      "time": "2026-04-16"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "【大众网】破解300万甲亢突眼患者“看病难”...",
+      "url": "https://www.aierchina.com/meitibaodao/1583.html",
+      "time": "2026-08-21"
+    },
+    {
+      "theme": "中概股回归·港股通",
+      "company": "爱尔眼科 300015",
+      "kind": "company",
+      "source": "爱尔眼科官网",
+      "site": "https://www.aierchina.com",
+      "title": "【光明网】破解角膜病诊疗难题 第三届国际角膜...",
+      "url": "https://www.aierchina.com/meitibaodao/1606.html",
+      "time": "2026-09-04"
     }
   ]
 }
