@@ -1,27 +1,34 @@
 {
-  "updated_at": "2026-12-08 08:10",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点2026-12-07 16:36:03早于2小时前，夹取至当前-2h(2026-12-08 06:10:00) | MCP不可用 保留旧数据标缺口",
+  "updated_at": "2026-12-08 10:07",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点被夹到2小时(原last_run_at=2026-12-08 05:43:39)",
   "items": [
     {
-      "title": "医保钱包2.0上线新功能 全面支持跨省使用",
-      "pub": "2026-12-07 12:08:38",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554708335334105088/1",
+      "title": "国产PCB设备订单放量 部分排单至2027年底",
+      "pub": "2026-12-08 08:48:18",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555021391292981248/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "【央行圆桌汇】美联储年内最后一次决议来袭（2026.12.07）",
-      "pub": "2026-12-07 12:03:31",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554695526634348544/1",
+      "title": "【新华解读】社保基金境内投资新规的债市观察：“工具箱”再扩容 “压舱石”更稳固",
+      "pub": "2026-12-08 08:29:23",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555014062493327360/1",
       "source": "新华财经",
       "rank": 2
     },
     {
-      "title": "午评：沪指跌0.46% 消费领域相关板块多有显著上涨 军贸概念跌幅靠前",
-      "pub": "2026-12-07 11:43:50",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554700802661933056/1",
+      "title": "AI投资对美国经济显现“双刃剑”效应",
+      "pub": "2026-12-08 08:29:18",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555016229803450368/1",
       "source": "新华财经",
       "rank": 3
+    },
+    {
+      "title": "【新华解读】完善资本市场稳市机制 促进资本市场平稳健康发展",
+      "pub": "2026-12-08 08:23:34",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554862265799712768/1",
+      "source": "新华财经",
+      "rank": 4
     }
   ]
 }

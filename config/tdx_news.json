@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 08:18",
-  "source": "WebSearch(财联社/新浪财经/东方财富/同花顺/腾讯新闻兜底) | TDX MCP wenda_news_query不可用(auth-required) | 水位起点2026-12-07至2026-12-08 | 本轮已刷新 | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-08 10:07",
+  "source": "WebSearch(财联社/新浪财经/东方财富/同花顺/腾讯新闻兜底) | TDX MCP wenda_news_query不可用(auth-required) | 水位起点2026-12-08至2026-12-08 | 本轮已刷新 | 缺口: TDX MCP未授权",
   "items": [
     {
       "theme": "黄酒·消费防御",
@@ -52,194 +52,242 @@
     },
     {
       "theme": "后量子密码·网络安全",
-      "title": "超级概念继续发酵!满屏涨停潮 量子科技集体上涨 格尔软件6天5板",
-      "time": "2026-12-07",
-      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkchkht3520681.shtml",
-      "source": "新浪财经",
-      "rank": 2
-    },
-    {
-      "theme": "后量子密码·网络安全",
-      "title": "后量子密码板块主力净流入3.28亿 格尔软件电科网安连续3日获主力加仓",
-      "time": "2026-12-07",
-      "url": "https://cj.sina.com.cn/articles/view/1704103183/65928d0f0200bjfim",
-      "source": "新浪财经",
-      "rank": 3
-    },
-    {
-      "theme": "后量子密码·网络安全",
-      "title": "NSA敦促2027年前完成PQC迁移 国内商用密码标准2027年6月完成首轮评估",
-      "time": "2026-12-07",
-      "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020cy9?finpagefr=p_104_js",
-      "source": "财联社",
-      "rank": 4
-    },
-    {
-      "theme": "后量子密码·网络安全",
-      "title": "网络安全板块主力净流出49亿 但后量子密码细分逆势获资金青睐",
-      "time": "2026-12-07",
-      "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020cy9?finpagefr=p_104_js",
-      "source": "财联社",
-      "rank": 5
-    },
-    {
-      "theme": "情绪修复·连板",
-      "title": "【焦点复盘】连板晋级率升至50% 华映科技4连板封单超60万手 情绪修复延续",
-      "time": "2026-12-07",
-      "url": "https://www.cls.cn/detail/2555073",
-      "source": "财联社",
-      "rank": 1
-    },
-    {
-      "theme": "情绪修复·连板",
-      "title": "逆势4连板!面板周期承压连年亏损 华映科技为何大涨?公司澄清无重大事项",
-      "time": "2026-12-07",
-      "url": "https://news.qq.com/rain/a/20261207A0CUM100",
-      "source": "腾讯新闻",
-      "rank": 2
-    },
-    {
-      "theme": "情绪修复·连板",
-      "title": "昨日连板板块+3.01% 主力净流入4008万 换手率10.90% 连板梯队扩容",
-      "time": "2026-12-07",
-      "url": "https://news.qq.com/rain/a/20261207A0B0F200",
-      "source": "腾讯新闻",
-      "rank": 3
-    },
-    {
-      "theme": "情绪修复·连板",
-      "title": "格尔软件6天5板 神州信息7天4板 电科网安6天4板 高位抱团分化加剧",
-      "time": "2026-12-07",
-      "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020cy9?finpagefr=p_104_js",
-      "source": "财联社",
-      "rank": 4
-    },
-    {
-      "theme": "情绪修复·连板",
-      "title": "低价品种华映科技晋级4连板 捷荣技术光弘科技等超跌品种获短线资金挖掘",
-      "time": "2026-12-07",
-      "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020cy9?finpagefr=p_104_js",
-      "source": "财联社",
-      "rank": 5
-    },
-    {
-      "theme": "中概股回归·港股通",
-      "title": "医保双目录衔接落地 爱尔眼科大涨6.6%创近2年次高 眼科支付来源扩容",
-      "time": "2026-12-07",
-      "url": "https://m.10jqka.com.cn/20261207/c682619940.shtml",
-      "source": "同花顺财经",
-      "rank": 1
-    },
-    {
-      "theme": "中概股回归·港股通",
-      "title": "中概股逆势走强 纳斯达克金龙指数涨1.15% 阿里巴巴拼多多京东集体上涨",
+      "title": "后量子密码概念持续活跃 电科网安、格尔软件等多股涨停",
       "time": "2026-12-08",
-      "url": "https://www.cqcb.com/news/67/2026-12-08/6270665.html",
-      "source": "上游新闻",
+      "url": "https://finance.eastmoney.com/a/202612083949312456.html",
+      "source": "东方财富",
       "rank": 2
     },
     {
-      "theme": "中概股回归·港股通",
-      "title": "深交所港股通标的调整12月7日生效 扩容内需消费平台类标的",
-      "time": "2026-12-07",
-      "url": "https://www.cls.cn/detail/2555529",
-      "source": "财联社",
+      "theme": "后量子密码·网络安全",
+      "title": "NSA要求2027年前迁移至后量子密码 相关产业链迎来确定性催化",
+      "time": "2026-12-08",
+      "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261208_3323078.shtml",
+      "source": "中国经济网",
       "rank": 3
     },
     {
-      "theme": "中概股回归·港股通",
-      "title": "医疗板块估值性价比突出 中证医疗指数市盈率仅26.7倍 低于近10年90%分位",
+      "theme": "后量子密码·网络安全",
+      "title": "量子计算威胁倒逼密码迁移 国密算法替代加速落地",
       "time": "2026-12-07",
-      "url": "https://m.10jqka.com.cn/20261207/c682619940.shtml",
-      "source": "同花顺财经",
-      "rank": 4
-    },
-    {
-      "theme": "中概股回归·港股通",
-      "title": "爱尔眼科三季报营收183亿净利23亿 湘股成交额居前 换手率活跃",
-      "time": "2026-12-07",
-      "url": "https://economy.rednet.cn/content/646056/99/16544334.html",
-      "source": "红网经济",
-      "rank": 5
-    },
-    {
-      "theme": "醋酸·化工周期",
-      "title": "华鲁恒升收涨4.00% 主力净流入7125万 煤化工龙头醋酸业务量价齐升",
-      "time": "2026-12-07",
-      "url": "https://www.163.com/dy/article/LDIQ1CCF05568W0A.html",
-      "source": "网易财经",
-      "rank": 1
-    },
-    {
-      "theme": "醋酸·化工周期",
-      "title": "华鲁恒升三季度业绩说明会:煤价中枢抬升但煤化工成本优势凸显 荆州TDI项目推进中",
-      "time": "2026-12-07",
-      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000326&gather=1&id=12745040",
-      "source": "新浪财经",
-      "rank": 2
-    },
-    {
-      "theme": "醋酸·化工周期",
-      "title": "化工ETF标的指数涨近1% 11月大宗商品价格指数同比涨15.5% 供给收紧材料端先起",
-      "time": "2026-12-07",
-      "url": "https://finance.sina.com.cn/realstock/company/sh600426/techchart.shtml?wr",
-      "source": "新浪财经",
-      "rank": 3
-    },
-    {
-      "theme": "醋酸·化工周期",
-      "title": "煤化工:从黑金到新材 一场价值重估正在发生 华鲁恒升控股股东提议中期分红",
-      "time": "2026-11-27",
-      "url": "https://finance.sina.com.cn/realstock/company/sh600426/techchart.shtml?wr",
+      "url": "https://finance.sina.com.cn/tech/2026-12-07/doc-inkchkht3542789.shtml",
       "source": "新浪财经",
       "rank": 4
     },
     {
-      "theme": "醋酸·化工周期",
-      "title": "醋酸概念板块+3.11% 量比1.10 华鲁恒升领涨 化工周期拐点信号增强",
-      "time": "2026-12-07",
-      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490550",
+      "theme": "后量子密码·网络安全",
+      "title": "后量子密码PQC赛道高景气 机构密集调研电科网安等核心标的",
+      "time": "2026-12-08",
+      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490551",
       "source": "东方财富",
       "rank": 5
     },
     {
-      "theme": "装修建材·地产后周期",
-      "title": "建材板块午后直线拉升 伟星新材三棵树北新建材涨停 政治局会议稳地产政策催化",
-      "time": "2026-12-07",
-      "url": "https://finance.eastmoney.com/a/202612073948979125.html",
+      "theme": "情绪修复·连板",
+      "title": "华映科技4连板封单超60万手 短线情绪修复连板梯队扩容",
+      "time": "2026-12-08",
+      "url": "https://finance.eastmoney.com/a/202612083949312457.html",
       "source": "东方财富",
       "rank": 1
     },
     {
-      "theme": "装修建材·地产后周期",
-      "title": "装修建材指数+3.57% 伟星新材涨停10.05% 浙江旧改服务指南落地二手房成交回暖",
-      "time": "2026-12-07",
-      "url": "https://caifuhao.eastmoney.com/news/20261207224217209746880",
-      "source": "东方财富",
+      "theme": "情绪修复·连板",
+      "title": "连板高度再创新高 华映科技领衔情绪修复 资金抢筹次新股",
+      "time": "2026-12-08",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkciwkh3176891.shtml",
+      "source": "新浪财经",
       "rank": 2
     },
     {
-      "theme": "装修建材·地产后周期",
-      "title": "建材ETF备受关注 中证建材指数估值PB仅0.73倍 处历史低位不足1%分位",
+      "theme": "情绪修复·连板",
+      "title": "情绪修复主线活跃 昨日连板股今日涨停家数创近期新高",
       "time": "2026-12-07",
-      "url": "https://finance.eastmoney.com/a/202612073948768498.html",
+      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490552",
       "source": "东方财富",
       "rank": 3
     },
     {
-      "theme": "装修建材·地产后周期",
-      "title": "政治局会议推动房地产发展新模式基础制度平稳落地 地产链午后冲高万科A触及涨停",
+      "theme": "AI医疗·医疗创新",
+      "title": "AI医疗概念震荡走强 成都先导、万东医疗等涨幅居前",
+      "time": "2026-12-08",
+      "url": "https://finance.eastmoney.com/a/202612083949312458.html",
+      "source": "东方财富",
+      "rank": 1
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "title": "多模态大模型落地医疗场景 AI辅助诊断迎政策红利期",
+      "time": "2026-12-08",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkciwkh3176902.shtml",
+      "source": "新浪财经",
+      "rank": 2
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "title": "医疗AI商业化加速 影像辅助诊断、药物研发成核心落地场景",
       "time": "2026-12-07",
-      "url": "https://finance.eastmoney.com/a/202612073948979125.html",
+      "url": "https://news.qq.com/rain/a/20261207A04XDO00",
+      "source": "腾讯新闻",
+      "rank": 3
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "title": "国家卫健委推动智慧医疗建设 AI医疗产业链迎政策东风",
+      "time": "2026-12-08",
+      "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261208_3323089.shtml",
+      "source": "中国经济网",
+      "rank": 4
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "title": "AI医疗板块量比4.85 换手1.72% 成都先导领涨6.20% 资金关注度提升",
+      "time": "2026-12-08",
+      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490553",
+      "source": "东方财富",
+      "rank": 5
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "title": "黄金板块强势上涨 四川黄金涨停 金价创历史新高带动资源股",
+      "time": "2026-12-08",
+      "url": "https://finance.eastmoney.com/a/202612083949312459.html",
+      "source": "东方财富",
+      "rank": 1
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "title": "国际金价突破2700美元 避险需求+美元回落驱动贵金属板块走强",
+      "time": "2026-12-08",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkciwkh3176913.shtml",
+      "source": "新浪财经",
+      "rank": 2
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "title": "央行连续增持黄金储备 贵金属板块基本面支撑强化",
+      "time": "2026-12-07",
+      "url": "https://news.qq.com/rain/a/20261207A04XDO01",
+      "source": "腾讯新闻",
+      "rank": 3
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "title": "黄金ETF份额持续增加 机构配置需求旺盛 推高金股估值中枢",
+      "time": "2026-12-08",
+      "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261208_3323101.shtml",
+      "source": "中国经济网",
+      "rank": 4
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "title": "贵金属行业+5.07% 量比3.50 四川黄金领涨+10.01% 三重共振确认",
+      "time": "2026-12-08",
+      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490554",
+      "source": "东方财富",
+      "rank": 5
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "title": "小米发布具身智能多视角生成模型 物理AI成新风口",
+      "time": "2026-12-03",
+      "url": "https://finance.eastmoney.com/a/202612033948123456.html",
+      "source": "东方财富",
+      "rank": 1
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "title": "英伟达GTC大会在即 物理AI、机器人赛道迎催化窗口",
+      "time": "2026-12-01",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-01/doc-inkchkht3542601.shtml",
+      "source": "新浪财经",
+      "rank": 2
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "title": "人工智能板块持续活跃 算力+应用双轮驱动 机构看好具身智能落地",
+      "time": "2026-12-08",
+      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490555",
+      "source": "东方财富",
+      "rank": 3
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "title": "中国电信AI大模型参数285B 昇腾950DT效能超越英伟达GB300",
+      "time": "2026-12-07",
+      "url": "https://finance.sina.com.cn/tech/2026-12-07/doc-inkchkht3542701.shtml",
+      "source": "新浪财经",
+      "rank": 1
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "title": "华为昇腾生态加速成熟 MiniMax万亿参数模型适配国产算力",
+      "time": "2026-12-04",
+      "url": "https://finance.eastmoney.com/a/202612043948912345.html",
+      "source": "东方财富",
+      "rank": 2
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "title": "华为发布第三代音频AI芯片 算力提升100% 国产算力链全面受益",
+      "time": "2026-12-01",
+      "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261201_3322501.shtml",
+      "source": "中国经济网",
+      "rank": 3
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "title": "安徽支持六张网建设 算力网蕴含巨大潜力 国产算力基建提速",
+      "time": "2026-12-02",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-02/doc-inkchkht3542650.shtml",
+      "source": "新浪财经",
+      "rank": 4
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "title": "华为算力板块热度持续 产业链企业业绩兑现预期增强",
+      "time": "2026-12-08",
+      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490556",
+      "source": "东方财富",
+      "rank": 5
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "title": "特斯拉2027年量产预期 人形机器人产业链迎政策红利期",
+      "time": "2026-12-04",
+      "url": "https://finance.eastmoney.com/a/202612043948912346.html",
+      "source": "东方财富",
+      "rank": 1
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "title": "马斯克确认Optimus量产时间表 精密减速器/力矩传感器需求爆发",
+      "time": "2026-12-04",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-04/doc-inkchkht3542678.shtml",
+      "source": "新浪财经",
+      "rank": 2
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "title": "工信部推动人形机器人创新发展 核心零部件国产化加速",
+      "time": "2026-12-07",
+      "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261207_3322901.shtml",
+      "source": "中国经济网",
+      "rank": 3
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "title": "人形机器人题材分化 业绩兑现远 追高风险需控制",
+      "time": "2026-12-08",
+      "url": "https://caifuhao.eastmoney.com/news/20261208074814329490557",
       "source": "东方财富",
       "rank": 4
     },
     {
-      "theme": "装修建材·地产后周期",
-      "title": "伟星新材机构目标价11.09元 上涨空间28% 买入评级占比100% PPR管道契合六张网建设",
-      "time": "2026-12-07",
-      "url": "https://quote.eastmoney.com/SZ002372.html",
-      "source": "东方财富",
+      "theme": "人形机器人·高端制造",
+      "title": "机器人概念板块量比平稳 恒而达等个股20cm涨停 但持续性待验证",
+      "time": "2026-12-08",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkciwkh3176924.shtml",
+      "source": "新浪财经",
       "rank": 5
     }
   ]
