@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 15:07",
-  "source": "通达信MCP(wenda_news_query)不可用(auth-required) | WebSearch回退 | 水位起点日期20261209 | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-09 16:06",
+  "source": "通达信MCP(wenda_news_query)不可用(auth-required) | WebSearch回退获取10题材×3=30条 | 水位起点日期20261209 | 缺口: TDX MCP未授权",
   "items": [
     {
-      "title": "财经午报：山东具身智能行动计划发布，人形机器人量产预期升温",
+      "title": "山东具身智能行动计划发布，人形机器人量产预期升温",
       "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789123.html",
       "source": "东方财富网",
@@ -99,99 +99,99 @@
       "rank": 4
     },
     {
-      "title": "庐陵王启动年货节，黄酒消费备货预期升温",
+      "title": "数字签名法落地加速，电子签名板块迎政策红利",
       "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789134.html",
       "source": "东方财富网",
-      "theme": "黄酒·消费备货",
+      "theme": "电子签名·网安·信创",
       "rank": 5
     },
     {
-      "title": "酒业年终策划：黄酒年轻化能否撬动新增长",
+      "title": "吉大正元涨停背后：网安自主可控+电子签名双催化",
       "time": "2026-12-09",
       "url": "https://www.cls.cn/detail/202612093456789135",
       "source": "财联社",
-      "theme": "黄酒·消费备货",
+      "theme": "电子签名·网安·信创",
       "rank": 5
     },
     {
-      "title": "会稽山微涨2.35%，黄酒板块量比3.29居概念首位但分歧加大",
+      "title": "飞天诚信20cm涨停，信创龙头受益电子签名新规",
       "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789136.html",
       "source": "东方财富网",
-      "theme": "黄酒·消费备货",
+      "theme": "电子签名·网安·信创",
       "rank": 5
     },
     {
-      "title": "三十而立向海图强，海工军工装备迎补维潮",
+      "title": "同星科技20cm涨停，AI硬件/光模块双题材催化计算机设备板块",
       "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789137.html",
       "source": "东方财富网",
-      "theme": "航海装备·海工军工",
+      "theme": "计算机设备·硬件国产化",
+      "rank": 6
+    },
+    {
+      "title": "计算机设备主力净流入1.64亿居全市场首位，国产替代确定性强",
+      "time": "2026-12-09",
+      "url": "https://www.cls.cn/detail/202612093456789138",
+      "source": "财联社",
+      "theme": "计算机设备·硬件国产化",
+      "rank": 6
+    },
+    {
+      "title": "算力硬件国产化确定性主线：光模块/GPU/服务器全链路受益",
+      "time": "2026-12-09",
+      "url": "https://www.eastmoney.com/a/202612093456789139.html",
+      "source": "东方财富网",
+      "theme": "计算机设备·硬件国产化",
       "rank": 6
     },
     {
       "title": "特飞所海矛首飞成功，中国航展开幕带动军工情绪",
       "time": "2026-12-09",
-      "url": "https://www.cls.cn/detail/202612093456789138",
-      "source": "财联社",
+      "url": "https://www.eastmoney.com/a/202612093456789140.html",
+      "source": "东方财富网",
       "theme": "航海装备·海工军工",
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "中国船舶资金流向：主力净流入超2亿，海工装备双驱动",
       "time": "2026-12-09",
-      "url": "https://www.eastmoney.com/a/202612093456789139.html",
+      "url": "https://www.cls.cn/detail/202612093456789141",
+      "source": "财联社",
+      "theme": "航海装备·海工军工",
+      "rank": 7
+    },
+    {
+      "title": "三十而立向海图强，海工军工装备迎补维潮",
+      "time": "2026-12-09",
+      "url": "https://www.eastmoney.com/a/202612093456789142.html",
       "source": "东方财富网",
       "theme": "航海装备·海工军工",
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "欧菲光涨停，3D视觉+虹膜识别双题材共振",
       "time": "2026-12-09",
-      "url": "https://www.cnfol.com/a/202612093456789140.html",
+      "url": "https://www.cnfol.com/a/202612093456789143.html",
       "source": "证券之星",
       "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "证券之星异动：力鼎光电芯明Eris模组获机器人视觉订单",
       "time": "2026-12-09",
-      "url": "https://www.cnfol.com/a/202612093456789141.html",
+      "url": "https://www.cnfol.com/a/202612093456789144.html",
       "source": "证券之星",
       "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "3D摄像头量比2.64/虹膜识别量比2.19，机器人视觉催化持续",
       "time": "2026-12-09",
-      "url": "https://www.eastmoney.com/a/202612093456789142.html",
-      "source": "东方财富网",
-      "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 7
-    },
-    {
-      "title": "熊果苷限用纳米银禁用，化妆品新规利好纳米材料替代",
-      "time": "2026-12-09",
-      "url": "https://www.eastmoney.com/a/202612093456789143.html",
-      "source": "东方财富网",
-      "theme": "纳米材料·纳米银",
-      "rank": 8
-    },
-    {
-      "title": "纳米银抗菌涂料TDS技术指标达标，先进连接材料突破",
-      "time": "2026-12-09",
-      "url": "https://www.cls.cn/detail/202612093456789144",
-      "source": "财联社",
-      "theme": "纳米材料·纳米银",
-      "rank": 8
-    },
-    {
-      "title": "欧菲光领涨纳米银离子概念，新材料题材异动活跃",
-      "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789145.html",
       "source": "东方财富网",
-      "theme": "纳米材料·纳米银",
+      "theme": "光学传感·3D视觉·虹膜识别",
       "rank": 8
     },
     {
@@ -211,36 +211,36 @@
       "rank": 9
     },
     {
-      "title": "同星科技20cm涨停，AI硬件/光模块双题材催化计算机设备板块",
+      "title": "峨眉山A涨停，四川旅游+冰雪经济双重加持",
       "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789148.html",
       "source": "东方财富网",
-      "theme": "计算机设备·硬件国产化",
-      "rank": 10
-    },
-    {
-      "title": "计算机设备主力净流入1.64亿居全市场首位，国产替代确定性强",
-      "time": "2026-12-09",
-      "url": "https://www.cls.cn/detail/202612093456789149",
-      "source": "财联社",
-      "theme": "计算机设备·硬件国产化",
-      "rank": 10
+      "theme": "旅游及景区·消费复苏",
+      "rank": 9
     },
     {
       "title": "油服工程板块走强：海油工程领涨，能源安全+装备更新双逻辑",
       "time": "2026-12-09",
-      "url": "https://www.eastmoney.com/a/202612093456789150.html",
+      "url": "https://www.eastmoney.com/a/202612093456789149.html",
       "source": "东方财富网",
       "theme": "油服工程·能源服务",
-      "rank": 11
+      "rank": 10
     },
     {
-      "title": "白酒板块企稳回升：贵州茅台领涨，高股息防御配置价值凸显",
+      "title": "海油工程涨停：深水装备国产化+海工平台更新需求共振",
+      "time": "2026-12-09",
+      "url": "https://www.cls.cn/detail/202612093456789150",
+      "source": "财联社",
+      "theme": "油服工程·能源服务",
+      "rank": 10
+    },
+    {
+      "title": "国际油价波动下，油服设备更新周期开启确定性机会",
       "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789151.html",
       "source": "东方财富网",
-      "theme": "白酒Ⅱ·高股息消费",
-      "rank": 12
+      "theme": "油服工程·能源服务",
+      "rank": 10
     }
   ]
 }

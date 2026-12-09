@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-09 15:20",
-  "source": "WebSearch+WebFetch | 2026-12-09 13:45快照新增50条(机器人空心杯/PLC/后量子密码/航海装备/旅游消费/计算机设备国产化/黄金高股息 行业站+公司官网：OFweek机器人网/中国工控网/天融信/中半协/信创网/黄金协会/中船集团/西藏旅游网 + 伟创电气/宁波东力/西藏旅游，覆盖7大正式题材，伟创电气/宁波东力多题材追加)",
+  "updated_at": "2026-12-09 16:29",
+  "source": "WebSearch+WebFetch | 2026-12-09 16:29 新增21条公司官网资讯(飞天诚信/同星科技/中国船舶/傲拓科技/峨眉山A/ST信安/海油工程双题材)，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -15423,6 +15423,216 @@
       "title": "西藏旅游：官方旅游攻略与进藏证件指南",
       "url": "http://www.xizanglvyou.com/",
       "time": "2026-12-09"
+    },
+    {
+      "theme": "电子签名·网安·信创",
+      "company": "飞天诚信 300386",
+      "kind": "company",
+      "source": "飞天诚信官网",
+      "site": "https://www.ftsafe.com.cn",
+      "title": "飞天诚信：嵌入式操作系统及数字安全系统整体解决方案提供商",
+      "url": "https://www.ftsafe.com.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "飞天诚信 300386",
+      "kind": "company",
+      "source": "飞天诚信官网",
+      "site": "https://www.ftsafe.com.cn",
+      "title": "飞天诚信：嵌入式操作系统及数字安全系统整体解决方案提供商",
+      "url": "https://www.ftsafe.com.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "同星科技 301252",
+      "kind": "company",
+      "source": "同星科技官网",
+      "site": "https://www.zjtx.cn",
+      "title": "创造美好 传递价值——同星科技成功上市",
+      "url": "https://www.zjtx.cn/news-info/33.html",
+      "time": "2023-05-25"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "同星科技 301252",
+      "kind": "company",
+      "source": "同星科技官网",
+      "site": "https://www.zjtx.cn",
+      "title": "新昌县县委副书记、县长王奇洲一行莅临同星调研指导",
+      "url": "https://www.zjtx.cn/news-info/20.html",
+      "time": "2022-05-24"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "同星科技 301252",
+      "kind": "company",
+      "source": "同星科技官网",
+      "site": "https://www.zjtx.cn",
+      "title": "同星科技亮相2023AHR制冷展",
+      "url": "https://www.zjtx.cn/news-info/15.html",
+      "time": "2023-02-14"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "中国船舶 600150",
+      "kind": "company",
+      "source": "中国船舶集团官网(含上市公司动态)",
+      "site": "https://www.cssc.net.cn",
+      "title": "一图读懂|珠海航展中船集团展台亮点",
+      "url": "http://www.cssc.net.cn/n5/n18/c34454/content.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "中国船舶 600150",
+      "kind": "company",
+      "source": "中国船舶集团官网(含上市公司动态)",
+      "site": "https://www.cssc.net.cn",
+      "title": "第十六届中国国际航空航天博览会开幕 徐鹏王国强出席开幕式",
+      "url": "http://www.cssc.net.cn/n5/n18/c34453/content.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "中国船舶 600150",
+      "kind": "company",
+      "source": "中国船舶集团官网(含上市公司动态)",
+      "site": "https://www.cssc.net.cn",
+      "title": "仲传讲科普|一起探秘航展里的深蓝舰队",
+      "url": "http://www.cssc.net.cn/n5/n18/c34452/content.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "傲拓科技 688845",
+      "kind": "company",
+      "source": "傲拓科技官网",
+      "site": "https://www.atekon.com",
+      "title": "新空间 新起点|傲拓科技产研一体化中心开工",
+      "url": "https://www.atekon.com/news_details/39.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "傲拓科技 688845",
+      "kind": "company",
+      "source": "傲拓科技官网",
+      "site": "https://www.atekon.com",
+      "title": "喜报|傲拓科技集群化PLC协同控制系统项目入选南京市2026年度重大科技专项",
+      "url": "https://www.atekon.com/news_details/38.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "傲拓科技 688845",
+      "kind": "company",
+      "source": "傲拓科技官网",
+      "site": "https://www.atekon.com",
+      "title": "喜报|傲拓科技成功登陆上交所科创板 国产自主可控PLC开启资本新征程",
+      "url": "https://www.atekon.com/news_details/37.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "旅游及景区·消费复苏",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山旅游官网-公示公告",
+      "site": "https://www.emslg.com",
+      "title": "峨眉山旅游股份有限公司数游峨眉体验中心沉浸式体验项目征集合作方公告",
+      "url": "https://www.emslg.com/noticePublicityArticle.html?type=0&id=158897",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "旅游及景区·消费复苏",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山旅游官网-公示公告",
+      "site": "https://www.emslg.com",
+      "title": "峨眉山金顶大酒店原XR体验空间房屋出租公告",
+      "url": "https://www.emslg.com/noticePublicityArticle.html?type=0&id=157259",
+      "time": "2026-09-24"
+    },
+    {
+      "theme": "旅游及景区·消费复苏",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山旅游官网-公示公告",
+      "site": "https://www.emslg.com",
+      "title": "峨眉山金顶大酒店悦霞楼大堂部分区域出租公告",
+      "url": "https://www.emslg.com/noticePublicityArticle.html?type=0&id=157125",
+      "time": "2026-09-22"
+    },
+    {
+      "theme": "后量子密码·量子计算·量子通信",
+      "company": "ST信安 688201",
+      "kind": "company",
+      "source": "信安世纪官网(暂不可访问-数据库错误)",
+      "site": "https://www.infosec.com.cn",
+      "title": "北京信安世纪科技股份有限公司官网(数据库连接错误，暂无法获取最新资讯)",
+      "url": "https://www.infosec.com.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "海油工程 600583",
+      "kind": "company",
+      "source": "海油工程官网",
+      "site": "https://www.cnoocengineering.com",
+      "title": "全球最大非伴生天然气田3万吨级海洋平台开工建造",
+      "url": "https://www.cnoocengineering.com/xwzx/gsxw/202612/t20261204_123617.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "海油工程 600583",
+      "kind": "company",
+      "source": "海油工程官网",
+      "site": "https://www.cnoocengineering.com",
+      "title": "公司开展迎中秋系列活动",
+      "url": "https://www.cnoocengineering.com/xwzx/gsxw/202609/t20260929_122813.html",
+      "time": "2026-09-29"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "海油工程 600583",
+      "kind": "company",
+      "source": "海油工程官网",
+      "site": "https://www.cnoocengineering.com",
+      "title": "中企承揽金额最大国际海洋油气工程总承包项目开建",
+      "url": "https://www.cnoocengineering.com/xwzx/gsxw/202609/t20260917_122718.html",
+      "time": "2026-09-17"
+    },
+    {
+      "theme": "油服工程·能源服务",
+      "company": "海油工程 600583",
+      "kind": "company",
+      "source": "海油工程官网",
+      "site": "https://www.cnoocengineering.com",
+      "title": "全球最大非伴生天然气田3万吨级海洋平台开工建造",
+      "url": "https://www.cnoocengineering.com/xwzx/gsxw/202612/t20261204_123617.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "油服工程·能源服务",
+      "company": "海油工程 600583",
+      "kind": "company",
+      "source": "海油工程官网",
+      "site": "https://www.cnoocengineering.com",
+      "title": "公司开展迎中秋系列活动",
+      "url": "https://www.cnoocengineering.com/xwzx/gsxw/202609/t20260929_122813.html",
+      "time": "2026-09-29"
+    },
+    {
+      "theme": "油服工程·能源服务",
+      "company": "海油工程 600583",
+      "kind": "company",
+      "source": "海油工程官网",
+      "site": "https://www.cnoocengineering.com",
+      "title": "中企承揽金额最大国际海洋油气工程总承包项目开建",
+      "url": "https://www.cnoocengineering.com/xwzx/gsxw/202609/t20260917_122718.html",
+      "time": "2026-09-17"
     }
   ]
 }

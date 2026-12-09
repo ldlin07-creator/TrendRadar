@@ -1,48 +1,62 @@
 {
-  "updated_at": "2026-12-09 15:07",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位窗口 2026-12-09 13:09:00~15:07:00 无新增资讯(工具返回空data) | 保留前值",
+  "updated_at": "2026-12-09 16:06",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位窗口 2026-12-09 14:06:00~16:06:00 (原水位13:09被夹到2小时) 新增2条",
   "items": [
+    {
+      "title": "【新华500】新华500指数（989001）9日跌0.43%",
+      "pub": "2026-12-09 15:11:29",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555480161840340992/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "新财观 | 中国AI从投资走向应用——应用深化、开放生态与能源支撑",
+      "pub": "2026-12-09 11:14:00",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555417636507410432/1",
+      "source": "新华财经",
+      "rank": 2
+    },
     {
       "title": "美国政府停摆大限逼近 预测市场押注周六停摆概率约25%",
       "pub": "2026-12-09 10:27:35",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555401905581957120/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "【新华500】新华500指数（989001）8日涨0.88%",
       "pub": "2026-12-08 15:11:59",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555117155189383168/1",
       "source": "新华财经",
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "国产PCB设备订单放量 部分排单至2027年底",
       "pub": "2026-12-08 08:48:18",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555021391292981248/1",
       "source": "新华财经",
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "【新华解读】社保基金境内投资新规的债市观察：“工具箱”再扩容 “压舱石”更稳固",
       "pub": "2026-12-08 08:29:23",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555014062493327360/1",
       "source": "新华财经",
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "AI投资对美国经济显现“双刃剑”效应",
       "pub": "2026-12-08 08:29:18",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555016229803450368/1",
       "source": "新华财经",
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "【新华解读】完善资本市场稳市机制 促进资本市场平稳健康发展",
       "pub": "2026-12-08 08:23:34",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554862265799712768/1",
       "source": "新华财经",
-      "rank": 6
+      "rank": 8
     }
   ]
 }
