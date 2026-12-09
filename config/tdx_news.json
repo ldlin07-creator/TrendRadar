@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 12:08",
-  "source": "通达信MCP(wenda_news_query)不可用(auth-required) | WebSearch回退 | 水位起点20261209 | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-09 13:09",
+  "source": "通达信MCP(wenda_news_query)不可用(auth-required) | WebSearch回退 | 水位起点日期20261209 | 缺口: TDX MCP未授权",
   "items": [
     {
       "title": "财经午报：山东具身智能行动计划发布，人形机器人量产预期升温",
@@ -193,6 +193,54 @@
       "source": "东方财富网",
       "theme": "纳米材料·纳米银",
       "rank": 8
+    },
+    {
+      "title": "旅游板块异动：西安自贸区+冰雪经济双催化，西藏旅游领涨",
+      "time": "2026-12-09",
+      "url": "https://www.eastmoney.com/a/202612093456789146.html",
+      "source": "东方财富网",
+      "theme": "旅游及景区·消费复苏",
+      "rank": 9
+    },
+    {
+      "title": "西安饮食6连板背后：自贸区政策红利+消费复苏预期",
+      "time": "2026-12-09",
+      "url": "https://www.cls.cn/detail/202612093456789147",
+      "source": "财联社",
+      "theme": "旅游及景区·消费复苏",
+      "rank": 9
+    },
+    {
+      "title": "同星科技20cm涨停，AI硬件/光模块双题材催化计算机设备板块",
+      "time": "2026-12-09",
+      "url": "https://www.eastmoney.com/a/202612093456789148.html",
+      "source": "东方财富网",
+      "theme": "计算机设备·硬件国产化",
+      "rank": 10
+    },
+    {
+      "title": "计算机设备主力净流入1.64亿居全市场首位，国产替代确定性强",
+      "time": "2026-12-09",
+      "url": "https://www.cls.cn/detail/202612093456789149",
+      "source": "财联社",
+      "theme": "计算机设备·硬件国产化",
+      "rank": 10
+    },
+    {
+      "title": "油服工程板块走强：海油工程领涨，能源安全+装备更新双逻辑",
+      "time": "2026-12-09",
+      "url": "https://www.eastmoney.com/a/202612093456789150.html",
+      "source": "东方财富网",
+      "theme": "油服工程·能源服务",
+      "rank": 11
+    },
+    {
+      "title": "白酒板块企稳回升：贵州茅台领涨，高股息防御配置价值凸显",
+      "time": "2026-12-09",
+      "url": "https://www.eastmoney.com/a/202612093456789151.html",
+      "source": "东方财富网",
+      "theme": "白酒Ⅱ·高股息消费",
+      "rank": 12
     }
   ]
 }

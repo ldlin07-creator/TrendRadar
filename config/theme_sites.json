@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-09 12:08:15",
-  "source": "WebSearch+WebFetch | 2026-12-09 12:08快照新增38条(机器人空心杯/PLC/后量子密码/连板/黄酒/航海装备/光学传感3D视觉/纳米银 行业站+公司官网，覆盖8大正式题材，欧菲光/伟创电气多题材追加)",
+  "updated_at": "2026-12-09 13:45:00",
+  "source": "WebSearch+WebFetch | 2026-12-09 13:45快照新增50条(机器人空心杯/PLC/后量子密码/航海装备/旅游消费/计算机设备国产化/黄金高股息 行业站+公司官网：OFweek机器人网/中国工控网/天融信/中半协/信创网/黄金协会/中船集团/西藏旅游网 + 伟创电气/宁波东力/西藏旅游，覆盖7大正式题材，伟创电气/宁波东力多题材追加)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -15112,6 +15112,316 @@
       "site": "https://www.ofilm.com",
       "title": "欧菲光：纳米银离子抗菌概念/新材料题材异动 光学+新材料双轮驱动",
       "url": "https://www.ofilm.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工控网",
+      "site": "https://www.gongkong.com",
+      "title": "倍福面向工程开发领域不断迭代的安全需求的 PLC 执行机制",
+      "url": "http://www.gongkong.com/news/202612/455352.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工控网",
+      "site": "https://www.gongkong.com",
+      "title": "以链动全局视角，助力OEM企业从产品出海走向能力出海",
+      "url": "https://www.gongkong.com/news/202612/455505.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工控网",
+      "site": "https://www.gongkong.com",
+      "title": "强劲算力大存储，隔离网口更可靠｜信捷TS7人机界面解锁产线高效交互",
+      "url": "http://www.gongkong.com/news/202612/455306.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "天融信官网",
+      "site": "https://www.topsec.com.cn",
+      "title": "量子通信+后量子密码+国密，后量子时代天融信已做好准备！",
+      "url": "https://www.topsec.com.cn/newsx/7032",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "天融信官网",
+      "site": "https://www.topsec.com.cn",
+      "title": "天融信智能体全域安全框架落地运营商场景",
+      "url": "https://www.topsec.com.cn/newsx/7029",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "天融信官网",
+      "site": "https://www.topsec.com.cn",
+      "title": "天融信：中标中国移动国际AI安全项目",
+      "url": "https://www.topsec.com.cn/newsx/7041",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于中国半导体行业协会公开征求《半导体制造厂房装配式建造适用性控制指南》意见的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423779.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于发布《半导体硅零部件开发验证通用规范》等4项团体标准立项的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423775.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "研究发现：AI可自发形成“情绪地图”",
+      "url": "https://web.csia.net.cn/newsinfo/11423641.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "信创产业网",
+      "site": "https://www.xinchuang.org.cn",
+      "title": "关于公示第一批可再生能源发电补贴核查确认的合规项目清单的公告",
+      "url": "http://xinchuang.org.cn/index.php?c=show&id=108",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "信创产业网",
+      "site": "https://www.xinchuang.org.cn",
+      "title": "国办：加快推进全国一体化政务大数据体系建设 完善信用体系主题库",
+      "url": "http://xinchuang.org.cn/index.php?c=show&id=81",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "计算机设备·硬件国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "信创产业网",
+      "site": "https://www.xinchuang.org.cn",
+      "title": "两部门：以适度的信贷增长支持经济高质量发展",
+      "url": "http://xinchuang.org.cn/index.php?c=show&id=80",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "白酒Ⅱ·高股息消费",
+      "company": "",
+      "kind": "industry",
+      "source": "中国黄金协会",
+      "site": "https://www.cngold.org.cn",
+      "title": "严弟勇会见重庆国际投资咨询集团董事长高勇一行",
+      "url": "https://www.cngold.org.cn/news/show-9171.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "白酒Ⅱ·高股息消费",
+      "company": "",
+      "kind": "industry",
+      "source": "中国黄金协会",
+      "site": "https://www.cngold.org.cn",
+      "title": "严弟勇会见香港投资推广署署长刘凯旋一行",
+      "url": "https://www.cngold.org.cn/news/show-9637.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "白酒Ⅱ·高股息消费",
+      "company": "",
+      "kind": "industry",
+      "source": "中国黄金协会",
+      "site": "https://www.cngold.org.cn",
+      "title": "2026中国国际黄金大会在兰州开幕千余代表共赴金城之约",
+      "url": "https://www.cngold.org.cn/news/show-9446.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.ofweek.com",
+      "title": "国产机器人芯片TOP2：一个在铺路，一个在凿山",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30715061.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.ofweek.com",
+      "title": "物理AI的数据荒, 正在催生万亿美金产业链｜潮涌AI深圳观察记",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321205-8420-30715780.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.ofweek.com",
+      "title": "DeepSeek三个月三连投, 梁文锋的“具身局”藏不住了",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321205-8420-30715779.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国船舶集团",
+      "site": "http://www.csic.com.cn",
+      "title": "一图读懂｜珠海航展中船集团展台亮点",
+      "url": "http://www.csic.com.cn/n5/n18/c34454/content.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国船舶集团",
+      "site": "http://www.csic.com.cn",
+      "title": "第十六届中国国际航空航天博览会开幕 徐鹏王国强出席开幕式",
+      "url": "http://www.csic.com.cn/n5/n18/c34453/content.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国船舶集团",
+      "site": "http://www.csic.com.cn",
+      "title": "仲传讲科普｜一起探秘航展里的深蓝舰队",
+      "url": "http://www.csic.com.cn/n5/n18/c34452/content.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "旅游及景区·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "西藏旅游网",
+      "site": "http://www.xizanglvyou.com",
+      "title": "美国去西藏旅游攻略",
+      "url": "https://www.sohu.com/a/809236085_121945502",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "旅游及景区·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "西藏旅游网",
+      "site": "http://www.xizanglvyou.com",
+      "title": "加拿大去西藏旅游攻略",
+      "url": "https://www.sohu.com/a/809036154_121945502",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "旅游及景区·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "西藏旅游网",
+      "site": "http://www.xizanglvyou.com",
+      "title": "入藏函如何申请",
+      "url": "https://www.sohu.com/a/809480388_121945502",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "伟创电气 300816",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.com",
+      "title": "VEICHI Showcases Integrated Textile Control Solutions at ITMA ASIA + CITME 2026",
+      "url": "https://www.veichi.com/news/veichi-showcases-integrated-textile-control-solutions-at-itma-asia-citme-2026.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "伟创电气 300816",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.com",
+      "title": "VEICHI Showcases Motion Control Solutions for Smart Logistics at CeMAT ASIA 2026",
+      "url": "https://www.veichi.com/news/veichi-showcases-motion-control-solutions-for-smart-logistics-at-cemat-asia-2026.html",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "伟创电气 300816",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.com",
+      "title": "VEICHI Unveils V900 CNC System at Customer Appreciation Event in Dongguan",
+      "url": "https://www.veichi.com/news/veichi-unveils-v900-cnc-system-at-customer-appreciation-event-in-dongguan.html",
+      "time": "2026-11-04"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "宁波东力 603389",
+      "kind": "company",
+      "source": "宁波东力官网",
+      "site": "http://www.donglimotor.com",
+      "title": "减速电机使用铝外壳的原因和安装、操作",
+      "url": "http://www.donglimotor.com/new/46.html",
+      "time": "2024-01-08"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "宁波东力 603389",
+      "kind": "company",
+      "source": "宁波东力官网",
+      "site": "http://www.donglimotor.com",
+      "title": "减速电机减速马达是什么呢？它为什么要使用铝外壳呢？",
+      "url": "http://www.donglimotor.com/new/47.html",
+      "time": "2023-12-16"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "宁波东力 603389",
+      "kind": "company",
+      "source": "宁波东力官网",
+      "site": "http://www.donglimotor.com",
+      "title": "减速电机是怎么换油的呢？",
+      "url": "http://www.donglimotor.com/new/48.html",
+      "time": "2023-12-05"
+    },
+    {
+      "theme": "旅游及景区·消费复苏",
+      "company": "西藏旅游 600749",
+      "kind": "company",
+      "source": "西藏旅游官网",
+      "site": "http://www.xizanglvyou.com",
+      "title": "西藏旅游：官方旅游攻略与进藏证件指南",
+      "url": "http://www.xizanglvyou.com/",
       "time": "2026-12-09"
     }
   ]
