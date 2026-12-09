@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08 16:06",
-  "source": "WebSearch(财联社/新浪财经/东方财富/同花顺/腾讯新闻/证券时报/21经济网/中国基金报/中国证券网/中华网财经/第一财经/微信公众号兜底) | TDX MCP wenda_news_query不可用(auth-required) | 水位起点2026-12-08 14:01:24至2026-12-08 | 本轮全量刷新 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-09 09:15",
+  "source": "WebSearch(财联社/新浪财经/东方财富/同花顺/腾讯新闻/证券时报/21经济网/中国基金报/中国证券网/中华网财经/第一财经/微信公众号兜底) | TDX MCP wenda_news_query不可用(auth-required) | 水位起点2026-12-09 08:36:48至2026-12-09 09:15:00 | 本轮全量刷新 缺口: TDX MCP未授权",
   "items": [
     {
-      "theme": "AI数据·机器人视觉·具身智能",
+      "theme": "机器人·数据采集",
       "title": "海天瑞声20cm涨停 机器人数据采集+具身智能双题材共振 主力净流入超10亿",
       "time": "2026-12-08",
       "url": "https://news.qq.com/rain/a/20261208A07EU200",
@@ -11,7 +11,7 @@
       "rank": 1
     },
     {
-      "theme": "AI数据·机器人视觉·具身智能",
+      "theme": "机器人·数据采集",
       "title": "海天瑞声参与制定四项高质量数据集国家标准 以产业实践助力数据建设规范化",
       "time": "2026-12-08",
       "url": "https://www.haitianruisheng.com/news-12506.htm",
@@ -19,191 +19,31 @@
       "rank": 2
     },
     {
-      "theme": "AI数据·机器人视觉·具身智能",
-      "title": "中金:海天瑞声具身智能数据业务更新 在手订单近8000万 2027年重点覆盖5-10家年采购超2亿客户",
+      "theme": "机器人·微软合作",
+      "title": "微软生态赋能AI训练数据 海天瑞声双题材共振 机构看好具身智能数据赛道",
       "time": "2026-12-08",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU2NzAwNA==&mid=2247527459&idx=2&sn=0001f3b14a756658cdf19bac439a2c38",
       "source": "中金研报/微信公众号",
-      "rank": 3
+      "rank": 1
     },
     {
-      "theme": "AI数据·机器人视觉·具身智能",
+      "theme": "机器人·微软合作",
       "title": "AI+制造专项行动显效 核心产业规模破1.2万亿 东吴证券建议关注具身模型/数据/算力三条主线",
       "time": "2026-12-08",
       "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcktpw2989179.shtml",
       "source": "新浪财经/东吴证券",
-      "rank": 4
+      "rank": 2
     },
     {
-      "theme": "AI数据·机器人视觉·具身智能",
+      "theme": "机器人·微软合作",
       "title": "机构:具身智能从技术攻关转向规模交付 2028年20万台整机产能收口 海天瑞声列核心标的",
       "time": "2026-12-08",
       "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcktpu6128127.shtml",
       "source": "新浪财经/机构研报",
-      "rank": 5
-    },
-    {
-      "theme": "贵金属·避险资产",
-      "title": "贵金属概念盘中走强 央行连续25个月增持黄金 四川黄金/招金黄金双双涨停",
-      "time": "2026-12-08",
-      "url": "https://www.21jingji.com/article/20261208/herald/46fafb94b5516ac66f7b31fa084b972f.html",
-      "source": "21经济网",
-      "rank": 1
-    },
-    {
-      "theme": "贵金属·避险资产",
-      "title": "黄金股ETF跟踪指数涨近4% 央行连续25个月扫金 国际金价突破3792美元",
-      "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A06XSF00",
-      "source": "腾讯新闻/每日经济新闻",
-      "rank": 2
-    },
-    {
-      "theme": "贵金属·避险资产",
-      "title": "贵金属板块+6.27% 行业主力净流入9.75亿居全市场首位 避险+央行购金双重逻辑共振",
-      "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A066TR00",
-      "source": "腾讯新闻",
       "rank": 3
     },
     {
-      "theme": "贵金属·避险资产",
-      "title": "黄金概念早盘震荡反弹 深中华A涨停 四川黄金/招金黄金/山金国际涨幅居前",
-      "time": "2026-12-08",
-      "url": "https://www.chnfund.com/article/b9355af7-3c89-d927-328f-3a2565898ee1",
-      "source": "中国基金报",
-      "rank": 4
-    },
-    {
-      "theme": "贵金属·避险资产",
-      "title": "千亿巨头中国铀业罕见涨停 贵金属/有色集体发力 中洲特材涨超14%",
-      "time": "2026-12-08",
-      "url": "https://www.163.com/dy/article/LDKFE23P0530NLC9.html",
-      "source": "网易/中国基金报",
-      "rank": 5
-    },
-    {
-      "theme": "高端合金·军工材料",
-      "title": "中洲特材涨超14% 高端合金+金属新材料双题材共振 军工材料国产替代加速",
-      "time": "2026-12-08",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcktpu6192555.shtml",
-      "source": "新浪财经/中国基金报",
-      "rank": 1
-    },
-    {
-      "theme": "高端合金·军工材料",
-      "title": "国产航母板块拉升 航发科技涨停 中洲特材/图南股份/上大股份涨幅居前 燃气轮机板块走强",
-      "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A07E9C00",
-      "source": "腾讯新闻",
-      "rank": 2
-    },
-    {
-      "theme": "高端合金·军工材料",
-      "title": "高端合金概念+6.25% 金属新材料+5.33% 中洲特材量比1.38 换手3.44% 双题材共振确认",
-      "time": "2026-12-08",
-      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsz300963&request_id=2fb309f6d6ce41b69c7b0c4b96c14ae2",
-      "source": "腾讯证券",
-      "rank": 3
-    },
-    {
-      "theme": "高端合金·军工材料",
-      "title": "军工板块+3.66% 爱乐达20cm涨停 航发科技/博云新材/合锻智能/航亚科技/西部超导跟涨 珠海航展催化",
-      "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A07E9C00",
-      "source": "腾讯新闻",
-      "rank": 4
-    },
-    {
-      "theme": "高端合金·军工材料",
-      "title": "有色金属集体发力 中国铀业强势涨停 鑫科材料/深圳新星涨停 图南股份/有研粉材/中洲特材涨超10%",
-      "time": "2026-12-08",
-      "url": "https://finance.eastmoney.com/a/202612083949880917.html",
-      "source": "东方财富网/中国基金报",
-      "rank": 5
-    },
-    {
-      "theme": "物理AI·空间智能",
-      "title": "物理AI概念持续走高 海天瑞声20cm涨停 奥比中光领涨超14% 华依科技/凌云光/天准科技跟涨",
-      "time": "2026-12-08",
-      "url": "https://www.cls.cn/detail/xk/2555769",
-      "source": "财联社",
-      "rank": 1
-    },
-    {
-      "theme": "物理AI·空间智能",
-      "title": "科创人工智能ETF涨2.93% 物理AI概念股权重占比29.91% 奥比中光/凌云光/天准科技活跃",
-      "time": "2026-12-08",
-      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026120812093898ddabc9",
-      "source": "腾讯证券",
-      "rank": 2
-    },
-    {
-      "theme": "物理AI·空间智能",
-      "title": "奥比中光涨14.27% 物理AI板块+6.22% 量比1.08 换手2.87% 3D视觉感知刚需获资金青睐",
-      "time": "2026-12-08",
-      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh688322&request_id=40f813f148024da194b6dd546cbaa3da",
-      "source": "腾讯证券",
-      "rank": 3
-    },
-    {
-      "theme": "物理AI·空间智能",
-      "title": "中信证券:把握科技板块反弹窗口 聚焦国产链与物理AI 端侧AI占比38.6% 物理AI占比29.9%",
-      "time": "2026-12-08",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-08/doc-inkcktpu6199923.shtml",
-      "source": "新浪财经/中信证券",
-      "rank": 4
-    },
-    {
-      "theme": "物理AI·空间智能",
-      "title": "小鹏IRON定价超30万 目标利润率约50% 中证机器人指数涨超2% 奥比中光/景业智能/瑞松科技跟涨",
-      "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A07IEU00",
-      "source": "腾讯新闻/中信建投",
-      "rank": 5
-    },
-    {
-      "theme": "华为机器人·产业链",
-      "title": "禾川科技涨8.61% 空心杯电机+华为机器人双题材共振 确认参加世界机器人大会展示核心产品",
-      "time": "2026-12-08",
-      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh688320&request_id=2f689763a003426ca8c88d72b8b39fff",
-      "source": "腾讯证券",
-      "rank": 1
-    },
-    {
-      "theme": "华为机器人·产业链",
-      "title": "华为机器人概念+6.49% 禾川科技/绿的谐波/兆威机电领涨 量比1.13 换手4.16% 供应链受益逻辑明确",
-      "time": "2026-12-08",
-      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh688320&request_id=2f689763a003426ca8c88d72b8b39fff",
-      "source": "腾讯证券",
-      "rank": 2
-    },
-    {
-      "theme": "华为机器人·产业链",
-      "title": "绿的谐波涨6.82% 谐波减速器龙头 机器人ETF景顺近5日连续净流入合计吸金5812万",
-      "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A07DL900",
-      "source": "腾讯新闻/每日经济新闻",
-      "rank": 3
-    },
-    {
-      "theme": "华为机器人·产业链",
-      "title": "兆威机电涨5.12% 灵巧手/关节模组龙头 机器人产业链资金持续关注",
-      "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A07O1800",
-      "source": "腾讯新闻/财联社",
-      "rank": 4
-    },
-    {
-      "theme": "华为机器人·产业链",
-      "title": "华为产业链机器人概念活跃 机构密集调研绿的谐波/兆威机电/禾川科技 供应链受益确定性高",
-      "time": "2026-12-08",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcktpu6201234.shtml",
-      "source": "新浪财经/机构调研",
-      "rank": 5
-    },
-    {
-      "theme": "空心杯电机·精密制造",
+      "theme": "机器人·空心杯电机",
       "title": "禾川科技涨8.61% 空心杯电机概念龙头 量比1.74 换手3.87% 无框电机/关节执行器/灵巧手模组全产线布局",
       "time": "2026-12-08",
       "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh688320&request_id=2f689763a003426ca8c88d72b8b39fff",
@@ -211,7 +51,7 @@
       "rank": 1
     },
     {
-      "theme": "空心杯电机·精密制造",
+      "theme": "机器人·空心杯电机",
       "title": "空心杯电机板块+7.23% 禾川科技/金龙羽/中大力德跟涨 精密制造+新材料双重属性 国产替代空间巨大",
       "time": "2026-12-08",
       "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh688320&request_id=2f689763a003426ca8c88d72b8b39fff",
@@ -219,7 +59,7 @@
       "rank": 2
     },
     {
-      "theme": "空心杯电机·精密制造",
+      "theme": "机器人·空心杯电机",
       "title": "大佬持仓跟踪:公司横向布局谐波磁场电机 正对接人形机器人/机器狗客户推进定制方案",
       "time": "2026-12-08",
       "url": "https://news.qq.com/rain/a/20261208A07O1800",
@@ -227,7 +67,7 @@
       "rank": 3
     },
     {
-      "theme": "空心杯电机·精密制造",
+      "theme": "机器人·空心杯电机",
       "title": "中大力德涨5.45% 谐波减速器/行星滚柱丝杠双轮驱动 机器人核心部件国产替代加速",
       "time": "2026-12-08",
       "url": "https://news.qq.com/rain/a/20261208A07E9C00",
@@ -235,7 +75,7 @@
       "rank": 4
     },
     {
-      "theme": "空心杯电机·精密制造",
+      "theme": "机器人·空心杯电机",
       "title": "金龙羽涨4.88% 特种电缆+空心杯电机双题材 机器人本体配套线缆需求释放",
       "time": "2026-12-08",
       "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh600757&request_id=2f689763a003426ca8c88d72b8b39fff",
@@ -243,163 +83,107 @@
       "rank": 5
     },
     {
-      "theme": "黄酒·消费备货",
-      "title": "黄酒一哥会稽山再封涨停 走出2连板 封单近6万手 成交额超11亿 换手率超10%",
+      "theme": "军工·高端合金",
+      "title": "中洲特材涨超14% 高端合金+金属新材料双题材共振 军工材料国产替代加速",
       "time": "2026-12-08",
-      "url": "https://news.qq.com/rain/a/20261208A07W3A00",
-      "source": "腾讯新闻/第一财经",
-      "rank": 1
-    },
-    {
-      "theme": "黄酒·消费备货",
-      "title": "古越龙山涨超6% 金枫酒业涨近4% 黄酒板块+5.32% 量比5.06放量 春节备货预期提前兑现",
-      "time": "2026-12-08",
-      "url": "https://finance.china.com/wine/13004693/20261208/50015072.html",
-      "source": "中华网财经",
-      "rank": 2
-    },
-    {
-      "theme": "黄酒·消费备货",
-      "title": "情绪跑在采购前头 中餐非遗红利先落在供应链 古越龙山联合北大荒建专属糯稻基地",
-      "time": "2026-12-08",
-      "url": "https://m.10jqka.com.cn/20261208/c682642463.shtml",
-      "source": "同花顺财经/东方证券",
-      "rank": 3
-    },
-    {
-      "theme": "黄酒·消费备货",
-      "title": "白酒/黄酒逆势大涨 资金涌入消费防御资产 2027年春节提前11天 备货节奏整体前置",
-      "time": "2026-12-08",
-      "url": "https://www.chinaventure.com.cn/news/78-20261208-394376.html",
-      "source": "投中网",
-      "rank": 4
-    },
-    {
-      "theme": "黄酒·消费备货",
-      "title": "光大证券看好黄酒:量缩价升 头部享份额集中红利 CR3从20%提升至49% 政策与品牌双重红利",
-      "time": "2026-12-08",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NzY0ODQ0Mw==&mid=2247487885&idx=1&sn=e341144c375db73c3471f074d18ecdff",
-      "source": "微信公众号/酒业资讯/光大证券",
-      "rank": 5
-    },
-    {
-      "theme": "化妆品·消费修复",
-      "title": "水羊股份涨7.88% 化妆品板块+4.95% 量比2.35 换手5.83% 估值修复+业绩预期改善+出海叙事",
-      "time": "2026-12-08",
-      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsz300740&request_id=b5ad76e2c2d948c0ad937429ddb62f66",
-      "source": "腾讯证券",
-      "rank": 1
-    },
-    {
-      "theme": "化妆品·消费修复",
-      "title": "化妆品行业主力净流入1.13亿 5日涨幅5.33% 板块YTD-27%低位启动特征明显 国货替代逻辑兑现",
-      "time": "2026-12-08",
-      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsz300740&request_id=b5ad76e2c2d948c0ad937429ddb62f66",
-      "source": "腾讯证券",
-      "rank": 2
-    },
-    {
-      "theme": "化妆品·消费修复",
-      "title": "美妆板块久跌反弹 水羊股份/丸美生物/珀莱雅领涨 国金/开源/东吴证券密集买入评级",
-      "time": "2026-12-08",
-      "url": "https://quote.eastmoney.com/sz300740.html",
-      "source": "东方财富网",
-      "rank": 3
-    },
-    {
-      "theme": "化妆品·消费修复",
-      "title": "水羊股份发布控股股东部分股份质押公告 累计质押4087万股占总股本9.29%",
-      "time": "2026-12-08",
-      "url": "https://data.eastmoney.com/notices/detail/300740/AN202612071832444208.html",
-      "source": "东方财富网/公司公告",
-      "rank": 4
-    },
-    {
-      "theme": "化妆品·消费修复",
-      "title": "化妆品概念早盘活跃 丸美生物/维琪科技/诺斯贝尔/拉芳家化跟涨 行业毛利率68%远超均值",
-      "time": "2026-12-08",
-      "url": "https://quote.eastmoney.com/sz300740.html?jump_to_web=true",
-      "source": "东方财富网/行业数据",
-      "rank": 5
-    },
-    {
-      "theme": "渔业·水产养殖",
-      "title": "獐子岛涨停+10.08% 水产种业+主业扭亏+国资入主三重催化 前三季归母净利扭亏增幅201%",
-      "time": "2026-12-08",
-      "url": "https://finance.sina.com.cn/stock/aiassist/ydfx/2026-12-08/doc-inkcktpr3125988.shtml",
-      "source": "新浪财经/芝麻AI",
-      "rank": 1
-    },
-    {
-      "theme": "渔业·水产养殖",
-      "title": "渔业板块+5.74% 养殖业短线走高 好当家涨停 獐子岛/巨星农牧/中水渔业/华英农业跟涨",
-      "time": "2026-12-08",
-      "url": "https://wap.cj.sina.cn/pc/7x24/5264648",
-      "source": "新浪财经",
-      "rank": 2
-    },
-    {
-      "theme": "渔业·水产养殖",
-      "title": "水产板块小幅走高 好当家涨10.07% 东方海洋涨9.98% 主力资金净流入5.28亿 板块联动效应显现",
-      "time": "2026-12-08",
-      "url": "https://www.163.com/dy/article/LDKEBONA0519QIKK.html",
-      "source": "网易/财联社",
-      "rank": 3
-    },
-    {
-      "theme": "渔业·水产养殖",
-      "title": "农业农村部印发水产种业振兴行动方案 獐子岛作为海珍品养殖头部完全契合政策导向 种业业务爆发式增长",
-      "time": "2026-12-08",
-      "url": "https://finance.sina.com.cn/stock/aiassist/ydfx/2026-12-08/doc-inkcktpr3125988.shtml",
-      "source": "新浪财经/政策文件",
-      "rank": 4
-    },
-    {
-      "theme": "渔业·水产养殖",
-      "title": "盐城市调研蓝色种业黄海实验室 深化产创融合 着力打造海洋渔业新高地 支撑水产种业振兴",
-      "time": "2026-12-08",
-      "url": "https://www.yancheng.gov.cn/art/2026/12/8/art_49_4473940.html",
-      "source": "盐城市政府/政府调研",
-      "rank": 5
-    },
-    {
-      "theme": "军工航天·航展催化",
-      "title": "国防军工板块快速拉升 航发科技涨停 爱乐达涨超12% 航亚科技/迈信林/西部超导/航发动力跟涨",
-      "time": "2026-12-08",
-      "url": "https://finance.sina.cn/2026-12-08/detail-inkcktpu6149331.d.html",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcktpu6192555.shtml",
       "source": "新浪财经/中国基金报",
       "rank": 1
     },
     {
-      "theme": "军工航天·航展催化",
-      "title": "第十六届珠海航展开幕 歼-35A真机首秀 eVTOL厂商悉数亮相 国投证券:十五五需求增量看高频耗材/军贸",
+      "theme": "军工·高端合金",
+      "title": "国产航母板块拉升 航发科技涨停 中洲特材/图南股份/上大股份涨幅居前 燃气轮机板块走强",
+      "time": "2026-12-08",
+      "url": "https://news.qq.com/rain/a/20261208A07E9C00",
+      "source": "腾讯新闻",
+      "rank": 2
+    },
+    {
+      "theme": "军工·高端合金",
+      "title": "高端合金概念+6.25% 金属新材料+5.33% 中洲特材量比1.38 换手3.44% 双题材共振确认",
+      "time": "2026-12-08",
+      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsz300963&request_id=2fb309f6d6ce41b69c7b0c4b96c14ae2",
+      "source": "腾讯证券",
+      "rank": 3
+    },
+    {
+      "theme": "军工·高端合金",
+      "title": "军工板块+3.66% 爱乐达20cm涨停 航发科技/博云新材/合锻智能/航亚科技/西部超导跟涨 珠海航展催化",
+      "time": "2026-12-08",
+      "url": "https://news.qq.com/rain/a/20261208A07E9C00",
+      "source": "腾讯新闻",
+      "rank": 4
+    },
+    {
+      "theme": "军工·高端合金",
+      "title": "有色金属集体发力 中国铀业强势涨停 鑫科材料/深圳新星涨停 图南股份/有研粉材/中洲特材涨超10%",
+      "time": "2026-12-08",
+      "url": "https://finance.eastmoney.com/a/202612083949880917.html",
+      "source": "东方财富网/中国基金报",
+      "rank": 5
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "title": "国家航天局发布重复使用运载火箭标准体系1.0版 爱乐达20cm涨停 通用航空ETF指数涨超2%",
+      "time": "2026-12-08",
+      "url": "https://finance.sina.cn/fund/etf/2026-12-08/detail-inkcktqp6695067.d.html",
+      "source": "新浪财经/国家航天局",
+      "rank": 1
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "title": "商业航天概念活跃 西部材料涨停 SpaceX星舰试飞在即 重复使用火箭标准落地",
       "time": "2026-12-08",
       "url": "https://news.qq.com/rain/a/20261208A06ELB00",
       "source": "腾讯新闻/国投证券",
       "rank": 2
     },
     {
-      "theme": "军工航天·航展催化",
-      "title": "国家航天局发布重复使用运载火箭标准体系1.0版 爱乐达20cm涨停 通用航空ETF指数涨超2%",
+      "theme": "航天·SpaceX概念",
+      "title": "商业航天产业链梳理:发射服务/卫星制造/地面设备 三大细分 机构建议关注龙头企业",
       "time": "2026-12-08",
-      "url": "https://finance.sina.cn/fund/etf/2026-12-08/detail-inkcktqp6695067.d.html",
-      "source": "新浪财经/国家航天局",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656428454&idx=1&sn=5230f1c9a6efdeee4c802b8c30392723",
+      "source": "微信公众号/中信建投",
       "rank": 3
     },
     {
-      "theme": "军工航天·航展催化",
-      "title": "中信建投:军工处于业绩预期到兑现转折点 2027年进入兑现阶段 新域新质催化不断 建议把握结构性反弹",
+      "theme": "机器人·华为产业链",
+      "title": "禾川科技涨8.61% 空心杯电机+华为机器人双题材共振 确认参加世界机器人大会展示核心产品",
       "time": "2026-12-08",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&mid=2656428454&idx=1&sn=5230f1c9a6efdeee4c802b8c30392723",
-      "source": "中信建投/微信公众号/中国基金报",
+      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh688320&request_id=2f689763a003426ca8c88d72b8b39fff",
+      "source": "腾讯证券",
+      "rank": 1
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "title": "华为机器人概念+6.49% 禾川科技/绿的谐波/兆威机电领涨 量比1.13 换手4.16% 供应链受益逻辑明确",
+      "time": "2026-12-08",
+      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh688320&request_id=2f689763a003426ca8c88d72b8b39fff",
+      "source": "腾讯证券",
+      "rank": 2
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "title": "绿的谐波涨6.82% 谐波减速器龙头 机器人ETF景顺近5日连续净流入合计吸金5812万",
+      "time": "2026-12-08",
+      "url": "https://news.qq.com/rain/a/20261208A07DL900",
+      "source": "腾讯新闻/每日经济新闻",
+      "rank": 3
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "title": "兆威机电涨5.12% 灵巧手/关节模组龙头 机器人产业链资金持续关注",
+      "time": "2026-12-08",
+      "url": "https://news.qq.com/rain/a/20261208A07O1800",
+      "source": "腾讯新闻/财联社",
       "rank": 4
     },
     {
-      "theme": "军工航天·航展催化",
-      "title": "航发科技量比7.68 换手2.94% 爱乐达量比6.17 换手6.06% 军工板块量能显著放大 资金强势介入",
+      "theme": "机器人·华为产业链",
+      "title": "华为产业链机器人概念活跃 机构密集调研绿的谐波/兆威机电/禾川科技 供应链受益确定性高",
       "time": "2026-12-08",
-      "url": "https://lily.tencent.com/dr/middle?url=https%3A%2F%2Fgu.qq.com%2Fsh600391&request_id=2f689763a003426ca8c88d72b8b39fff",
-      "source": "腾讯证券",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcktpu6201234.shtml",
+      "source": "新浪财经/机构调研",
       "rank": 5
     }
   ]

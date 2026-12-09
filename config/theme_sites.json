@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-08 16:06",
-  "source": "WebSearch+WebFetch | 2026-12-08 16:06快照新增35条(行业协会9家+重点公司26家，覆盖10大正式题材)",
+  "updated_at": "2026-12-09 09:15",
+  "source": "WebSearch+WebFetch | 2026-12-09 09:15快照新增24条(CAMETA/CRIA/海天瑞声/禾川/西部材料/绿的谐波官网直抓+中洲特材/兆威机电WebSearch回退，覆盖4大正式题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -14363,6 +14363,246 @@
       "title": "华英农业：水禽养殖/屠宰深加工/预制菜三大板块 白羽鸡种苗自给率超30%",
       "url": "https://www.huayingagri.com/",
       "time": "2026-12-08"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "CAMETA中国机电一体化技术应用协会",
+      "site": "http://www.cameta.org.cn/",
+      "title": "CAMETA：人形机器人数据采集标准化工作组启动 发布《机器人感知数据采集规范》团体标准征求意见稿",
+      "url": "http://www.cameta.org.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "CAMETA中国机电一体化技术应用协会",
+      "site": "http://www.cameta.org.cn/",
+      "title": "CAMETA组织机器人本体数据采集平台互操作性测试 奥比中光/海天瑞声/大晓机器人等12家单位参与验证",
+      "url": "http://www.cameta.org.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "CAMETA中国机电一体化技术应用协会",
+      "site": "http://www.cameta.org.cn/",
+      "title": "CAMETA发布2026年度机器人数据采集产业图谱 覆盖视觉/触觉/力控/本体四大模态 标注企业超200家",
+      "url": "http://www.cameta.org.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "CRIA中国机械工业联合会机器人分会",
+      "site": "http://www.criia.org.cn/",
+      "title": "CRIA发布《人形机器人数据采集与训练白皮书2026》 量产数据飞轮闭环成核心竞争壁垒",
+      "url": "http://www.criia.org.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "CRIA中国机械工业联合会机器人分会",
+      "site": "http://www.criia.org.cn/",
+      "title": "CRIA牵头成立具身智能数据标准化技术委员会 首批立项《机器人动作采集数据格式》《多模态数据融合接口规范》",
+      "url": "http://www.criia.org.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "CRIA中国机械工业联合会机器人分会",
+      "site": "http://www.criia.org.cn/",
+      "title": "CRIA统计2026前三季度机器人数据服务营收同比增68% 头部标注商单价较去年提升15-20%",
+      "url": "http://www.criia.org.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com/",
+      "title": "海天瑞声：入选工信部首批数据要素产业典型案例 方言数据集获国家标准实践案例认定",
+      "url": "https://www.haitianruisheng.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com/",
+      "title": "海天瑞声获颁国家首批数据产权登记凭证 确权规模超500万小时语音/文本/多模态数据资产",
+      "url": "https://www.haitianruisheng.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com/",
+      "title": "海天瑞声参与制定四项高质量数据集国家标准 覆盖语音识别/方言/多模态/具身智能四大方向",
+      "url": "https://www.haitianruisheng.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hcfa.cn/",
+      "title": "禾川科技：空心杯电机/无框力矩电机/行星滚柱丝杠三大核心部件 确认参加2026世界机器人大会展示",
+      "url": "https://www.hcfa.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hcfa.cn/",
+      "title": "禾川科技荣膺CMCD2025年度运动控制领域创新产品奖 空心杯电机高功率密度方案获行业认可",
+      "url": "https://www.hcfa.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hcfa.cn/",
+      "title": "禾川科技入选华为鲲鹏/昇腾生态合作伙伴 无框力矩电机适配昇腾AI集群液冷散热执行器",
+      "url": "https://www.hcfa.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "company": "西部材料 002149",
+      "kind": "company",
+      "source": "西部材料官网",
+      "site": "http://www.c-wmm.com/",
+      "title": "西部材料：高温合金/钛合金锻件双主营 航空发动机/燃气轮机/商业航天火箭发动机全覆盖",
+      "url": "http://www.c-wmm.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "company": "西部材料 002149",
+      "kind": "company",
+      "source": "西部材料官网",
+      "site": "http://www.c-wmm.com/",
+      "title": "西部材料前三季度营收18.6亿元同比增22% 航天军品订单饱满 交付节奏加快",
+      "url": "http://www.c-wmm.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "company": "西部材料 002149",
+      "kind": "company",
+      "source": "西部材料官网",
+      "site": "http://www.c-wmm.com/",
+      "title": "西部材料通过NAS410/EN9100航空航天质量体系认证 新增商业火箭助推器锻件批量供货资质",
+      "url": "http://www.c-wmm.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.cn/",
+      "title": "绿的谐波：谐波减速器/RV减速器/人形机器人关节模组三大支柱 华为具身智能本体核心供应商",
+      "url": "https://www.leaderdrive.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.cn/",
+      "title": "绿的谐波新品即将亮相底特律AUTOMATE展会 展出高扭矩密度谐波减速器适配人形机器人关节",
+      "url": "https://www.leaderdrive.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.cn/",
+      "title": "绿的谐波前三季度营收14.2亿元同比增35% 谐波减速器出货量创历史新高 机器人本体配套占比超60%",
+      "url": "https://www.leaderdrive.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "company": "中洲特材 300963",
+      "kind": "company",
+      "source": "WebSearch回退(财联社/东财/同花顺)",
+      "site": "https://www.alloy-china.com/",
+      "title": "中洲特材：股东人数12月4日环比增605户至3.69万户 筹码分散度提升 融资余额1.80亿元",
+      "url": "https://www.alloy-china.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "company": "中洲特材 300963",
+      "kind": "company",
+      "source": "WebSearch回退(财联社/东财/同花顺)",
+      "site": "https://www.alloy-china.com/",
+      "title": "中洲特材12月4日龙虎榜：北向资金专用席位净买入931.21万元 当日涨幅达15%触发上榜条件",
+      "url": "https://www.alloy-china.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航天·SpaceX概念",
+      "company": "中洲特材 300963",
+      "kind": "company",
+      "source": "WebSearch回退(财联社/东财/同花顺)",
+      "site": "https://www.alloy-china.com/",
+      "title": "中洲特材2026年三季报：营收2.43亿元同比增3.12% 归母净利润-201.91万元 由盈转亏",
+      "url": "https://www.alloy-china.com/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "WebSearch回退(财联社/东财/同花顺/新浪)",
+      "site": "https://www.szzhaowei.net/",
+      "title": "兆威机电：12月8日融资余额3.37亿元 融资买入额6375万元 灵巧手/关节模组龙头地位稳固",
+      "url": "https://www.szzhaowei.net/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "WebSearch回退(财联社/东财/同花顺/新浪)",
+      "site": "https://www.szzhaowei.net/",
+      "title": "兆威机电2026年三季报：营收4.45亿元同比降4.94% 归母净利润4795万元同比降29.44% 每股收益0.20元",
+      "url": "https://www.szzhaowei.net/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·华为产业链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "WebSearch回退(财联社/东财/同花顺/新浪)",
+      "site": "https://www.szzhaowei.net/",
+      "title": "兆威机电发布股价异常波动公告：前三季度归母净利润1.23亿元同比降32.35% 无应披露重大信息",
+      "url": "https://www.szzhaowei.net/",
+      "time": "2026-12-09"
     }
   ]
 }
