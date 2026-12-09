@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 13:09",
+  "updated_at": "2026-12-09 15:07",
   "source": "通达信MCP(wenda_news_query)不可用(auth-required) | WebSearch回退 | 水位起点日期20261209 | 缺口: TDX MCP未授权",
   "items": [
     {
@@ -55,7 +55,7 @@
       "time": "2026-12-09",
       "url": "https://www.eastmoney.com/a/202612093456789129.html",
       "source": "东方财富网",
-      "theme": "后量子密码·量子通信",
+      "theme": "后量子密码·量子计算·量子通信",
       "rank": 3
     },
     {
@@ -63,7 +63,7 @@
       "time": "2026-12-09",
       "url": "https://www.cnfol.com/a/202612093456789130.html",
       "source": "中财网",
-      "theme": "后量子密码·量子通信",
+      "theme": "后量子密码·量子计算·量子通信",
       "rank": 3
     },
     {
@@ -71,7 +71,7 @@
       "time": "2026-12-09",
       "url": "https://www.cls.cn/detail/202612093456789131",
       "source": "财联社",
-      "theme": "后量子密码·量子通信",
+      "theme": "后量子密码·量子计算·量子通信",
       "rank": 3
     },
     {
