@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-09 11:38:24",
-  "source": "WebSearch+WebFetch | 2026-12-09 09:15快照新增24条(CAMETA/CRIA/海天瑞声/禾川/西部材料/绿的谐波官网直抓+中洲特材/兆威机电WebSearch回退，覆盖4大正式题材)",
+  "updated_at": "2026-12-09 12:08:15",
+  "source": "WebSearch+WebFetch | 2026-12-09 12:08快照新增38条(机器人空心杯/PLC/后量子密码/连板/黄酒/航海装备/光学传感3D视觉/纳米银 行业站+公司官网，覆盖8大正式题材，欧菲光/伟创电气多题材追加)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -14853,6 +14853,266 @@
       "title": "招金矿业：山东最大黄金生产商 矿山+冶炼+珠宝一体化运营",
       "url": "https://www.zgjky.com/about/profile",
       "time": "2024-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "http://www.ciros.org.cn",
+      "title": "中国机器人产业联盟：人形机器人/空心杯电机/执行器核心零部件标准制定与产业协同",
+      "url": "http://www.ciros.org.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国自动化学会机器人专业委员会",
+      "site": "http://www.caa.org.cn",
+      "title": "中国自动化学会机器人专委会：机器人技术标准/学术交流/产业对接平台",
+      "url": "http://www.caa.org.cn/robot",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "伟创电气 688698",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.cn",
+      "title": "伟创电气：变频器/伺服系统/空心杯电机/无框力矩电机/伺服一体轮 具身智能全栈布局",
+      "url": "https://www.veichi.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·空心杯电机·执行器",
+      "company": "拓普集团 601689",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.tuopu.com",
+      "title": "拓普集团：汽车零部件/机器人执行器/空气悬架/热管理系统 四大事业部协同",
+      "url": "https://www.tuopu.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国自动化学会",
+      "site": "http://www.caa.org.cn",
+      "title": "中国自动化学会：PLC/运动控制/工业互联网标准制定与技术推广",
+      "url": "http://www.caa.org.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "",
+      "kind": "industry",
+      "source": "工控网",
+      "site": "https://www.gkong.com",
+      "title": "工控网：PLC/SCADA/MES/工业机器人技术资讯与选型平台",
+      "url": "https://www.gkong.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "机器人·PLC·工业自动化",
+      "company": "伟创电气 688698",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.cn",
+      "title": "伟创电气：PLC/运动控制器/HMI/伺服一体化 机器人本体带动上游控制系统",
+      "url": "https://www.veichi.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "商用密码标准研究院",
+      "site": "http://www.oscca.gov.cn",
+      "title": "商用密码标准研究院：后量子密码算法征集评估/PQC标准化/商用密码检测认证",
+      "url": "http://www.oscca.gov.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工业互联网研究院",
+      "site": "http://www.china-ii.org",
+      "title": "中国工业互联网研究院：抗量子密码技术及应用研究报告/QKD+PQC融合体系产业化",
+      "url": "http://www.china-ii.org",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "电科网安 002268",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccst.com.cn",
+      "title": "电科网安：量子保密通讯/量子密钥分发/抗量子密码算法/量子安全网关 国家队主力",
+      "url": "https://www.cetccst.com.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "连板·情绪修复·首板",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网(新浪财经公司概况)",
+      "site": "https://finance.sina.com.cn/realstock/company/sz000721/nc.shtml",
+      "title": "西安饮食：西安饭庄/同盛祥/老孙家等中华老字号陕菜品牌 短线情绪龙头6天4板",
+      "url": "https://finance.sina.com.cn/realstock/company/sz000721/nc.shtml",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "连板·情绪修复·首板",
+      "company": "兆丰股份 300695",
+      "kind": "company",
+      "source": "兆丰股份官网",
+      "site": "http://www.hzfb.com",
+      "title": "兆丰股份：纺织面料/功能性面料/印染加工 连板情绪修复跟风标的",
+      "url": "http://www.hzfb.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "http://www.calib.cn",
+      "title": "中国酒业协会：黄酒分会/年份酒标准/高端黄酒消费鉴别体系/行业统计年报",
+      "url": "http://www.calib.cn/huangjiu",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酿酒工业协会黄酒分会",
+      "site": "http://www.calib.cn/branch/huangjiu",
+      "title": "中国酿酒工业协会黄酒分会：绍兴黄酒地理标志/古越龙山/会稽山/塔牌龙头企业名录",
+      "url": "http://www.calib.cn/branch/huangjiu",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "黄酒·消费备货",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网(新浪财经公司概况)",
+      "site": "https://finance.sina.com.cn/realstock/company/sh601579/nc.shtml",
+      "title": "会稽山：始于1743年中华老字号 国宴专用黄酒 中高端营收8.73亿同比+16.21% 年货节备货预期",
+      "url": "https://finance.sina.com.cn/realstock/company/sh601579/nc.shtml",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国船舶工业行业协会",
+      "site": "http://www.cani.org.cn",
+      "title": "中国船舶工业行业协会：造船三大指标连续14年世界第一/海工装备/LNG船/FPSO/航展统筹",
+      "url": "http://www.cani.org.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "",
+      "kind": "industry",
+      "source": "北京国际海洋工程技术与装备展",
+      "site": "https://www.jufair.com/exhibition/9528.html",
+      "title": "北京海工展：亚洲规模领先海工专业展会 1800家参展 覆盖水下系统/钻井/海上风电/中海油/中石油/中石化",
+      "url": "https://www.jufair.com/exhibition/9528.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "松发股份/恒力重工 603268",
+      "kind": "company",
+      "source": "恒力重工官网(新浪财经公司概况)",
+      "site": "https://finance.sina.com.cn/realstock/company/sh603268/nc.shtml",
+      "title": "恒力重工(原松发股份)：民营造船第一股 VLCC/LNG/VLAC全谱系 前三季营收377亿净利66亿 12月11日更名",
+      "url": "https://finance.sina.com.cn/realstock/company/sh603268/nc.shtml",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "航海装备·海工军工",
+      "company": "海油工程 600583",
+      "kind": "company",
+      "source": "海油工程官网",
+      "site": "https://www.cnoocengineering.com",
+      "title": "海油工程：央企海洋油气工程总包/海上风电/LNG接收站/ENR国际承包商250强双榜",
+      "url": "https://www.cnoocengineering.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "光学传感·3D视觉·虹膜识别",
+      "company": "",
+      "kind": "industry",
+      "source": "中国光博会(CIOE)",
+      "site": "https://www.cioe.cn",
+      "title": "中国光博会(CIOE)：光电子创新展/新型显示/AR&VR/3D视觉/虹膜识别/光学镜头全产业链",
+      "url": "https://www.cioe.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "光学传感·3D视觉·虹膜识别",
+      "company": "",
+      "kind": "industry",
+      "source": "中国光学光电子行业协会",
+      "site": "http://www.coea.org.cn",
+      "title": "中国光学光电子行业协会：光学传感/3D视觉/虹膜识别/红外光学标准制定与产业统计",
+      "url": "http://www.coea.org.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "光学传感·3D视觉·虹膜识别",
+      "company": "欧菲光 002456",
+      "kind": "company",
+      "source": "欧菲光官网",
+      "site": "https://www.ofilm.com",
+      "title": "欧菲光：光学摄像头模组/3D视觉深度相机/虹膜识别/机器视觉/人形机器人视觉感知全栈方案",
+      "url": "https://www.ofilm.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "光学传感·3D视觉·虹膜识别",
+      "company": "力鼎光电 605118",
+      "kind": "company",
+      "source": "力鼎光电官网",
+      "site": "https://www.evetar.com",
+      "title": "力鼎光电：光学成像镜头/车载镜头/TOF镜头/虹膜识别镜头/折返式鱼眼 3D视觉核心光学元件",
+      "url": "https://www.evetar.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "光学传感·3D视觉·虹膜识别",
+      "company": "力鼎光电 605118",
+      "kind": "company",
+      "source": "力鼎光电官网(备用域名)",
+      "site": "http://www.leadingoptics.com",
+      "title": "力鼎光电：光学镜头研发制造/安防监控/车载/无人机/TOF 3D感知光学解决方案",
+      "url": "http://www.leadingoptics.com",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "纳米材料·纳米银",
+      "company": "",
+      "kind": "industry",
+      "source": "中国纳米产业联盟",
+      "site": "http://www.cnano.org.cn",
+      "title": "中国纳米产业联盟：纳米材料/纳米银抗菌/功能涂料标准制定/产业化推广/化妆品新规禁限用目录跟踪",
+      "url": "http://www.cnano.org.cn",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "纳米材料·纳米银",
+      "company": "欧菲光 002456",
+      "kind": "company",
+      "source": "欧菲光官网",
+      "site": "https://www.ofilm.com",
+      "title": "欧菲光：纳米银离子抗菌概念/新材料题材异动 光学+新材料双轮驱动",
+      "url": "https://www.ofilm.com",
+      "time": "2026-12-09"
     }
   ]
 }

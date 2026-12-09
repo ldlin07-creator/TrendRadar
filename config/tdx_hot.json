@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 11:10",
-  "source": "WebSearch(财联社/同花顺/新浪/东财) | TDX MCP tdx_screener不可用(auth-required) | 2026-12-09盘中涨停全量取前30 缺口:TDX MCP未授权",
+  "updated_at": "2026-12-09 12:01",
+  "source": "通达信MCP(tdx_screener)不可用(auth-required) | 保留前值WebSearch数据 | 缺口: TDX MCP未授权",
   "items": [
     {
       "title": "长虹美菱 涨停（8天6板·量子概念/白色家电，10.06%）",
