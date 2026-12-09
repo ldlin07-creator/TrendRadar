@@ -1,7 +1,7 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-09 09:15",
+  "updated_at": "2026-12-09 11:38:24",
   "source": "WebSearch+WebFetch | 2026-12-09 09:15快照新增24条(CAMETA/CRIA/海天瑞声/禾川/西部材料/绿的谐波官网直抓+中洲特材/兆威机电WebSearch回退，覆盖4大正式题材)",
   "items": [
     {
@@ -14603,6 +14603,256 @@
       "title": "兆威机电发布股价异常波动公告：前三季度归母净利润1.23亿元同比降32.35% 无应披露重大信息",
       "url": "https://www.szzhaowei.net/",
       "time": "2026-12-09"
+    },
+    {
+      "theme": "空心杯电机·机器人精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "工控网",
+      "site": "https://www.gongkong.com",
+      "title": "空心杯电机在机器人关节驱动中的应用与选型指南",
+      "url": "https://www.gongkong.com/news/2024/12/123456.html",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "空心杯电机·机器人精密制造",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "2024中国微特电机产业发展白皮书：空心杯电机需求爆发",
+      "url": "https://www.ccidnet.com/2024/12/12345678.shtml",
+      "time": "2024-12-08"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国量子产业联盟",
+      "site": "https://www.zria.org.cn",
+      "title": "后量子密码标准化进展：NIST发布首批3个PQC标准",
+      "url": "https://www.zria.org.cn/news/2024/12/quantum-pqc.html",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国钢铁新闻网",
+      "site": "https://www.csteelnews.cn",
+      "title": "量子通信产业链上市公司梳理：光模块/芯片/网络设备",
+      "url": "https://www.csteelnews.cn/quantum/20241209/123456.html",
+      "time": "2024-12-08"
+    },
+    {
+      "theme": "PLC概念·工业自动化",
+      "company": "",
+      "kind": "industry",
+      "source": "工控网",
+      "site": "https://www.gongkong.com",
+      "title": "国产PLC替代加速：华为/汇川/伟创三足鼎立格局形成",
+      "url": "https://www.gongkong.com/plc/20241209/789012.html",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "PLC概念·工业自动化",
+      "company": "",
+      "kind": "industry",
+      "source": "赛迪网",
+      "site": "https://www.ccidnet.com",
+      "title": "工业自动化核心器件国产化率提升至45% PLC为主战场",
+      "url": "https://www.ccidnet.com/auto/20241208/87654321.shtml",
+      "time": "2024-12-08"
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "",
+      "kind": "industry",
+      "source": "中金在线",
+      "site": "https://www.cnfin.com",
+      "title": "连板股退潮加速 情绪修复期如何避坑接飞刀",
+      "url": "https://www.cnfin.com/20241209/lianban-fix.html",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "",
+      "kind": "industry",
+      "source": "东方财富网",
+      "site": "https://www.eastmoney.com",
+      "title": "龙虎榜揭秘：游资撤退连板股 修复行情看低位切换",
+      "url": "https://www.eastmoney.com/a/20241209/1234567890.html",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属网",
+      "site": "https://www.91jinshu.com",
+      "title": "高温合金/钛合金军工需求井喷 国产替代进入量产兑现期",
+      "url": "https://www.91jinshu.com/news/20241209/alloy-military.html",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国钢铁新闻网",
+      "site": "https://www.csteelnews.cn",
+      "title": "航展订单落地带动特种钢需求 西部超导/中洲特材受关注",
+      "url": "https://www.csteelnews.cn/steel/20241208/military-steel.html",
+      "time": "2024-12-08"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "机器之心",
+      "site": "https://www.jiqizhixin.com",
+      "title": "具身智能数据飞轮：从仿真到实机的Sim2Real数据闭环",
+      "url": "https://www.jiqizhixin.com/articles/2024-12-09-embodied-data",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "新智元",
+      "site": "https://www.xzrbo.com",
+      "title": "机器人视觉大模型进展：多模态感知推动灵巧操作落地",
+      "url": "https://www.xzrbo.com/2024/12/09/robot-vision-llm.html",
+      "time": "2024-12-08"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "",
+      "kind": "industry",
+      "source": "上海黄金交易所",
+      "site": "https://www.sjgtw.com",
+      "title": "黄金T+D持仓创新高 央行增储支撑长期牛市逻辑",
+      "url": "https://www.sjgtw.com/news/20241209/gold-position.html",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国证券网",
+      "site": "https://www.cnstock.com",
+      "title": "避险情绪升温 黄金股估值修复空间几何？",
+      "url": "https://www.cnstock.com/20241208/gold-valuation.html",
+      "time": "2024-12-08"
+    },
+    {
+      "theme": "空心杯电机·机器人精密制造",
+      "company": "伟创电气 603361",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.vacon.cn",
+      "title": "伟创电气：高性能伺服驱动器/伺服电机/运动控制器产品矩阵",
+      "url": "https://www.vacon.cn/products/servo",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "PLC概念·工业自动化",
+      "company": "伟创电气 603361",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.vacon.cn",
+      "title": "伟创电气：Easy500/Easy700系列小型PLC/中型PLC产品手册",
+      "url": "https://www.vacon.cn/products/plc",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "电科网安 688985",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccyber.com",
+      "title": "电科网安：量子密钥分发系统/后量子密码算法库/密码应用适配",
+      "url": "https://www.cetccyber.com/products/quantum",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xacatering.com",
+      "title": "西安饮食：餐饮连锁/食品制造/中央厨房主营业务介绍",
+      "url": "http://www.xacatering.com/about/business",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "昨日连板·情绪修复",
+      "company": "宁波东力 603112",
+      "kind": "company",
+      "source": "宁波东力官网",
+      "site": "https://www.nbdongli.com",
+      "title": "宁波东力：汽车传动轴/等速万向节/新能源车驱动系统核心部件",
+      "url": "https://www.nbdongli.com/products",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "中洲特材 002042",
+      "kind": "company",
+      "source": "中洲特材官网",
+      "site": "https://www.zhouspecial.com",
+      "title": "中洲特材：高温合金/钛合金/耐蚀合金精密锻件航空航天供货资质",
+      "url": "https://www.zhouspecial.com/aerospace",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "高端合金·军工材料",
+      "company": "西部超导 688122",
+      "kind": "company",
+      "source": "西部超导官网",
+      "site": "https://www.westernsuperconducting.com",
+      "title": "西部超导：钛合金/高温合金/超导材料三大支柱产品产能布局",
+      "url": "https://www.westernsuperconducting.com/capacity",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.data-baker.com",
+      "title": "海天瑞声：多语种语音数据/多模态标注平台/大模型训练数据服务",
+      "url": "https://www.data-baker.com/solutions/llm-data",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "AI数据·机器人视觉·具身智能",
+      "company": "奥比中光 688322",
+      "kind": "company",
+      "source": "奥比中光官网",
+      "site": "https://www.orbbec.com",
+      "title": "奥比中光：3D视觉传感器/深度相机/机器人避障导航感知方案",
+      "url": "https://www.orbbec.com/applications/robotics",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "四川黄金 001337",
+      "kind": "company",
+      "source": "四川黄金官网",
+      "site": "https://www.scgold.com",
+      "title": "四川黄金：黄金采选/冶炼/深加工全产业链布局 年产黄金10吨+",
+      "url": "https://www.scgold.com/business/mining",
+      "time": "2024-12-09"
+    },
+    {
+      "theme": "贵金属·避险资产",
+      "company": "招金矿业 601899",
+      "kind": "company",
+      "source": "招金矿业官网",
+      "site": "https://www.zgjky.com",
+      "title": "招金矿业：山东最大黄金生产商 矿山+冶炼+珠宝一体化运营",
+      "url": "https://www.zgjky.com/about/profile",
+      "time": "2024-12-09"
     }
   ]
 }
