@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-10 14:28",
-  "source": "WebSearch+WebFetch | 2026-12-10 14:28 新增40条行业/公司官网资讯，跳过0条重复",
+  "updated_at": "2026-12-10 14:45",
+  "source": "WebSearch+WebFetch | 2026-12-10 14:45 新增19条行业/公司官网资讯，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -18692,6 +18692,196 @@
       "site": "http://www.biofc.com",
       "title": "百傲化学：精细化工/医药中间体 连板化工线龙头 投资者关系 zqb@biofc.com",
       "url": "http://www.biofc.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "http://www.cada.cn",
+      "title": "中国酒业协会：2025年中国白酒行业运行情况与2026年趋势展望",
+      "url": "http://www.cada.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "http://www.cada.cn",
+      "title": "中国酒业协会发布《2025中国黄酒产业发展报告》",
+      "url": "http://www.cada.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "http://www.cada.cn",
+      "title": "中国酒业协会：关于开展2026年度白酒企业信用评价工作的通知",
+      "url": "http://www.cada.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游酒店",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "http://www.chinata.com.cn",
+      "title": "中国旅游协会：2025年国内旅游市场复苏态势分析报告",
+      "url": "http://www.chinata.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游酒店",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "http://www.chinata.com.cn",
+      "title": "中国旅游协会发布《旅游住宿业高质量发展指引（2026版）》",
+      "url": "http://www.chinata.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游酒店",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "http://www.chinata.com.cn",
+      "title": "中国旅游协会：关于举办2026中国旅游产业博览会的预通知",
+      "url": "http://www.chinata.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·休闲食品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国食品工业协会",
+      "site": "http://www.cnfia.cn",
+      "title": "中国食品工业协会：2025年休闲食品行业运行报告",
+      "url": "http://www.cnfia.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·休闲食品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国食品工业协会",
+      "site": "http://www.cnfia.cn",
+      "title": "中国食品工业协会发布《预制菜产业高质量发展行动方案》",
+      "url": "http://www.cnfia.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·休闲食品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国食品工业协会",
+      "site": "http://www.cnfia.cn",
+      "title": "中国食品工业协会：关于征集2026年度食品科技创新奖项目的通知",
+      "url": "http://www.cnfia.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "http://www.kuaijishanwine.com",
+      "title": "会稽山绍兴酒股份有限公司：黄酒龙头企业，主营绍兴酒、黄酒系列产品",
+      "url": "http://www.kuaijishanwine.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游酒店",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "http://www.guilintravel.com",
+      "title": "桂林旅游股份有限公司：漓江游船、索道、酒店三大核心业务",
+      "url": "http://www.guilintravel.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游酒店",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "http://www.guilintravel.com",
+      "title": "桂林旅游：2025年三季度报告——旅游接待人次同比增长",
+      "url": "http://www.guilintravel.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游酒店",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "http://www.guilintravel.com",
+      "title": "桂林旅游：漓江精品游船航线优化升级方案",
+      "url": "http://www.guilintravel.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·休闲食品",
+      "company": "立高食品 002604",
+      "kind": "company",
+      "source": "立高食品官网",
+      "site": "http://www.ligaofoods.com",
+      "title": "立高食品股份有限公司：肉制品、预制菜双轮驱动",
+      "url": "http://www.ligaofoods.com",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体全产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "http://www.naura.com",
+      "title": "北方华创微电子装备股份有限公司：刻蚀、PVD、ALD、清洗四大核心装备",
+      "url": "http://www.naura.com",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体全产业链",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "http://www.amec-inc.com",
+      "title": "中微半导体设备股份有限公司：刻蚀设备、MOCVD、ALD核心产品线",
+      "url": "http://www.amec-inc.com",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体全产业链",
+      "company": "盛美上海 688082",
+      "kind": "company",
+      "source": "盛美上海官网",
+      "site": "http://www.acmrcsh.com.cn",
+      "title": "盛美上海半导体设备股份有限公司：单晶硅刻蚀、清洗、电镀核心装备",
+      "url": "http://www.acmrcsh.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·电子元件与材料",
+      "company": "有研新材 600206",
+      "kind": "company",
+      "source": "有研新材官网",
+      "site": "http://www.griam.cn",
+      "title": "有研新材：高纯金属溅射靶材 / 蒸发镀膜材料 / 红外光学材料",
+      "url": "http://www.griam.cn",
+      "time": ""
+    },
+    {
+      "theme": "农业·种业与农垦",
+      "company": "天润乳业 600419",
+      "kind": "company",
+      "source": "天润乳业官网",
+      "site": "http://www.xjtrry.com",
+      "title": "天润乳业股份有限公司：新疆乳业龙头，液态奶/酸奶/奶粉全品类",
+      "url": "http://www.xjtrry.com",
       "time": ""
     }
   ]
