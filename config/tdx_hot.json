@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 12:10",
-  "source": "通达信MCP(tdx_screener)不可用(auth-required) | WebSearch回退获取今日涨停30条(新浪/同花顺/东方财富午盘数据) | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-10 14:05",
+  "source": "通达信MCP(tdx_screener)不可用(auth-required) | WebSearch回退获取今日涨停30条(金融界/财联社/新浪/同花顺午盘数据) | 缺口: TDX MCP未授权",
   "items": [
     {
       "title": "西安饮食 涨停（餐饮+资产出售+中华老字号+国企改革，7天5板）",

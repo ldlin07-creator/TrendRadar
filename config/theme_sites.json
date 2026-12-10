@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-10 13:26",
-  "source": "WebSearch+WebFetch | 2026-12-10 13:26 新增90条行业/公司官网资讯，跳过0条重复",
+  "updated_at": "2026-12-10 14:28",
+  "source": "WebSearch+WebFetch | 2026-12-10 14:28 新增40条行业/公司官网资讯，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -18293,6 +18293,406 @@
       "title": "拓荆科技：获得国家科技进步奖二等奖",
       "url": "https://www.piotech.cn/news/2025-11-07.html",
       "time": "2025-11-07"
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会 CSIA",
+      "site": "https://www.csia.net.cn",
+      "title": "中国半导体行业协会：2026年全国半导体行业协会秘书长联席会在青岛召开",
+      "url": "https://www.csia.net.cn",
+      "time": "2026-10-21"
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "TrendForce 集邦咨询",
+      "site": "https://www.trendforce.com",
+      "title": "TrendForce：2026年全球存储产值将突破5500亿美元 HBM市场规模增长58%至546亿美元",
+      "url": "https://www.trendforce.com",
+      "time": "2026-09-16"
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "头豹研究院",
+      "site": "https://www.leadleo.com",
+      "title": "头豹研究院：半导体材料/设备国产化率口径差异分析报告",
+      "url": "https://www.leadleo.com",
+      "time": "2026-11-17"
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com",
+      "title": "中芯国际：世界领先晶圆代工企业 投资者关系页面",
+      "url": "https://www.smics.com/site/investor",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "长电科技 600584",
+      "kind": "company",
+      "source": "长电科技官网",
+      "site": "https://www.jcetglobal.com",
+      "title": "长电科技：全球领先封测服务提供商 投资者联系页面",
+      "url": "https://jcetglobal.com/site/investor-contact",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "华虹半导体 688347",
+      "kind": "company",
+      "source": "华虹半导体官网",
+      "site": "http://huahonggrace.com",
+      "title": "华虹半导体：投资者关系 联系方式与企业信息",
+      "url": "http://huahonggrace.com/s/ir.php",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "江波龙 301308",
+      "kind": "company",
+      "source": "江波龙官网",
+      "site": "https://www.longsys.com",
+      "title": "江波龙：存储芯片/模组/品牌Lexar雷克沙 投资者关系 ir@longsys.com",
+      "url": "https://www.longsys.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "佰维存储 688525",
+      "kind": "company",
+      "source": "佰维存储官网",
+      "site": "https://www.biwin.com.cn",
+      "title": "佰维存储：国产DRAM/NAND模组 CXL DRAM送样验证中 投资者关系",
+      "url": "https://www.biwin.com.cn/gushi.html",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代·存储芯片",
+      "company": "德明利 001309",
+      "kind": "company",
+      "source": "德明利官网",
+      "site": "https://www.twsc.com.cn",
+      "title": "德明利：专业存储控制芯片及解决方案提供商 投资者关系",
+      "url": "https://www.twsc.com.cn/investor/index.html",
+      "time": ""
+    },
+    {
+      "theme": "旅游酒店·消费复苏·冰雪游",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游饭店业协会 CTHA",
+      "site": "https://www.ctha.com.cn",
+      "title": "中国旅游饭店业协会：2026年第四季度中国酒店市场景气调查报告",
+      "url": "https://www.ctha.com.cn",
+      "time": "2025-10-16"
+    },
+    {
+      "theme": "旅游酒店·消费复苏·冰雪游",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "https://www.chinata.com.cn",
+      "title": "中国旅游协会：2025年度文化和旅游发展统计公报发布",
+      "url": "https://www.chinata.com.cn",
+      "time": "2026-06-08"
+    },
+    {
+      "theme": "旅游酒店·消费复苏·冰雪游",
+      "company": "",
+      "kind": "industry",
+      "source": "中国饭店协会",
+      "site": "https://www.chinahotel.org.cn",
+      "title": "中国饭店协会：第二十七届中国美食节暨2026粤式茶点产业发展大会圆满收官",
+      "url": "https://www.chinahotel.org.cn",
+      "time": "2026-11-01"
+    },
+    {
+      "theme": "旅游酒店·消费复苏·冰雪游",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.chizhuanxian.com",
+      "title": "西安饮食：百年老字号餐饮+工业化食品 7天5板连板龙头",
+      "url": "http://www.chizhuanxian.com",
+      "time": ""
+    },
+    {
+      "theme": "旅游酒店·消费复苏·冰雪游",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "http://www.guilintravel.com",
+      "title": "桂林旅游：漓江山水核心景区 AI文旅+低空经济布局 投资者关系",
+      "url": "https://www.guilintravel.com/irs.htm",
+      "time": ""
+    },
+    {
+      "theme": "旅游酒店·消费复苏·冰雪游",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山旅游官网",
+      "site": "http://www.emslg.com",
+      "title": "峨眉山旅游：世界双遗产景区 索道/酒店/茶业/研学 投资者关系",
+      "url": "https://www.emslg.com/investorRelations.html",
+      "time": ""
+    },
+    {
+      "theme": "旅游酒店·消费复苏·冰雪游",
+      "company": "西藏旅游 600749",
+      "kind": "company",
+      "source": "西藏旅游官网",
+      "site": "http://www.600749.com",
+      "title": "西藏旅游：康乐旅游目的地运营 投资者关系联系方式",
+      "url": "https://www.600749.com/channel/list/10986.html",
+      "time": ""
+    },
+    {
+      "theme": "白酒黄酒·消费复苏·高端化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc",
+      "title": "中国酒业协会：2026中国国际黄酒产业博览会暨黄酒嘉年华盛大开幕",
+      "url": "https://www.cada.cc",
+      "time": "2026-11-07"
+    },
+    {
+      "theme": "白酒黄酒·消费复苏·高端化",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山绍兴酒官网",
+      "site": "http://www.kuaijishanwine.com",
+      "title": "会稽山绍兴酒：黄酒龙头连板 投资者关系公司公告",
+      "url": "https://www.kuaijishanwine.com/?cat=41",
+      "time": ""
+    },
+    {
+      "theme": "白酒黄酒·消费复苏·高端化",
+      "company": "舍得酒业 600702",
+      "kind": "company",
+      "source": "舍得酒业官网",
+      "site": "https://www.tuopaishede.cn",
+      "title": "舍得酒业：沱牌舍得双品牌 川酒消费券政策受益 投资者关系",
+      "url": "https://www.tuopaishede.cn",
+      "time": ""
+    },
+    {
+      "theme": "白酒黄酒·消费复苏·高端化",
+      "company": "酒鬼酒 000799",
+      "kind": "company",
+      "source": "酒鬼酒官网",
+      "site": "http://www.jiuguijiu000799.com",
+      "title": "酒鬼酒：内参/湘泉高端白酒 中粮控股 投资者关系 jgj000799@126.com",
+      "url": "http://www.jiuguijiu000799.com",
+      "time": ""
+    },
+    {
+      "theme": "白酒黄酒·消费复苏·高端化",
+      "company": "贵州茅台 600519",
+      "kind": "company",
+      "source": "贵州茅台官网",
+      "site": "http://www.moutaichina.com",
+      "title": "贵州茅台：白酒绝对龙头 市场化改革量价平衡 投资者关系通讯",
+      "url": "https://www.moutaichina.com/mtgf/tzzgx/",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·量子科技·网络安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国密码学会",
+      "site": "https://www.cacrnet.org.cn",
+      "title": "中国密码学会：2026年量子密码学术年会 抗量子密码算法研讨会在北京召开",
+      "url": "https://www.cacrnet.org.cn",
+      "time": "2026-07-28"
+    },
+    {
+      "theme": "后量子密码·量子科技·网络安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "http://www.koal.com",
+      "title": "格尔软件：商用密码骨干企业 官网全面启用ML-KEM算法构筑抗量子防线",
+      "url": "https://www.koal.com",
+      "time": "2025-09-23"
+    },
+    {
+      "theme": "后量子密码·量子科技·网络安全",
+      "company": "电科网安 002268",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccst.com.cn",
+      "title": "电科网安：中电科网安 后量子加密逻辑持续发酵 5连板龙头 投资者关系",
+      "url": "https://www.cetccst.com.cn/about/114.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·量子科技·网络安全",
+      "company": "三未信安 688251",
+      "kind": "company",
+      "source": "三未信安官网",
+      "site": "https://www.sansec.com.cn",
+      "title": "三未信安：商用密码/量子安全 业绩说明会定期召开 投资者关系",
+      "url": "https://www.sansec.com.cn/investor.html",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·量子科技·网络安全",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "http://www.quantum-info.com",
+      "title": "国盾量子：科大国盾 量子通信/量子密码 龙头标的 投资者关系",
+      "url": "http://www.quantum-info.com",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数据要素·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "北京金融科技产业联盟 BFIA",
+      "site": "http://bfia.org.cn",
+      "title": "北京金融科技产业联盟：金融数字证书与电子签名体系发展趋势研究报告发布",
+      "url": "http://bfia.org.cn/sites/home/MsgView.jsp?msgId=29673",
+      "time": "2026-06-26"
+    },
+    {
+      "theme": "电子签名·数据要素·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "数据要素联盟人民链专项组",
+      "site": "https://www.peopledata.com.cn",
+      "title": "人民数据：数据要素联盟人民链专项组专题交流活动 三证破解数据确权",
+      "url": "https://www.peopledata.com.cn/html/web/NewsInformation/qiyedongtai/19887575155221806002.html",
+      "time": "2026-04-17"
+    },
+    {
+      "theme": "电子签名·数据要素·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子信息行业联合会电子签名与可信服务发展联盟",
+      "site": "https://www.cesi.cn",
+      "title": "中国电子技术标准化研究院：电子签名与可信服务发展联盟成立 推动标准研制与产业生态",
+      "url": "https://finance.people.com.cn/n1/2021/0101/c432067-31986510.html",
+      "time": "2021-01-01"
+    },
+    {
+      "theme": "电子签名·数据要素·金融科技",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证官网",
+      "site": "https://www.bjca.cn",
+      "title": "数字认证：连续8年深交所信息披露A级 电子认证/数据安全 投资者关系",
+      "url": "https://www.bjca.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数据要素·金融科技",
+      "company": "东信和平 300659",
+      "kind": "company",
+      "source": "中孚信息官网(股票代码300659)",
+      "site": "https://www.eastcompeace.com.cn",
+      "title": "中孚信息(东信和平300659)：信息安全产品研发生产销售及服务 投资者关系",
+      "url": "https://www.eastcompeace.com.cn/jbzl",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数据要素·金融科技",
+      "company": "银之杰 300085",
+      "kind": "company",
+      "source": "银之杰官网",
+      "site": "https://www.yinzhijie.com",
+      "title": "银之杰：金融科技综合服务商 征信/保险/券商布局 投资者邮箱 invest@yinzhijie.com",
+      "url": "https://www.yinzhijie.com/tzzllz",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "",
+      "kind": "industry",
+      "source": "东方财富网",
+      "site": "https://finance.eastmoney.com",
+      "title": "东方财富：涨停归因复盘/热榜题材监控/龙虎榜游资动态追踪 短线风向标",
+      "url": "https://finance.eastmoney.com",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "",
+      "kind": "industry",
+      "source": "同花顺",
+      "site": "https://www.10jqka.com.cn",
+      "title": "同花顺：涨停聚焦归因复盘/问财自然语言选股/知名游资席位追踪",
+      "url": "https://www.10jqka.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "",
+      "kind": "industry",
+      "source": "开盘啦",
+      "site": "https://www.kaipanla.com",
+      "title": "开盘啦：9:15隔夜单竞价分析/连板情绪风向标/龙虎榜知名游资动态",
+      "url": "https://www.kaipanla.com",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "",
+      "kind": "industry",
+      "source": "迅投QMT社区",
+      "site": "https://www.xuntou.net",
+      "title": "迅投：股市大佬偷偷用的7个炒股神仙网站 游资复盘/战法/情绪博弈学堂",
+      "url": "https://www.xuntou.net/forum.php?mod=viewthread&tid=7051",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.chizhuanxian.com",
+      "title": "西安饮食：7天5板连板龙头 旅游餐饮双轮驱动 投资者关系",
+      "url": "http://www.chizhuanxian.com",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "银宝山新 002786",
+      "kind": "company",
+      "source": "银宝山新官网",
+      "site": "http://www.silverbasis.com",
+      "title": "银宝山新：精密模具/热流道 3连板华为算力概念 投资者关系 haige.zhang@silverbasis.com",
+      "url": "http://www.silverbasis.com",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "诚邦股份 603316",
+      "kind": "company",
+      "source": "诚邦智芯官网",
+      "site": "http://www.cbgfcn.com",
+      "title": "诚邦智芯：半导体存储+生态环境双主业 3连板 向特定对象发行扩产 投资者关系 ir@cbgfcn.com",
+      "url": "http://www.cbgfcn.com",
+      "time": ""
+    },
+    {
+      "theme": "连板情绪·龙头股·短线风向标",
+      "company": "百傲化学 603360",
+      "kind": "company",
+      "source": "百傲化学官网",
+      "site": "http://www.biofc.com",
+      "title": "百傲化学：精细化工/医药中间体 连板化工线龙头 投资者关系 zqb@biofc.com",
+      "url": "http://www.biofc.com",
+      "time": ""
     }
   ]
 }
