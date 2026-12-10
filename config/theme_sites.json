@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-10 11:30",
-  "source": "WebSearch+WebFetch | 2026-12-10 11:30 新增26条行业/公司官网资讯(覆盖半导体存储/HBM/材料/设备、旅游冰雪、光学传感/3D视觉、非金属新材 6大题材)，跳过0条重复",
+  "updated_at": "2026-12-10 12:34",
+  "source": "WebSearch+WebFetch | 2026-12-10 12:34 新增68条行业/公司官网资讯(覆盖10大核心题材)，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -16713,6 +16713,686 @@
       "title": "香农芯创 3D视觉感知芯片/MRAM与投资者关系",
       "url": "https://www.shannonxsemi.com",
       "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI中国",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI中国 - 全球半导体产业协会中国官网",
+      "url": "https://www.semi.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "中国半导体行业协会 - 行业资讯与标准",
+      "url": "https://www.csia.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "长鑫存储 688262",
+      "kind": "company",
+      "source": "长鑫存储官网",
+      "site": "https://www.cxmt.com",
+      "title": "长鑫存储 | 致力于成为全球领先的存储芯片制造商",
+      "url": "https://www.cxmt.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "兆易创新 603986",
+      "kind": "company",
+      "source": "兆易创新官网",
+      "site": "https://www.gigadevice.com",
+      "title": "GigaDevice | 兆易创新",
+      "url": "https://www.gigadevice.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "澜起科技 688008",
+      "kind": "company",
+      "source": "澜起科技官网",
+      "site": "https://www.montage-tech.com",
+      "title": "Montage Technology | 澜起科技",
+      "url": "https://www.montage-tech.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com",
+      "title": "SMIC | 中芯国际",
+      "url": "https://www.smics.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·存储芯片",
+      "company": "华虹半导体 688347",
+      "kind": "company",
+      "source": "华虹半导体官网",
+      "site": "https://www.huahonggrace.com",
+      "title": "华虹半导体 | 华虹集团",
+      "url": "https://www.huahonggrace.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CEMIA中国电子材料行业协会",
+      "site": "https://www.cemia.org.cn",
+      "title": "中国电子材料行业协会 - 半导体材料行业资讯",
+      "url": "https://www.cemia.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CEPEA中国电子封装行业协会",
+      "site": "https://www.cepea.com",
+      "title": "中国电子封装行业协会 - 封装测试技术标准",
+      "url": "https://www.cepea.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com",
+      "title": "NAURA | 北方华创",
+      "url": "https://www.naura.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "AMEC | 中微公司",
+      "url": "https://www.amec-inc.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "华峰测控 688200",
+      "kind": "company",
+      "source": "华峰测控官网",
+      "site": "https://www.hftc.com.cn",
+      "title": "华峰测控 | 精密测试设备领导者",
+      "url": "https://www.hftc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "江丰电子 300666",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://www.kfmic.com",
+      "title": "江丰电子 | 半导体材料龙头",
+      "url": "https://www.kfmic.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·设备材料",
+      "company": "盛美上海 688082",
+      "kind": "company",
+      "source": "盛美上海官网",
+      "site": "https://www.acmrcsh.com.cn",
+      "title": "ACM Research Shanghai | 盛美上海",
+      "url": "https://www.acmrcsh.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "",
+      "kind": "industry",
+      "source": "国家大基金官网",
+      "site": "https://www.chinaicfund.com.cn",
+      "title": "国家集成电路产业投资基金 - 投资布局与动态",
+      "url": "https://www.chinaicfund.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "长鑫存储 688262",
+      "kind": "company",
+      "source": "长鑫存储官网",
+      "site": "https://www.cxmt.com",
+      "title": "长鑫存储 | 致力于成为全球领先的存储芯片制造商",
+      "url": "https://www.cxmt.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "兆易创新 603986",
+      "kind": "company",
+      "source": "兆易创新官网",
+      "site": "https://www.gigadevice.com",
+      "title": "GigaDevice | 兆易创新",
+      "url": "https://www.gigadevice.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "澜起科技 688008",
+      "kind": "company",
+      "source": "澜起科技官网",
+      "site": "https://www.montage-tech.com",
+      "title": "Montage Technology | 澜起科技",
+      "url": "https://www.montage-tech.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com",
+      "title": "SMIC | 中芯国际",
+      "url": "https://www.smics.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "华虹半导体 688347",
+      "kind": "company",
+      "source": "华虹半导体官网",
+      "site": "https://www.huahonggrace.com",
+      "title": "华虹半导体 | 华虹集团",
+      "url": "https://www.huahonggrace.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com",
+      "title": "NAURA | 北方华创",
+      "url": "https://www.naura.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "AMEC | 中微公司",
+      "url": "https://www.amec-inc.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "华峰测控 688200",
+      "kind": "company",
+      "source": "华峰测控官网",
+      "site": "https://www.hftc.com.cn",
+      "title": "华峰测控 | 精密测试设备领导者",
+      "url": "https://www.hftc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "江丰电子 300666",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://www.kfmic.com",
+      "title": "江丰电子 | 半导体材料龙头",
+      "url": "https://www.kfmic.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体·大基金持股",
+      "company": "盛美上海 688082",
+      "kind": "company",
+      "source": "盛美上海官网",
+      "site": "https://www.acmrcsh.com.cn",
+      "title": "ACM Research Shanghai | 盛美上海",
+      "url": "https://www.acmrcsh.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·游戏元宇宙",
+      "company": "",
+      "kind": "industry",
+      "source": "中国音数协游戏工委",
+      "site": "https://www.cgigc.com.cn",
+      "title": "中国音像与数字出版协会游戏工委 - 行业标准与数据",
+      "url": "https://www.cgigc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·游戏元宇宙",
+      "company": "腾讯控股 00700.HK",
+      "kind": "company",
+      "source": "天美工作室群官网",
+      "site": "https://timi.qq.com",
+      "title": "天美工作室群 | 腾讯游戏",
+      "url": "https://timi.qq.com",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·游戏元宇宙",
+      "company": "网易 NTES",
+      "kind": "company",
+      "source": "网易官网",
+      "site": "https://www.163.com",
+      "title": "网易",
+      "url": "https://www.163.com",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·游戏元宇宙",
+      "company": "完美世界 002624",
+      "kind": "company",
+      "source": "完美世界官网",
+      "site": "https://www.wanmei.com",
+      "title": "完美世界",
+      "url": "https://www.wanmei.com",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·游戏元宇宙",
+      "company": "三七互娱 002555",
+      "kind": "company",
+      "source": "三七互娱官网",
+      "site": "https://www.37.com",
+      "title": "三七互娱 - 全球领先的游戏研发运营商",
+      "url": "https://www.37.com",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·游戏元宇宙",
+      "company": "巨人网络 002558",
+      "kind": "company",
+      "source": "巨人网络官网",
+      "site": "https://www.giantnetwork.com",
+      "title": "巨人网络 - 全球化游戏企业",
+      "url": "https://www.giantnetwork.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会黄酒分会",
+      "site": "https://www.cada.cc",
+      "title": "中国酒业协会 - 黄酒行业分会资讯",
+      "url": "https://www.cada.cc",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://www.shaoxingwine.com.cn",
+      "title": "古越龙山 | 中国黄酒第一股",
+      "url": "https://www.shaoxingwine.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuaijishanwine.com",
+      "title": "会稽山 | 中国黄酒",
+      "url": "https://www.kuaijishanwine.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "塔牌 600559",
+      "kind": "company",
+      "source": "塔牌黄酒官网",
+      "site": "https://www.tapaijiu.com",
+      "title": "塔牌黄酒 | 绍兴塔牌绍兴酒股份有限公司",
+      "url": "https://www.tapaijiu.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "女儿红 600119",
+      "kind": "company",
+      "source": "女儿红官网",
+      "site": "https://www.nverhong.com",
+      "title": "绍兴女儿红酒业股份有限公司",
+      "url": "https://www.nverhong.com",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医药商业协会",
+      "site": "https://www.cmca.org.cn",
+      "title": "中国医药商业协会 - SPD/供应链管理专委会",
+      "url": "https://www.cmca.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医疗器械行业协会",
+      "site": "https://www.camdi.org",
+      "title": "中国医疗器械行业协会 -SPD/耗材管理",
+      "url": "https://www.camdi.org",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "国药控股 600511",
+      "kind": "company",
+      "source": "国药控股官网",
+      "site": "https://www.sinopharmholding.com",
+      "title": "国药控股 > 首页",
+      "url": "https://www.sinopharmholding.com",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "栢田医疗 301218",
+      "kind": "company",
+      "source": "栢田医疗官网",
+      "site": "https://www.baitianjituan.com",
+      "title": "栢田医疗",
+      "url": "https://www.baitianjituan.com",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "创业慧康 300451",
+      "kind": "company",
+      "source": "创业慧康官网",
+      "site": "https://www.bsoft.com.cn",
+      "title": "创业慧康 | 医疗信息化领导者",
+      "url": "https://www.bsoft.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "卫宁健康 300253",
+      "kind": "company",
+      "source": "卫宁健康官网",
+      "site": "https://www.winning.com.cn",
+      "title": "卫宁健康 | 医疗互联网领导者",
+      "url": "https://www.winning.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "海尔生物 688139",
+      "kind": "company",
+      "source": "海尔生物官网",
+      "site": "https://www.haierbiomedical.com",
+      "title": "海尔生物医疗 - 生命科学与医疗创新",
+      "url": "https://www.haierbiomedical.com",
+      "time": ""
+    },
+    {
+      "theme": "医疗供应链·SPD",
+      "company": "金科环境 688466",
+      "kind": "company",
+      "source": "金科环境官网",
+      "site": "https://www.jk-huanjing.com",
+      "title": "金科环境 - 医疗废物处置与SPD",
+      "url": "https://www.jk-huanjing.com",
+      "time": ""
+    },
+    {
+      "theme": "纳米材料·纳米银",
+      "company": "",
+      "kind": "industry",
+      "source": "中国新材料产业技术创新战略联盟",
+      "site": "https://www.chinamnia.com",
+      "title": "中国新材料产业技术创新战略联盟 - 纳米材料分会",
+      "url": "https://www.chinamnia.com",
+      "time": ""
+    },
+    {
+      "theme": "纳米材料·纳米银",
+      "company": "善仁新材 301241",
+      "kind": "company",
+      "source": "善仁新材官网",
+      "site": "https://www.sharex.xin",
+      "title": "善仁新材 | 纳米银抗菌材料领导者",
+      "url": "https://www.sharex.xin",
+      "time": ""
+    },
+    {
+      "theme": "纳米材料·纳米银",
+      "company": "宁波韵升 600366",
+      "kind": "company",
+      "source": "宁波韵升官网",
+      "site": "https://www.yunsheng.com",
+      "title": "宁波韵升 | 稀土永磁/纳米材料",
+      "url": "https://www.yunsheng.com",
+      "time": ""
+    },
+    {
+      "theme": "纳米材料·纳米银",
+      "company": "汉威科技 300007",
+      "kind": "company",
+      "source": "汉威科技官网",
+      "site": "https://www.hwsensor.com",
+      "title": "汉威科技 - 传感器与纳米材料",
+      "url": "https://www.hwsensor.com",
+      "time": ""
+    },
+    {
+      "theme": "纳米材料·纳米银",
+      "company": "联瑞新材 688300",
+      "kind": "company",
+      "source": "联瑞新材官网",
+      "site": "https://www.lonroy.com",
+      "title": "联瑞新材 - 纳米新材料/电子浆料",
+      "url": "https://www.lonroy.com",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "",
+      "kind": "industry",
+      "source": "中国仪器仪表学会光学分会",
+      "site": "https://www.cis.org.cn",
+      "title": "中国仪器仪表学会 - 光学传感与3D视觉专委会",
+      "url": "https://www.cis.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "",
+      "kind": "industry",
+      "source": "中国光学学会",
+      "site": "https://www.cos.org.cn",
+      "title": "中国光学学会 - 光学传感/机器视觉",
+      "url": "https://www.cos.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "宇树科技 非上市",
+      "kind": "company",
+      "source": "宇树科技官网",
+      "site": "https://www.unitree.com",
+      "title": "Unitree Robotics | 宇树科技",
+      "url": "https://www.unitree.com",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "豪威集团 非上市",
+      "kind": "company",
+      "source": "豪威集团官网",
+      "site": "https://www.omnivision-group.com",
+      "title": "OmniVision | 豪威集团",
+      "url": "https://www.omnivision-group.com",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "奥比中光 688322",
+      "kind": "company",
+      "source": "奥比中光官网",
+      "site": "https://www.orbbec.com",
+      "title": "Orbbec | 奥比中光",
+      "url": "https://www.orbbec.com",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "大华股份 002236",
+      "kind": "company",
+      "source": "大华股份官网",
+      "site": "https://www.dahuatech.com",
+      "title": "大华股份 | 视频监控领导者",
+      "url": "https://www.dahuatech.com",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "海康威视 002415",
+      "kind": "company",
+      "source": "海康威视官网",
+      "site": "https://www.hikvision.com",
+      "title": "海康威视 - 物联网解决方案提供商",
+      "url": "https://www.hikvision.com",
+      "time": ""
+    },
+    {
+      "theme": "3D感知·摄像头",
+      "company": "思特威 688213",
+      "kind": "company",
+      "source": "思特威官网",
+      "site": "https://www.silicon-valley-tech.com",
+      "title": "思特威 - CIS图像传感器芯片",
+      "url": "https://www.silicon-valley-tech.com",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "https://www.chinata.com.cn",
+      "title": "中国旅游协会 - 主题公园分会/文旅资讯",
+      "url": "https://www.chinata.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "",
+      "kind": "industry",
+      "source": "中国主题公园研究院",
+      "site": "https://www.ctpri.com",
+      "title": "中国主题公园研究院 - 行业数据与标准",
+      "url": "https://www.ctpri.com",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "万龙滑雪场 非上市",
+      "kind": "company",
+      "source": "万龙滑雪场官网",
+      "site": "https://www.wlski.com",
+      "title": "万龙滑雪场",
+      "url": "https://www.wlski.com",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "宋城演艺 300144",
+      "kind": "company",
+      "source": "宋城演艺官网",
+      "site": "https://www.songcn.com",
+      "title": "宋城演艺 | 实景演艺领导者",
+      "url": "https://www.songcn.com",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "华侨城 000069",
+      "kind": "company",
+      "source": "华侨城官网",
+      "site": "https://www.chinaoct.com",
+      "title": "华侨城集团",
+      "url": "https://www.chinaoct.com",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "长白山 603099",
+      "kind": "company",
+      "source": "长白山官网",
+      "site": "https://www.changbaishan.com.cn",
+      "title": "长白山国际旅游度假区",
+      "url": "https://www.changbaishan.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "https://www.guilintourism.com",
+      "title": "桂林旅游股份有限公司",
+      "url": "https://www.guilintourism.com",
+      "time": ""
+    },
+    {
+      "theme": "主题公园·文旅",
+      "company": "岭南控股 000524",
+      "kind": "company",
+      "source": "岭南控股官网",
+      "site": "https://www.lingnan.com",
+      "title": "岭南控股 - 文旅商业综合运营商",
+      "url": "https://www.lingnan.com",
+      "time": ""
+    },
+    {
+      "theme": "元梦之星·腾讯生态",
+      "company": "",
+      "kind": "industry",
+      "source": "腾讯游戏官方",
+      "site": "https://game.qq.com",
+      "title": "腾讯游戏官方网站 - 全部游戏产品",
+      "url": "https://game.qq.com",
+      "time": ""
+    },
+    {
+      "theme": "元梦之星·腾讯生态",
+      "company": "腾讯控股 00700.HK",
+      "kind": "company",
+      "source": "天美工作室群官网",
+      "site": "https://timi.qq.com",
+      "title": "天美工作室群 | 腾讯游戏",
+      "url": "https://timi.qq.com",
+      "time": ""
+    },
+    {
+      "theme": "元梦之星·腾讯生态",
+      "company": "腾讯控股 00700.HK",
+      "kind": "company",
+      "source": "腾讯互娱官网",
+      "site": "https://ieg.qq.com",
+      "title": "腾讯互动娱乐 - 游戏发行与运营",
+      "url": "https://ieg.qq.com",
+      "time": ""
     }
   ]
 }

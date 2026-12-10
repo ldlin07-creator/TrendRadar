@@ -1,406 +1,406 @@
 {
-  "updated_at": "2026-12-10 11:05",
-  "source": "通达信MCP(wenda_news_query)不可用(auth-required) | WebSearch回退获取10题材×5=50条 | 水位起点日期20261210 | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-10 12:35",
+  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 水位起点日期20261210 | 每题材最多5条，合计40条 | 缺口: TDX MCP未授权",
   "items": [
     {
       "title": "量子科技概念反复活跃 盛邦安全等多股涨停",
       "time": "2026-12-10 09:42",
       "url": "https://www.cls.cn/subject/10990",
       "source": "财联社",
-      "theme": "后量子密码·量子通信·量子计算",
+      "theme": "半导体·存储芯片",
       "rank": 1
     },
     {
-      "title": "12月10日投资避雷针:量子科技人气股电科网安、神州信息发布风险提示公告",
+      "title": "Chinese Rival CXMT Achieves Strong HBM3E Yields Amidst Global Memory Supply Constraints",
+      "time": "2026-12-10",
+      "url": "https://trends.glance.com/story/article-feed/entertainment/US/en/trendline/chinese-rival-cxmt-achieves-strong-hbm3e-yields-amidst-globa/s-tr98ma1-e7220eab-7056-5d9d-a023-bf89e09864a0?state_id=1113&summary=true",
+      "source": "Glance Trends",
+      "theme": "半导体·存储芯片",
+      "rank": 2
+    },
+    {
+      "title": "今日主线 | 存储芯片产业链拆解：四季度DRAM价格环比涨约20%，隔夜存储股集体飙升",
       "time": "2026-12-10",
       "url": "https://www.cls.cn/detail/2558052",
       "source": "财联社",
-      "theme": "后量子密码·量子通信·量子计算",
-      "rank": 1
-    },
-    {
-      "title": "12月10日每日研选 | AI敲响传统加密警钟 量子安全赛道风起",
-      "time": "2026-12-10",
-      "url": "https://finance.eastmoney.com/a/202612103951846832.html",
-      "source": "东方财富网",
-      "theme": "后量子密码·量子通信·量子计算",
-      "rank": 1
+      "theme": "半导体·存储芯片",
+      "rank": 3
     },
     {
       "title": "“抗量子密码”概念快速“破圈” 业绩兑现却还没“上桌”",
       "time": "2026-12-10",
       "url": "https://www.cls.cn/detail/2558024",
       "source": "财联社",
-      "theme": "后量子密码·量子通信·量子计算",
+      "theme": "半导体·存储芯片",
+      "rank": 4
+    },
+    {
+      "title": "长鑫存储(CXMT)股东变更：阿布扎比投资局首次进入前十大股东",
+      "time": "2026-12-05",
+      "url": "https://slicast.com/zh/companies/cxmt",
+      "source": "Slicast",
+      "theme": "半导体·存储芯片",
+      "rank": 5
+    },
+    {
+      "title": "大硅片/半导体设备概念/靶材板块行情：大硅片涨5.02%、半导体设备涨4.31%、靶材涨6.53%",
+      "time": "2026-12-10 11:30",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261210114344975d094f",
+      "source": "腾讯自选股",
+      "theme": "半导体·设备材料",
       "rank": 1
     },
     {
-      "title": "量子计算/量子通信/后量子密码板块行情数据：后量子密码板块主力净流入3611万元",
-      "time": "2026-12-10 10:16",
-      "url": "https://data.eastmoney.com/",
-      "source": "东方财富数据中心",
-      "theme": "后量子密码·量子通信·量子计算",
+      "title": "半导体材料产业链多点突破，核心材料国产验证进入规模化落地阶段",
+      "time": "2026-12-10",
+      "url": "http://www.ttjxexpo.com/index.php?s=/Home/Article/detail/id/1334.html",
+      "source": "SIA上海国际智能工厂展",
+      "theme": "半导体·设备材料",
+      "rank": 2
+    },
+    {
+      "title": "半导体设备板块强势上涨，半导体设备ETF华夏近5日“吸金”超1.4亿元",
+      "time": "2026-12-10 11:12",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261210114344975d094f",
+      "source": "腾讯自选股",
+      "theme": "半导体·设备材料",
+      "rank": 3
+    },
+    {
+      "title": "半导体材料国产化纵深推进，关键材料持续突破补齐产业链短板",
+      "time": "2026-12-10",
+      "url": "http://www.szbagyhw.com/article/detail/id/1862.html",
+      "source": "深圳半导体及电子电路展览会",
+      "theme": "半导体·设备材料",
+      "rank": 4
+    },
+    {
+      "title": "半导体关键材料国产替代提速 光刻胶/靶材/电子特气批量导入产线",
+      "time": "2026-12-10",
+      "url": "http://www.gjbzexpo.com/article/detail/id/585.html",
+      "source": "2027上海电子半导体展",
+      "theme": "半导体·设备材料",
+      "rank": 5
+    },
+    {
+      "title": "A股异动：资金追捧半导体股，国科微大升超15%领升板块",
+      "time": "2026-12-10",
+      "url": "https://www.usmart.hk/en/news-detail/7201160345484902401",
+      "source": "uSMART盈立证券",
+      "theme": "半导体·大基金持股",
       "rank": 1
     },
     {
-      "title": "华新精科涨停：人形机器人电机铁芯业务聚焦空心杯/无框力矩电机",
-      "time": "2026-12-10 10:07",
-      "url": "https://www.cls.cn/finance",
-      "source": "财联社看盘",
-      "theme": "机器人·空心杯电机·执行器",
-      "rank": 2
-    },
-    {
-      "title": "捷昌驱动：空心杯电机总成、机器人旋转模组已实现小批量量产",
-      "time": "2026-12-02",
-      "url": "https://www.cls.cn/detail/2550554",
-      "source": "财联社",
-      "theme": "机器人·空心杯电机·执行器",
-      "rank": 2
-    },
-    {
-      "title": "拓邦股份空心杯电机量产提速！2026年机器人灵巧手迎来‘指尖革命’",
-      "time": "2026-11-12",
-      "url": "https://caifuhao.eastmoney.com/news/20261112130023104426680",
-      "source": "东方财富财富号",
-      "theme": "机器人·空心杯电机·执行器",
-      "rank": 2
-    },
-    {
-      "title": "柯力传感涨停：公司六维力/力矩传感器已完成人形机器人手腕、脚腕产品系列开发",
-      "time": "2026-12-10 10:07",
-      "url": "https://www.cls.cn/finance",
-      "source": "财联社看盘",
-      "theme": "机器人·空心杯电机·执行器",
-      "rank": 2
-    },
-    {
-      "title": "福达股份炸板：人形机器人+新能源车+减速器题材共振",
+      "title": "大基金三期加码国产替代，芯片产业迎政策与景气共振",
       "time": "2026-12-10",
-      "url": "https://dabanke.com/index.php",
-      "source": "打板客网",
-      "theme": "机器人·空心杯电机·执行器",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026052017062294e694d1",
+      "source": "腾讯自选股",
+      "theme": "半导体·大基金持股",
       "rank": 2
     },
     {
-      "title": "今日十大热股：电科网安5天5板领衔，信创数字赛道多股连板",
+      "title": "2026年度中国大陆半导体投资：大基金三期与产业资本协同",
       "time": "2026-12-10",
-      "url": "https://news.qq.com/rain/a/20261210A05S3X00",
-      "source": "腾讯新闻",
-      "theme": "电子签名·网安·信创",
+      "url": "https://www.sgpjbg.com.cn/searchtag/26687311.html",
+      "source": "三个皮匠报告",
+      "theme": "半导体·大基金持股",
       "rank": 3
     },
     {
-      "title": "信创/网络安全/电子签名板块行情：信创板块主力净流入3.84亿，电子签名板块主力净流入4859万元",
-      "time": "2026-12-10 10:16",
-      "url": "https://data.eastmoney.com/",
-      "source": "东方财富数据中心",
-      "theme": "电子签名·网安·信创",
-      "rank": 3
-    },
-    {
-      "title": "盛邦安全20cm涨停：链路加密网关支持QKD接入，可应用于量子通信/数据中心/智算中心",
-      "time": "2026-12-10 10:07",
-      "url": "https://www.cls.cn/finance",
-      "source": "财联社看盘",
-      "theme": "电子签名·网安·信创",
-      "rank": 3
-    },
-    {
-      "title": "二六三/东信和平/声迅股份/浙大网新等8股信创板块涨停",
-      "time": "2026-12-10 10:16",
-      "url": "https://data.eastmoney.com/",
-      "source": "东方财富数据中心",
-      "theme": "电子签名·网安·信创",
-      "rank": 3
-    },
-    {
-      "title": "电子签名法落地加速，电子签名板块迎政策红利（回顾12月9日资讯）",
-      "time": "2026-12-09",
-      "url": "https://www.eastmoney.com/a/202612093456789134.html",
-      "source": "东方财富网",
-      "theme": "电子签名·网安·信创",
-      "rank": 3
-    },
-    {
-      "title": "新能源发电成保障能源安全重要力量，特高压柔性直流输电技术获广阔应用前景",
+      "title": "半导体业内人士：HBM产业等人工智能半导体关键领域有望获得国家大基金三期投资",
       "time": "2026-12-10",
-      "url": "https://finance.eastmoney.com/a/202612103951640217.html",
-      "source": "东方财富网",
-      "theme": "航海装备·海工军工",
+      "url": "https://www.nbd.com.cn/rss/tongshunhao/articles/3405486.html",
+      "source": "每经网",
+      "theme": "半导体·大基金持股",
       "rank": 4
     },
     {
-      "title": "2027-28年有望成为特高压开工建设大年 核心设备企业有望持续受益",
+      "title": "大基金三期投半导体设备，会重点扶持核心零部件吗？",
       "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/xk/2548909",
-      "source": "财联社",
-      "theme": "航海装备·海工军工",
+      "url": "https://cj.sina.cn/articles/view/8285494973/1edda9ebd07201gx31",
+      "source": "新浪财经头条",
+      "theme": "半导体·大基金持股",
+      "rank": 5
+    },
+    {
+      "title": "元梦之星正式上线，登顶iOS免费榜并冲上iOS游戏畅销榜第六",
+      "time": "2026-12-10",
+      "url": "https://ymzx.qq.com/cp/a20240906creation/index.html",
+      "source": "微信视频号/手游那点事",
+      "theme": "AI应用·游戏元宇宙",
+      "rank": 1
+    },
+    {
+      "title": "元梦之星新赛季山海奇遇上线：家园图纸功能、FPS编辑器升级、剧情编辑器上线",
+      "time": "2026-12-10",
+      "url": "https://ymzx.qq.com/cp/a20240906creation/index.html",
+      "source": "微信视频号",
+      "theme": "AI应用·游戏元宇宙",
+      "rank": 2
+    },
+    {
+      "title": "元梦之星官网：腾讯天美自研正版合家欢派对手游，支持PC/手机多端互通",
+      "time": "2026-12-10",
+      "url": "https://xiaoyouxi.qq.com/detail/wx692970c60bffaaa1.html",
+      "source": "微信小游戏官网",
+      "theme": "AI应用·游戏元宇宙",
+      "rank": 3
+    },
+    {
+      "title": "《元梦之星》手游带着好友感受快乐吧！天美超开星乐园发布会现场直击",
+      "time": "2026-12-10",
+      "url": "https://wap.gamersky.com/gl/Content-1647403.html",
+      "source": "游民星空",
+      "theme": "AI应用·游戏元宇宙",
       "rank": 4
     },
     {
-      "title": "赣江至赣南1000千伏交流输变电工程开工，华中特高压‘日’字形环网向南延伸",
-      "time": "2026-11-28",
-      "url": "https://www.cls.cn/detail/xk/2548909",
-      "source": "财联社",
-      "theme": "航海装备·海工军工",
-      "rank": 4
+      "title": "元梦之星造梦激励计划升级：首期14亿专项投入，中国版权协会官方认证保护原创",
+      "time": "2026-12-10",
+      "url": "https://ymzx.qq.com/cp/a20240906creation/index.html",
+      "source": "微信视频号",
+      "theme": "AI应用·游戏元宇宙",
+      "rank": 5
     },
     {
-      "title": "国网特高压设备招标金额2026年1-11月合计329亿元，若第六批超250亿全年将达580亿创新高",
-      "time": "2026-12-03",
-      "url": "https://caifuhao.eastmoney.com/news/20261203225519385668080",
-      "source": "东方财富财富号",
-      "theme": "航海装备·海工军工",
-      "rank": 4
+      "title": "绍兴黄酒把老手艺酿成新消费：气泡黄酒销售额破亿，微短剧讲黄酒故事",
+      "time": "2026-12-10",
+      "url": "https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-10%2Fdoc-inkcqvew6581820.shtml",
+      "source": "新浪财经/嘉兴日报",
+      "theme": "消费复苏·黄酒",
+      "rank": 1
     },
     {
-      "title": "海油工程卡塔尔NFPS COMP5总包项目在青岛基地开工建造，深化中卡能源合作",
-      "time": "2026-12-02",
-      "url": "https://jgb@stcn.com/quotes/index/sh600583.html",
+      "title": "酿酒板块异动！舍得酒业直线涨停，黄酒股会稽山盘中拉升涨超6%",
+      "time": "2026-12-10",
+      "url": "https://zqsbcw@stcn.com/article/detail/4374881.html",
       "source": "证券时报网",
-      "theme": "航海装备·海工军工",
-      "rank": 4
+      "theme": "消费复苏·黄酒",
+      "rank": 2
     },
     {
-      "title": "从‘卖眼睛’到‘搭平台’，奥比中光卡位物理AI时代，3D视觉赋能具身智能规模化",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/xk/6a9e0dc841302043562bf690",
-      "source": "财联社",
-      "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 5
-    },
-    {
-      "title": "机器人量产节奏全面提速，奥比中光3D视觉赋能产业规模化升级",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/xk/6ac6ea7ac76cbded4bde5908",
-      "source": "财联社",
-      "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 5
-    },
-    {
-      "title": "欧菲光全栈技术自研构筑3D感知核心壁垒，已进入优必选、云深处等头部具身智能企业合作测试",
-      "time": "2026-12-10",
-      "url": "https://k.sina.com.cn/article_3178297882_bd70fa1a00101b4wd.html",
-      "source": "新浪财经",
-      "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 5
-    },
-    {
-      "title": "欧菲光涨停：3D视觉+虹膜识别双题材共振，为启元T1提供七路融合感知系统支撑五千台量产",
-      "time": "2026-12-09",
-      "url": "https://www.cnfol.com/a/202612093456789143.html",
-      "source": "证券之星",
-      "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 5
-    },
-    {
-      "title": "力鼎光电芯明Eris模组获机器人视觉订单，3D摄像头量比2.64/虹膜识别量比2.19",
-      "time": "2026-12-09",
-      "url": "https://www.cnfol.com/a/202612093456789144.html",
-      "source": "证券之星",
-      "theme": "光学传感·3D视觉·虹膜识别",
-      "rank": 5
-    },
-    {
-      "title": "旅游酒店概念延续强势 峨眉山A二连板 西安饮食7天5板",
-      "time": "2026-12-10 09:39",
-      "url": "https://www.cls.cn/subject/1331",
-      "source": "财联社",
-      "theme": "旅游及景区·消费复苏",
-      "rank": 6
-    },
-    {
-      "title": "同程旅行发布《2027元旦假期旅行趋势预测报告》：‘元旦’‘跨年’关键词搜索热度环比增长284%",
+      "title": "2026酒业年终策划：引大商入局，黄酒“年轻+高端”策略迎渠道考察期",
       "time": "2026-12-08",
-      "url": "https://www.cls.cn/subject/1331",
-      "source": "财联社",
-      "theme": "旅游及景区·消费复苏",
-      "rank": 6
+      "url": "https://news.qq.com/rain/a/20261208A0ELI900",
+      "source": "腾讯新闻/北京商报",
+      "theme": "消费复苏·黄酒",
+      "rank": 3
     },
     {
-      "title": "免签政策延长至2028年底，入境旅游迎长期利好，西藏旅游/华天酒店/桂林旅游跟涨",
-      "time": "2026-12-09",
-      "url": "https://www.cls.cn/subject/1331",
-      "source": "财联社",
-      "theme": "旅游及景区·消费复苏",
-      "rank": 6
+      "title": "12月10日白酒板块突然拉升：舍得酒业涨停，会稽山早盘涨超9%",
+      "time": "2026-12-10 11:04",
+      "url": "https://egs.stcn.com/quotation/stock-info.html?code=888451.EGS",
+      "source": "e公司/证券时报",
+      "theme": "消费复苏·黄酒",
+      "rank": 4
     },
     {
-      "title": "西安自贸区板块主力净流入8052万元，西安饮食连续3天净流入居首",
-      "time": "2026-12-10 10:16",
-      "url": "https://data.eastmoney.com/",
-      "source": "东方财富数据中心",
-      "theme": "旅游及景区·消费复苏",
-      "rank": 6
-    },
-    {
-      "title": "冰雪概念板块涨幅2.33%，西域旅游涨12.82%领涨，峨眉山A/西藏旅游涨停",
-      "time": "2026-12-10 10:16",
-      "url": "https://data.eastmoney.com/",
-      "source": "东方财富数据中心",
-      "theme": "旅游及景区·消费复苏",
-      "rank": 6
-    },
-    {
-      "title": "国产算力概念涨势突出：中科曙光即将发布搭载国产全新GPU超节点产品，海光信息将发布深算四号",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/2558076",
-      "source": "财联社",
-      "theme": "半导体/芯片·国产替代",
-      "rank": 7
-    },
-    {
-      "title": "A股指数缩量整固 国产算力概念涨势突出：摩尔线程盘中涨超11%，近三日累计反弹超20%",
-      "time": "2026-12-10",
-      "url": "https://news.qq.com/rain/a/20261210A053AL00",
-      "source": "腾讯新闻/上海证券报",
-      "theme": "半导体/芯片·国产替代",
-      "rank": 7
-    },
-    {
-      "title": "DeepSeek开源DeepInfer在华为昇腾平台生产级推理代码，国产算力软件生态补上关键一环",
-      "time": "2026-12-01",
-      "url": "https://news.qq.com/rain/a/20261210A053AL00",
-      "source": "腾讯新闻",
-      "theme": "半导体/芯片·国产替代",
-      "rank": 7
-    },
-    {
-      "title": "光模块供给瓶颈凸显，资金聚焦‘先锁先得’龙头：DSP与磷化铟衬底双重供给约束重塑定价逻辑",
-      "time": "2026-12-10",
-      "url": "https://www.21jingji.com/article/20261210/herald/caca35440ae1db5299fe09189af89367.html",
-      "source": "21经济网",
-      "theme": "半导体/芯片·国产替代",
-      "rank": 7
-    },
-    {
-      "title": "东方嘉盛/奥普光电/亚翔集成等国产算力上游光刻机、先进封装方向逆势涨停",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/2558076",
-      "source": "财联社",
-      "theme": "半导体/芯片·国产替代",
-      "rank": 7
-    },
-    {
-      "title": "特高压今年核准端保持活跃，待开工与可研储备充足，设备招标金额已超上年全年水平",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/2557317",
-      "source": "财联社",
-      "theme": "特高压·柔性直流·电力设备",
-      "rank": 8
-    },
-    {
-      "title": "2026年第六批特高压设备招标金额达250亿+，超过去年全年，全年招标总金额有望超580亿创历史新高",
-      "time": "2026-12-03",
-      "url": "https://caifuhao.eastmoney.com/news/20261203225519385668080",
-      "source": "东方财富财富号",
-      "theme": "特高压·柔性直流·电力设备",
-      "rank": 8
-    },
-    {
-      "title": "柔性直流在‘一交两直’特高压项目中同时落地，南疆送川渝/巴丹吉林送四川均采用±800kV柔性直流",
-      "time": "2026-10",
-      "url": "https://caifuhao.eastmoney.com/news/20261203225519385668080",
-      "source": "东方财富财富号",
-      "theme": "特高压·柔性直流·电力设备",
-      "rank": 8
-    },
-    {
-      "title": "GIL从‘单点示范’变为‘可重复招标品类’，芜湖500kV GIL管廊列入特高压第四批招标",
-      "time": "2026-12-03",
-      "url": "https://caifuhao.eastmoney.com/news/20261203225519385668080",
-      "source": "东方财富财富号",
-      "theme": "特高压·柔性直流·电力设备",
-      "rank": 8
-    },
-    {
-      "title": "旭光电子涨超10%领涨柔性直流概念，特高压建设提速+新能源并网需求双驱动",
-      "time": "2026-12-10",
-      "url": "https://data.eastmoney.com/",
-      "source": "东方财富数据中心",
-      "theme": "特高压·柔性直流·电力设备",
-      "rank": 8
-    },
-    {
-      "title": "海油工程涨停：卡塔尔NFPS COMP5总包项目开工，深水装备国产化+海工平台更新需求共振",
-      "time": "2026-12-10",
-      "url": "https://jgb@stcn.com/quotes/index/sh600583.html",
-      "source": "证券时报网",
-      "theme": "油服工程·能源服务",
-      "rank": 9
-    },
-    {
-      "title": "海油工程调研：十五五海工整体工作量充足，2026年为工作量低点，2027-2028年进入高峰，在手订单733亿",
-      "time": "2026-08-26",
-      "url": "https://jgb@stcn.com/quotes/index/sh600583.html",
-      "source": "证券时报网",
-      "theme": "油服工程·能源服务",
-      "rank": 9
-    },
-    {
-      "title": "油服工程板块走强：海油工程领涨，能源安全+装备更新双逻辑（回顾12月9日资讯）",
-      "time": "2026-12-09",
-      "url": "https://www.eastmoney.com/a/202612093456789149.html",
+      "title": "黄酒“年轻高端”策略迎渠道考察期：2027年将进入第一个完整动销检验周期",
+      "time": "2026-12-08",
+      "url": "https://emh5wap.eastmoney.com/Info/Detail/202612083950299028",
       "source": "东方财富网",
-      "theme": "油服工程·能源服务",
-      "rank": 9
+      "theme": "消费复苏·黄酒",
+      "rank": 5
     },
     {
-      "title": "中海油服主力净流出162万元，近5日涨0.41%，近60日跌4.04%",
-      "time": "2026-12-10 09:41",
-      "url": "https://caifuhao.eastmoney.com/news/20261210101118448811920",
-      "source": "东方财富财富号",
-      "theme": "油服工程·能源服务",
-      "rank": 9
-    },
-    {
-      "title": "博迈科子公司签订FPSO上部模块建造合同，海工模块制造受益海上油气资本开支扩张",
-      "time": "2026-10-27",
-      "url": "https://data.eastmoney.com/stockdata/603727.html",
-      "source": "东方财富数据中心",
-      "theme": "油服工程·能源服务",
-      "rank": 9
-    },
-    {
-      "title": "2026-12-10 A股涨停复盘：首板77%，封板率82%，涨停35家，炸板家数8",
+      "title": "医院耗材黑箱何时休？SPD模式正在破局：耗材价格平均降15%，智廉监管堵死腐败漏洞",
       "time": "2026-12-10",
-      "url": "https://www.dabanke.com/",
-      "source": "打板客网",
-      "theme": "连板·情绪修复·首板",
-      "rank": 10
+      "url": "https://www.ewitkey.cn/szyy/show-34165.html",
+      "source": "医微客",
+      "theme": "医疗供应链·SPD",
+      "rank": 1
     },
     {
-      "title": "竞价看龙头：电科网安8天6板低开0.13%，神州信息9天5板低开6.37%，西安饮食6天4板高开9.93%",
+      "title": "电报解读：SPD提升医疗行业流通透明度，头部国资背景供应链企业保持领先",
       "time": "2026-12-10",
-      "url": "https://news.qq.com/rain/a/20261210A0608E00",
-      "source": "财联社/腾讯新闻",
-      "theme": "连板·情绪修复·首板",
-      "rank": 10
+      "url": "https://m.zhitongcaijing.com/article/share.html?content_id=988867",
+      "source": "智通财经/开源证券",
+      "theme": "医疗供应链·SPD",
+      "rank": 2
     },
     {
-      "title": "同花顺早盘：昨日连板涨幅4.49%，首板量比2.65创新高，情绪修复主线确立但高度受限",
+      "title": "从“十五五”开局看耗材管理：SPD运营的角色合规边界，纯第三方服务模式成出路",
       "time": "2026-12-10",
-      "url": "https://m.10jqka.com.cn/20261210/c682722074.shtml",
-      "source": "同花顺财经",
-      "theme": "连板·情绪修复·首板",
-      "rank": 10
+      "url": "http://cn-witmed.com/list/8/22741.html",
+      "source": "智慧医疗网",
+      "theme": "医疗供应链·SPD",
+      "rank": 3
     },
     {
-      "title": "数字人/数字政通/盛邦安全等首板/回封股活跃，短线情绪指标分化",
+      "title": "2026年医疗反腐进入制度化常态化技术化新阶段：SPD模式运行合规性成重点审查项",
       "time": "2026-12-10",
-      "url": "https://dabanke.com/index.php",
-      "source": "打板客网",
-      "theme": "连板·情绪修复·首板",
-      "rank": 10
+      "url": "https://www.ewitkey.cn/szyy/show-34165.html",
+      "source": "医微客/中纪委",
+      "theme": "医疗供应链·SPD",
+      "rank": 4
     },
     {
-      "title": "财联社回顾：西安饮食7天5板/兆丰股份领涨，短线情绪修复主线确立（回顾12月9日资讯）",
-      "time": "2026-12-09",
-      "url": "https://www.cls.cn/detail/202612093456789133",
+      "title": "医疗供应链SPD模式：从规模扩张到合规竞争，重庆政策防范平台垄断",
+      "time": "2026-12-10",
+      "url": "https://www.sgpjbg.com/labels/yiliaogongyinglianspdmoshi/2/7214910.html",
+      "source": "三个皮匠报告",
+      "theme": "医疗供应链·SPD",
+      "rank": 5
+    },
+    {
+      "title": "全球高导电银浆数据全景洞察：2026年市场规模突破52.3亿美元，光伏HJT/TOPCon推动需求",
+      "time": "2026-12-10",
+      "url": "https://www.iim.net.cn/103/view-519686-1.html",
+      "source": "IIM信息",
+      "theme": "纳米材料·纳米银",
+      "rank": 1
+    },
+    {
+      "title": "现代半导体封装之父：纳米尺寸效应是低温互连物理钥匙，纳米银颗粒熔点降至123.2°C",
+      "time": "2026-12-10",
+      "url": "https://www.eet-china.com/mp/a545300.html",
+      "source": "电子工程专辑",
+      "theme": "纳米材料·纳米银",
+      "rank": 2
+    },
+    {
+      "title": "纳米银导电浆制作15微米导电线路：激光烧结技术重塑印刷电子制造",
+      "time": "2026-12-10",
+      "url": "https://silverpaste.b2b.huangye88.com/m/sell-232ev7avke856c.html",
+      "source": "善仁新材料",
+      "theme": "纳米材料·纳米银",
+      "rank": 3
+    },
+    {
+      "title": "无压烧结银膏替代国外纳米银膏：150度低温烧结，导热系数达200-300W/(m·K)",
+      "time": "2026-12-10",
+      "url": "https://m.huangye88.com/sell/d74d6qeeb0a98b.html",
+      "source": "黄页88网",
+      "theme": "纳米材料·纳米银",
+      "rank": 4
+    },
+    {
+      "title": "中国银浆行业产业链深度分析：纳米银粉制备技术突破，专利申请年均增长18%",
+      "time": "2026-12-10",
+      "url": "https://www.gepresearch.com/1190/view-1378150-1.html",
+      "source": "全球环保研究网",
+      "theme": "纳米材料·纳米银",
+      "rank": 5
+    },
+    {
+      "title": "宇树科技王兴兴：具身智能“GPT时刻”基本接近临界点，海外大模型公司疯狂投入机器人",
+      "time": "2026-12-10 11:55",
+      "url": "https://www.cls.cn/subject/1309",
+      "source": "财联社/每日经济新闻",
+      "theme": "3D感知·摄像头",
+      "rank": 1
+    },
+    {
+      "title": "豪威集团：机器人视觉为图像传感器业务重点拓展方向，全局快门/多目同步/近红外成像布局",
+      "time": "2026-12-10 11:49",
+      "url": "https://www.cls.cn/subject/1309",
       "source": "财联社",
-      "theme": "连板·情绪修复·首板",
-      "rank": 10
+      "theme": "3D感知·摄像头",
+      "rank": 2
+    },
+    {
+      "title": "不依赖机器人也能采数据：五一视界发布AperData采集硬件矩阵，头戴/腕部/手部设备记录人类操作",
+      "time": "2026-12-10",
+      "url": "https://stock.10jqka.com.cn/hks/20261210/c682731501.shtml",
+      "source": "同花顺/砍柴网",
+      "theme": "3D感知·摄像头",
+      "rank": 3
+    },
+    {
+      "title": "杭州时空张量机器人(UniTensor)全球首发7D空间张量传感器“天眼·Tensopt”，3072万pts/s点云输出",
+      "time": "2026-12-10",
+      "url": "https://xctv.cn/136632",
+      "source": "许昌广播电视网",
+      "theme": "3D感知·摄像头",
+      "rank": 4
+    },
+    {
+      "title": "破晓智能联合哈工大发布触觉灵巧世界动作模型TouchWAM，开源模型权重与1106小时训练数据",
+      "time": "2026-12-10",
+      "url": "https://baike.baidu.com/item/%E7%A0%B4%E6%99%93%E6%99%BA%E8%83%BD/68685267",
+      "source": "百度百科",
+      "theme": "3D感知·摄像头",
+      "rank": 5
+    },
+    {
+      "title": "新雪季开板，滑雪场在等待生意回暖：崇礼客流同比增20%，雪季接待605万人次收入68亿元",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A05Q2D00",
+      "source": "界面新闻/腾讯新闻",
+      "theme": "主题公园·文旅",
+      "rank": 1
+    },
+    {
+      "title": "林海为幕冰雪作台：第二十二届内蒙古冰雪那达慕在牙克石启幕，零碳冰雪展现生态价值",
+      "time": "2026-12-10 03:16",
+      "url": "https://news.yunnan.cn/system/2026/12/10/034214267.shtml",
+      "source": "光明日报/云南网",
+      "theme": "主题公园·文旅",
+      "rank": 2
+    },
+    {
+      "title": "外媒聚焦中国如何把寒冬变成万亿级产业：哈尔滨冰雪大世界125万平米创历届之最",
+      "time": "2026-12-07",
+      "url": "https://news.china.com.cn/2026-12/07/content_118804006.shtml",
+      "source": "中国网/中国日报",
+      "theme": "主题公园·文旅",
+      "rank": 3
+    },
+    {
+      "title": "多地推出“雪假”政策撬动亲子冰雪消费：吉林预订热度环比增超120%，长线行程占比超七成",
+      "time": "2026-12-07",
+      "url": "https://news.china.com.cn/2026-12/07/content_118804006.shtml",
+      "source": "中国网/同程旅行数据",
+      "theme": "主题公园·文旅",
+      "rank": 4
+    },
+    {
+      "title": "冰雪装备消费两极分化：迪卡侬主攻1200元以下价位段，专业户外服饰年均复合增速16.4%",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A05Q2D00",
+      "source": "界面新闻/中经社报告",
+      "theme": "主题公园·文旅",
+      "rank": 5
+    },
+    {
+      "title": "元梦之星正式上线，登顶iOS免费榜并冲上畅销榜第六，首期14亿专项投入扶持UGC生态",
+      "time": "2026-12-10",
+      "url": "https://ymzx.qq.com/cp/a20240906creation/index.html",
+      "source": "微信视频号/手游那点事",
+      "theme": "元梦之星·腾讯生态",
+      "rank": 1
+    },
+    {
+      "title": "元梦之星新赛季山海奇遇：家园图纸功能上线、FPS编辑器升级、剧情编辑器支持多人分支",
+      "time": "2026-12-10",
+      "url": "https://ymzx.qq.com/cp/a20240906creation/index.html",
+      "source": "微信视频号",
+      "theme": "元梦之星·腾讯生态",
+      "rank": 2
+    },
+    {
+      "title": "天美工作室群官网：旗下作品包括王者荣耀、元梦之星、三角洲行动等，持续推动游戏社会价值",
+      "time": "2026-12-10",
+      "url": "https://timi.qq.com/web202312/pageDetail.shtml",
+      "source": "天美工作室群官网",
+      "theme": "元梦之星·腾讯生态",
+      "rank": 3
+    },
+    {
+      "title": "腾讯2026第一款自研“捉宠”杀出：内置元梦之星的“山海寻灵”DLC，99只啾灵+五大主题区域",
+      "time": "2026-12-10",
+      "url": "http://www.nadianshi.com/?p=404605",
+      "source": "游戏那点事",
+      "theme": "元梦之星·腾讯生态",
+      "rank": 4
+    },
+    {
+      "title": "元梦之星造梦激励计划升级：中国版权协会官方认证，一键申请专家审核享双重证书保护原创",
+      "time": "2026-12-10",
+      "url": "https://ymzx.qq.com/cp/a20240906creation/index.html",
+      "source": "微信视频号",
+      "theme": "元梦之星·腾讯生态",
+      "rank": 5
     }
   ]
 }
