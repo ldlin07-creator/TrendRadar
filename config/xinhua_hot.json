@@ -1,13 +1,48 @@
 {
-  "updated_at": "2026-12-10 15:10:00",
+  "updated_at": "2026-12-10 16:15:00",
   "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
   "items": [
+    {
+      "title": "收评：沪指放量涨0.49% 大消费板块集体走强",
+      "pub": "2026-12-10 15:17:41",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555842182137962496/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "【新华500】新华500指数（989001）10日涨0.64%",
+      "pub": "2026-12-10 15:15:41",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555842789775171584/1",
+      "source": "新华财经",
+      "rank": 2
+    },
+    {
+      "title": "首席债市岁望｜隋修平：2027年十债看1.3%-1.65% 但需关注四大风险",
+      "pub": "2026-12-10 15:10:45",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555803439763398656/1",
+      "source": "新华财经",
+      "rank": 3
+    },
+    {
+      "title": "国家发展改革委：2026年12月10日国内成品油价格不作调整",
+      "pub": "2026-12-10 15:04:28",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555840411819155456/1",
+      "source": "新华财经",
+      "rank": 4
+    },
     {
       "title": "我国新能源汽车月度新车销量占比持续提升",
       "pub": "2026-12-10 14:05:35",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555825547192754176/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 5
+    },
+    {
+      "title": "午评：主要股指高开高走 旅游、科创板次新、半导体板块涨幅靠前",
+      "pub": "2026-12-10 11:44:05",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
+      "source": "新华财经",
+      "rank": 6
     }
   ]
 }
