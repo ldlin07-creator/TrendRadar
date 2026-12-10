@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-10 09:45",
-  "source": "WebSearch+WebFetch | 2026-12-10 09:45 新增26条行业/公司官网资讯(10大题材覆盖)，跳过0条重复",
+  "updated_at": "2026-12-10 10:20",
+  "source": "WebSearch+WebFetch | 2026-12-10 10:20 新增18条行业/公司官网资讯(覆盖半导体/国产替代、特高压/柔性直流、油服工程、连板情绪修复 4大题材)，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -16312,6 +16312,146 @@
       "site": "https://www.ehang.com",
       "title": "亿航智能-全球首张无人驾驶载人eVTOL适航三证齐全",
       "url": "https://ehang.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体/芯片·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会(CSIA)",
+      "site": "https://web.csia.net.cn",
+      "title": "CSIA :中国半导体行业协会",
+      "url": "https://web.csia.net.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体/芯片·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "爱集微(集微网)",
+      "site": "https://www.ijiwei.com",
+      "title": "爱集微 - ijiwei：专业的 ICT 产业互联网平台",
+      "url": "https://www.ijiwei.com/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体/芯片·国产替代",
+      "company": "东方嘉盛 002889",
+      "kind": "company",
+      "source": "东方嘉盛官网-4PL一体化供应链",
+      "site": "https://www.easttop.com.cn",
+      "title": "东方嘉盛 EASTTOP｜4PL一体化供应链与全球履约",
+      "url": "https://www.easttop.com.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体/芯片·国产替代",
+      "company": "亚翔集成 603929",
+      "kind": "company",
+      "source": "亚翔集成官网-半导体洁净室系统集成",
+      "site": "https://www.lkeng.com.cn",
+      "title": "亚翔系统集成科技（苏州）股份有限公司",
+      "url": "https://www.lkeng.com.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体/芯片·国产替代",
+      "company": "诚邦股份 603316",
+      "kind": "company",
+      "source": "诚邦智芯官网-半导体存储芯片",
+      "site": "http://www.cbgfcn.com",
+      "title": "诚邦智芯科技股份有限公司",
+      "url": "http://www.cbgfcn.com/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体/芯片·国产替代",
+      "company": "同星科技 301252",
+      "kind": "company",
+      "source": "同星科技官网-换热器与数据中心液冷",
+      "site": "http://www.zjtx.cn",
+      "title": "浙江同星科技股份有限公司",
+      "url": "http://www.zjtx.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特高压·柔性直流·电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "EPTC电力技术协作平台",
+      "site": "https://eptc.org.cn",
+      "title": "EPTC电力技术协作平台",
+      "url": "https://eptc.org.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特高压·柔性直流·电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "http://www.cec.org.cn",
+      "title": "中国电力企业联合会官网",
+      "url": "http://www.cec.org.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特高压·柔性直流·电力设备",
+      "company": "旭光电子 600353",
+      "kind": "company",
+      "source": "旭光电子官网-真空灭弧室与柔性直流装备",
+      "site": "https://www.xuguang.com.cn",
+      "title": "成都旭光电子股份有限公司-高精器件产品-电子工业元器件-专业真空器件研发生产",
+      "url": "https://www.xuguang.com.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "油服工程·能源服务",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油和化学工业联合会",
+      "site": "http://www.cpcif.cn",
+      "title": "中国石油和化学工业联合会",
+      "url": "http://www.cpcif.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "油服工程·能源服务",
+      "company": "",
+      "kind": "industry",
+      "source": "中石协海洋油气工程装备分会",
+      "site": "https://cpei.org.cn",
+      "title": "首页_中国石油和石油化工设备工业协会",
+      "url": "https://cpei.org.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "连板·情绪修复·首板",
+      "company": "",
+      "kind": "industry",
+      "source": "打板客网",
+      "site": "https://www.dabanke.com",
+      "title": "2026-12-10 A股涨停复盘｜首板、连板与市场情绪 - 打板客网",
+      "url": "https://www.dabanke.com/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "连板·情绪修复·首板",
+      "company": "",
+      "kind": "industry",
+      "source": "连板网",
+      "site": "https://lianbanwang.com",
+      "title": "2026年12月10日A股盘中实时：涨停连板梯队与热点题材(滚动更新)_连板网",
+      "url": "https://lianbanwang.com/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "连板·情绪修复·首板",
+      "company": "兆丰股份 300695",
+      "kind": "company",
+      "source": "兆丰股份官网-汽车轮毂轴承与机器人交叉滚子轴承",
+      "site": "http://www.hzfb.com",
+      "title": "浙江兆丰机电股份有限公司",
+      "url": "http://www.hzfb.com/",
       "time": "2026-12-10"
     }
   ]
