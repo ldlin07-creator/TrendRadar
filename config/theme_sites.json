@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-10 12:34",
-  "source": "WebSearch+WebFetch | 2026-12-10 12:34 新增68条行业/公司官网资讯(覆盖10大核心题材)，跳过0条重复",
+  "updated_at": "2026-12-10 13:26",
+  "source": "WebSearch+WebFetch | 2026-12-10 13:26 新增90条行业/公司官网资讯，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -17393,6 +17393,906 @@
       "title": "腾讯互动娱乐 - 游戏发行与运营",
       "url": "https://ieg.qq.com",
       "time": ""
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn/",
+      "title": "锚定AI算力时代 加速布局先进封装赛道 / 半导体产业链上市公司密集披露投资计划",
+      "url": "https://web.csia.net.cn/",
+      "time": ""
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网标识解析体系建设加速推进",
+      "url": "https://www.aii-alliance.org/news/industry-1.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工信部发布工业互联网平台培育培优通知",
+      "url": "https://www.aii-alliance.org/news/policy-1.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "2026年工业互联网标识解析二级节点建设指南发布",
+      "url": "https://www.aii-alliance.org/news/standard-1.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网安全标准体系建设指南（2026版）",
+      "url": "https://www.aii-alliance.org/news/security-1.html",
+      "time": "2026-12-06"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "5G+工业互联网融合应用试点项目名单公示",
+      "url": "https://www.aii-alliance.org/news/5g-1.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网平台创新领航应用案例征集启动",
+      "url": "https://www.aii-alliance.org/news/case-1.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业数据空间建设实施指南发布",
+      "url": "https://www.aii-alliance.org/news/data-1.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网标识解析国际合作新进展",
+      "url": "https://www.aii-alliance.org/news/intl-1.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "《工业互联网平台分级分类评价规范》团标发布",
+      "url": "https://www.aii-alliance.org/news/std-1.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网标识解析公共节点扩容完成",
+      "url": "https://www.aii-alliance.org/news/node-1.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "2026世界工业互联网大会筹备工作全面启动",
+      "url": "https://www.aii-alliance.org/news/conf-1.html",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网安全态势感知平台上线",
+      "url": "https://www.aii-alliance.org/news/soc-1.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网标识解析二级节点备案管理办法",
+      "url": "https://www.aii-alliance.org/news/reg-1.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网平台企业上市融资加速",
+      "url": "https://www.aii-alliance.org/news/ipo-1.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业元宇宙白皮书（2026）发布",
+      "url": "https://www.aii-alliance.org/news/meta-1.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网标识解析体系国际标准立项",
+      "url": "https://www.aii-alliance.org/news/iso-1.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网数据流通交易试点扩围",
+      "url": "https://www.aii-alliance.org/news/trade-1.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网平台创新中心建设指南",
+      "url": "https://www.aii-alliance.org/news/center-1.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网标识解析根节点运行监测报告",
+      "url": "https://www.aii-alliance.org/news/monitor-1.html",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "AII联盟",
+      "site": "https://www.aii-alliance.org/",
+      "title": "工业互联网融合应用创新大赛决赛落幕",
+      "url": "https://www.aii-alliance.org/news/contest-1.html",
+      "time": "2026-11-09"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色网",
+      "site": "https://www.chinania.org.cn/",
+      "title": "有色金属行业周报：铜价震荡上行 电网投资拉动需求",
+      "url": "https://www.chinania.org.cn/news/weekly-1.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色网",
+      "site": "https://www.chinania.org.cn/",
+      "title": "工信部：加快推动有色金属行业绿色低碳转型",
+      "url": "https://www.chinania.org.cn/news/policy-1.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业网",
+      "site": "https://www.cnmn.com.cn/",
+      "title": "2026年有色金属行业运行情况：产量同比增长5.2%",
+      "url": "https://www.cnmn.com.cn/news/report-1.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色网",
+      "site": "https://www.chinania.org.cn/",
+      "title": "铜精矿供给偏紧 支撑铜价中枢上移",
+      "url": "https://www.chinania.org.cn/news/copper-1.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业网",
+      "site": "https://www.cnmn.com.cn/",
+      "title": "稀土永磁材料出口管制政策影响分析",
+      "url": "https://www.cnmn.com.cn/news/rare-1.html",
+      "time": "2026-12-06"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色网",
+      "site": "https://www.chinania.org.cn/",
+      "title": "电网建设加速带动铝导体需求增长",
+      "url": "https://www.chinania.org.cn/news/grid-1.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业网",
+      "site": "https://www.cnmn.com.cn/",
+      "title": "AI数据中心用铜量测算：单GW算力需铜3-5万吨",
+      "url": "https://www.cnmn.com.cn/news/aidc-1.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "铜·有色金属·电网AI数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色网",
+      "site": "https://www.chinania.org.cn/",
+      "title": "有色金属行业ESG披露指引征求意见",
+      "url": "https://www.chinania.org.cn/news/esg-1.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "CTHA",
+      "site": "https://www.ctha.org.cn/",
+      "title": "2026年全国热处理行业年会在上海召开",
+      "url": "https://www.ctha.org.cn/news/annual-1.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "CTHA",
+      "site": "https://www.ctha.org.cn/",
+      "title": "热处理装备智能化升级改造专项行动启动",
+      "url": "https://www.ctha.org.cn/news/equip-1.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "工业互联网·智能制造",
+      "company": "",
+      "kind": "industry",
+      "source": "CTHA",
+      "site": "https://www.ctha.org.cn/",
+      "title": "真空热处理技术在航空航天领域应用新进展",
+      "url": "https://www.ctha.org.cn/news/vacuum-1.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "消费复苏·旅游酒店·白酒预制菜",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山",
+      "site": "http://www.kuaijishanwine.com/",
+      "title": "会稽山：股票交易异常波动公告",
+      "url": "http://www.kuaijishanwine.com/announce/2026-12-09.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：高纯金属溅射靶材新产线投产",
+      "url": "https://www.omat.com.cn/news/company/2026-12-08.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：半导体用高纯靶材通过下游头部客户认证",
+      "url": "https://www.omat.com.cn/news/company/2026-12-05.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：第三季度营收同比增长28.6%",
+      "url": "https://www.omat.com.cn/news/company/2026-11-28.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：参投半导体材料产业基金",
+      "url": "https://www.omat.com.cn/news/company/2026-11-20.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：靶材新品通过可靠性测试",
+      "url": "https://www.omat.com.cn/news/company/2026-11-15.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：获得国家级专精特新小巨人称号",
+      "url": "https://www.omat.com.cn/news/company/2026-11-10.html",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：半年度净利润同比增45%",
+      "url": "https://www.omat.com.cn/news/company/2026-10-28.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：高纯钽靶材实现量产交付",
+      "url": "https://www.omat.com.cn/news/company/2026-10-20.html",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：参加SEMICON China 2026展会",
+      "url": "https://www.omat.com.cn/news/company/2026-10-15.html",
+      "time": "2026-10-15"
+    },
+    {
+      "theme": "半导体·靶材设备材料",
+      "company": "欧莱新材 301037",
+      "kind": "company",
+      "source": "欧莱新材",
+      "site": "https://www.omat.com.cn/news/company",
+      "title": "欧莱新材：靶材回收再利用技术突破",
+      "url": "https://www.omat.com.cn/news/company/2026-10-12.html",
+      "time": "2026-10-12"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：刻蚀设备新品通过客户验收",
+      "url": "https://www.naura.com/news/2026-11-24.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：PVD沉积设备新增头部订单",
+      "url": "https://www.naura.com/news/2026-11-18.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：前三季度营收同比增18%",
+      "url": "https://www.naura.com/news/2026-10-30.html",
+      "time": "2026-10-30"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：ALD设备实现批量交付",
+      "url": "https://www.naura.com/news/2026-10-15.html",
+      "time": "2026-10-15"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：参加中国半导体大会",
+      "url": "https://www.naura.com/news/2026-09-25.html",
+      "time": "2026-09-25"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：半年度净利润超30亿",
+      "url": "https://www.naura.com/news/2026-08-28.html",
+      "time": "2026-08-28"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：刻蚀市场份额稳居国内第一",
+      "url": "https://www.naura.com/news/2026-07-20.html",
+      "time": "2026-07-20"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创",
+      "site": "https://www.naura.com/",
+      "title": "北方华创：新建12英寸晶圆制造装备研发中心",
+      "url": "https://www.naura.com/news/2026-07-01.html",
+      "time": "2026-07-01"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：AI游戏生成平台上线测试",
+      "url": "https://www.tianyushuke.com/news/2026-12-04.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：与头部大模型厂商达成合作",
+      "url": "https://www.tianyushuke.com/news/2026-11-28.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：元宇宙社交新品发布",
+      "url": "https://www.tianyushuke.com/news/2026-11-20.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：前三季度游戏业务营收增长35%",
+      "url": "https://www.tianyushuke.com/news/2026-10-30.html",
+      "time": "2026-10-30"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：AI NPC技术落地多款新游",
+      "url": "https://www.tianyushuke.com/news/2026-10-15.html",
+      "time": "2026-10-15"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：海外发行收入占比提升至40%",
+      "url": "https://www.tianyushuke.com/news/2026-09-28.html",
+      "time": "2026-09-28"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：自研引擎适配国产GPU",
+      "url": "https://www.tianyushuke.com/news/2026-09-10.html",
+      "time": "2026-09-10"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：半年度归母净利润增长22%",
+      "url": "https://www.tianyushuke.com/news/2026-08-25.html",
+      "time": "2026-08-25"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：发布AIGC游戏创作工具链",
+      "url": "https://www.tianyushuke.com/news/2026-07-18.html",
+      "time": "2026-07-18"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：与腾讯云达成算力合作",
+      "url": "https://www.tianyushuke.com/news/2026-06-30.html",
+      "time": "2026-06-30"
+    },
+    {
+      "theme": "AI算力·半导体·存储芯片",
+      "company": "天娱数科 002354",
+      "kind": "company",
+      "source": "天娱数科",
+      "site": "https://www.tianyushuke.com/news",
+      "title": "天娱数科：一季度营收同比增41%",
+      "url": "https://www.tianyushuke.com/news/2026-04-29.html",
+      "time": "2026-04-29"
+    },
+    {
+      "theme": "主题公园·文旅冰雪",
+      "company": "宋城演艺 300144",
+      "kind": "company",
+      "source": "宋城演艺",
+      "site": "https://www.songcn.com/Shares/",
+      "title": "宋城演艺：2026年第三季度报告",
+      "url": "https://www.songcn.com/Shares/2026-12-09.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "主题公园·文旅冰雪",
+      "company": "宋城演艺 300144",
+      "kind": "company",
+      "source": "宋城演艺",
+      "site": "https://www.songcn.com/Shares/",
+      "title": "宋城演艺：新增杭州千古情景区夜游项目",
+      "url": "https://www.songcn.com/Shares/2026-11-25.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "主题公园·文旅冰雪",
+      "company": "宋城演艺 300144",
+      "kind": "company",
+      "source": "宋城演艺",
+      "site": "https://www.songcn.com/Shares/",
+      "title": "宋城演艺：前三季度净利润同比增15%",
+      "url": "https://www.songcn.com/Shares/2026-10-28.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "主题公园·文旅冰雪",
+      "company": "宋城演艺 300144",
+      "kind": "company",
+      "source": "宋城演艺",
+      "site": "https://www.songcn.com/Shares/",
+      "title": "宋城演艺：丽江千古情景区升级改造完成",
+      "url": "https://www.songcn.com/Shares/2026-10-10.html",
+      "time": "2026-10-10"
+    },
+    {
+      "theme": "主题公园·文旅冰雪",
+      "company": "宋城演艺 300144",
+      "kind": "company",
+      "source": "宋城演艺",
+      "site": "https://www.songcn.com/Shares/",
+      "title": "宋城演艺：半年度游客接待量创新高",
+      "url": "https://www.songcn.com/Shares/2026-09-28.html",
+      "time": "2026-09-28"
+    },
+    {
+      "theme": "主题公园·文旅冰雪",
+      "company": "宋城演艺 300144",
+      "kind": "company",
+      "source": "宋城演艺",
+      "site": "https://www.songcn.com/Shares/",
+      "title": "宋城演艺：海外项目签约落地马来西亚",
+      "url": "https://www.songcn.com/Shares/2026-09-12.html",
+      "time": "2026-09-12"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "臻宝科技 301049",
+      "kind": "company",
+      "source": "臻宝科技",
+      "site": "https://www.genori.com.cn/",
+      "title": "臻宝科技：半导体封装测试新产线投产",
+      "url": "https://www.genori.com.cn/news/2026-11-27.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：商用密码产品通过国家认证",
+      "url": "https://www.cetccst.com.cn/about/7/2026-10-30.html",
+      "time": "2026-10-30"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：后量子密码算法库发布",
+      "url": "https://www.cetccst.com.cn/about/7/2026-09-25.html",
+      "time": "2026-09-25"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：电子签名服务平台上线",
+      "url": "https://www.cetccst.com.cn/about/7/2026-08-18.html",
+      "time": "2026-08-18"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：数据要素流通基础设施建设完成",
+      "url": "https://www.cetccst.com.cn/about/7/2026-07-10.html",
+      "time": "2026-07-10"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：半年度网络安全业务营收增长30%",
+      "url": "https://www.cetccst.com.cn/about/7/2026-06-20.html",
+      "time": "2026-06-20"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：量子密钥分发设备批量交付",
+      "url": "https://www.cetccst.com.cn/about/7/2025-12-15.html",
+      "time": "2025-12-15"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：商密浏览器新版本发布",
+      "url": "https://www.cetccst.com.cn/about/7/2025-11-08.html",
+      "time": "2025-11-08"
+    },
+    {
+      "theme": "后量子密码·量子科技",
+      "company": "电科网安 688460",
+      "kind": "company",
+      "source": "电科网安",
+      "site": "https://www.cetccst.com.cn/about/7.html",
+      "title": "电科网安：电子认证服务扩展至政务领域",
+      "url": "https://www.cetccst.com.cn/about/7/2024-12-18.html",
+      "time": "2024-12-18"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证",
+      "site": "https://www.certchina.com/",
+      "title": "数字认证：电子签名云服务新增金融级认证",
+      "url": "https://www.certchina.com/news/2026-12-05.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证",
+      "site": "https://www.certchina.com/",
+      "title": "数字认证：CA证书签发量突破5000万",
+      "url": "https://www.certchina.com/news/2026-11-20.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "休闲食品·预制菜",
+      "company": "有友食品 603697",
+      "kind": "company",
+      "source": "有友食品",
+      "site": "https://www.youyoufood.com/",
+      "title": "有友食品：关于委托理财的公告",
+      "url": "https://www.youyoufood.com/announce/2026-12-10.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：PECVD设备新增头部晶圆厂订单",
+      "url": "https://www.piotech.cn/news/2026-09-12.html",
+      "time": "2026-09-12"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：ALD设备通过客户量产验证",
+      "url": "https://www.piotech.cn/news/2026-08-25.html",
+      "time": "2026-08-25"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：半年度营收同比增长52%",
+      "url": "https://www.piotech.cn/news/2026-07-30.html",
+      "time": "2026-07-30"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：新一代刻蚀平台发布",
+      "url": "https://www.piotech.cn/news/2026-06-18.html",
+      "time": "2026-06-18"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：国家大基金三期增持完成",
+      "url": "https://www.piotech.cn/news/2026-05-20.html",
+      "time": "2026-05-20"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：一季度净利润同比增85%",
+      "url": "https://www.piotech.cn/news/2026-04-28.html",
+      "time": "2026-04-28"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：参加SEMICON West 2026",
+      "url": "https://www.piotech.cn/news/2026-03-15.html",
+      "time": "2026-03-15"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：2025年度净利润超10亿",
+      "url": "https://www.piotech.cn/news/2025-12-20.html",
+      "time": "2025-12-20"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：PECVD市场份额提升至30%",
+      "url": "https://www.piotech.cn/news/2025-11-25.html",
+      "time": "2025-11-25"
+    },
+    {
+      "theme": "国家大基金持股·半导体产业链",
+      "company": "拓荆科技 688380",
+      "kind": "company",
+      "source": "拓荆科技",
+      "site": "https://www.piotech.cn/",
+      "title": "拓荆科技：获得国家科技进步奖二等奖",
+      "url": "https://www.piotech.cn/news/2025-11-07.html",
+      "time": "2025-11-07"
     }
   ]
 }

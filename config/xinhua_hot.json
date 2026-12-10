@@ -1,27 +1,34 @@
 {
-  "updated_at": "2026-12-10 12:10",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | window_since_watermark:2026-12-10 11:34:38 本轮窗口无新增",
+  "updated_at": "2026-12-10 13:06",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | window_since_watermark:2026-12-10 11:34:38",
   "items": [
+    {
+      "title": "午评：主要股指高开高走 旅游、科创板次新、半导体板块涨幅靠前",
+      "pub": "2026-12-10 11:44:05",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
+      "source": "新华财经",
+      "rank": 1
+    },
     {
       "title": "【今年前11个月职工医保个账省内共济超570亿元】记者12月10日从国家医保局获悉，今年1月至11月，职工医保个人账户资金省内共济金额574.78亿元。同时，职工医保个人账户全国跨省共济全面实现，通过上线医保钱包2.0版，近亲属就医购药和参保缴费更方便。截至12月7日，医保钱包2.0版个人账户跨省共济超434.28万人次，共济资金30.96亿元。",
       "pub": "2026-12-10 10:01:58",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555764581482700800/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "从＂积累信息＂到＂果断行动＂ 美联储声明之变暗藏＂持久战＂信号",
       "pub": "2026-12-10 09:52:27",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555743559819796480/1",
       "source": "新华财经",
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "【新华财经调查】铜冶炼加工费2027年或仍处负值 “以副养主”成生存选择",
       "pub": "2026-12-10 09:44:10",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555510788862074880/1",
       "source": "新华财经",
-      "rank": 3
+      "rank": 4
     }
   ]
 }
