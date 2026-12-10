@@ -1,34 +1,27 @@
 {
-  "updated_at": "2026-12-10 10:15",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | window_since_watermark:水位2026-12-10 09:41:11无新条目(最新条目09:25:42在水位前)，返回近期4条供参考",
+  "updated_at": "2026-12-10 11:05",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | window_since_watermark:2026-12-10 09:41:11 新增3条",
   "items": [
     {
-      "title": "新财观 | “长期资本支持长期资产”——如何看待社保基金入场与REITs配置逻辑之变？",
-      "pub": "2026-12-10 09:25:42",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555754666663944192/1",
+      "title": "【今年前11个月职工医保个账省内共济超570亿元】记者12月10日从国家医保局获悉，今年1月至11月，职工医保个人账户资金省内共济金额574.78亿元。同时，职工医保个人账户全国跨省共济全面实现，通过上线医保钱包2.0版，近亲属就医购药和参保缴费更方便。截至12月7日，医保钱包2.0版个人账户跨省共济超434.28万人次，共济资金30.96亿元。",
+      "pub": "2026-12-10 10:01:58",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555764581482700800/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "新财观 | 息高难解千重浪——2026年12月美联储议息会议点评",
-      "pub": "2026-12-10 08:31:47",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555741797100478464/1",
+      "title": "从＂积累信息＂到＂果断行动＂ 美联储声明之变暗藏＂持久战＂信号",
+      "pub": "2026-12-10 09:52:27",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555743559819796480/1",
       "source": "新华财经",
       "rank": 2
     },
     {
-      "title": "【中经社信号】把算力送“上天” “天数天算”迈向工程验证关键期",
-      "pub": "2026-12-10 08:07:19",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555735310857248768/1",
-      "source": "新华社",
-      "rank": 3
-    },
-    {
-      "title": "美联储释放明确“鹰派”信号 点阵图暗示明年再加息两三次",
-      "pub": "2026-12-10 08:05:56",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555723851699511296/1",
+      "title": "【新华财经调查】铜冶炼加工费2027年或仍处负值 “以副养主”成生存选择",
+      "pub": "2026-12-10 09:44:10",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555510788862074880/1",
       "source": "新华财经",
-      "rank": 4
+      "rank": 3
     }
   ]
 }

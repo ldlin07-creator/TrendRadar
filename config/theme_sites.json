@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-10 10:20",
-  "source": "WebSearch+WebFetch | 2026-12-10 10:20 新增18条行业/公司官网资讯(覆盖半导体/国产替代、特高压/柔性直流、油服工程、连板情绪修复 4大题材)，跳过0条重复",
+  "updated_at": "2026-12-10 11:30",
+  "source": "WebSearch+WebFetch | 2026-12-10 11:30 新增26条行业/公司官网资讯(覆盖半导体存储/HBM/材料/设备、旅游冰雪、光学传感/3D视觉、非金属新材 6大题材)，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -16452,6 +16452,266 @@
       "site": "http://www.hzfb.com",
       "title": "浙江兆丰机电股份有限公司",
       "url": "http://www.hzfb.com/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·材料·靶材·大硅片·电子化学品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子材料网",
+      "site": "http://www.cemia.org.cn",
+      "title": "2026电子材料产业创新发展（天津）大会暨第八届一次会员代表大会会议通知",
+      "url": "http://www.cemia.org.cn/index.php?m=content&c=index&a=show&catid=27&id=3430",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·材料·靶材·大硅片·电子化学品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子材料网",
+      "site": "http://www.cemia.org.cn",
+      "title": "2026半导体材料产业发展（济南）大会圆满召开",
+      "url": "http://www.cemia.org.cn/index.php?m=content&c=index&a=show&catid=28&id=3427",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·材料·靶材·大硅片·电子化学品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子材料网",
+      "site": "http://www.cemia.org.cn",
+      "title": "CCLA成功举办 第二十七届覆铜板技术研讨会",
+      "url": "http://www.cemia.org.cn/index.php?m=content&c=index&a=show&catid=28&id=3426",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "旅游及景区·消费复苏·冰雪季",
+      "company": "",
+      "kind": "industry",
+      "source": "中国冰雪",
+      "site": "https://www.zhongguobingxue.com",
+      "title": "中国冰雪-冰雪旅游资讯门户",
+      "url": "https://www.zhongguobingxue.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "",
+      "kind": "industry",
+      "source": "机器视觉网",
+      "site": "https://www.china-vision.org",
+      "title": "工业具身智能第一股！微亿智造登陆港交所",
+      "url": "https://www.china-vision.org/news-detail/241468.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "",
+      "kind": "industry",
+      "source": "机器视觉网",
+      "site": "https://www.china-vision.org",
+      "title": "AEOLUS 系列 | 端侧 H.265 硬件压缩相机，高画质、低带宽、省存储",
+      "url": "https://www.china-vision.org/news-detail/241464.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "",
+      "kind": "industry",
+      "source": "机器视觉网",
+      "site": "https://www.china-vision.org",
+      "title": "九部门联合部署，黄金产业，迎重磅方案",
+      "url": "https://www.china-vision.org/news-detail/231783.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳光学光电子协会",
+      "site": "http://www.szooia.org.cn",
+      "title": "海关事务合规高质量发展论坛，邀请报名！",
+      "url": "http://www.szooia.org.cn/news/202611/202611300253481326.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳光学光电子协会",
+      "site": "http://www.szooia.org.cn",
+      "title": "助企强链专场活动——走进TCL华星光电：探访显示龙头，共探光电产业链协同新机遇",
+      "url": "http://www.szooia.org.cn/news/202611/202611171010251320.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳光学光电子协会",
+      "site": "http://www.szooia.org.cn",
+      "title": "与光同行中山光电产业交流会&湾区光谷光BA开幕式暨首场篮球友谊赛邀您参会",
+      "url": "http://www.szooia.org.cn/news/202610/202610301026281316.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·存储芯片·HBM·长鑫存储",
+      "company": "拓荆科技 688012",
+      "kind": "company",
+      "source": "拓荆科技官网",
+      "site": "https://www.piotech.cn",
+      "title": "拓荆科技 半导体存储/HBM设备与投资者关系",
+      "url": "https://www.piotech.cn",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·存储芯片·HBM·长鑫存储",
+      "company": "香农芯创 688272",
+      "kind": "company",
+      "source": "香农芯创官网",
+      "site": "https://www.shannonxsemi.com",
+      "title": "香农芯创 存储接口芯片/MRAM与投资者关系",
+      "url": "https://www.shannonxsemi.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·存储芯片·HBM·长鑫存储",
+      "company": "恒运昌 688785",
+      "kind": "company",
+      "source": "恒运昌官网-等离子体射频电源",
+      "site": "http://www.csl-vacuum.com",
+      "title": "深圳市恒运昌真空技术股份有限公司-等离子体射频电源系统",
+      "url": "http://www.csl-vacuum.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·材料·靶材·大硅片·电子化学品",
+      "company": "欧莱新材 688530",
+      "kind": "company",
+      "source": "欧莱新材官网-高性能靶材",
+      "site": "https://www.omat.com.cn",
+      "title": "广东欧莱高新材料股份有限公司-高性能溅射靶材/高纯金属",
+      "url": "https://www.omat.com.cn",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·材料·靶材·大硅片·电子化学品",
+      "company": "上海合晶 688584",
+      "kind": "company",
+      "source": "上海合晶官网-半导体硅外延片",
+      "site": "https://www.waferworks.com.cn",
+      "title": "上海合晶硅材料股份有限公司-半导体硅外延片一体化制造商",
+      "url": "https://www.waferworks.com.cn",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·材料·靶材·大硅片·电子化学品",
+      "company": "安集科技 688019",
+      "kind": "company",
+      "source": "安集科技官网-半导体设备核心部件",
+      "site": "https://www.anjimicro.com",
+      "title": "安集微电子科技(上海)股份有限公司-半导体设备核心零部件",
+      "url": "https://www.anjimicro.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·设备/国产替代·国家大基金持股",
+      "company": "托伦斯 301583",
+      "kind": "company",
+      "source": "托伦斯官网-半导体精密零部件",
+      "site": "https://www.tlstech.com.cn",
+      "title": "托伦斯精密制造(江苏)股份有限公司-半导体/激光设备精密零部件",
+      "url": "https://www.tlstech.com.cn",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "半导体·设备/国产替代·国家大基金持股",
+      "company": "臻宝科技 688797",
+      "kind": "company",
+      "source": "臻宝科技官网-泛半导体核心零部件",
+      "site": "https://www.genori.com.cn",
+      "title": "重庆臻宝科技股份有限公司-泛半导体设备核心零部件/表面处理",
+      "url": "https://www.genori.com.cn",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "旅游及景区·消费复苏·冰雪季",
+      "company": "西域旅游 300859",
+      "kind": "company",
+      "source": "西域旅游官网-天山天池景区",
+      "site": "http://www.xylygf.com",
+      "title": "西域旅游开发股份有限公司-新疆天山天池旅游资源开发",
+      "url": "http://www.xylygf.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "旅游及景区·消费复苏·冰雪季",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网-老字号餐饮食品",
+      "site": "http://www.xaly.com",
+      "title": "西安饮食股份有限公司-中华老字号餐饮与食品工业",
+      "url": "http://www.xaly.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "旅游及景区·消费复苏·冰雪季",
+      "company": "西藏旅游 600749",
+      "kind": "company",
+      "source": "西藏旅游官网-西藏旅游资源开发",
+      "site": "https://www.600749.com",
+      "title": "西藏旅游股份有限公司-西藏旅游景区开发运营",
+      "url": "https://www.600749.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "旅游及景区·消费复苏·冰雪季",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山旅游官网-世界双遗产景区",
+      "site": "https://www.emslg.com",
+      "title": "峨眉山旅游股份有限公司-世界自然与文化双遗产景区",
+      "url": "https://www.emslg.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "旅游及景区·消费复苏·冰雪季",
+      "company": "华天酒店 000428",
+      "kind": "company",
+      "source": "华天酒店官网-酒店管理集团",
+      "site": "https://www.huatian-hotel.com",
+      "title": "华天酒店集团股份有限公司-酒店住宿/餐饮/生活服务",
+      "url": "https://www.huatian-hotel.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "中京电子 002579",
+      "kind": "company",
+      "source": "中京电子官网-PCB/半导体封装基板",
+      "site": "https://www.ceepcb.com",
+      "title": "惠州中京电子科技股份有限公司-PCB与半导体封装基板",
+      "url": "https://www.ceepcb.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "非金属新材·特种材料·联瑞新材",
+      "company": "联瑞新材 688300",
+      "kind": "company",
+      "source": "联瑞新材官网-半导体封装材料",
+      "site": "https://www.novoray.com",
+      "title": "江苏联瑞新材料股份有限公司-半导体封装/热管理材料",
+      "url": "https://www.novoray.com",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·3D视觉·机器人感知",
+      "company": "香农芯创 688272",
+      "kind": "company",
+      "source": "香农芯创官网-3D视觉芯片",
+      "site": "https://www.shannonxsemi.com",
+      "title": "香农芯创 3D视觉感知芯片/MRAM与投资者关系",
+      "url": "https://www.shannonxsemi.com",
       "time": "2026-12-10"
     }
   ]
