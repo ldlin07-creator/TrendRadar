@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-09 16:29",
-  "source": "WebSearch+WebFetch | 2026-12-09 16:29 新增21条公司官网资讯(飞天诚信/同星科技/中国船舶/傲拓科技/峨眉山A/ST信安/海油工程双题材)，跳过0条重复",
+  "updated_at": "2026-12-10 09:45",
+  "source": "WebSearch+WebFetch | 2026-12-10 09:45 新增26条行业/公司官网资讯(10大题材覆盖)，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -15633,6 +15633,686 @@
       "title": "中企承揽金额最大国际海洋油气工程总承包项目开建",
       "url": "https://www.cnoocengineering.com/xwzx/gsxw/202609/t20260917_122718.html",
       "time": "2026-09-17"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医疗健康产业发展协会",
+      "site": "http://www.lncnmh.com",
+      "title": "关于转发《国家卫生健康委办公厅关于促进和规范\"人工智能+医疗卫生\"应用发展的实施意见》并做好协会贯彻落实工作的通知",
+      "url": "http://www.lncnmh.com/News_show.aspx?lid=70&pid=855&sid=154",
+      "time": "2026-03-10"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医疗健康产业发展协会",
+      "site": "http://www.lncnmh.com",
+      "title": "和铂医药与百图生科联合创立AI制药公司 MegaStream TechBio，整合2680亿参数生命科学大模型进军全球市场",
+      "url": "http://www.lncnmh.com/News_show.aspx?pid=813&sid=160&lid=70",
+      "time": "2026-06-01"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医疗健康产业发展协会",
+      "site": "http://www.lncnmh.com",
+      "title": "解锁脑机接口\"全球首证\"——加速育成生物医药\"热带雨林\"",
+      "url": "http://www.lncnmh.com/News_show.aspx?pid=815&sid=160&lid=70",
+      "time": "2026-07-01"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "成都先导 688222",
+      "kind": "company",
+      "source": "成都先导官网",
+      "site": "https://www.hitgen.com",
+      "title": "祝贺！成都先导董事长兼首席执行官李进博士当选英国医学科学院院士",
+      "url": "https://www.hitgen.com/cn/news-details-571.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "成都先导 688222",
+      "kind": "company",
+      "source": "成都先导官网",
+      "site": "https://www.hitgen.com",
+      "title": "祝贺！成都先导董事长李进博士荣获2026年度\"天府友谊奖\"",
+      "url": "https://www.hitgen.com/cn/news-details-570.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "成都先导 688222",
+      "kind": "company",
+      "source": "成都先导官网",
+      "site": "https://www.hitgen.com",
+      "title": "成都先导联合北大成都研究院举行创新研发项目遴选会，探索产学研合作新机制",
+      "url": "https://www.hitgen.com/cn/news-details-569.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "万东医疗 688058",
+      "kind": "company",
+      "source": "万东医疗官网",
+      "site": "https://www.wandong.com.cn",
+      "title": "中国影像智造，赋能拉美健康丝路",
+      "url": "https://www.wandong.com.cn/",
+      "time": "2026-05-01"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "万东医疗 688058",
+      "kind": "company",
+      "source": "万东医疗官网",
+      "site": "https://www.wandong.com.cn",
+      "title": "万东无液氦入选高端医疗装备推广应用目录",
+      "url": "https://www.wandong.com.cn/",
+      "time": "2026-04-09"
+    },
+    {
+      "theme": "AI医疗·医疗创新",
+      "company": "万东医疗 688058",
+      "kind": "company",
+      "source": "万东医疗官网",
+      "site": "https://www.wandong.com.cn",
+      "title": "中国科技，中国标准！",
+      "url": "https://www.wandong.com.cn/",
+      "time": "2026-04-11"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业协会",
+      "site": "https://www.chinania.org.cn",
+      "title": "2026腾冲科学家论坛——算力金属产业研讨会暨稀贵金属论坛举行",
+      "url": "https://www.chinania.org.cn/html/hangyexinwen/guoneixinwen/2026/1207/62485.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业协会",
+      "site": "https://www.chinania.org.cn",
+      "title": "融创无界 智启新局 2026第七届钛民品发展大会在娄底召开",
+      "url": "https://www.chinania.org.cn/html/hangyexinwen/guoneixinwen/2026/1207/62483.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业协会",
+      "site": "https://www.chinania.org.cn",
+      "title": "中国恩菲联合研发的\"海宁项目垃圾焚烧全过程数字化智慧化技术\"达国际先进水平",
+      "url": "https://www.chinania.org.cn/html/hangyexinwen/guoneixinwen/2026/1207/62480.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "四川黄金 001337",
+      "kind": "company",
+      "source": "四川黄金官网",
+      "site": "http://www.scrdgold.com",
+      "title": "四川黄金与利欧集团签署团山金铜矿探矿权转让协议",
+      "url": "https://www.scrdgold.com/newsinfo/1178636789154316288.html",
+      "time": "2026-09-01"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "四川黄金 001337",
+      "kind": "company",
+      "source": "四川黄金官网",
+      "site": "http://www.scrdgold.com",
+      "title": "聚力数智谋合作 智启矿山新未来 | 四川黄金与华为技术有限公司座谈交流",
+      "url": "https://www.scrdgold.com/newsinfo/1152565593363185664.html",
+      "time": "2026-08-28"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "四川黄金 001337",
+      "kind": "company",
+      "source": "四川黄金官网",
+      "site": "http://www.scrdgold.com",
+      "title": "喜报｜四川黄金获批国家级博士后科研工作站",
+      "url": "https://www.scrdgold.com/newsinfo/1152565752516050944.html",
+      "time": "2026-09-01"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zjky.cn",
+      "title": "邹来昌谋划紫金矿业\"新长征\"：十年构建以技术为先导的全球竞争力",
+      "url": "https://www.zjky.cn/news/news-detail-122987.htm",
+      "time": "2026-10-19"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zjky.cn",
+      "title": "媒体聚焦 | \"铜娃娃\"何以长成\"压舱石\"",
+      "url": "https://www.zjky.cn/news/news-detail-123056.htm",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "贵金属·有色资源",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zjky.cn",
+      "title": "院士谈\"新\" | 吴明红：紫金携手福大 共拓绿色氢能新赛道",
+      "url": "https://www.zjky.cn/news/news-detail-123055.htm",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "中国人工智能学会第十期清源论坛在天津大学成功举办",
+      "url": "https://www.caai.cn/site/content/11637.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "第十九届中国智能机器人大会在西安开幕",
+      "url": "https://www.caai.cn/site/content/11608.html",
+      "time": "2026-11-21"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "关于《中国人工智能学会推荐国际学术会议和国际/国内期刊目录（2026版）》的公示",
+      "url": "https://www.caai.cn/site/content/11659.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "小米集团 1810",
+      "kind": "company",
+      "source": "小米投资者关系",
+      "site": "https://ir.mi.com",
+      "title": "小米集团 2026年第三季度业绩发布",
+      "url": "https://ir.mi.com/zh-hans/events/event-details/xiaomijituan-2026niandisanjiduyejifabu",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "小米集团 1810",
+      "kind": "company",
+      "source": "小米投资者关系",
+      "site": "https://ir.mi.com",
+      "title": "2026年Q3业绩公告",
+      "url": "https://ir.mi.com/static-files/3d372aaa-8ff8-4e33-ba01-68c8d7975a0b",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "小米集团 1810",
+      "kind": "company",
+      "source": "小米投资者关系",
+      "site": "https://ir.mi.com",
+      "title": "小米集团 2026年第二季度业绩发布",
+      "url": "https://ir.mi.com/zh-hans/events/event-details/xiaomijituan-2026nianzhongqiyejifabu",
+      "time": "2026-08-18"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "中兴通讯 000063",
+      "kind": "company",
+      "source": "中兴通讯官网",
+      "site": "https://www.zte.com.cn",
+      "title": "中兴通讯与中国能源建设集团签署战略合作协议",
+      "url": "https://www.zte.com.cn/china/about/news/20261207C1.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "中兴通讯 000063",
+      "kind": "company",
+      "source": "中兴通讯官网",
+      "site": "https://www.zte.com.cn",
+      "title": "深耕云网自智生态，中兴通讯创新成果亮相中国电信数智科技生态大会",
+      "url": "https://www.zte.com.cn/china/about/news/20261203C10.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "中兴通讯 000063",
+      "kind": "company",
+      "source": "中兴通讯官网",
+      "site": "https://www.zte.com.cn",
+      "title": "和合兴业 智赢未来 | 中兴通讯2026年度全球供应商伙伴大会召开",
+      "url": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261203C1.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.fii-foxconn.com",
+      "title": "工业富联2025年报: 营收超9000亿 净利增长超五成 毛利率逐季提升 业绩加速增长拐点来临",
+      "url": "https://www.fii-foxconn.com/InveStmentFinancialShow",
+      "time": "2026-03-10"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.fii-foxconn.com",
+      "title": "工业富联连续四年荣登《财富》中国ESG影响力榜",
+      "url": "https://www.fii-foxconn.com/",
+      "time": "2026-04-29"
+    },
+    {
+      "theme": "人工智能·具身智能",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.fii-foxconn.com",
+      "title": "AI数据中心液冷系统解决方案 打造高效、稳定的能源管理与散热系统",
+      "url": "https://www.fii-foxconn.com/",
+      "time": "2026-01-01"
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "company": "润泽科技 688446",
+      "kind": "company",
+      "source": "润泽科技官网",
+      "site": "https://www.rangeidc.com",
+      "title": "新质生产力 | 润泽（香港）沙岭数据园区动工仪式圆满举行",
+      "url": "https://mp.weixin.qq.com/s/ZDc3-bCGT8Tth9Ui8glhJQ",
+      "time": "2026-03-28"
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "company": "润泽科技 688446",
+      "kind": "company",
+      "source": "润泽科技官网",
+      "site": "https://www.rangeidc.com",
+      "title": "新质生产力 | 构建坚实算力底座 服务数字中国建设",
+      "url": "https://mp.weixin.qq.com/s/rgGff2MUW8b_a4FMEKdG1Q",
+      "time": "2026-03-09"
+    },
+    {
+      "theme": "华为算力·国产替代",
+      "company": "润泽科技 688446",
+      "kind": "company",
+      "source": "润泽科技官网",
+      "site": "https://www.rangeidc.com",
+      "title": "新质生产力 | 润泽（沙岭）智算中心项目落地 为香港数智经济产业奠定坚实基础",
+      "url": "https://mp.weixin.qq.com/s/h4ncRw96DPjC_wepJxnpbw",
+      "time": "2026-03-03"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "http://cria.mei.net.cn",
+      "title": "关于召开2026机器人国际交流对接活动的通知",
+      "url": "https://cria.mei.net.cn/news.asp?vid=4246",
+      "time": "2026-11-11"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "http://cria.mei.net.cn",
+      "title": "关于做好《中国机器人工业年鉴2026》编辑出版工作的通知",
+      "url": "https://cria.mei.net.cn/news.asp?vid=4244",
+      "time": "2026-06-25"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "http://cria.mei.net.cn",
+      "title": "2026年中国进出口税目新增智能仿生机器人和清洁机器人",
+      "url": "https://cria.mei.net.cn/news.asp?vid=4239",
+      "time": "2026-01-09"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "恒而达 603827",
+      "kind": "company",
+      "source": "恒而达官网",
+      "site": "https://hengerda.com",
+      "title": "建设进度播报丨恒而达智能装备与新材料厂房及配套项目正式动土开工",
+      "url": "https://hengerda.com/info/146.html",
+      "time": "2026-10-27"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "恒而达 603827",
+      "kind": "company",
+      "source": "恒而达官网",
+      "site": "https://hengerda.com",
+      "title": "行进中国丨一家闽企的技术\"长征\"",
+      "url": "https://hengerda.com/info/139.html",
+      "time": "2026-08-05"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "恒而达 603827",
+      "kind": "company",
+      "source": "恒而达官网",
+      "site": "https://hengerda.com",
+      "title": "恒而达成功中标中信泰富特钢集团带锯条项目 深化高端锯切工具国产化战略布局",
+      "url": "https://hengerda.com/info/133.html",
+      "time": "2026-04-29"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "http://leaderdrive.cn",
+      "title": "展讯 | 金秋十月 共赴工博",
+      "url": "http://leaderdrive.cn/newsPage",
+      "time": "2026-09-23"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "http://leaderdrive.cn",
+      "title": "展讯｜绿的谐波新品即将亮相底特律AUTOMATE展会",
+      "url": "http://leaderdrive.cn/newsPage",
+      "time": "2025-04-24"
+    },
+    {
+      "theme": "人形机器人·高端制造",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "http://leaderdrive.cn",
+      "title": "展讯｜绿的谐波新品即将亮相德国纽伦堡自动化SPS展览会",
+      "url": "http://leaderdrive.cn/newsPage",
+      "time": "2024-10-26"
+    },
+    {
+      "theme": "后量子密码·量子通信·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院-量子信息标准化技术委员会",
+      "site": "https://www.caict.ac.cn",
+      "title": "工业和信息化部量子信息标准化技术委员会征集工作组成员单位",
+      "url": "https://www.caict.ac.cn/xwdt/ynxw/202609/t20260903_738328.htm",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "后量子密码·量子通信·量子计算",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院-量子信息技术发展报告",
+      "site": "https://www.caict.ac.cn",
+      "title": "量子信息技术发展与应用研究报告(2025年)",
+      "url": "http://blockchain.caict.ac.cn/kxyj/qwfb/bps/202512/P020260123416917309848.pdf",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "后量子密码·量子通信·量子计算",
+      "company": "吉大正元 688201",
+      "kind": "company",
+      "source": "吉大正元官网-抗量子密码研究",
+      "site": "https://www.jit.com.cn",
+      "title": "正见未来 筑量子时代信任体系 吉大正元多项抗量子研究成果首发",
+      "url": "https://www.jit.com.cn/article/50/690.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "后量子密码·量子通信·量子计算",
+      "company": "吉大正元 688201",
+      "kind": "company",
+      "source": "吉大正元官网-后量子密码技术指南",
+      "site": "https://www.jit.com.cn",
+      "title": "聚焦产业新实践 吉大正元入选《后量子密码安全能力构建技术指南(2025版)》",
+      "url": "https://www.jit.com.cn/article/50/1073.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "机器人·数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "工业互联网产业联盟-具身智能数据集",
+      "site": "https://www.aii-alliance.org",
+      "title": "2026工业互联网大会丨工业领域具身智能机器人训练数据集2.0正式发布",
+      "url": "https://www.aii-alliance.org/index/c185/n6622.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "机器人·数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院-工业具身智能标准",
+      "site": "https://www.caict.ac.cn",
+      "title": "助力工业具身智能精准落地——中国信通院牵头IEEE工业具身智能系列标准正式立项",
+      "url": "https://www.toutiao.com/article/7617772240028910080/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "机器人·数据采集·具身智能",
+      "company": "拓斯达 300607",
+      "kind": "company",
+      "source": "拓斯达官网-具身智能布局",
+      "site": "https://www.topstarltd.com",
+      "title": "拓斯达发布2026年三季报:营收利润双增,具身智能布局持续推进",
+      "url": "https://www.topstarltd.com/lang-cn/newsview/2535.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "机器人·数据采集·具身智能",
+      "company": "拓斯达 300607",
+      "kind": "company",
+      "source": "拓斯达官网-新十年战略",
+      "site": "https://www.topstarltd.com",
+      "title": "新十年,向上 向新——拓斯达具身智能三步走战略蓝图",
+      "url": "http://topstarltd.com/lang-cn/newsview/2279.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特高压·柔性直流·电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会官网",
+      "site": "https://www.cec.org.cn",
+      "title": "中国电力企业联合会-电力行业权威协会",
+      "url": "https://www.cec.org.cn",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特高压·柔性直流·电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "中电联标准化信息管理平台-柔性直流标准",
+      "site": "https://standard.cec.org.cn",
+      "title": "关于对《柔性直流工程启动电阻用碳陶瓷电阻片选用导则》中电联标准征求意见的函",
+      "url": "https://standard.cec.org.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特高压·柔性直流·电力设备",
+      "company": "旭光电子 600353",
+      "kind": "company",
+      "source": "旭光电子官网-柔性直流业务",
+      "site": "http://xuguang.cn",
+      "title": "成都旭光电子股份有限公司-高精器件产品-专业真空器件研发生产",
+      "url": "http://xuguang.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "创新药·CAR-T·生物制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医药工业信息中心",
+      "site": "https://www.caict.ac.cn",
+      "title": "中国医药工业信息中心-医药行业信息服务机构",
+      "url": "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%8C%BB%E8%8D%AF%E5%B7%A5%E4%B8%9A%E4%BF%A1%E6%81%AF%E4%B8%AD%E5%BF%83/58876152",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "创新药·CAR-T·生物制造",
+      "company": "健康元 600380",
+      "kind": "company",
+      "source": "健康元药业集团官网-丽珠单抗CAR-T管线",
+      "site": "https://www.joincare.com",
+      "title": "珠海市丽珠单抗生物技术有限公司-CAR-T细胞治疗产品管线",
+      "url": "https://www.joincare.com/Subordinate_Details/1364651030202576896.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特种化工·新材料·化工新材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国石油和化学工业联合会",
+      "site": "https://www.cpcif.org",
+      "title": "中国石油和化学工业联合会-石化行业权威协会",
+      "url": "https://www.cpcif.org",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "特种化工·新材料·化工新材料",
+      "company": "江南化工 002226",
+      "kind": "company",
+      "source": "江南化工官网-创新民爆智造",
+      "site": "http://ahjnhg.com",
+      "title": "安徽江南化工股份有限公司-创新民爆 智造江南",
+      "url": "https://ahjnhg.com/html/2023-06-09/162_645.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "功能性化妆品·麦角硫因·消费升级",
+      "company": "",
+      "kind": "industry",
+      "source": "中国日用化学工业研究院",
+      "site": "https://www.ridci.cn",
+      "title": "中国日用化学工业研究院有限公司-日化行业权威研究机构",
+      "url": "https://www.ridci.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "功能性化妆品·麦角硫因·消费升级",
+      "company": "丽人丽妆 605136",
+      "kind": "company",
+      "source": "丽人丽妆官网-麦角硫因产品布局",
+      "site": "https://www.lrlz.com",
+      "title": "丽人丽妆创始人黄韬出席中国(上海)国际男士生活方式博览会-布局麦角硫因口服美容",
+      "url": "https://www.lrlz.com/Cn/index/pageview/catid/4/id/399.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "电子签名·网安·信创",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息安全测评中心",
+      "site": "https://itsec.gov.cn",
+      "title": "中国信息安全测评中心-国家信息安全权威测评机构",
+      "url": "https://itsec.gov.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "电子签名·网安·信创",
+      "company": "飞天诚信 688201",
+      "kind": "company",
+      "source": "飞天诚信官网-电子签名信创",
+      "site": "https://www.ftsafe.com.cn",
+      "title": "飞天诚信信息安全专家-数字经济领域安全和认证解决方案提供商",
+      "url": "https://www.ftsafe.com.cn/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·机器视觉·3D视觉",
+      "company": "",
+      "kind": "industry",
+      "source": "中国光学光电子行业协会",
+      "site": "https://www.coema.org.cn",
+      "title": "中国光学光电子行业协会-光学光电子行业权威协会",
+      "url": "https://www.coema.org.cn/intro/abouts",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "光学传感·机器视觉·3D视觉",
+      "company": "力鼎光电 688168",
+      "kind": "company",
+      "source": "力鼎光电官网-机器人视觉方案",
+      "site": "http://leadingoptics.com",
+      "title": "厦门力鼎光电-机器人视觉一站式多场景视觉精密镜头解决方案",
+      "url": "http://leadingoptics.com/solutions-2.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "军工·海工装备·航海装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国船舶工业行业协会",
+      "site": "https://www.cansi.org.cn",
+      "title": "中国船舶工业行业协会-船舶海工行业权威协会",
+      "url": "https://www.cansi.org.cn",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "军工·海工装备·航海装备",
+      "company": "中国船舶 600150",
+      "kind": "company",
+      "source": "中国船舶集团官网-海洋防务装备",
+      "site": "https://www.cssc.net.cn",
+      "title": "中国船舶集团-海洋防务装备与高端船舶海工深海装备业务",
+      "url": "https://www.cssc.net.cn/n7/index.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "低空经济·通感一体·飞行汽车",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空器拥有者及驾驶员协会(AOPA)-低空经济",
+      "site": "https://www.aopa.org.cn",
+      "title": "中国AOPA-低空经济专栏-通用航空与低空经济服务平台",
+      "url": "https://www.aopa.org.cn/gjzs",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "低空经济·通感一体·飞行汽车",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "https://www.zgdkfzxh.com",
+      "title": "中国低空发展协会-全国性综合性低空行业组织",
+      "url": "https://www.zgdkfzxh.com/?xiehui/",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "低空经济·通感一体·飞行汽车",
+      "company": "亿航智能 EHang",
+      "kind": "company",
+      "source": "亿航智能官网-eVTOL适航三证",
+      "site": "https://www.ehang.com",
+      "title": "亿航智能-全球首张无人驾驶载人eVTOL适航三证齐全",
+      "url": "https://ehang.com",
+      "time": "2026-12-10"
     }
   ]
 }

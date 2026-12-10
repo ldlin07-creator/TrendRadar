@@ -1,62 +1,41 @@
 {
-  "updated_at": "2026-12-09 16:06",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位窗口 2026-12-09 14:06:00~16:06:00 (原水位13:09被夹到2小时) 新增2条",
+  "updated_at": "2026-12-10 09:18",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | window_clamped:原水位2026-12-10 03:23:48早于2小时,已钳制至当前-2h(07:17)",
   "items": [
     {
-      "title": "【新华500】新华500指数（989001）9日跌0.43%",
-      "pub": "2026-12-09 15:11:29",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555480161840340992/1",
+      "title": "【中经社信号】把算力送“上天” “天数天算”迈向工程验证关键期",
+      "pub": "2026-12-10 08:07:19",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555735310857248768/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "新财观 | 中国AI从投资走向应用——应用深化、开放生态与能源支撑",
-      "pub": "2026-12-09 11:14:00",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555417636507410432/1",
+      "title": "美联储释放明确“鹰派”信号 点阵图暗示明年再加息两三次",
+      "pub": "2026-12-10 08:05:56",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555723851699511296/1",
       "source": "新华财经",
       "rank": 2
     },
     {
-      "title": "美国政府停摆大限逼近 预测市场押注周六停摆概率约25%",
-      "pub": "2026-12-09 10:27:35",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555401905581957120/1",
+      "title": "【五大信披媒体精华摘要】12月10日",
+      "pub": "2026-12-10 07:59:30",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555731540089577472/1",
       "source": "新华财经",
       "rank": 3
     },
     {
-      "title": "【新华500】新华500指数（989001）8日涨0.88%",
-      "pub": "2026-12-08 15:11:59",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555117155189383168/1",
-      "source": "新华财经",
+      "title": "智驾分层推进 舱驾一体提速 智能汽车产业发展迈入下半场",
+      "pub": "2026-12-10 07:40:34",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555729091035324416/1",
+      "source": "上海证券报",
       "rank": 4
     },
     {
-      "title": "国产PCB设备订单放量 部分排单至2027年底",
-      "pub": "2026-12-08 08:48:18",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555021391292981248/1",
-      "source": "新华财经",
+      "title": "大连高新区：新质力量托举经济多维发力",
+      "pub": "2026-12-10 07:20:58",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555724152934866944/1",
+      "source": "经济参考报",
       "rank": 5
-    },
-    {
-      "title": "【新华解读】社保基金境内投资新规的债市观察：“工具箱”再扩容 “压舱石”更稳固",
-      "pub": "2026-12-08 08:29:23",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555014062493327360/1",
-      "source": "新华财经",
-      "rank": 6
-    },
-    {
-      "title": "AI投资对美国经济显现“双刃剑”效应",
-      "pub": "2026-12-08 08:29:18",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555016229803450368/1",
-      "source": "新华财经",
-      "rank": 7
-    },
-    {
-      "title": "【新华解读】完善资本市场稳市机制 促进资本市场平稳健康发展",
-      "pub": "2026-12-08 08:23:34",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/554862265799712768/1",
-      "source": "新华财经",
-      "rank": 8
     }
   ]
 }
