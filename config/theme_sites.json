@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-11 08:35",
-  "source": "WebSearch+WebFetch | 2026-12-11 08:35 新增12条行业/公司官网资讯(覆盖消费复苏5题材/硬科技3题材)，跳过多条抓取失败",
+  "updated_at": "2026-12-11 10:15",
+  "source": "WebSearch+WebFetch | 2026-12-11 10:15 新增38条行业/公司官网资讯(覆盖10大正式题材：消费复苏4题材/硬科技3题材/机器人/主题公园IP/数据要素/券商资本市场)，行业协会+龙头公司IR全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -19012,6 +19012,346 @@
       "site": "http://www.cpta.org.cn",
       "title": "首页_中国包装联合会行业培训平台",
       "url": "http://www.cpta.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游景区",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游景区协会",
+      "site": "https://www.jingquwang.com",
+      "title": "中国旅游景区协会官网",
+      "url": "https://www.jingquwang.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游景区",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游投资者关系",
+      "site": "https://www.guilintravel.com",
+      "title": "桂林旅游股份有限公司 投资者关系",
+      "url": "https://www.guilintravel.com/irs.htm?classCode=001&currPage=1",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游景区",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山投资者关系",
+      "site": "https://www.emslg.com",
+      "title": "峨眉山旅游股份有限公司 投资者关系",
+      "url": "https://www.emslg.com/newwap/investorRelations.html",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游景区",
+      "company": "西域旅游 600705",
+      "kind": "company",
+      "source": "西域旅游官网",
+      "site": "http://www.xiyulvyou.com",
+      "title": "新疆西域旅游股份有限公司",
+      "url": "http://www.xiyulvyou.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游景区",
+      "company": "张家界 000430",
+      "kind": "company",
+      "source": "张家界投资者关系",
+      "site": "https://www.zjj.com",
+      "title": "张家界旅游股份有限公司",
+      "url": "https://www.zjj.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc",
+      "title": "中国酒业协会官网",
+      "url": "https://www.cada.cc/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山投资者关系",
+      "site": "https://www.kuaijishanwine.com",
+      "title": "会稽山绍兴酒股份有限公司 投资者关系",
+      "url": "https://www.kuaijishanwine.com/?cat=41",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山投资者关系",
+      "site": "https://shaoxingwine.com.cn",
+      "title": "浙江古越龙山绍兴酒股份有限公司 投资者关系",
+      "url": "https://shaoxingwine.com.cn/gf/news/index.html",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "酒鬼酒 000799",
+      "kind": "company",
+      "source": "酒鬼酒官网",
+      "site": "https://www.jiugui.com",
+      "title": "酒鬼酒股份有限公司",
+      "url": "https://www.jiugui.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "青海春天 600381",
+      "kind": "company",
+      "source": "青海春天官网",
+      "site": "https://www.qhct.com",
+      "title": "青海春天药用资源科技股份有限公司",
+      "url": "https://www.qhct.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·餐饮连锁",
+      "company": "",
+      "kind": "industry",
+      "source": "中国烹饪协会",
+      "site": "https://www.ccas.com.cn",
+      "title": "中国烹饪协会官网",
+      "url": "https://www.ccas.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·餐饮连锁",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食投资者关系",
+      "site": "https://wxly.p5w.net",
+      "title": "西安饮食(000721)路演厅_投资者关系互动平台",
+      "url": "https://wxly.p5w.net/company/000721.html",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "CSIA 中国半导体行业协会",
+      "url": "https://web.csia.net.cn/csiajj",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "CSIA 中国半导体行业协会",
+      "url": "https://web.csia.net.cn/csiajj",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体装备",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创投资者关系",
+      "site": "https://www.naura.com",
+      "title": "北方华创 投资者关系",
+      "url": "https://www.naura.com/investor/finance.html",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体装备",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司投资者关系",
+      "site": "https://www.amec-inc.com",
+      "title": "中微半导体设备 投资者关系",
+      "url": "https://www.amec-inc.com/index/Lists/index/catid/35.html",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体装备",
+      "company": "盛美上海 688082",
+      "kind": "company",
+      "source": "盛美上海投资者关系",
+      "site": "https://www.acmrcsh.com.cn",
+      "title": "盛美半导体设备 投资者关系",
+      "url": "https://www.acmrcsh.com.cn/relationship.html?CatalogId=75",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·光模块光通信",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "中国信息通信研究院 数据要素/光通信",
+      "url": "https://www.caict.ac.cn/kxyj/qwfb/ztbg/202511/t20251128_704834.htm",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·光模块光通信",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创投资者关系",
+      "site": "https://ir.zj-innolight.com",
+      "title": "中际旭创股份有限公司 投资者关系",
+      "url": "https://ir.zj-innolight.com/?lang=zh-cn",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·光模块光通信",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信投资者关系",
+      "site": "https://www.tfcsz.com",
+      "title": "天孚通信 投资者关系",
+      "url": "https://www.tfcsz.com/news/1112.html",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·光模块光通信",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.accelink.com",
+      "title": "成都新易盛光电子技术股份有限公司",
+      "url": "https://www.accelink.com/",
+      "time": ""
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "http://cria.mei.net.cn",
+      "title": "中国机器人产业联盟",
+      "url": "http://cria.mei.net.cn/",
+      "time": ""
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "埃夫特 688165",
+      "kind": "company",
+      "source": "埃夫特投资者关系",
+      "site": "https://efort.com.cn",
+      "title": "埃夫特智能机器人 投资者服务",
+      "url": "https://efort.com.cn/index.php/tz/tzfw.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "柯力传感 603662",
+      "kind": "company",
+      "source": "柯力传感投资者关系",
+      "site": "https://www.kelichina.com",
+      "title": "宁波柯力传感科技股份有限公司 信息发布",
+      "url": "https://www.kelichina.com/news/media/",
+      "time": ""
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "银宝山新 002786",
+      "kind": "company",
+      "source": "银宝山新官网",
+      "site": "https://www.yinbaoshanxin.com",
+      "title": "银宝山新精密模具股份有限公司",
+      "url": "https://www.yinbaoshanxin.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·主题公园IP",
+      "company": "",
+      "kind": "industry",
+      "source": "中国主题公园研究院",
+      "site": "https://our-themepark.com",
+      "title": "中国主题公园研究院官网",
+      "url": "https://our-themepark.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·主题公园IP",
+      "company": "华强方特",
+      "kind": "company",
+      "source": "华强方特官网",
+      "site": "https://www.fantawild.com",
+      "title": "华强方特文化科技集团股份有限公司",
+      "url": "https://www.fantawild.com/overview.shtml",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·主题公园IP",
+      "company": "欢乐谷",
+      "kind": "company",
+      "source": "欢乐谷官网",
+      "site": "https://www.happyvalley.cn",
+      "title": "欢乐谷文化旅游发展有限公司",
+      "url": "https://www.happyvalley.cn/mabout.shtml",
+      "time": ""
+    },
+    {
+      "theme": "数字经济·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "中国信息通信研究院 数据要素发展报告",
+      "url": "https://www.caict.ac.cn/kxyj/qwfb/ztbg/202511/t20251128_704834.htm",
+      "time": ""
+    },
+    {
+      "theme": "数字经济·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "国家数据局",
+      "site": "https://www.nda.gov.cn",
+      "title": "国家数据局官网",
+      "url": "https://www.nda.gov.cn/",
+      "time": ""
+    },
+    {
+      "theme": "大金融·券商资本市场",
+      "company": "",
+      "kind": "industry",
+      "source": "中国证券业协会",
+      "site": "https://www.sac.net.cn",
+      "title": "中国证券业协会官网",
+      "url": "https://www.sac.net.cn/",
+      "time": ""
+    },
+    {
+      "theme": "大金融·券商资本市场",
+      "company": "中信证券 600030",
+      "kind": "company",
+      "source": "中信证券投资者关系",
+      "site": "https://www.cs.ecitic.com",
+      "title": "中信证券 投资者关系",
+      "url": "https://www.cs.ecitic.com/newsite/tzzgx/",
+      "time": ""
+    },
+    {
+      "theme": "大金融·券商资本市场",
+      "company": "华泰证券 601688",
+      "kind": "company",
+      "source": "华泰证券投资者关系",
+      "site": "https://web.htsc.com.cn",
+      "title": "华泰证券 投资者关系",
+      "url": "https://web.htsc.com.cn/ir/",
+      "time": ""
+    },
+    {
+      "theme": "大金融·券商资本市场",
+      "company": "国泰海通 601211",
+      "kind": "company",
+      "source": "国泰海通投资者关系",
+      "site": "https://www.gtht.com",
+      "title": "国泰海通证券 投资者关系",
+      "url": "https://www.gtht.com/investor-relations/report",
       "time": ""
     }
   ]

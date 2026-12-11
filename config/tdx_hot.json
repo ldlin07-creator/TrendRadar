@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 08:13",
-  "source": "通达信MCP(tdx_screener)不可用(auth-required) | WebSearch回退获取今日涨停30条(搜狐/中财网/新浪/网易12月10日收盘数据) | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-11 09:15",
+  "source": "通达信MCP(tdx_screener)不可用(auth-required) | WebSearch回退获取12月10日收盘涨停30条(财联社/同花顺/新浪/网易) | 缺口: TDX MCP未授权 今日盘前无新数据",
   "items": [
     {
       "title": "会稽山 涨停（黄酒一哥+四连板+中央会议提振消费+估值修复，7天5板）",
@@ -122,7 +122,7 @@
       "rank": 17
     },
     {
-      "title": "屹唐股份 涨停（半导体设备+真空阀门+国产化，涨超5%接近涨停）",
+      "title": "屹唐股份 涨停（半导体设备+真空阀门+零部件国产化，涨超5%接近涨停）",
       "pub": "2026-12-10",
       "url": "https://guba.eastmoney.com/list,688168.html",
       "source": "通达信涨停",
