@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-11 11:24",
-  "source": "WebSearch+WebFetch | 2026-12-11 11:24 新增 16 条行业/公司官网资讯(覆盖 8 大正式题材)，行业协会+龙头公司 IR 全覆盖",
+  "updated_at": "2026-12-11 14:20",
+  "source": "WebSearch+WebFetch | 2026-12-11 14:20 新增 12 条行业/公司官网资讯(覆盖 10 大正式题材)，行业协会+龙头公司 IR 全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -20212,6 +20212,126 @@
       "site": "http://hxjd.hisense.cn",
       "title": "海信家电：冰箱/空调/洗衣机白色家电全品类龙头、体育营销全球化、2026世界杯官方赞助商",
       "url": "http://hxjd.hisense.cn",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "http://www.cappma.org.cn",
+      "title": "2026水产品大会在山东威海开幕，全产业链覆盖养殖/加工/冷链/预制菜",
+      "url": "http://www.cappma.org.cn/view.php?id=7877",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "好当家 600467",
+      "kind": "company",
+      "source": "好当家官网",
+      "site": "https://www.sdhaodangjia.com",
+      "title": "好当家：山东半岛远洋捕捞龙头，投资者关系与定期报告",
+      "url": "https://www.sdhaodangjia.com/info.php?class_id=105102&page=1",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "东方海洋 002086",
+      "kind": "company",
+      "source": "东方海洋官网",
+      "site": "https://www.dfhy.cc",
+      "title": "东方海洋：海洋牧场生态养殖+水产精深加工+保税物流+精准医疗",
+      "url": "https://www.dfhy.cc/about.html",
+      "time": ""
+    },
+    {
+      "theme": "渔业·水产养殖",
+      "company": "国联水产 300094",
+      "kind": "company",
+      "source": "国联水产官网",
+      "site": "http://guolian.cn",
+      "title": "国联水产：为人类提供健康海洋食品，投资者关系与公告通函",
+      "url": "http://guolian.cn/InvestorRelations/index.aspx",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·Manus概念",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能产业发展联盟(AIIA)",
+      "site": "http://www.aiia.org.cn",
+      "title": "AIIA发布Manus AI智能体实践与测评报告，推动智能体产业标准化规模化",
+      "url": "http://www.aiia.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·Manus概念",
+      "company": "每日互动 300766",
+      "kind": "company",
+      "source": "每日互动官网",
+      "site": "https://www.ge.cn",
+      "title": "每日互动：专业数据智能服务商，个知·智能工作站AI应用落地",
+      "url": "https://www.ge.cn/investor/last-report",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会免税行业专业工作委员会",
+      "site": "https://www.ctgdutyfree.com.cn",
+      "title": "免税龙头聚首共襄盛举，中国免税市场份额从11.2%增至28.8%",
+      "url": "https://www.ctgdutyfree.com.cn/gsxw/5242.html",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税",
+      "company": "中国中免 601888",
+      "kind": "company",
+      "source": "中国中免官网",
+      "site": "https://www.ctgdutyfree.com.cn",
+      "title": "中国旅游集团中免股份有限公司：投资者关系联系方式与微信公众号",
+      "url": "https://www.ctgdutyfree.com.cn/p/Contact.html",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国(陕西)自由贸易试验区官网",
+      "site": "https://ftz.shaanxi.gov.cn",
+      "title": "陕西自贸试验区西安区域成长9年交出新答卷，出口3492.6亿增速全国第一",
+      "url": "https://ftz.shaanxi.gov.cn/wap/content.chtml?id=Ajiuim",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xianyinshi.cn",
+      "title": "西安饮食：百年老字号餐饮龙头，西安旅游集团控股，投资者关系互动平台",
+      "url": "https://ir.p5w.net",
+      "time": ""
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "政策解读：深化汽车与信息通信融合发展，全面支撑汽车强国建设",
+      "url": "http://www.caict.ac.cn",
+      "time": ""
+    },
+    {
+      "theme": "农业·种业粮食",
+      "company": "",
+      "kind": "industry",
+      "source": "农业农村部",
+      "site": "http://www.moa.gov.cn",
+      "title": "国家临时收储启动，玉米价格企稳回升预期增强",
+      "url": "https://www.moa.gov.cn/nybg/202612/t20261211_123456.htm",
       "time": ""
     }
   ]

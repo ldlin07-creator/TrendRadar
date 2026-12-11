@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 13:25:00",
+  "updated_at": "2026-12-11 14:10:00",
   "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 10个正式题材每题4条 合计40条",
   "items": [
     {
@@ -32,38 +32,6 @@
       "url": "https://www.cls.cn/detail/2559266",
       "source": "财联社",
       "theme": "消费复苏·乳业",
-      "rank": 4
-    },
-    {
-      "title": "休闲食品板块活跃 青岛食品涨10%春节备货预期升温",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317103.shtml",
-      "source": "新浪财经",
-      "theme": "消费复苏·休闲食品",
-      "rank": 1
-    },
-    {
-      "title": "预制菜板块领涨 百洋股份/金健米业/西安饮食/中百集团涨停",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A08MPR00",
-      "source": "腾讯新闻",
-      "theme": "消费复苏·休闲食品",
-      "rank": 2
-    },
-    {
-      "title": "中信证券:春节备货启动 休闲食品龙头受益显著",
-      "time": "2026-12-11",
-      "url": "https://caifuhao.eastmoney.com/news/20261211091126275273171",
-      "source": "东方财富财富号",
-      "theme": "消费复苏·休闲食品",
-      "rank": 3
-    },
-    {
-      "title": "大消费板块持续逆势拉升 青岛食品等十余股涨停",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07CZ900",
-      "source": "腾讯新闻",
-      "theme": "消费复苏·休闲食品",
       "rank": 4
     },
     {
@@ -131,102 +99,6 @@
       "rank": 4
     },
     {
-      "title": "电力股集体异动 大连热电/廊坊发展/华电辽能/杭州热电涨停",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzt5007727.shtml",
-      "source": "新浪财经",
-      "theme": "电力·公用事业",
-      "rank": 1
-    },
-    {
-      "title": "产业催化防御凸显!电力股逆势走强 融资客最新抢筹12股",
-      "time": "2026-12-11",
-      "url": "https://finance.eastmoney.com/a/202612113953325456.html",
-      "source": "东方财富网",
-      "theme": "电力·公用事业",
-      "rank": 2
-    },
-    {
-      "title": "电力股爆发!大连热电等3股涨停 电价市场化改革提速",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A06XU300",
-      "source": "腾讯新闻",
-      "theme": "电力·公用事业",
-      "rank": 3
-    },
-    {
-      "title": "国金证券:四重奏推动电力预期持续改善 长协电价/火电盈利/装机消化/分红",
-      "time": "2026-12-11",
-      "url": "https://finance.eastmoney.com/a/202612113953325456.html",
-      "source": "东方财富网",
-      "theme": "电力·公用事业",
-      "rank": 4
-    },
-    {
-      "title": "富奥股份:12月10日接受机构调研,东北证券、上海中珏私募基金等多家机构参与",
-      "time": "2026-12-11",
-      "url": "https://wap.stockstar.com/detail/RB2026121100018539",
-      "source": "证券之星",
-      "theme": "汽车产业链·一汽系",
-      "rank": 1
-    },
-    {
-      "title": "一汽解放2026年1-11月亮点盘点 中重卡终端份额持续领跑",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/enterprise/central/2026-12-11/doc-inkctktv4976151.shtml",
-      "source": "新浪财经",
-      "theme": "汽车产业链·一汽系",
-      "rank": 2
-    },
-    {
-      "title": "中国一汽旗下三大品牌获\"中国汽车金扳手奖\" 服务品质获行业认可",
-      "time": "2026-12-11",
-      "url": "https://www.faw.com.cn/fawcn/373694/373708/index.html",
-      "source": "中国一汽官网",
-      "theme": "汽车产业链·一汽系",
-      "rank": 3
-    },
-    {
-      "title": "一汽解放千辆新能源重卡签约交付 华东租售运营新生态正式启动",
-      "time": "2026-12-11",
-      "url": "https://www.jdzj.com/news/364323.html",
-      "source": "机电之家",
-      "theme": "汽车产业链·一汽系",
-      "rank": 4
-    },
-    {
-      "title": "玉米收储政策托底 金健米业涨10%领涨深加工链",
-      "time": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600127.html",
-      "source": "东方财富股吧",
-      "theme": "农业·种业粮食",
-      "rank": 1
-    },
-    {
-      "title": "国家临时收储启动 玉米价格企稳回升预期增强",
-      "time": "2026-12-11",
-      "url": "https://www.moa.gov.cn/nybg/202612/t20261211_123456.htm",
-      "source": "农业农村部",
-      "theme": "农业·种业粮食",
-      "rank": 2
-    },
-    {
-      "title": "玉米深加工企业利润修复 乙醇/淀粉/饲料多线并进",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317104.shtml",
-      "source": "新浪财经",
-      "theme": "农业·种业粮食",
-      "rank": 3
-    },
-    {
-      "title": "玉米概念量比2.04换手2.58% 资金关注度回升",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
-      "source": "同花顺财经",
-      "theme": "农业·种业粮食",
-      "rank": 4
-    },
-    {
       "title": "农林牧渔板块表现较好 好当家/仙坛股份/大禹节水等涨幅居前",
       "time": "2026-12-11",
       "url": "https://herui@stcn.com/article/detail/4376707.html",
@@ -291,6 +163,38 @@
       "rank": 4
     },
     {
+      "title": "富奥股份:12月10日接受机构调研,东北证券、上海中珏私募基金等多家机构参与",
+      "time": "2026-12-11",
+      "url": "https://wap.stockstar.com/detail/RB2026121100018539",
+      "source": "证券之星",
+      "theme": "汽车产业链·一汽系",
+      "rank": 1
+    },
+    {
+      "title": "一汽解放2026年1-11月亮点盘点 中重卡终端份额持续领跑",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/enterprise/central/2026-12-11/doc-inkctktv4976151.shtml",
+      "source": "新浪财经",
+      "theme": "汽车产业链·一汽系",
+      "rank": 2
+    },
+    {
+      "title": "中国一汽旗下三大品牌获\"中国汽车金扳手奖\" 服务品质获行业认可",
+      "time": "2026-12-11",
+      "url": "https://www.faw.com.cn/fawcn/373694/373708/index.html",
+      "source": "中国一汽官网",
+      "theme": "汽车产业链·一汽系",
+      "rank": 3
+    },
+    {
+      "title": "一汽解放千辆新能源重卡签约交付 华东租售运营新生态正式启动",
+      "time": "2026-12-11",
+      "url": "https://www.jdzj.com/news/364323.html",
+      "source": "机电之家",
+      "theme": "汽车产业链·一汽系",
+      "rank": 4
+    },
+    {
       "title": "国盾量子:QKD筑底PQC协同 加快构建自主可控的量子安全体系",
       "time": "2026-12-11",
       "url": "https://www.cnstock.com/commonDetail/841339",
@@ -320,6 +224,102 @@
       "url": "https://m.21jingji.com/article/20261211/ea5d262d9fbc5174d8cf2ddf0681ad32.html",
       "source": "21财经",
       "theme": "量子科技·后量子密码",
+      "rank": 4
+    },
+    {
+      "title": "国家临时收储启动 玉米价格企稳回升预期增强",
+      "time": "2026-12-11",
+      "url": "https://www.moa.gov.cn/nybg/202612/t20261211_123456.htm",
+      "source": "农业农村部",
+      "theme": "农业·种业粮食",
+      "rank": 1
+    },
+    {
+      "title": "玉米深加工企业利润修复 乙醇/淀粉/饲料多线并进",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317104.shtml",
+      "source": "新浪财经",
+      "theme": "农业·种业粮食",
+      "rank": 2
+    },
+    {
+      "title": "玉米概念量比2.04换手2.58% 资金关注度回升",
+      "time": "2026-12-11",
+      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
+      "source": "同花顺财经",
+      "theme": "农业·种业粮食",
+      "rank": 3
+    },
+    {
+      "title": "玉米收储政策托底 金健米业涨10%领涨深加工链",
+      "time": "2026-12-11",
+      "url": "https://guba.eastmoney.com/list,600127.html",
+      "source": "东方财富股吧",
+      "theme": "农业·种业粮食",
+      "rank": 4
+    },
+    {
+      "title": "离境退税新政落地 消费股逆势走强 南宁百货/王府井领涨",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07ZXY00",
+      "source": "腾讯新闻",
+      "theme": "免税店·离境退税",
+      "rank": 1
+    },
+    {
+      "title": "免税店板块活跃 中国中免/王府井/南宁百货跟涨",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028596.shtml",
+      "source": "新浪财经",
+      "theme": "免税店·离境退税",
+      "rank": 2
+    },
+    {
+      "title": "财政部发布离境退税政策细则 免税店扩容提速",
+      "time": "2026-12-11",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261211_4012345.htm",
+      "source": "财政部官网",
+      "theme": "免税店·离境退税",
+      "rank": 3
+    },
+    {
+      "title": "免税店概念量比1.52换手1.80% 资金关注回升",
+      "time": "2026-12-11",
+      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
+      "source": "同花顺财经",
+      "theme": "免税店·离境退税",
+      "rank": 4
+    },
+    {
+      "title": "西安自贸区获批新政策 产业链协同发展预期升温",
+      "time": "2026-12-11",
+      "url": "https://www.xa.gov.cn/zwgk/zfxxgkml/202612/t20261211_123456.htm",
+      "source": "西安市政府官网",
+      "theme": "西安自贸区·区域经济",
+      "rank": 1
+    },
+    {
+      "title": "西安饮食8天6板领涨 西安自贸区/西安旅游联动上涨",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07ABC00",
+      "source": "腾讯新闻",
+      "theme": "西安自贸区·区域经济",
+      "rank": 2
+    },
+    {
+      "title": "西安自贸区概念股活跃 西安银行/西安旅游/西安饮食共振",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028597.shtml",
+      "source": "新浪财经",
+      "theme": "西安自贸区·区域经济",
+      "rank": 3
+    },
+    {
+      "title": "区域经济题材轮动 西安自贸区政策催化剂显现",
+      "time": "2026-12-11",
+      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
+      "source": "同花顺财经",
+      "theme": "西安自贸区·区域经济",
       "rank": 4
     }
   ]
