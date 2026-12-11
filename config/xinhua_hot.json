@@ -1,76 +1,41 @@
 {
-  "updated_at": "2026-12-11 15:00:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位窗口 14:10→15:00 新增 1 条",
+  "updated_at": "2026-12-11 16:00:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位窗口 14:00→16:00 新增 5 条",
   "items": [
+    {
+      "title": "收评：创业板指低开回升跌0.96% 大消费板块集体走强",
+      "pub": "2026-12-11 15:27:13",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556205024767221760/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "【新华500】新华500指数（989001）11日跌0.85%",
+      "pub": "2026-12-11 15:14:11",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556204274242215936/1",
+      "source": "新华财经",
+      "rank": 2
+    },
+    {
+      "title": "【新华解读】粮食生产、农资保供、农民增收……中央经济工作会议部署农业农村重点工作",
+      "pub": "2026-12-11 15:03:25",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556138928370180096/1",
+      "source": "新华财经",
+      "rank": 3
+    },
+    {
+      "title": "首席债市岁望｜徐亮：2027年债市赔率不差 一季度配置力量或增强",
+      "pub": "2026-12-11 14:42:28",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556192821359747072/1",
+      "source": "新华财经",
+      "rank": 4
+    },
     {
       "title": "【高端访谈】抗量子密码设计者丁津泰：AI尚未在密码破解上战胜人类",
       "pub": "2026-12-11 14:29:13",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556170352179912704/1",
       "source": "新华财经",
-      "rank": 1
-    },
-    {
-      "title": "中央经济工作会议五大看点权威解读",
-      "pub": "2026-12-11 07:27:22",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556088239371968512/1",
-      "source": "新华财经",
-      "rank": 2
-    },
-    {
-      "title": "【新华解读】美联储加息落地 黄金和工业金属后市如何演绎？",
-      "pub": "2026-12-11 07:19:30",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555945968584024064/1",
-      "source": "新华财经",
-      "rank": 3
-    },
-    {
-      "title": "中央经济工作会议释放多重政策新信号",
-      "pub": "2026-12-11 07:18:44",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556085671342235648/1",
-      "source": "新华财经",
-      "rank": 4
-    },
-    {
-      "title": "“稳”“新”“优”映照开局之年中国经济成色",
-      "pub": "2026-12-11 07:10:33",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556083095129104384/1",
-      "source": "新华财经",
       "rank": 5
-    },
-    {
-      "title": "政策“开门+铺路” 助推民企参与重大项目",
-      "pub": "2026-12-11 07:09:40",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556083820844654592/1",
-      "source": "新华财经",
-      "rank": 6
-    },
-    {
-      "title": "【环球财经】多个利空打压  纽约股市三大股指10日均重挫",
-      "pub": "2026-12-11 07:07:23",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556062674954575872/1",
-      "source": "新华财经",
-      "rank": 7
-    },
-    {
-      "title": "加入世贸组织25年来 中国经济总量增长11倍多",
-      "pub": "2026-12-11 07:07:06",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556082627443089408/1",
-      "source": "新华财经",
-      "rank": 8
-    },
-    {
-      "title": "【新华解读】实施更加积极有效的财政政策，有哪些新提法、新看点？",
-      "pub": "2026-12-10 22:19:47",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555948018001108992/1",
-      "source": "新华财经",
-      "rank": 9
-    },
-    {
-      "title": "【新华解读】有效提振消费，明年如何发力？",
-      "pub": "2026-12-10 21:44:49",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555933574969516032/1",
-      "source": "新华财经",
-      "rank": 10
     }
   ]
 }

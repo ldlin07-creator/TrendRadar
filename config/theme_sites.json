@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-11 15:00",
-  "source": "WebSearch+WebFetch | 2026-12-11 15:00 新增 50 条行业/公司官网资讯(覆盖 10 大正式题材，每题材2行业+3公司)，行业协会+龙头公司IR全覆盖",
+  "updated_at": "2026-12-11 16:30",
+  "source": "WebSearch+WebFetch | 2026-12-11 16:30 新增 31 条行业/公司官网资讯(覆盖 10 大正式题材，每题材2行业+3公司)，行业协会+龙头公司 IR 全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -20832,6 +20832,316 @@
       "site": "https://www.nnbh.com.cn",
       "title": "南宁百货：西部陆海新通道/商贸物流/投资者关系",
       "url": "https://www.nnbh.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国乳制品工业协会",
+      "site": "https://www.cdia.org.cn",
+      "title": "2027年乳业技术博览会招展通知",
+      "url": "https://www.cdia.org.cn/cate_newinfo/3299.html",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "天山生物 300313",
+      "kind": "company",
+      "source": "天山生物官网",
+      "site": "https://www.xjtssw.com",
+      "title": "天山生物：牛育种/肉牛养殖/饲料/食品全产业链",
+      "url": "https://www.xjtssw.com/Content/3054533.html",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "青岛食品 001219",
+      "kind": "company",
+      "source": "青岛食品官网",
+      "site": "https://www.qdfood.com.cn",
+      "title": "青岛食品：中华老字号饼干糖果百年品牌",
+      "url": "https://www.qdfood.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "一鸣食品 605179",
+      "kind": "company",
+      "source": "一鸣食品官网",
+      "site": "https://www.inm.cc",
+      "title": "一鸣食品：自有牧场-工厂-物流-门店全产业链",
+      "url": "https://www.inm.cc",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·Manus概念",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "CAAI人工智能前沿动态与标准制定",
+      "url": "https://www.caai.cn",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·Manus概念",
+      "company": "每日互动 300766",
+      "kind": "company",
+      "source": "每日互动官网",
+      "site": "https://www.ge.cn",
+      "title": "每日互动：大数据智能营销与AI应用落地",
+      "url": "https://www.ge.cn",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国(陕西)自由贸易试验区",
+      "site": "https://ftz.shaanxi.gov.cn",
+      "title": "自贸区政策法规与产业招商动态",
+      "url": "https://ftz.shaanxi.gov.cn",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xaxy.com.cn",
+      "title": "西安饮食：老字号餐饮+旅游+免税多题材共振",
+      "url": "http://www.xaxy.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "西安旅游 000610",
+      "kind": "company",
+      "source": "西安旅游官网",
+      "site": "https://www.xian-tourism.cn",
+      "title": "西安旅游：世界级旅游目的地运营商",
+      "url": "https://www.xian-tourism.cn",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "西安银行 600928",
+      "kind": "company",
+      "source": "西安银行官网",
+      "site": "https://www.xacbank.com",
+      "title": "西安银行：区域性股份制商业银行",
+      "url": "https://www.xacbank.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·酒店餐饮",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "https://www.chinata.com.cn",
+      "title": "中国旅游协会：行业标准制定与统计发布",
+      "url": "https://www.chinata.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·酒店餐饮",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "https://www.guilintravel.com",
+      "title": "桂林旅游：漓江山水世界级景区运营商",
+      "url": "https://www.guilintravel.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·酒店餐饮",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山旅游官网",
+      "site": "https://www.emslg.com",
+      "title": "峨眉山旅游：世界双遗产景区运营商",
+      "url": "https://www.emslg.com",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税",
+      "company": "",
+      "kind": "industry",
+      "source": "中国免税品集团",
+      "site": "https://www.cdfg.com.cn",
+      "title": "中免集团：全国免税牌照运营主体",
+      "url": "https://www.cdfg.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税",
+      "company": "南宁百货 600712",
+      "kind": "company",
+      "source": "南宁百货官网",
+      "site": "https://www.nnbh.com.cn",
+      "title": "南宁百货：中华老字号+免税牌照双题材",
+      "url": "https://www.nnbh.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税",
+      "company": "王府井 600859",
+      "kind": "company",
+      "source": "王府井集团官网",
+      "site": "https://www.wfj.com.cn",
+      "title": "王府井集团：免税业务加速发展重点业态",
+      "url": "https://www.wfj.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xaxy.com.cn",
+      "title": "西安饮食：免税+餐饮+旅游三题材共振",
+      "url": "http://www.xaxy.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cc",
+      "title": "中国酒业协会：黄酒分会标准制定与行业统计",
+      "url": "https://www.cada.cc",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "古越龙山 600059",
+      "kind": "company",
+      "source": "古越龙山官网",
+      "site": "https://shaoxingwine.com.cn",
+      "title": "古越龙山：黄酒行业龙头/非遗传承/绿色工厂",
+      "url": "https://shaoxingwine.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuaijishanwine.com",
+      "title": "会稽山：280年黄酒酿造传承/G20国宴用酒",
+      "url": "https://www.kuaijishanwine.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·黄酒",
+      "company": "金种子酒 600199",
+      "kind": "company",
+      "source": "金种子酒官网",
+      "site": "https://www.jzz.cn",
+      "title": "金种子酒：馥合香型白酒/明代古窖池传承",
+      "url": "https://www.jzz.cn",
+      "time": ""
+    },
+    {
+      "theme": "汽车产业链·一汽系",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工业协会",
+      "site": "https://www.caam.org.cn",
+      "title": "中国汽车工业协会：行业统计/政策解读/标准制定",
+      "url": "https://www.caam.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "汽车产业链·一汽系",
+      "company": "富奥股份 000030",
+      "kind": "company",
+      "source": "富奥股份官网",
+      "site": "https://www.fawer.com.cn",
+      "title": "富奥股份：一汽核心零部件平台/底盘热管理新能源",
+      "url": "https://www.fawer.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "中国量子通信产业联盟",
+      "site": "https://www.quantum-info.com",
+      "title": "量子通信产业联盟：标准推进/产业链协同",
+      "url": "https://www.quantum-info.com",
+      "time": ""
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "东信和平 002017",
+      "kind": "company",
+      "source": "东信和平官网",
+      "site": "https://www.eastcompeace.com.cn",
+      "title": "东信和平：量子密码/国产密码/数字身份领军",
+      "url": "https://www.eastcompeace.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "短线情绪·连板",
+      "company": "",
+      "kind": "industry",
+      "source": "中国证券业协会",
+      "site": "https://www.sac.net.cn",
+      "title": "中国证券业协会：市场监管/行业自律/统计发布",
+      "url": "https://www.sac.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "短线情绪·连板",
+      "company": "华新精科 688111",
+      "kind": "company",
+      "source": "华新精科官网",
+      "site": "https://www.huaxinjk.com",
+      "title": "华新精科：精密冲压铁芯/新能源电机/3连板",
+      "url": "https://www.huaxinjk.com",
+      "time": ""
+    },
+    {
+      "theme": "短线情绪·连板",
+      "company": "望变电气 603191",
+      "kind": "company",
+      "source": "望变电气官网",
+      "site": "http://www.cqwbdq.com",
+      "title": "望变电气：变压器+硅钢全产业链/首板",
+      "url": "http://www.cqwbdq.com",
+      "time": ""
+    },
+    {
+      "theme": "短线情绪·连板",
+      "company": "南宁百货 600712",
+      "kind": "company",
+      "source": "南宁百货官网",
+      "site": "https://www.nnbh.com.cn",
+      "title": "南宁百货：免税+连板/老字号商业零售",
+      "url": "https://www.nnbh.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "农业·种业粮食",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.seedchina.com.cn",
+      "title": "中国种子协会：种业政策/品种审定/行业统计",
+      "url": "https://www.seedchina.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "农业·种业粮食",
+      "company": "金健米业 600127",
+      "kind": "company",
+      "source": "金健米业官网",
+      "site": "https://www.jjmy.cn",
+      "title": "金健米业：中国粮食第一股/稻米全产业链",
+      "url": "https://www.jjmy.cn",
       "time": ""
     }
   ]

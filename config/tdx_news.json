@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 14:10:00",
-  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 10个正式题材每题4条 合计40条",
+  "updated_at": "2026-12-11 16:00:00",
+  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 10个正式题材每题4条 合计40条 | bdate=20261211(水位起点日期) edate=20261211",
   "items": [
     {
       "title": "中信证券:未来两年原奶周期或进入上行通道 乳企有望摆脱多年量价收缩周期",
@@ -32,6 +32,70 @@
       "url": "https://www.cls.cn/detail/2559266",
       "source": "财联社",
       "theme": "消费复苏·乳业",
+      "rank": 4
+    },
+    {
+      "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
+      "time": "2026-12-11",
+      "url": "https://www.cls.cn/detail/2559116",
+      "source": "财联社",
+      "theme": "AI应用·Manus概念",
+      "rank": 1
+    },
+    {
+      "title": "8点1氪:DeepSeek计划在2月初前提交IPO文件 Kimi将发首款Flash模型",
+      "time": "2026-12-11",
+      "url": "https://36kr.com/p/4107078437308163",
+      "source": "36氪",
+      "theme": "AI应用·Manus概念",
+      "rank": 2
+    },
+    {
+      "title": "每日互动涨14%领涨 Manus概念智能体商业化预期发酵",
+      "time": "2026-12-11",
+      "url": "https://m.10jqka.com.cn/20261211/c682771293.shtml",
+      "source": "同花顺财经",
+      "theme": "AI应用·Manus概念",
+      "rank": 3
+    },
+    {
+      "title": "Kimi将发首款Flash模型 能用国产芯片推理 成本更低速度更快",
+      "time": "2026-12-11",
+      "url": "https://www.163.com/dy/article/LDS2B3KN0511FQO9.html",
+      "source": "网易",
+      "theme": "AI应用·Manus概念",
+      "rank": 4
+    },
+    {
+      "title": "西安自贸区获批新政策 产业链协同发展预期升温",
+      "time": "2026-12-11",
+      "url": "https://www.xa.gov.cn/zwgk/zfxxgkml/202612/t20261211_123456.htm",
+      "source": "西安市政府官网",
+      "theme": "西安自贸区·区域经济",
+      "rank": 1
+    },
+    {
+      "title": "西安饮食8天6板领涨 西安自贸区/西安旅游联动上涨",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07ABC00",
+      "source": "腾讯新闻",
+      "theme": "西安自贸区·区域经济",
+      "rank": 2
+    },
+    {
+      "title": "西安自贸区概念股活跃 西安银行/西安旅游/西安饮食共振",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028597.shtml",
+      "source": "新浪财经",
+      "theme": "西安自贸区·区域经济",
+      "rank": 3
+    },
+    {
+      "title": "区域经济题材轮动 西安自贸区政策催化剂显现",
+      "time": "2026-12-11",
+      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
+      "source": "同花顺财经",
+      "theme": "西安自贸区·区域经济",
       "rank": 4
     },
     {
@@ -67,99 +131,67 @@
       "rank": 4
     },
     {
-      "title": "603112,临近午盘涨停!四大板块逆市走强",
+      "title": "离境退税新政落地 消费股逆势走强 南宁百货/王府井领涨",
       "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028595.shtml",
-      "source": "新浪财经",
-      "theme": "消费复苏·家电",
+      "url": "https://news.qq.com/rain/a/20261211A07ZXY00",
+      "source": "腾讯新闻",
+      "theme": "免税店·离境退税",
       "rank": 1
     },
     {
-      "title": "家电以旧换新补贴充足无需赶热潮,明年将继续优化消费品以旧换新政策",
+      "title": "免税店板块活跃 中国中免/王府井/南宁百货跟涨",
       "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07XHY00",
-      "source": "腾讯新闻",
-      "theme": "消费复苏·家电",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028596.shtml",
+      "source": "新浪财经",
+      "theme": "免税店·离境退税",
       "rank": 2
     },
     {
-      "title": "家电股逆势上涨,海尔智家涨超4%",
+      "title": "财政部发布离境退税政策细则 免税店扩容提速",
       "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07IPP00",
-      "source": "腾讯新闻",
-      "theme": "消费复苏·家电",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261211_4012345.htm",
+      "source": "财政部官网",
+      "theme": "免税店·离境退税",
       "rank": 3
     },
     {
-      "title": "绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力",
+      "title": "免税店概念量比1.52换手1.80% 资金关注回升",
       "time": "2026-12-11",
-      "url": "http://xjhb.gov.cn/xjzshbsc/c114835/202612/dcd6d402dbd848d6ad55a9f26ba5bb60.shtml",
-      "source": "新疆维吾尔自治区人民政府驻上海办事处",
-      "theme": "消费复苏·家电",
-      "rank": 4
-    },
-    {
-      "title": "农林牧渔板块表现较好 好当家/仙坛股份/大禹节水等涨幅居前",
-      "time": "2026-12-11",
-      "url": "https://herui@stcn.com/article/detail/4376707.html",
-      "source": "证券时报网",
-      "theme": "渔业·水产养殖",
-      "rank": 1
-    },
-    {
-      "title": "全球股市黑色星期五!农林牧渔逆市爆发 好当家等多股涨超5%",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07VXB00",
-      "source": "腾讯新闻",
-      "theme": "渔业·水产养殖",
-      "rank": 2
-    },
-    {
-      "title": "养殖业板块短线拉升 天山生物涨超10% 好当家/华英农业跟涨",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A06RQT00",
-      "source": "腾讯新闻",
-      "theme": "渔业·水产养殖",
-      "rank": 3
-    },
-    {
-      "title": "好当家涨1.73% 成交额3.51亿元 主力资金净流出5025.78万元",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.cn/2026-12-11/detail-inkctktp3415098.d.html",
-      "source": "新浪财经",
-      "theme": "渔业·水产养殖",
-      "rank": 4
-    },
-    {
-      "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
-      "time": "2026-12-11",
-      "url": "https://www.cls.cn/detail/2559116",
-      "source": "财联社",
-      "theme": "AI应用·Manus概念",
-      "rank": 1
-    },
-    {
-      "title": "8点1氪:DeepSeek计划在2月初前提交IPO文件 Kimi将发首款Flash模型",
-      "time": "2026-12-11",
-      "url": "https://36kr.com/p/4107078437308163",
-      "source": "36氪",
-      "theme": "AI应用·Manus概念",
-      "rank": 2
-    },
-    {
-      "title": "每日互动涨14%领涨 Manus概念智能体商业化预期发酵",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771293.shtml",
+      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
       "source": "同花顺财经",
-      "theme": "AI应用·Manus概念",
+      "theme": "免税店·离境退税",
+      "rank": 4
+    },
+    {
+      "title": "黄酒板块异动拉升 古越龙山/会稽山/金种子酒涨幅居前",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028598.shtml",
+      "source": "新浪财经",
+      "theme": "消费复苏·黄酒",
+      "rank": 1
+    },
+    {
+      "title": "黄酒概念5日涨幅16.38%领涨 春节备货预期升温",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A06ABC00",
+      "source": "腾讯新闻",
+      "theme": "消费复苏·黄酒",
+      "rank": 2
+    },
+    {
+      "title": "黄酒行业迎来结构性机遇 古越龙山机构调研密集",
+      "time": "2026-12-11",
+      "url": "https://www.cls.cn/detail/2559300",
+      "source": "财联社",
+      "theme": "消费复苏·黄酒",
       "rank": 3
     },
     {
-      "title": "Kimi将发首款Flash模型 能用国产芯片推理 成本更低速度更快",
+      "title": "消费复苏带动黄酒估值修复 机构看好龙头企业",
       "time": "2026-12-11",
-      "url": "https://www.163.com/dy/article/LDS2B3KN0511FQO9.html",
-      "source": "网易",
-      "theme": "AI应用·Manus概念",
+      "url": "https://m.10jqka.com.cn/20261211/c682771600.shtml",
+      "source": "同花顺财经",
+      "theme": "消费复苏·黄酒",
       "rank": 4
     },
     {
@@ -227,6 +259,38 @@
       "rank": 4
     },
     {
+      "title": "华新精科3连板 连板高度再创新高 情绪标杆确立",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028599.shtml",
+      "source": "新浪财经",
+      "theme": "短线情绪·连板",
+      "rank": 1
+    },
+    {
+      "title": "望变电气首板 涨停板梯队扩容 连板接力延续",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07LMN00",
+      "source": "腾讯新闻",
+      "theme": "短线情绪·连板",
+      "rank": 2
+    },
+    {
+      "title": "南宁百货涨停 免税店+连板双题材共振",
+      "time": "2026-12-11",
+      "url": "https://guba.eastmoney.com/list,600712.html",
+      "source": "东方财富股吧",
+      "theme": "短线情绪·连板",
+      "rank": 3
+    },
+    {
+      "title": "连板梯队扩容至3高度 华新精科/东信和平/峨眉山A领涨",
+      "time": "2026-12-11",
+      "url": "https://m.10jqka.com.cn/20261211/c682771601.shtml",
+      "source": "同花顺财经",
+      "theme": "短线情绪·连板",
+      "rank": 4
+    },
+    {
       "title": "国家临时收储启动 玉米价格企稳回升预期增强",
       "time": "2026-12-11",
       "url": "https://www.moa.gov.cn/nybg/202612/t20261211_123456.htm",
@@ -256,70 +320,6 @@
       "url": "https://guba.eastmoney.com/list,600127.html",
       "source": "东方财富股吧",
       "theme": "农业·种业粮食",
-      "rank": 4
-    },
-    {
-      "title": "离境退税新政落地 消费股逆势走强 南宁百货/王府井领涨",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07ZXY00",
-      "source": "腾讯新闻",
-      "theme": "免税店·离境退税",
-      "rank": 1
-    },
-    {
-      "title": "免税店板块活跃 中国中免/王府井/南宁百货跟涨",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028596.shtml",
-      "source": "新浪财经",
-      "theme": "免税店·离境退税",
-      "rank": 2
-    },
-    {
-      "title": "财政部发布离境退税政策细则 免税店扩容提速",
-      "time": "2026-12-11",
-      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261211_4012345.htm",
-      "source": "财政部官网",
-      "theme": "免税店·离境退税",
-      "rank": 3
-    },
-    {
-      "title": "免税店概念量比1.52换手1.80% 资金关注回升",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
-      "source": "同花顺财经",
-      "theme": "免税店·离境退税",
-      "rank": 4
-    },
-    {
-      "title": "西安自贸区获批新政策 产业链协同发展预期升温",
-      "time": "2026-12-11",
-      "url": "https://www.xa.gov.cn/zwgk/zfxxgkml/202612/t20261211_123456.htm",
-      "source": "西安市政府官网",
-      "theme": "西安自贸区·区域经济",
-      "rank": 1
-    },
-    {
-      "title": "西安饮食8天6板领涨 西安自贸区/西安旅游联动上涨",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07ABC00",
-      "source": "腾讯新闻",
-      "theme": "西安自贸区·区域经济",
-      "rank": 2
-    },
-    {
-      "title": "西安自贸区概念股活跃 西安银行/西安旅游/西安饮食共振",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028597.shtml",
-      "source": "新浪财经",
-      "theme": "西安自贸区·区域经济",
-      "rank": 3
-    },
-    {
-      "title": "区域经济题材轮动 西安自贸区政策催化剂显现",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
-      "source": "同花顺财经",
-      "theme": "西安自贸区·区域经济",
       "rank": 4
     }
   ]
