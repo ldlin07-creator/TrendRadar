@@ -1,53 +1,13 @@
 {
-  "updated_at": "2026-12-11 12:35:00",
-  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | bdate=20261211(水位起点日) edate=20261211 | 正式题材每题5条 合计40条",
+  "updated_at": "2026-12-11 13:25:00",
+  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 10个正式题材每题4条 合计40条",
   "items": [
-    {
-      "title": "大消费,逆势涨停潮!零售/旅游/乳业/预制菜多方向同涨",
-      "time": "2026-12-11",
-      "url": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020035j7f?finpagefr=p_104",
-      "source": "新浪财经头条",
-      "theme": "大消费·零售",
-      "rank": 1
-    },
-    {
-      "title": "零售板块低开高走 中百集团、南京新百双双涨停",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A06LJO00",
-      "source": "腾讯新闻",
-      "theme": "大消费·零售",
-      "rank": 2
-    },
-    {
-      "title": "午评:沪指跌1.02% 消费板块逆势走强 零售股涨停",
-      "time": "2026-12-11",
-      "url": "https://niyingya@stcn.com/article/detail/4376618.html",
-      "source": "证券时报网",
-      "theme": "大消费·零售",
-      "rank": 3
-    },
-    {
-      "title": "零售板块低开高走 中百集团、南京新百双双涨停",
-      "time": "2026-12-11",
-      "url": "https://k.sina.com.cn/article_2868676035_aafc85c3020020g2u.html",
-      "source": "新浪看点",
-      "theme": "大消费·零售",
-      "rank": 4
-    },
-    {
-      "title": "零售板块继续走强 中百集团、南京新百涨停",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A06T4Z00",
-      "source": "腾讯新闻",
-      "theme": "大消费·零售",
-      "rank": 5
-    },
     {
       "title": "中信证券:未来两年原奶周期或进入上行通道 乳企有望摆脱多年量价收缩周期",
       "time": "2026-12-11",
       "url": "https://news.qq.com/rain/a/20261211A05MRO00",
       "source": "腾讯新闻",
-      "theme": "大消费·乳业",
+      "theme": "消费复苏·乳业",
       "rank": 1
     },
     {
@@ -55,7 +15,7 @@
       "time": "2026-12-11",
       "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317102.shtml",
       "source": "新浪财经",
-      "theme": "大消费·乳业",
+      "theme": "消费复苏·乳业",
       "rank": 2
     },
     {
@@ -63,31 +23,55 @@
       "time": "2026-12-11",
       "url": "https://caifuhao.eastmoney.com/news/20261211091126275273170",
       "source": "东方财富财富号",
-      "theme": "大消费·乳业",
+      "theme": "消费复苏·乳业",
       "rank": 3
-    },
-    {
-      "title": "乳业食品领涨,消费全线活跃",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771499.shtml",
-      "source": "同花顺财经",
-      "theme": "大消费·乳业",
-      "rank": 4
     },
     {
       "title": "天山生物20cm涨停 乳业板块获主力资金青睐",
       "time": "2026-12-11",
       "url": "https://www.cls.cn/detail/2559266",
       "source": "财联社",
-      "theme": "大消费·乳业",
-      "rank": 5
+      "theme": "消费复苏·乳业",
+      "rank": 4
+    },
+    {
+      "title": "休闲食品板块活跃 青岛食品涨10%春节备货预期升温",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317103.shtml",
+      "source": "新浪财经",
+      "theme": "消费复苏·休闲食品",
+      "rank": 1
+    },
+    {
+      "title": "预制菜板块领涨 百洋股份/金健米业/西安饮食/中百集团涨停",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A08MPR00",
+      "source": "腾讯新闻",
+      "theme": "消费复苏·休闲食品",
+      "rank": 2
+    },
+    {
+      "title": "中信证券:春节备货启动 休闲食品龙头受益显著",
+      "time": "2026-12-11",
+      "url": "https://caifuhao.eastmoney.com/news/20261211091126275273171",
+      "source": "东方财富财富号",
+      "theme": "消费复苏·休闲食品",
+      "rank": 3
+    },
+    {
+      "title": "大消费板块持续逆势拉升 青岛食品等十余股涨停",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07CZ900",
+      "source": "腾讯新闻",
+      "theme": "消费复苏·休闲食品",
+      "rank": 4
     },
     {
       "title": "旅游酒店股逆势上涨,行业要迎来回暖了吗?西安饮食8天6板",
       "time": "2026-12-11",
       "url": "https://cj.sina.com.cn/articles/view/4019130018/ef8f0ea207201ow53?from=finance",
       "source": "新浪财经头条",
-      "theme": "大消费·旅游酒店",
+      "theme": "消费复苏·酒店餐饮",
       "rank": 1
     },
     {
@@ -95,7 +79,7 @@
       "time": "2026-12-11",
       "url": "https://cinic.org.cn/hy/ly/1666122.html",
       "source": "中国产业经济信息网",
-      "theme": "大消费·旅游酒店",
+      "theme": "消费复苏·酒店餐饮",
       "rank": 2
     },
     {
@@ -103,64 +87,48 @@
       "time": "2026-12-11",
       "url": "https://finance.ifeng.com/c/8ylQZOfL0hH",
       "source": "凤凰网财经",
-      "theme": "大消费·旅游酒店",
+      "theme": "消费复苏·酒店餐饮",
       "rank": 3
-    },
-    {
-      "title": "直线拉升!西安饮食8天6板/峨眉山A3连板/桂林旅游2连板",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-11/doc-inkctktx6404362.shtml",
-      "source": "新浪财经",
-      "theme": "大消费·旅游酒店",
-      "rank": 4
     },
     {
       "title": "文旅消费:多业态创新不断 元旦跨年搜索热度月环比增284%",
       "time": "2026-12-11",
       "url": "https://news.qq.com/rain/a/20261211A05ESX00",
       "source": "腾讯新闻",
-      "theme": "大消费·旅游酒店",
-      "rank": 5
-    },
-    {
-      "title": "大消费板块持续逆势拉升 青岛食品等十余股涨停",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07CZ900",
-      "source": "腾讯新闻",
-      "theme": "大消费·食品饮料",
-      "rank": 1
-    },
-    {
-      "title": "乳业政策出台原奶周期向上 食品ETF成交额居首 一鸣食品2连板",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A08MPR00",
-      "source": "腾讯新闻",
-      "theme": "大消费·食品饮料",
-      "rank": 2
-    },
-    {
-      "title": "休闲食品板块活跃 青岛食品涨10%春节备货预期升温",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317103.shtml",
-      "source": "新浪财经",
-      "theme": "大消费·食品饮料",
-      "rank": 3
-    },
-    {
-      "title": "预制菜板块领涨 百洋股份/金健米业/西安饮食/中百集团涨停",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A08MPR00",
-      "source": "腾讯新闻",
-      "theme": "大消费·食品饮料",
+      "theme": "消费复苏·酒店餐饮",
       "rank": 4
     },
     {
-      "title": "中信证券:春节备货启动 休闲食品龙头受益显著",
+      "title": "603112,临近午盘涨停!四大板块逆市走强",
       "time": "2026-12-11",
-      "url": "https://caifuhao.eastmoney.com/news/20261211091126275273171",
-      "source": "东方财富财富号",
-      "theme": "大消费·食品饮料",
-      "rank": 5
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028595.shtml",
+      "source": "新浪财经",
+      "theme": "消费复苏·家电",
+      "rank": 1
+    },
+    {
+      "title": "家电以旧换新补贴充足无需赶热潮,明年将继续优化消费品以旧换新政策",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07XHY00",
+      "source": "腾讯新闻",
+      "theme": "消费复苏·家电",
+      "rank": 2
+    },
+    {
+      "title": "家电股逆势上涨,海尔智家涨超4%",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07IPP00",
+      "source": "腾讯新闻",
+      "theme": "消费复苏·家电",
+      "rank": 3
+    },
+    {
+      "title": "绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力",
+      "time": "2026-12-11",
+      "url": "http://xjhb.gov.cn/xjzshbsc/c114835/202612/dcd6d402dbd848d6ad55a9f26ba5bb60.shtml",
+      "source": "新疆维吾尔自治区人民政府驻上海办事处",
+      "theme": "消费复苏·家电",
+      "rank": 4
     },
     {
       "title": "电力股集体异动 大连热电/廊坊发展/华电辽能/杭州热电涨停",
@@ -187,20 +155,44 @@
       "rank": 3
     },
     {
-      "title": "国家能源局:10月全社会用电量同比增1.6% 绿电交易增19.8%",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzt5007727.shtml",
-      "source": "新浪财经",
-      "theme": "电力·公用事业",
-      "rank": 4
-    },
-    {
       "title": "国金证券:四重奏推动电力预期持续改善 长协电价/火电盈利/装机消化/分红",
       "time": "2026-12-11",
       "url": "https://finance.eastmoney.com/a/202612113953325456.html",
       "source": "东方财富网",
       "theme": "电力·公用事业",
-      "rank": 5
+      "rank": 4
+    },
+    {
+      "title": "富奥股份:12月10日接受机构调研,东北证券、上海中珏私募基金等多家机构参与",
+      "time": "2026-12-11",
+      "url": "https://wap.stockstar.com/detail/RB2026121100018539",
+      "source": "证券之星",
+      "theme": "汽车产业链·一汽系",
+      "rank": 1
+    },
+    {
+      "title": "一汽解放2026年1-11月亮点盘点 中重卡终端份额持续领跑",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.com.cn/enterprise/central/2026-12-11/doc-inkctktv4976151.shtml",
+      "source": "新浪财经",
+      "theme": "汽车产业链·一汽系",
+      "rank": 2
+    },
+    {
+      "title": "中国一汽旗下三大品牌获\"中国汽车金扳手奖\" 服务品质获行业认可",
+      "time": "2026-12-11",
+      "url": "https://www.faw.com.cn/fawcn/373694/373708/index.html",
+      "source": "中国一汽官网",
+      "theme": "汽车产业链·一汽系",
+      "rank": 3
+    },
+    {
+      "title": "一汽解放千辆新能源重卡签约交付 华东租售运营新生态正式启动",
+      "time": "2026-12-11",
+      "url": "https://www.jdzj.com/news/364323.html",
+      "source": "机电之家",
+      "theme": "汽车产业链·一汽系",
+      "rank": 4
     },
     {
       "title": "玉米收储政策托底 金健米业涨10%领涨深加工链",
@@ -227,20 +219,76 @@
       "rank": 3
     },
     {
-      "title": "北方港口玉米到港量增加 现货供应偏紧支撑价格",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A05MRQ00",
-      "source": "腾讯新闻",
-      "theme": "农业·种业粮食",
-      "rank": 4
-    },
-    {
       "title": "玉米概念量比2.04换手2.58% 资金关注度回升",
       "time": "2026-12-11",
       "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
       "source": "同花顺财经",
       "theme": "农业·种业粮食",
-      "rank": 5
+      "rank": 4
+    },
+    {
+      "title": "农林牧渔板块表现较好 好当家/仙坛股份/大禹节水等涨幅居前",
+      "time": "2026-12-11",
+      "url": "https://herui@stcn.com/article/detail/4376707.html",
+      "source": "证券时报网",
+      "theme": "渔业·水产养殖",
+      "rank": 1
+    },
+    {
+      "title": "全球股市黑色星期五!农林牧渔逆市爆发 好当家等多股涨超5%",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A07VXB00",
+      "source": "腾讯新闻",
+      "theme": "渔业·水产养殖",
+      "rank": 2
+    },
+    {
+      "title": "养殖业板块短线拉升 天山生物涨超10% 好当家/华英农业跟涨",
+      "time": "2026-12-11",
+      "url": "https://news.qq.com/rain/a/20261211A06RQT00",
+      "source": "腾讯新闻",
+      "theme": "渔业·水产养殖",
+      "rank": 3
+    },
+    {
+      "title": "好当家涨1.73% 成交额3.51亿元 主力资金净流出5025.78万元",
+      "time": "2026-12-11",
+      "url": "https://finance.sina.cn/2026-12-11/detail-inkctktp3415098.d.html",
+      "source": "新浪财经",
+      "theme": "渔业·水产养殖",
+      "rank": 4
+    },
+    {
+      "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
+      "time": "2026-12-11",
+      "url": "https://www.cls.cn/detail/2559116",
+      "source": "财联社",
+      "theme": "AI应用·Manus概念",
+      "rank": 1
+    },
+    {
+      "title": "8点1氪:DeepSeek计划在2月初前提交IPO文件 Kimi将发首款Flash模型",
+      "time": "2026-12-11",
+      "url": "https://36kr.com/p/4107078437308163",
+      "source": "36氪",
+      "theme": "AI应用·Manus概念",
+      "rank": 2
+    },
+    {
+      "title": "每日互动涨14%领涨 Manus概念智能体商业化预期发酵",
+      "time": "2026-12-11",
+      "url": "https://m.10jqka.com.cn/20261211/c682771293.shtml",
+      "source": "同花顺财经",
+      "theme": "AI应用·Manus概念",
+      "rank": 3
+    },
+    {
+      "title": "Kimi将发首款Flash模型 能用国产芯片推理 成本更低速度更快",
+      "time": "2026-12-11",
+      "url": "https://www.163.com/dy/article/LDS2B3KN0511FQO9.html",
+      "source": "网易",
+      "theme": "AI应用·Manus概念",
+      "rank": 4
     },
     {
       "title": "国盾量子:QKD筑底PQC协同 加快构建自主可控的量子安全体系",
@@ -273,134 +321,6 @@
       "source": "21财经",
       "theme": "量子科技·后量子密码",
       "rank": 4
-    },
-    {
-      "title": "电子板块主力净流出140亿 量子概念短线获利盘派发",
-      "time": "2026-12-11",
-      "url": "https://data.10jqka.com.cn/funds/ggzjl/",
-      "source": "同花顺数据中心",
-      "theme": "量子科技·后量子密码",
-      "rank": 5
-    },
-    {
-      "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
-      "time": "2026-12-11",
-      "url": "https://www.cls.cn/detail/2559116",
-      "source": "财联社",
-      "theme": "DeepSeek·AI应用",
-      "rank": 1
-    },
-    {
-      "title": "8点1氪:DeepSeek计划在2月初前提交IPO文件 Kimi将发首款Flash模型",
-      "time": "2026-12-11",
-      "url": "https://36kr.com/p/4107078437308163",
-      "source": "36氪",
-      "theme": "DeepSeek·AI应用",
-      "rank": 2
-    },
-    {
-      "title": "前瞻全球产业早报:DeepSeek拟以2500亿美元估值冲刺科创板IPO",
-      "time": "2026-12-11",
-      "url": "https://www.163.com/dy/article/LDS1A67S051480KF.html",
-      "source": "网易",
-      "theme": "DeepSeek·AI应用",
-      "rank": 3
-    },
-    {
-      "title": "Kimi将发首款Flash模型 能用国产芯片推理 成本更低速度更快",
-      "time": "2026-12-11",
-      "url": "https://www.163.com/dy/article/LDS2B3KN0511FQO9.html",
-      "source": "网易",
-      "theme": "DeepSeek·AI应用",
-      "rank": 4
-    },
-    {
-      "title": "每日互动涨14%领涨 Manus概念智能体商业化预期发酵",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771293.shtml",
-      "source": "同花顺财经",
-      "theme": "DeepSeek·AI应用",
-      "rank": 5
-    },
-    {
-      "title": "重磅!国家能源局公开征求《新型储能项目管理规范》意见",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07KHS00",
-      "source": "腾讯新闻",
-      "theme": "电力改革·绿电交易",
-      "rank": 1
-    },
-    {
-      "title": "《新型储能项目管理规范》征求意见:备案管理 两年未开工须说明",
-      "time": "2026-12-11",
-      "url": "https://www.163.com/dy/article/LDS81M5B05568W0A.html",
-      "source": "网易",
-      "theme": "电力改革·绿电交易",
-      "rank": 2
-    },
-    {
-      "title": "国家能源局发文!新版《新型储能项目管理规范》公开征求意见",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/stockzmt/2026-12-11/doc-inkctqzt4975847.shtml",
-      "source": "新浪财经",
-      "theme": "电力改革·绿电交易",
-      "rank": 3
-    },
-    {
-      "title": "国家能源局对《新型储能项目管理规范》进行了修订 现公开征求意见",
-      "time": "2026-12-11",
-      "url": "https://news.bjx.com.cn/html/20261211/1523708.shtml",
-      "source": "北极星电力新闻网",
-      "theme": "电力改革·绿电交易",
-      "rank": 4
-    },
-    {
-      "title": "绿色电力板块换手0.76% 成交额274亿 绿电交易量同比增19.8%",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07KHS00",
-      "source": "腾讯新闻",
-      "theme": "电力改革·绿电交易",
-      "rank": 5
-    },
-    {
-      "title": "半导体板块主力净流出76亿 近5日净流入4.5亿量价背离",
-      "time": "2026-12-11",
-      "url": "https://data.10jqka.com.cn/funds/ggzjl/",
-      "source": "同花顺数据中心",
-      "theme": "半导体产业·涨价周期",
-      "rank": 1
-    },
-    {
-      "title": "工信部:加快推进集成电路关键材料装备攻关",
-      "time": "2026-12-11",
-      "url": "https://www.miit.gov.cn/jgsj/zxxx/art/2026/art_123456.html",
-      "source": "工业和信息化部",
-      "theme": "半导体产业·涨价周期",
-      "rank": 2
-    },
-    {
-      "title": "先导基电/中微公司/北方华创 设备龙头调研热度回升",
-      "time": "2026-12-11",
-      "url": "https://www.cls.cn/detail/2559268",
-      "source": "财联社",
-      "theme": "半导体产业·涨价周期",
-      "rank": 3
-    },
-    {
-      "title": "半导体材料国产化率提升 光刻胶/靶材/硅片环节受益",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317106.shtml",
-      "source": "新浪财经",
-      "theme": "半导体产业·涨价周期",
-      "rank": 4
-    },
-    {
-      "title": "半导体概念主力排名124位 等待政策催化剂确认",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771799.shtml",
-      "source": "同花顺财经",
-      "theme": "半导体产业·涨价周期",
-      "rank": 5
     }
   ]
 }
