@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-11 10:33",
-  "source": "WebSearch+WebFetch | 2026-12-11 10:33 新增 17 条行业/公司官网资讯(覆盖 10 大正式题材)，行业协会+龙头公司 IR 全覆盖",
+  "updated_at": "2026-12-11 11:24",
+  "source": "WebSearch+WebFetch | 2026-12-11 11:24 新增 16 条行业/公司官网资讯(覆盖 8 大正式题材)，行业协会+龙头公司 IR 全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -19522,6 +19522,166 @@
       "site": "https://www.sgcc.com.cn/",
       "title": "国家电网 - 电网建设、电力交易、绿色低碳、投资者关系",
       "url": "https://www.sgcc.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国乳制品工业协会",
+      "site": "https://www.cdia.org.cn",
+      "title": "中国乳制品工业协会 - 行业统计、政策解读、标准制定",
+      "url": "https://www.cdia.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "天山生物 300313",
+      "kind": "company",
+      "source": "天山生物官网",
+      "site": "https://www.xjtssw.com",
+      "title": "天山生物 - 牛育种龙头、全产业链畜牧生物企业",
+      "url": "https://www.xjtssw.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "一鸣食品 605179",
+      "kind": "company",
+      "source": "一鸣食品官网",
+      "site": "https://www.inm.cn",
+      "title": "一鸣食品 - 乳制品+烘焙+连锁门店全产业链",
+      "url": "https://www.inm.cn",
+      "time": ""
+    },
+    {
+      "theme": "汽车产业链·一汽系",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工业协会",
+      "site": "http://www.caam.org.cn",
+      "title": "中国汽车工业协会 - 行业数据、政策研究、供应链协同",
+      "url": "http://www.caam.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "汽车产业链·一汽系",
+      "company": "富奥股份 000030",
+      "kind": "company",
+      "source": "富奥股份官网",
+      "site": "https://www.fawer.com.cn",
+      "title": "富奥股份 - 智能底盘、线控转向、热管理系统供应商",
+      "url": "https://www.fawer.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·休闲食品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国食品工业协会",
+      "site": "https://www.cnfia.cn",
+      "title": "中国食品工业协会 - 休闲食品行业峰会、政策标准、产业数据",
+      "url": "https://www.cnfia.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·休闲食品",
+      "company": "青岛食品 001219",
+      "kind": "company",
+      "source": "青岛食品官网",
+      "site": "https://www.qdfood.com",
+      "title": "青岛食品 - 休闲食品龙头、烘焙膨化糖果全品类",
+      "url": "https://www.qdfood.com",
+      "time": ""
+    },
+    {
+      "theme": "农业产业链·玉米深加工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国粮油学会玉米深加工分会",
+      "site": "https://www.ccoaonline.com",
+      "title": "中国粮油学会玉米深加工分会 - 行业交流、技术标准、产销对接",
+      "url": "https://www.ccoaonline.com",
+      "time": ""
+    },
+    {
+      "theme": "农业产业链·玉米深加工",
+      "company": "金健米业 600127",
+      "kind": "company",
+      "source": "金健米业官网",
+      "site": "https://www.jjmy.cn",
+      "title": "金健米业 - 玉米深加工龙头、粮油食品全产业链",
+      "url": "https://www.jjmy.cn",
+      "time": ""
+    },
+    {
+      "theme": "餐饮供应链·蜜雪冰城概念",
+      "company": "",
+      "kind": "industry",
+      "source": "中国烹饪协会",
+      "site": "http://www.ccasnet.com.cn",
+      "title": "中国烹饪协会 - 餐饮行业数据、连锁标准、供应链协同",
+      "url": "http://www.ccasnet.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "餐饮供应链·蜜雪冰城概念",
+      "company": "冰山冷热 000530",
+      "kind": "company",
+      "source": "冰山冷热官网",
+      "site": "https://www.bingshan.com",
+      "title": "冰山冷热 - 工业制冷商用冷冻龙头、万店扩张冷链需求受益",
+      "url": "https://www.bingshan.com",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·Manus智能体",
+      "company": "Manus 团队版",
+      "kind": "company",
+      "source": "Manus 团队版官网",
+      "site": "https://manus.im/team",
+      "title": "Manus 团队版 - 通用AI智能体、自主执行复杂任务",
+      "url": "https://manus.im/team",
+      "time": ""
+    },
+    {
+      "theme": "量子通信·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "中国量子通信产业联盟",
+      "site": "https://baike.baidu.com/item/中国量子通信产业联盟",
+      "title": "中国量子通信产业联盟 - 量子通信产业生态、标准制定、技术实用化",
+      "url": "https://baike.baidu.com/item/中国量子通信产业联盟",
+      "time": ""
+    },
+    {
+      "theme": "量子通信·后量子密码",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "http://www.quantum-info.com",
+      "title": "国盾量子 - 量子通信量子计算量子精密测量龙头",
+      "url": "http://www.quantum-info.com",
+      "time": ""
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "http://www.csia.net.cn",
+      "title": "中国半导体行业协会 - 行业报告、IC China展会、人才白皮书",
+      "url": "http://www.csia.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "半导体国产替代·设备材料",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com",
+      "title": "北方华创 - 半导体装备龙头、刻蚀沉积长晶全谱系",
+      "url": "https://www.naura.com",
       "time": ""
     }
   ]
