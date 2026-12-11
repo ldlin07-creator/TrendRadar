@@ -1,53 +1,13 @@
 {
-  "updated_at": "2026-12-10 16:15:00",
-  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 水位起点日期20261210 | 每题材最多5条，合计50条 | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-11 08:25",
+  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 日期2026-12-10 | 正式题材每题3条+观察题材每题2条 合计40条",
   "items": [
     {
-      "title": "半导体设备板块强势上涨，北方华创/中微公司/盛美上海涨停，高盛上调WFE支出预测至1550亿$",
-      "time": "2026-12-10 11:30",
-      "url": "https://www.cls.cn/detail/2558340",
-      "source": "财联社",
-      "theme": "半导体·国产替代·存储芯片",
-      "rank": 1
-    },
-    {
-      "title": "存储芯片产业链拆解：四季度DRAM价格环比涨约20%，长鑫存储HBM3E良率突破",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/2558052",
-      "source": "财联社",
-      "theme": "半导体·国产替代·存储芯片",
-      "rank": 2
-    },
-    {
-      "title": "MATIC法案收紧对华半导体出口管制，中信证券称国内晶圆厂扩产连续性有望保障",
-      "time": "2026-12-10",
-      "url": "https://news.qq.com/rain/a/20261210A0987H00",
-      "source": "腾讯新闻",
-      "theme": "半导体·国产替代·存储芯片",
-      "rank": 3
-    },
-    {
-      "title": "半导体设备ETF华夏近5日吸金超1.4亿元，材料国产化纵深推进",
-      "time": "2026-12-10 11:12",
-      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html",
-      "source": "腾讯自选股",
-      "theme": "半导体·国产替代·存储芯片",
-      "rank": 4
-    },
-    {
-      "title": "臻宝科技/托伦斯/恒运昌20cm涨停，半导体零部件+存储芯片+先进封装全线爆发",
-      "time": "2026-12-10",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/10123059443249.shtml",
-      "source": "金融界",
-      "theme": "半导体·国产替代·存储芯片",
-      "rank": 5
-    },
-    {
-      "title": "旅游酒店板块领涨A股，西安饮食7天5板，桂林旅游/峨眉山A/西藏旅游涨停",
+      "title": "旅游板块领涨A股，西安饮食7天5板，桂林旅游/峨眉山A/西藏旅游涨停",
       "time": "2026-12-10 09:39",
       "url": "https://www.cnstock.com/commonDetail/840834",
       "source": "中国证券报",
-      "theme": "旅游酒店·消费复苏·冰雪游",
+      "theme": "消费复苏·旅游景区",
       "rank": 1
     },
     {
@@ -55,7 +15,7 @@
       "time": "2026-12-10",
       "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002r5is",
       "source": "新浪财经",
-      "theme": "旅游酒店·消费复苏·冰雪游",
+      "theme": "消费复苏·旅游景区",
       "rank": 2
     },
     {
@@ -63,344 +23,304 @@
       "time": "2026-12-10",
       "url": "https://news.qq.com/rain/a/20261210A05Q2D00",
       "source": "界面新闻/腾讯新闻",
-      "theme": "旅游酒店·消费复苏·冰雪游",
+      "theme": "消费复苏·旅游景区",
       "rank": 3
-    },
-    {
-      "title": "酒店行业供给收缩驱动周期拐点，中金称龙头凭产品矩阵与品牌优先受益",
-      "time": "2026-12-10",
-      "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrnar8907588.shtml",
-      "source": "上海证券报",
-      "theme": "旅游酒店·消费复苏·冰雪游",
-      "rank": 4
-    },
-    {
-      "title": "华住集团2027年重点发力四大方向：扩大优质供给、提升服务品质、拓宽消费场景、夯实加盟生态",
-      "time": "2026-12-10",
-      "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrnar8907588.shtml",
-      "source": "上海证券报",
-      "theme": "旅游酒店·消费复苏·冰雪游",
-      "rank": 5
     },
     {
       "title": "酿酒板块异动：舍得酒业直线涨停，会稽山盘中拉升涨超6%，白酒板块震荡走高",
       "time": "2026-12-10",
       "url": "https://zqsbcw@stcn.com/article/detail/4374881.html",
       "source": "证券时报网",
-      "theme": "白酒黄酒·消费复苏·高端化",
+      "theme": "消费复苏·黄酒概念",
       "rank": 1
-    },
-    {
-      "title": "四川省启动2026川酒消费券发放平台遴选，瞄准年末白酒消费旺季拉动终端动销",
-      "time": "2026-12-10",
-      "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrnar8907588.shtml",
-      "source": "新浪财经",
-      "theme": "白酒黄酒·消费复苏·高端化",
-      "rank": 2
     },
     {
       "title": "黄酒概念活跃：会稽山连板，古越龙山/金枫酒业跟涨，光大证券称黄酒量缩价升集中度提升",
       "time": "2026-12-10",
       "url": "https://news.qq.com/rain/a/20261209A0H05M00",
       "source": "腾讯新闻",
-      "theme": "白酒黄酒·消费复苏·高端化",
-      "rank": 3
-    },
-    {
-      "title": "德邦证券：白酒周期底部出清，龙头经营现金流企稳，估值筹码底三重共振",
-      "time": "2026-12-10",
-      "url": "https://stock.10jqka.com.cn/20261210/c682737459.shtml",
-      "source": "同花顺股票",
-      "theme": "白酒黄酒·消费复苏·高端化",
-      "rank": 4
+      "theme": "消费复苏·黄酒概念",
+      "rank": 2
     },
     {
       "title": "绍兴黄酒把老手艺酿成新消费：气泡黄酒销售额破亿，微短剧讲黄酒故事",
       "time": "2026-12-10",
       "url": "https://cj.sina.com.cn/article/norm_detail",
       "source": "新浪财经/嘉兴日报",
-      "theme": "白酒黄酒·消费复苏·高端化",
-      "rank": 5
-    },
-    {
-      "title": "抗量子密码概念快速破圈：格尔软件/电科网安/三未信安/国盾量子核心标的活跃",
-      "time": "2026-12-10 09:42",
-      "url": "https://www.cls.cn/subject/10990",
-      "source": "财联社",
-      "theme": "后量子密码·量子科技·网络安全",
-      "rank": 1
-    },
-    {
-      "title": "美八大科技巨头联合声明推动PQC迁移，民生证券建议关注密码芯片/设备/迁移方案公司",
-      "time": "2026-12-10",
-      "url": "https://news.qq.com/rain/a/20261204A065D100",
-      "source": "腾讯新闻",
-      "theme": "后量子密码·量子科技·网络安全",
-      "rank": 2
-    },
-    {
-      "title": "“抗量子密码”概念快速破圈 业绩兑现却还没上桌，多家上市公司提示业务尚处早期",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/2558024",
-      "source": "财联社",
-      "theme": "后量子密码·量子科技·网络安全",
+      "theme": "消费复苏·黄酒概念",
       "rank": 3
     },
     {
-      "title": "国联民生证券：PQC迁移涉及密码芯片/设备/业务系统适配，建议关注国芯科技/三未信安/吉大正元/格尔软件/电科网安",
-      "time": "2026-12-04",
-      "url": "https://news.qq.com/rain/a/20261204A065D100",
+      "title": "酒店餐饮概念盘中走强，元旦假期旅客出游热情持续高涨",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A07J8800",
       "source": "腾讯新闻",
-      "theme": "后量子密码·量子科技·网络安全",
-      "rank": 4
-    },
-    {
-      "title": "国泰海通与格尔软件联合推出抗量子密码平滑迁移方案，已在国泰海通网上交易系统生产级部署",
-      "time": "2026-12-06",
-      "url": "https://view.inews.qq.com/wxn/20261206A07S4500",
-      "source": "腾讯新闻",
-      "theme": "后量子密码·量子科技·网络安全",
-      "rank": 5
-    },
-    {
-      "title": "金融科技ETF易方达涨1.82%，东信和平/荣联科技涨停，数字认证/银之杰/中亦科技涨超5%",
-      "time": "2026-12-10 11:50",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrnai6042479.shtml",
-      "source": "新浪财经",
-      "theme": "电子签名·数据要素·金融科技",
+      "theme": "消费复苏·酒店餐饮",
       "rank": 1
     },
     {
-      "title": "上交所召开市场专家座谈会研究增量政策，深圳证监局推动上市公司稳市值稳预期",
+      "title": "华住集团2027年重点发力四大方向：扩大优质供给、提升服务品质、拓宽消费场景、夯实加盟生态",
       "time": "2026-12-10",
-      "url": "https://news.qq.com/rain/a/20261210A08SHJ00",
-      "source": "腾讯新闻",
-      "theme": "电子签名·数据要素·金融科技",
+      "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrnar8907588.shtml",
+      "source": "上海证券报",
+      "theme": "消费复苏·酒店餐饮",
       "rank": 2
     },
     {
-      "title": "国泰海通：近两周金融科技指数上涨14.13%，抗量子密码迁移受重视，金融系统密码升级加快",
+      "title": "酒店行业供给收缩驱动周期拐点，中金称龙头凭产品矩阵与品牌优先受益",
       "time": "2026-12-10",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrnai6042479.shtml",
-      "source": "新浪财经",
-      "theme": "电子签名·数据要素·金融科技",
+      "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrnar8907588.shtml",
+      "source": "上海证券报",
+      "theme": "消费复苏·酒店餐饮",
       "rank": 3
-    },
-    {
-      "title": "中银证券看好国产芯片与量子安全，国泰海通推荐金融科技Agent落地，中金提示泛安全市场持续受益",
-      "time": "2026-12-10",
-      "url": "https://news.qq.com/rain/a/20261210A08SHJ00",
-      "source": "腾讯新闻",
-      "theme": "电子签名·数据要素·金融科技",
-      "rank": 4
-    },
-    {
-      "title": "数字认证/银之杰/赢时胜/财富趋势/指南针等金融科技核心标的集体上涨",
-      "time": "2026-12-10",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrnai6042479.shtml",
-      "source": "新浪财经",
-      "theme": "电子签名·数据要素·金融科技",
-      "rank": 5
-    },
-    {
-      "title": "今日午盘涨停57家封板率72%，西安饮食7天5板，银宝山新/二六三/诚邦股份/百傲化学3连板",
-      "time": "2026-12-10 12:30",
-      "url": "https://www.cls.cn/detail/2558340",
-      "source": "财联社",
-      "theme": "连板情绪·龙头股·短线风向标",
-      "rank": 1
-    },
-    {
-      "title": "连板股梯队最完整：13家连板股，西安饮食4连板，银宝山新/二六三/诚邦/百傲3连板",
-      "time": "2026-12-10",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/10123059443249.shtml",
-      "source": "金融界",
-      "theme": "连板情绪·龙头股·短线风向标",
-      "rank": 2
-    },
-    {
-      "title": "情绪标杆西安饮食开盘1分钟封板，成交5.4亿封单28万手，7天5板演绎人气股",
-      "time": "2026-12-10",
-      "url": "http://www.zqrb.cn/stock/bankuaijujiao/2026-12-10/A1796873806926.html",
-      "source": "证券日报网",
-      "theme": "连板情绪·龙头股·短线风向标",
-      "rank": 3
-    },
-    {
-      "title": "银宝山新3连板：半导体装备+华为+精密模具+汇金持仓，短线情绪龙头切换至硬科技",
-      "time": "2026-12-10",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/10123059443249.shtml",
-      "source": "金融界",
-      "theme": "连板情绪·龙头股·短线风向标",
-      "rank": 4
-    },
-    {
-      "title": "短线风险提示：预期修复与业绩兑现隔着产品迭代漫长链条，脱离基本面价格信号存均值回归风险",
-      "time": "2026-12-10",
-      "url": "http://www.zqrb.cn/stock/bankuaijujiao/2026-12-10/A1796873806926.html",
-      "source": "证券日报网",
-      "theme": "连板情绪·龙头股·短线风向标",
-      "rank": 5
-    },
-    {
-      "title": "国泰海通：电网与AI数据中心拉动用铜增长，AI数据中心贡献约46%全球用铜净增量",
-      "time": "2026-12-10",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555510788862074880/1",
-      "source": "新华财经",
-      "theme": "铜·有色金属·电网AI数据中心",
-      "rank": 1
-    },
-    {
-      "title": "铜冶炼加工费2027年或仍处负值，“以副养主”成生存选择，国内社会库存仍处近年同期低位",
-      "time": "2026-12-10 09:44",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555510788862074880/1",
-      "source": "新华财经",
-      "theme": "铜·有色金属·电网AI数据中心",
-      "rank": 2
-    },
-    {
-      "title": "全球高导电银浆市场规模突破52.3亿美元，光伏HJT/TOPCon推动需求，纳米银导电浆技术突破",
-      "time": "2026-12-10",
-      "url": "https://www.iim.net.cn/103/view-519686-1.html",
-      "source": "IIM信息",
-      "theme": "铜·有色金属·电网AI数据中心",
-      "rank": 3
-    },
-    {
-      "title": "无压烧结银膏替代国外纳米银膏：150度低温烧结，导热系数达200-300W/(m·K)",
-      "time": "2026-12-10",
-      "url": "https://m.huangye88.com/sell/d74d6qeeb0a98b.html",
-      "source": "黄页88网",
-      "theme": "铜·有色金属·电网AI数据中心",
-      "rank": 4
-    },
-    {
-      "title": "预计全球用铜量增速由2026年0.9%回升至2027年1.9%，若海外到货有限累库慢于预期铜价中枢上修",
-      "time": "2026-12-10",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555510788862074880/1",
-      "source": "新华财经",
-      "theme": "铜·有色金属·电网AI数据中心",
-      "rank": 5
-    },
-    {
-      "title": "机器人概念涨停家数居前，银宝山新3连板，华新精科/福达股份/北纬科技/大亚圣象/柯力传感涨停",
-      "time": "2026-12-10 12:40",
-      "url": "https://news.qq.com/rain/a/20261210A07VKD00",
-      "source": "腾讯新闻",
-      "theme": "机器人·具身智能·精密减速器",
-      "rank": 1
-    },
-    {
-      "title": "山东省具身智能产业科技创新行动计划：2028年突破50项核心技术，重点攻关大小脑模型/智能芯片",
-      "time": "2026-12-10",
-      "url": "https://stock.10jqka.com.cn/20261210/c682737459.shtml",
-      "source": "同花顺股票",
-      "theme": "机器人·具身智能·精密减速器",
-      "rank": 2
-    },
-    {
-      "title": "特斯拉Optimus预计2027年Q4规模化生产，目标年产能100万台，得州第二座工厂在建",
-      "time": "2026-12-10",
-      "url": "https://stock.10jqka.com.cn/20261210/c682737459.shtml",
-      "source": "同花顺股票",
-      "theme": "机器人·具身智能·精密减速器",
-      "rank": 3
-    },
-    {
-      "title": "福达股份拟获长坂机器人35%股权，精密减速器+大型船电曲轴+可转债募资+业绩增长",
-      "time": "2026-12-10",
-      "url": "https://m.jrj.com.cn/madapter/finance/2026/12/10123059443249.shtml",
-      "source": "金融界",
-      "theme": "机器人·具身智能·精密减速器",
-      "rank": 4
-    },
-    {
-      "title": "东方证券：量产阶段初期产业竞争转向供应链交付能力比拼，稳定批量交付零部件厂商优先拿订单",
-      "time": "2026-12-10",
-      "url": "https://stock.10jqka.com.cn/20261210/c682737459.shtml",
-      "source": "同花顺股票",
-      "theme": "机器人·具身智能·精密减速器",
-      "rank": 5
     },
     {
       "title": "大消费板块反复活跃：休闲食品概念涨4.77%，有友食品领涨5.40%，乳业涨3.63%贝因美涨10%",
       "time": "2026-12-10",
       "url": "https://www.cls.cn/detail/2558340",
       "source": "财联社",
-      "theme": "食品饮料·休闲食品·预制菜",
+      "theme": "消费复苏·休闲食品",
       "rank": 1
-    },
-    {
-      "title": "食品饮料内部景气分化：白酒仍处调整期渠道消化库存，软饮料/乳制品/速冻食品呈现结构性机会",
-      "time": "2026-12-10",
-      "url": "https://www.cls.cn/detail/2558340",
-      "source": "财联社",
-      "theme": "食品饮料·休闲食品·预制菜",
-      "rank": 2
     },
     {
       "title": "百洋股份涨停：鱼粉涨价+秘鲁鳀鱼减产+远洋捕捞+水产品加工，青岛国资+羊字辈",
       "time": "2026-12-10",
       "url": "https://m.jrj.com.cn/madapter/finance/2026/12/10123059443249.shtml",
       "source": "金融界",
-      "theme": "食品饮料·休闲食品·预制菜",
-      "rank": 3
+      "theme": "消费复苏·休闲食品",
+      "rank": 2
     },
     {
       "title": "一鸣食品涨停：乳业提质升级政策+定增扩产+布丁米乳+产品放量，新国标催化行业集中度提升",
       "time": "2026-12-10",
       "url": "https://m.jrj.com.cn/madapter/finance/2026/12/10123059443249.shtml",
       "source": "金融界",
-      "theme": "食品饮料·休闲食品·预制菜",
-      "rank": 4
-    },
-    {
-      "title": "预制菜概念活跃：同程报告元旦假期出游热情升温，带动团餐/预制菜/速冻食品需求",
-      "time": "2026-12-10",
-      "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrnar8907588.shtml",
-      "source": "上海证券报",
-      "theme": "食品饮料·休闲食品·预制菜",
-      "rank": 5
-    },
-    {
-      "title": "工信部发布工业互联网平台培育培优通知：以平台智能化升级为主方向，聚焦数据模型能力提升与AI融合应用",
-      "time": "2026-12-10 09:44",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
-      "source": "新华财经",
-      "theme": "工业互联网·智能制造·AI+制造",
-      "rank": 1
-    },
-    {
-      "title": "新华财经午评：工业互联网平台培育培优是顺应AI变革工业互联网技术架构的现实需求",
-      "time": "2026-12-10 11:44",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
-      "source": "新华财经",
-      "theme": "工业互联网·智能制造·AI+制造",
-      "rank": 2
-    },
-    {
-      "title": "贯彻落实人工智能+制造工作部署，促进制造业数智化转型，不断提升平台聚数据用模型出智能体能力",
-      "time": "2026-12-10",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
-      "source": "新华财经",
-      "theme": "工业互联网·智能制造·AI+制造",
+      "theme": "消费复苏·休闲食品",
       "rank": 3
     },
     {
-      "title": "中央结算公司发布银行间市场监测规则：发行人不得以自发行债券回购操纵债券价格",
+      "title": "化妆品零售增速超社零!美容护理板块大反攻,朗姿股份强势涨停",
       "time": "2026-12-10",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
-      "source": "新华财经",
-      "theme": "工业互联网·智能制造·AI+制造",
-      "rank": 4
+      "url": "https://www.21jingji.com/article/20261210/herald/9de2578b3fba696c6e75766b03ce75d4.html",
+      "source": "21世纪经济报道",
+      "theme": "消费复苏·化妆美容",
+      "rank": 1
     },
     {
-      "title": "我国成功发射遥感五十六号22-27星，主要用于科学试验/国土资源普查/农产品估产/防灾减灾",
-      "time": "2026-12-10 07:27",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
-      "source": "新华财经",
-      "theme": "工业互联网·智能制造·AI+制造",
-      "rank": 5
+      "title": "美容护理板块震荡反弹 朗姿股份涨停 爱美客涨超10%",
+      "time": "2026-12-10",
+      "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020feq?finpagefr=p_104",
+      "source": "财联社",
+      "theme": "消费复苏·化妆美容",
+      "rank": 2
+    },
+    {
+      "title": "A股三大指数集体收红 消费方向普遍上涨 美容护理涨3.91%居首",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A0D9C500",
+      "source": "腾讯新闻",
+      "theme": "消费复苏·化妆美容",
+      "rank": 3
+    },
+    {
+      "title": "半导体设备板块强势上涨，北方华创/中微公司/盛美上海涨停，高盛上调WFE支出预测至1550亿$",
+      "time": "2026-12-10 11:30",
+      "url": "https://www.cls.cn/detail/2558340",
+      "source": "财联社",
+      "theme": "硬科技·半导体产业链",
+      "rank": 1
+    },
+    {
+      "title": "存储芯片产业链拆解：四季度DRAM价格环比涨约20%，长鑫存储HBM3E良率突破",
+      "time": "2026-12-10",
+      "url": "https://www.cls.cn/detail/2558052",
+      "source": "财联社",
+      "theme": "硬科技·半导体产业链",
+      "rank": 2
+    },
+    {
+      "title": "MATIC法案收紧对华半导体出口管制，中信证券称国内晶圆厂扩产连续性有望保障",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A0987H00",
+      "source": "腾讯新闻",
+      "theme": "硬科技·半导体产业链",
+      "rank": 3
+    },
+    {
+      "title": "突然爆发!半导体,集体拉升!千亿巨头北方华创涨停，中微公司/盛美上海涨超10%",
+      "time": "2026-12-10",
+      "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_5536b1a1f5c31852",
+      "source": "腾讯网搜索/中国基金报",
+      "theme": "硬科技·电子制造",
+      "rank": 1
+    },
+    {
+      "title": "高盛最新研报将2026年全球晶圆制造设备(WFE)支出预测上调至1550亿美元，SEMI预测设备销售额创纪录1820亿$",
+      "time": "2026-12-10",
+      "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/140433.html",
+      "source": "中证网",
+      "theme": "硬科技·电子制造",
+      "rank": 2
+    },
+    {
+      "title": "国产链连续回暖，源杰科技涨超5%，科创芯片ETF汇添富指数涨0.66%，全球半导体制造设备销售额或暴增35%创新高",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A071US00",
+      "source": "腾讯新闻",
+      "theme": "硬科技·电子制造",
+      "rank": 3
+    },
+    {
+      "title": "大摩:中國軟件國產替代時機再臨 看好金蝶國際/深信服市場份額提升",
+      "time": "2026-12-10",
+      "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1558082/popular-news/aafn",
+      "source": "阿斯达克财经网",
+      "theme": "硬科技·国产软件替代",
+      "rank": 1
+    },
+    {
+      "title": "用友网络中标平煤神马集团协同办公系统信创升级及ERP推广项目，晨鸣集团以用友BIP全面替换SAP",
+      "time": "2026-12-10",
+      "url": "https://www.stcn.com/quotes/index/sh600588.html?u_atoken=03af3c29a5879e7a9eb8c0f52b066aee&u_asig=bbbf3",
+      "source": "证券时报网",
+      "theme": "硬科技·国产软件替代",
+      "rank": 2
+    },
+    {
+      "title": "申万宏源发布计算机行业2027年度策略：2026年二季度行业收入拐点开启、三季度趋势延续，信创赛道长期成长空间广阔",
+      "time": "2026-12-10",
+      "url": "https://www.sohu.com/a/1112874442_114984",
+      "source": "搜狐/申万宏源",
+      "theme": "硬科技·国产软件替代",
+      "rank": 3
+    },
+    {
+      "title": "两连板!峨眉山A乘冬季文旅风口走强，乐山机场12月16日通航拓宽客源半径",
+      "time": "2026-12-10",
+      "url": "https://cbgc.scol.com.cn/news/8214105",
+      "source": "川观新闻",
+      "theme": "消费复苏·主题公园IP",
+      "rank": 1
+    },
+    {
+      "title": "哈尔滨冰雪大世界预售首日美团门票销量同比增三成，多地雪假开启冰雪游需求持续释放",
+      "time": "2026-12-10",
+      "url": "https://www.21jingji.com/article/20261210/herald/7683ea9a94aa8a61e043b82123fbabec.html",
+      "source": "21世纪经济报道",
+      "theme": "消费复苏·主题公园IP",
+      "rank": 2
+    },
+    {
+      "title": "港股海昌海洋公园涨逾9%：郑州海昌与河南省科技馆达成战略合作，三亚新演艺项目开业",
+      "time": "2026-12-10",
+      "url": "https://m.zhitongcaijing.com/contentnew/appcontentdetail.html?content_id=1381475",
+      "source": "智通财经网",
+      "theme": "消费复苏·主题公园IP",
+      "rank": 3
+    },
+    {
+      "title": "酒店餐饮概念盘中走强：西安饮食/华天酒店/首旅酒店/同庆楼/全聚德领涨，长江证券称供给侧加速出清资源向优质连锁品牌集中",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A07J8800",
+      "source": "腾讯新闻/证券日报",
+      "theme": "消费复苏·专业连锁",
+      "rank": 1
+    },
+    {
+      "title": "商贸零售板块表现活跃 超95%个股上涨，孩子王/星徽股份/珠免集团/南宁百货领涨",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A0D9BR00",
+      "source": "腾讯新闻/证券日报",
+      "theme": "消费复苏·专业连锁",
+      "rank": 2
+    },
+    {
+      "title": "3天2板!南宁百货领涨零售板块，市场监管总局发布消费品国家标准升级工作方案",
+      "time": "2026-12-10",
+      "url": "https://zqsbcw@stcn.com/article/detail/4374882.html",
+      "source": "证券时报网",
+      "theme": "消费复苏·专业连锁",
+      "rank": 3
+    },
+    {
+      "title": "港股异动 元旦春节出行预订升温 携程集团-S涨近5% 同程旅行涨超2% 中国中免涨4.9%",
+      "time": "2026-12-10 14:19",
+      "url": "https://guba.eastmoney.com/news,cfhpl,1808284822,d.html",
+      "source": "智通财经/东方财富网",
+      "theme": "消费复苏·在线旅游OTA",
+      "rank": 1
+    },
+    {
+      "title": "OTA板块走强 携程集团-S涨4.86% 招银国际称旅游行业有望在未来消费复苏时受益 GTV增速快于行业",
+      "time": "2026-12-10",
+      "url": "https://hk.stockstar.com/IG2026121000022095.shtml",
+      "source": "证券之星港股/招银国际",
+      "theme": "消费复苏·在线旅游OTA",
+      "rank": 2
+    },
+    {
+      "title": "DSP与磷化铟双重缺货，光模块定价权加速向龙头集中，CPO方向早盘涨幅居前 中际旭创/新易盛/天孚通信领涨",
+      "time": "2026-12-10",
+      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-10/doc-inkcrfus6500372.shtml",
+      "source": "新浪财经",
+      "theme": "硬科技·光模块光通信",
+      "rank": 1
+    },
+    {
+      "title": "创业板人工智能ETF华安跟踪指数涨近4%，光模块龙头披露长单情况：2027年绝大部分订单已覆盖全年，部分客户给出2028年需求指引",
+      "time": "2026-12-10",
+      "url": "https://m.nbd.com.cn/articles/2026-12-10/4674509.html",
+      "source": "每日经济新闻",
+      "theme": "硬科技·光模块光通信",
+      "rank": 2
+    },
+    {
+      "title": "先进封装概念10日主力净流入66.25亿元，中微公司/拓荆科技/中科飞测居前，台积电CoWoS月产能拟从13万片提升至20万片",
+      "time": "2026-12-10",
+      "url": "https://www.163.com/dy/article/LDQ41BGG0519QIKK.html",
+      "source": "网易/市场资讯",
+      "theme": "硬科技·先进封装",
+      "rank": 1
+    },
+    {
+      "title": "台积电先进制程产能满载，CoWoS等待周期约52周，计划月产能从超13万片提升至约20万片并提价10%-20%",
+      "time": "2026-12-10",
+      "url": "https://cj.sina.com.cn/articles/view/8285494973/1edda9ebd07201h5dz?from=tech",
+      "source": "新浪财经/TrendForce集邦咨询",
+      "theme": "硬科技·先进封装",
+      "rank": 2
+    },
+    {
+      "title": "新华解读：完善资本市场稳市机制 券商看好国产AI链与内需修复机会，中金/中信/粤开证券齐发声",
+      "time": "2026-12-10",
+      "url": "https://www.cnfin.com/yw-lb/detail/20261210/4507459_1.html",
+      "source": "中国金融信息网/新华财经",
+      "theme": "大金融·券商资本市场",
+      "rank": 1
+    },
+    {
+      "title": "重磅会议持续释放深化资本市场改革信号，证券ETF华夏有望受益投融资改革落地，板块估值处近10年0.62%分位历史低位",
+      "time": "2026-12-10",
+      "url": "https://m.nbd.com.cn/articles/2026-12-10/4674392.html",
+      "source": "每日经济新闻/国泰海通证券",
+      "theme": "大金融·券商资本市场",
+      "rank": 2
+    },
+    {
+      "title": "科创医药ETF华夏市场交投活跃，多只持仓股涨超9%，中信建投指医疗设备招标改善 CXO在手订单高增合同负债改善",
+      "time": "2026-12-10",
+      "url": "https://news.qq.com/rain/a/20261210A09HN900",
+      "source": "腾讯新闻/每日经济新闻",
+      "theme": "医药·创新药CXO",
+      "rank": 1
+    },
+    {
+      "title": "花旗：中國醫療保健基本面持續改善 首選藥明康德/藥明生物/阿里健康，CXO訂單量創歷史新高 授權交易預付款帶動盈利",
+      "time": "2026-12-10",
+      "url": "https://wwwhk.aastocks.com/tc/cnhk/quote/stock-news-content/300015/NOW.1523809/AAFN",
+      "source": "阿斯达克财经网/花旗",
+      "theme": "医药·创新药CXO",
+      "rank": 2
     }
   ]
 }

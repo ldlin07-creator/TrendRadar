@@ -1,48 +1,76 @@
 {
-  "updated_at": "2026-12-10 16:15:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
+  "updated_at": "2026-12-11 08:13",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点 05:18:31 早于2小时前 已钳制至当前-2h(06:13)",
   "items": [
     {
-      "title": "收评：沪指放量涨0.49% 大消费板块集体走强",
-      "pub": "2026-12-10 15:17:41",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555842182137962496/1",
+      "title": "中央经济工作会议五大看点权威解读",
+      "pub": "2026-12-11 07:27:22",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556088239371968512/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "【新华500】新华500指数（989001）10日涨0.64%",
-      "pub": "2026-12-10 15:15:41",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555842789775171584/1",
+      "title": "【新华解读】美联储加息落地 黄金和工业金属后市如何演绎？",
+      "pub": "2026-12-11 07:19:30",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555945968584024064/1",
       "source": "新华财经",
       "rank": 2
     },
     {
-      "title": "首席债市岁望｜隋修平：2027年十债看1.3%-1.65% 但需关注四大风险",
-      "pub": "2026-12-10 15:10:45",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555803439763398656/1",
+      "title": "中央经济工作会议释放多重政策新信号",
+      "pub": "2026-12-11 07:18:44",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556085671342235648/1",
       "source": "新华财经",
       "rank": 3
     },
     {
-      "title": "国家发展改革委：2026年12月10日国内成品油价格不作调整",
-      "pub": "2026-12-10 15:04:28",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555840411819155456/1",
+      "title": "“稳”“新”“优”映照开局之年中国经济成色",
+      "pub": "2026-12-11 07:10:33",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556083095129104384/1",
       "source": "新华财经",
       "rank": 4
     },
     {
-      "title": "我国新能源汽车月度新车销量占比持续提升",
-      "pub": "2026-12-10 14:05:35",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555825547192754176/1",
+      "title": "政策“开门+铺路” 助推民企参与重大项目",
+      "pub": "2026-12-11 07:09:40",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556083820844654592/1",
       "source": "新华财经",
       "rank": 5
     },
     {
-      "title": "午评：主要股指高开高走 旅游、科创板次新、半导体板块涨幅靠前",
-      "pub": "2026-12-10 11:44:05",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555788538814324736/1",
+      "title": "【环球财经】多个利空打压  纽约股市三大股指10日均重挫",
+      "pub": "2026-12-11 07:07:23",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556062674954575872/1",
       "source": "新华财经",
       "rank": 6
+    },
+    {
+      "title": "加入世贸组织25年来 中国经济总量增长11倍多",
+      "pub": "2026-12-11 07:07:06",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556082627443089408/1",
+      "source": "新华财经",
+      "rank": 7
+    },
+    {
+      "title": "【看新股】地通控股再冲沪市主板IPO：拟募资额升至25.68亿元，客户集中度进一步上升",
+      "pub": "2026-12-11 07:06:19",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555836251299831808/1",
+      "source": "新华财经",
+      "rank": 8
+    },
+    {
+      "title": "【新华解读】实施更加积极有效的财政政策，有哪些新提法、新看点？",
+      "pub": "2026-12-10 22:19:47",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555948018001108992/1",
+      "source": "新华财经",
+      "rank": 9
+    },
+    {
+      "title": "【新华解读】有效提振消费，明年如何发力？",
+      "pub": "2026-12-10 21:44:49",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/555933574969516032/1",
+      "source": "新华财经",
+      "rank": 10
     }
   ]
 }

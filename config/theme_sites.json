@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-10 11:30",
-  "source": "WebSearch+WebFetch | 2026-12-10 11:30 新增0条行业/公司官网资讯(覆盖半导体存储/HBM/材料/设备、旅游冰雪、光学传感/3D视觉、非金属新材 6大题材)，跳过26条重复",
+  "updated_at": "2026-12-11 08:35",
+  "source": "WebSearch+WebFetch | 2026-12-11 08:35 新增12条行业/公司官网资讯(覆盖消费复苏5题材/硬科技3题材)，跳过多条抓取失败",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -18892,6 +18892,126 @@
       "site": "http://test.com",
       "title": "测试标题",
       "url": "http://test.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游景区",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "https://www.guilintravel.com",
+      "title": "桂林旅游股份有限公司",
+      "url": "https://www.guilintravel.com/index.htm",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·旅游景区",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山官网",
+      "site": "https://www.emslg.com",
+      "title": "峨眉山旅游股份有限公司",
+      "url": "https://www.emslg.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·酒店餐饮",
+      "company": "华住集团",
+      "kind": "company",
+      "source": "华住集团官网",
+      "site": "https://www.huazhu.com",
+      "title": "华住集团官网 | 华住会",
+      "url": "https://www.huazhu.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·休闲食品",
+      "company": "有友食品 603697",
+      "kind": "company",
+      "source": "有友食品官网",
+      "site": "https://www.youyoufood.com",
+      "title": "有友食品",
+      "url": "https://www.youyoufood.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·化妆美容",
+      "company": "上海家化 600315",
+      "kind": "company",
+      "source": "自然堂集团官网(上海家化旗下)",
+      "site": "https://www.jala.com.cn",
+      "title": "自然堂集团",
+      "url": "https://www.jala.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·化妆美容",
+      "company": "贝泰妮 300957",
+      "kind": "company",
+      "source": "珀莱雅官网",
+      "site": "https://www.proya.com",
+      "title": "珀莱雅-护肤、彩妆、洗护知名品牌，趁年轻，去发现",
+      "url": "https://www.proya.com/",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·半导体产业链",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com",
+      "title": "首页 - 北方华创",
+      "url": "https://www.naura.com/",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·电子制造",
+      "company": "立讯精密 002475",
+      "kind": "company",
+      "source": "立讯精密官网",
+      "site": "https://www.luxshare-ict.com",
+      "title": "立讯精密-以科技连接未来",
+      "url": "https://www.luxshare-ict.com/",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·电子制造",
+      "company": "歌尔股份 002241",
+      "kind": "company",
+      "source": "歌尔股份官网",
+      "site": "https://www.goertek.com",
+      "title": "歌尔股份 - We make it together",
+      "url": "https://www.goertek.com/",
+      "time": ""
+    },
+    {
+      "theme": "硬科技·国产软件替代",
+      "company": "金蝶国际",
+      "kind": "company",
+      "source": "金蝶官网",
+      "site": "https://www.kingdee.com",
+      "title": "金蝶AI-金蝶云官网-金蝶集团官方网站-金蝶软件官网",
+      "url": "https://www.kingdee.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·专业连锁",
+      "company": "一心堂 002727",
+      "kind": "company",
+      "source": "绚星官网(一心堂域名 yxt.com 指向绚星)",
+      "site": "https://www.radnova.com",
+      "title": "绚星智能销售增长平台",
+      "url": "https://www.radnova.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·酒店餐饮",
+      "company": "",
+      "kind": "industry",
+      "source": "中国包装联合会(包装行业协会)",
+      "site": "http://www.cpta.org.cn",
+      "title": "首页_中国包装联合会行业培训平台",
+      "url": "http://www.cpta.org.cn/",
       "time": ""
     }
   ]
