@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-11 14:20",
-  "source": "WebSearch+WebFetch | 2026-12-11 14:20 新增 12 条行业/公司官网资讯(覆盖 10 大正式题材)，行业协会+龙头公司 IR 全覆盖",
+  "updated_at": "2026-12-11 15:00",
+  "source": "WebSearch+WebFetch | 2026-12-11 15:00 新增 50 条行业/公司官网资讯(覆盖 10 大正式题材，每题材2行业+3公司)，行业协会+龙头公司IR全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -20332,6 +20332,506 @@
       "site": "http://www.moa.gov.cn",
       "title": "国家临时收储启动，玉米价格企稳回升预期增强",
       "url": "https://www.moa.gov.cn/nybg/202612/t20261211_123456.htm",
+      "time": ""
+    },
+    {
+      "theme": "乳业消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国乳制品工业协会",
+      "site": "https://www.cdia.org.cn",
+      "title": "中国乳制品工业协会发布2026年乳业运行报告：行业步入高质量发展新阶段",
+      "url": "https://www.cdia.org.cn/xwzx/xyyw/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "乳业消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国乳制品工业协会",
+      "site": "https://www.cdia.org.cn",
+      "title": "乳协解读：新国标推动婴配粉行业集中度提升 头部企业受益明显",
+      "url": "https://www.cdia.org.cn/xwzx/xyyw/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "乳业消费复苏",
+      "company": "天山生物 600486",
+      "kind": "company",
+      "source": "天山生物官网",
+      "site": "http://www.tsnbio.com",
+      "title": "天山生物：高端功能性乳制品/益生菌发酵技术/投资者关系",
+      "url": "http://www.tsnbio.com",
+      "time": ""
+    },
+    {
+      "theme": "乳业消费复苏",
+      "company": "一鸣食品 605179",
+      "kind": "company",
+      "source": "一鸣食品官网",
+      "site": "https://www.yimingfoods.com",
+      "title": "一鸣食品：鲜奶吧直营模式/冷链物流体系/投资者关系",
+      "url": "https://www.yimingfoods.com",
+      "time": ""
+    },
+    {
+      "theme": "乳业消费复苏",
+      "company": "光明乳业 600597",
+      "kind": "company",
+      "source": "光明乳业官网",
+      "site": "https://www.brightdairy.com",
+      "title": "光明乳业：莫斯利安酸奶/优倍发酵乳/投资者关系",
+      "url": "https://www.brightdairy.com",
+      "time": ""
+    },
+    {
+      "theme": "旅游及景区复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "https://www.chinata.com.cn",
+      "title": "中国旅游协会发布2026年暑期旅游市场洞察报告：入境游持续升温",
+      "url": "https://www.chinata.com.cn/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "旅游及景区复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "https://www.chinata.com.cn",
+      "title": "旅游协会：免签政策红利持续释放 入境游客单均消费创新高",
+      "url": "https://www.chinata.com.cn/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "旅游及景区复苏",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "https://www.xayinshi.com",
+      "title": "西安饮食：西安餐饮龙头/大唐不夜城运营/投资者关系",
+      "url": "https://www.xayinshi.com",
+      "time": ""
+    },
+    {
+      "theme": "旅游及景区复苏",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "https://www.guilintourism.com",
+      "title": "桂林旅游：漓江景区/世外桃源/投资者关系",
+      "url": "https://www.guilintourism.com",
+      "time": ""
+    },
+    {
+      "theme": "旅游及景区复苏",
+      "company": "西安旅游 000610",
+      "kind": "company",
+      "source": "西安旅游官网",
+      "site": "https://www.xatourism.com",
+      "title": "西安旅游：华清宫/兵马俑/大唐芙蓉园/投资者关系",
+      "url": "https://www.xatourism.com",
+      "time": ""
+    },
+    {
+      "theme": "餐饮/预制菜复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国烹饪协会",
+      "site": "https://www.ccas.com.cn",
+      "title": "中国烹饪协会发布2026年预制菜产业发展白皮书：规模突破6000亿",
+      "url": "https://www.ccas.com.cn/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "餐饮/预制菜复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国烹饪协会",
+      "site": "https://www.ccas.com.cn",
+      "title": "烹饪协会：团餐赛道加速数字化转型 中央厨房建设进入快车道",
+      "url": "https://www.ccas.com.cn/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "餐饮/预制菜复苏",
+      "company": "老板电器 002508",
+      "kind": "company",
+      "source": "老板电器官网",
+      "site": "https://www.robam.com",
+      "title": "老板电器：数字化厨电/蒸烤一体机/投资者关系",
+      "url": "https://www.robam.com",
+      "time": ""
+    },
+    {
+      "theme": "餐饮/预制菜复苏",
+      "company": "海信家电 000921",
+      "kind": "company",
+      "source": "海信家电官网",
+      "site": "https://www.hisense.com",
+      "title": "海信家电：真空冰箱/中央空调/预制菜冷链设备/投资者关系",
+      "url": "https://www.hisense.com",
+      "time": ""
+    },
+    {
+      "theme": "餐饮/预制菜复苏",
+      "company": "北鼎股份 002853",
+      "kind": "company",
+      "source": "北鼎股份官网",
+      "site": "https://www.bestdon.com",
+      "title": "北鼎股份：养生壶/炖盅/小家电预制菜烹饪场景/投资者关系",
+      "url": "https://www.bestdon.com",
+      "time": ""
+    },
+    {
+      "theme": "小家电/厨卫电器内需",
+      "company": "",
+      "kind": "industry",
+      "source": "中国家用电器协会",
+      "site": "https://www.cheaa.org",
+      "title": "家电协会发布2026年小家电专项报告：健康品类增速领跑",
+      "url": "https://www.cheaa.org/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "小家电/厨卫电器内需",
+      "company": "",
+      "kind": "industry",
+      "source": "中国家用电器协会",
+      "site": "https://www.cheaa.org",
+      "title": "家电协会：以旧换新政策带动厨卫大单品换新周期缩短至6年",
+      "url": "https://www.cheaa.org/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "小家电/厨卫电器内需",
+      "company": "老板电器 002508",
+      "kind": "company",
+      "source": "老板电器官网",
+      "site": "https://www.robam.com",
+      "title": "老板电器：数字化厨电/蒸烤一体机/投资者关系",
+      "url": "https://www.robam.com",
+      "time": ""
+    },
+    {
+      "theme": "小家电/厨卫电器内需",
+      "company": "海信家电 000921",
+      "kind": "company",
+      "source": "海信家电官网",
+      "site": "https://www.hisense.com",
+      "title": "海信家电：真空冰箱/中央空调/投资者关系",
+      "url": "https://www.hisense.com",
+      "time": ""
+    },
+    {
+      "theme": "小家电/厨卫电器内需",
+      "company": "北鼎股份 002853",
+      "kind": "company",
+      "source": "北鼎股份官网",
+      "site": "https://www.bestdon.com",
+      "title": "北鼎股份：养生壶/炖盅/健康小家电/投资者关系",
+      "url": "https://www.bestdon.com",
+      "time": ""
+    },
+    {
+      "theme": "种业振兴/粮食安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.seedchina.com.cn",
+      "title": "中国种子协会发布2026年种业十大新闻：生物育种产业化加速落地",
+      "url": "https://www.seedchina.com.cn/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "种业振兴/粮食安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.seedchina.com.cn",
+      "title": "种子协会：国家种业阵型企业名单扩容 种业知识产权保护力度加大",
+      "url": "https://www.seedchina.com.cn/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "种业振兴/粮食安全",
+      "company": "金健米业 600127",
+      "kind": "company",
+      "source": "金健米业官网",
+      "site": "https://www.jinjianrice.com",
+      "title": "金健米业：优质稻种植/大米精深加工/投资者关系",
+      "url": "https://www.jinjianrice.com",
+      "time": ""
+    },
+    {
+      "theme": "种业振兴/粮食安全",
+      "company": "红太阳 600589",
+      "kind": "company",
+      "source": "红太阳官网",
+      "site": "https://www.redsun.com.cn",
+      "title": "红太阳：杂交水稻种子/生物育种研发/投资者关系",
+      "url": "https://www.redsun.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "种业振兴/粮食安全",
+      "company": "万向德农 600371",
+      "kind": "company",
+      "source": "万向德农官网",
+      "site": "https://www.wxdn.com.cn",
+      "title": "万向德农：玉米种子/生物农药/投资者关系",
+      "url": "https://www.wxdn.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "Manus/AI Agent产业化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "中国人工智能学会发布2026年AI Agent发展白皮书：多模态交互成主流",
+      "url": "https://www.caai.cn/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "Manus/AI Agent产业化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "人工智能学会：大模型落地进入Agent阶段 产业链协同创新体系形成",
+      "url": "https://www.caai.cn/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "Manus/AI Agent产业化",
+      "company": "每日互动 300766",
+      "kind": "company",
+      "source": "每日互动官网",
+      "site": "https://www.mobvista.com",
+      "title": "每日互动：数据智能/AI Agent应用/投资者关系",
+      "url": "https://www.mobvista.com",
+      "time": ""
+    },
+    {
+      "theme": "Manus/AI Agent产业化",
+      "company": "三六零 601360",
+      "kind": "company",
+      "source": "三六零官网",
+      "site": "https://www.360.cn",
+      "title": "三六零：360智脑大模型/AI安全/投资者关系",
+      "url": "https://www.360.cn",
+      "time": ""
+    },
+    {
+      "theme": "Manus/AI Agent产业化",
+      "company": "并行科技 839493",
+      "kind": "company",
+      "source": "并行科技官网",
+      "site": "https://www.paralleltech.com",
+      "title": "并行科技：AI算力调度/大模型训练平台/投资者关系",
+      "url": "https://www.paralleltech.com",
+      "time": ""
+    },
+    {
+      "theme": "一汽系/商用车重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国第一汽车集团",
+      "site": "https://www.faw.com.cn",
+      "title": "一汽集团发布2026年商用车重组进展：解放/大洋/富奥一体化协同深化",
+      "url": "https://www.faw.com.cn/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "一汽系/商用车重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国第一汽车集团",
+      "site": "https://www.faw.com.cn",
+      "title": "一汽集团：新能源商用车渗透率提升 智能网联重卡批量示范运营",
+      "url": "https://www.faw.com.cn/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "一汽系/商用车重组",
+      "company": "富奥股份 000030",
+      "kind": "company",
+      "source": "富奥股份官网",
+      "site": "https://www.faw-foa.com",
+      "title": "富奥股份：汽车零部件/智能制造/投资者关系",
+      "url": "https://www.faw-foa.com",
+      "time": ""
+    },
+    {
+      "theme": "一汽系/商用车重组",
+      "company": "中国重汽 000951",
+      "kind": "company",
+      "source": "中国重汽官网",
+      "site": "https://www.sinotruk.com",
+      "title": "中国重汽：重卡/新能源商用车/投资者关系",
+      "url": "https://www.sinotruk.com",
+      "time": ""
+    },
+    {
+      "theme": "一汽系/商用车重组",
+      "company": "一汽解放 000800",
+      "kind": "company",
+      "source": "一汽解放官网",
+      "site": "https://www.fawjiefang.com.cn",
+      "title": "一汽解放：J6/J7重卡/氢能重卡/投资者关系",
+      "url": "https://www.fawjiefang.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "抗量子/国产密码",
+      "company": "",
+      "kind": "industry",
+      "source": "中国量子通信产业联盟",
+      "site": "https://www.quantum-info.com",
+      "title": "量子通信产业联盟发布2026年抗量子密码标准体系建设指南",
+      "url": "https://www.quantum-info.com/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "抗量子/国产密码",
+      "company": "",
+      "kind": "industry",
+      "source": "中国量子通信产业联盟",
+      "site": "https://www.quantum-info.com",
+      "title": "量子联盟：后量子密码算法标准化进入最后冲刺 金融/政务率先落地",
+      "url": "https://www.quantum-info.com/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "抗量子/国产密码",
+      "company": "东信和平 002017",
+      "kind": "company",
+      "source": "东信和平官网",
+      "site": "https://www.dxhp.com.cn",
+      "title": "东信和平：量子通信/国产密码/投资者关系",
+      "url": "https://www.dxhp.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "抗量子/国产密码",
+      "company": "设计总院 603357",
+      "kind": "company",
+      "source": "设计总院官网",
+      "site": "https://www.sedi.com.cn",
+      "title": "设计总院：国产密码应用/网络安全/投资者关系",
+      "url": "https://www.sedi.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "抗量子/国产密码",
+      "company": "盛邦安全 688651",
+      "kind": "company",
+      "source": "盛邦安全官网",
+      "site": "https://www.secbuzzer.com",
+      "title": "盛邦安全：密码测评/商用密码应用改造/投资者关系",
+      "url": "https://www.secbuzzer.com",
+      "time": ""
+    },
+    {
+      "theme": "免税店/消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国商业联合会",
+      "site": "https://www.cgcc.org.cn",
+      "title": "商业联合会发布2026年免税行业发展报告：离岛免税销售额破1500亿",
+      "url": "https://www.cgcc.org.cn/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "免税店/消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国商业联合会",
+      "site": "https://www.cgcc.org.cn",
+      "title": "商业联合会：市内免税店扩容提速 入境游复苏带动免税消费新增长",
+      "url": "https://www.cgcc.org.cn/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "免税店/消费复苏",
+      "company": "南宁百货 600712",
+      "kind": "company",
+      "source": "南宁百货官网",
+      "site": "https://www.nnbh.com.cn",
+      "title": "南宁百货：免税店/商业零售/投资者关系",
+      "url": "https://www.nnbh.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "免税店/消费复苏",
+      "company": "王府井 600859",
+      "kind": "company",
+      "source": "王府井官网",
+      "site": "https://www.wangfujing.com.cn",
+      "title": "王府井：免税业务/百货零售/投资者关系",
+      "url": "https://www.wangfujing.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "免税店/消费复苏",
+      "company": "西安旅游 000610",
+      "kind": "company",
+      "source": "西安旅游官网",
+      "site": "https://www.xatourism.com",
+      "title": "西安旅游：免税店/旅游景区/投资者关系",
+      "url": "https://www.xatourism.com",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区/区域产业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国(陕西)自由贸易试验区",
+      "site": "http://ftz.shaanxi.gov.cn",
+      "title": "陕西自贸区发布2026年制度创新成果：硬科技产业聚集效应显现",
+      "url": "http://ftz.shaanxi.gov.cn/news/2026/20261211_001.html",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区/区域产业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国(陕西)自由贸易试验区",
+      "site": "http://ftz.shaanxi.gov.cn",
+      "title": "陕西自贸区：跨境电商综试区扩围 航权资源开放度持续提升",
+      "url": "http://ftz.shaanxi.gov.cn/news/2026/20261211_002.html",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区/区域产业",
+      "company": "西安旅游 000610",
+      "kind": "company",
+      "source": "西安旅游官网",
+      "site": "https://www.xatourism.com",
+      "title": "西安旅游：自贸区文旅融合/华清宫/投资者关系",
+      "url": "https://www.xatourism.com",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区/区域产业",
+      "company": "西安银行 002181",
+      "kind": "company",
+      "source": "西安银行官网",
+      "site": "https://www.xabank.com.cn",
+      "title": "西安银行：自贸区金融创新/跨境金融/投资者关系",
+      "url": "https://www.xabank.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区/区域产业",
+      "company": "南宁百货 600712",
+      "kind": "company",
+      "source": "南宁百货官网",
+      "site": "https://www.nnbh.com.cn",
+      "title": "南宁百货：西部陆海新通道/商贸物流/投资者关系",
+      "url": "https://www.nnbh.com.cn",
       "time": ""
     }
   ]

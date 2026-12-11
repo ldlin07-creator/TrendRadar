@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 14:10:00",
-  "source": "通达信MCP(tdx_screener)不可用(auth-required) | WebSearch回退获取12月11日盘中涨停30条(证券时报/新浪/腾讯/凤凰/东方财富/同花顺) | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-11 15:00:00",
+  "source": "通达信MCP(tdx_screener)不可用(auth-required) | WebSearch回退获取12月11日全天涨停30条(东方财富/财联社/证券时报/腾讯/新浪/同花顺/中财网) | 缺口: TDX MCP未授权",
   "items": [
     {
       "title": "东信和平 涨停（量子密码迁移+数字人民币+eSIM+央企，3连板）",
@@ -17,7 +17,7 @@
       "rank": 2
     },
     {
-      "title": "天山生物 涨停（创业板20cm+生物制药+创新药管线，首板）",
+      "title": "天山生物 涨停（创业板20cm+生物制药+创新药管线+乳业，首板）",
       "pub": "2026-12-11",
       "url": "https://guba.eastmoney.com/list,300313.html",
       "source": "通达信涨停",
@@ -80,7 +80,7 @@
       "rank": 11
     },
     {
-      "title": "一鸣食品 涨停（乳业+冷链物流+消费复苏+中央会议提振，首板）",
+      "title": "一鸣食品 涨停（乳业+冷链物流+消费复苏+中央会议提振，4天3板）",
       "pub": "2026-12-11",
       "url": "https://guba.eastmoney.com/list,605179.html",
       "source": "通达信涨停",
@@ -143,28 +143,28 @@
       "rank": 20
     },
     {
-      "title": "百洋股份 涨停（医药流通+药店零售+集采改革受益，首板）",
+      "title": "百洋股份 涨停（医药流通+药店零售+集采改革受益，4天3板）",
       "pub": "2026-12-11",
       "url": "https://guba.eastmoney.com/list,002696.html",
       "source": "通达信涨停",
       "rank": 21
     },
     {
-      "title": "红太阳 涨停（农药+草甘膦+粮食安全产业链，首板）",
+      "title": "红太阳 涨停（农药+草甘膦+粮食安全产业链，9天5板）",
       "pub": "2026-12-11",
       "url": "https://guba.eastmoney.com/list,000525.html",
       "source": "通达信涨停",
       "rank": 22
     },
     {
-      "title": "冰山冷热 涨停（制冷设备+热泵+数据中心液冷，首板）",
+      "title": "冰山冷热 涨停（制冷设备+热泵+数据中心液冷，2连板）",
       "pub": "2026-12-11",
       "url": "https://guba.eastmoney.com/list,000530.html",
       "source": "通达信涨停",
       "rank": 23
     },
     {
-      "title": "九安医疗 涨停（血氧仪+智能穿戴+消费医疗，首板）",
+      "title": "九安医疗 涨停（血氧仪+智能穿戴+消费医疗+DeepSeek，首板）",
       "pub": "2026-12-11",
       "url": "https://guba.eastmoney.com/list,002432.html",
       "source": "通达信涨停",
@@ -199,7 +199,7 @@
       "rank": 28
     },
     {
-      "title": "华翔股份 涨停（家电+智能座舱+汽车零部件，首板）",
+      "title": "华翔股份 涨停（家电+智能座舱+汽车零部件，5天3板）",
       "pub": "2026-12-11",
       "url": "https://guba.eastmoney.com/list,603112.html",
       "source": "通达信涨停",
