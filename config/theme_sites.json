@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-11 10:15",
-  "source": "WebSearch+WebFetch | 2026-12-11 10:15 新增38条行业/公司官网资讯(覆盖10大正式题材：消费复苏4题材/硬科技3题材/机器人/主题公园IP/数据要素/券商资本市场)，行业协会+龙头公司IR全覆盖",
+  "updated_at": "2026-12-11 10:33",
+  "source": "WebSearch+WebFetch | 2026-12-11 10:33 新增 17 条行业/公司官网资讯(覆盖 10 大正式题材)，行业协会+龙头公司 IR 全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -19352,6 +19352,176 @@
       "site": "https://www.gtht.com",
       "title": "国泰海通证券 投资者关系",
       "url": "https://www.gtht.com/investor-relations/report",
+      "time": ""
+    },
+    {
+      "theme": "量子通信·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子信息产业协会",
+      "site": "http://www.sxquantum.org/",
+      "title": "陕西省量子信息产业协会 - 行业动态与标准发布",
+      "url": "http://www.sxquantum.org/",
+      "time": ""
+    },
+    {
+      "theme": "量子通信·后量子密码",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子上交所投资者关系",
+      "site": "https://www.quantumctek.com/ir",
+      "title": "国盾量子 投资者关系 - 定期报告、互动易、路演记录",
+      "url": "https://www.quantumctek.com/ir",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国乳制品工业协会",
+      "site": "http://www.dairy.org.cn/",
+      "title": "中国乳制品工业协会 - 行业统计、标准、政策解读",
+      "url": "http://www.dairy.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业",
+      "company": "伊利股份 600887",
+      "kind": "company",
+      "source": "伊利股份投资者关系",
+      "site": "https://www.yili.com/ir",
+      "title": "伊利股份 投资者关系 - 定期报告、业绩说明会、互动易",
+      "url": "https://www.yili.com/ir",
+      "time": ""
+    },
+    {
+      "theme": "汽车产业链·一汽系",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工业协会",
+      "site": "http://www.caam.org.cn/",
+      "title": "中国汽车工业协会 - 产销数据、政策法规、行业报告",
+      "url": "http://www.caam.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "汽车产业链·一汽系",
+      "company": "中国一汽",
+      "kind": "company",
+      "source": "中国一汽信息公开专栏",
+      "site": "https://www.faw.com.cn/xxgk/",
+      "title": "中国一汽 信息公开专栏 - 企业动态、经营数据、党建工作",
+      "url": "https://www.faw.com.cn/xxgk/",
+      "time": ""
+    },
+    {
+      "theme": "农业·渔业",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "http://www.cfcpa.org.cn/",
+      "title": "中国水产流通与加工协会 - 行业资讯、市场价格、标准发布",
+      "url": "http://www.cfcpa.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "农业·渔业",
+      "company": "百洋股份 002696",
+      "kind": "company",
+      "source": "百洋股份官网",
+      "site": "https://www.baiyang.com.cn/",
+      "title": "百洋股份 - 水产品深加工、冷链物流、投资者关系",
+      "url": "https://www.baiyang.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "情绪修复·连板接力",
+      "company": "",
+      "kind": "industry",
+      "source": "连板网",
+      "site": "https://www.lianban.com/",
+      "title": "连板网 - 涨停板复盘、龙虎榜、题材挖掘工具站",
+      "url": "https://www.lianban.com/",
+      "time": ""
+    },
+    {
+      "theme": "智能家电·厨卫电器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国家用电器商业协会",
+      "site": "http://www.cheaa.org/",
+      "title": "中国家用电器商业协会 - 行业数据、渠道研究、标准制定",
+      "url": "http://www.cheaa.org/",
+      "time": ""
+    },
+    {
+      "theme": "智能家电·厨卫电器",
+      "company": "华帝股份 002035",
+      "kind": "company",
+      "source": "华帝股份投资者关系",
+      "site": "https://www.vatti.com.cn/ir",
+      "title": "华帝股份 投资者关系 - 定期报告、业绩说明会、互动易",
+      "url": "https://www.vatti.com.cn/ir",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·Manus概念",
+      "company": "",
+      "kind": "industry",
+      "source": "Manus 官网",
+      "site": "https://manus.im/",
+      "title": "Manus - 通用 AI Agent 产品官网、文档、博客",
+      "url": "https://manus.im/",
+      "time": ""
+    },
+    {
+      "theme": "AI应用·Manus概念",
+      "company": "Manus 团队版",
+      "kind": "company",
+      "source": "Manus 团队版官网",
+      "site": "https://manus.im/team",
+      "title": "Manus 团队版 - 企业级 AI Agent 协作平台",
+      "url": "https://manus.im/team",
+      "time": ""
+    },
+    {
+      "theme": "旅游复苏·旅游及景区",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "http://www.ctaweb.org/",
+      "title": "中国旅游协会 - 行业统计、政策解读、景区等级评定",
+      "url": "http://www.ctaweb.org/",
+      "time": ""
+    },
+    {
+      "theme": "区域经济·西安自贸区",
+      "company": "",
+      "kind": "industry",
+      "source": "中国(陕西)自由贸易试验区官网",
+      "site": "http://www.shaanxiftz.gov.cn/",
+      "title": "中国(陕西)自由贸易试验区 - 政策文件、园区动态、招商引资",
+      "url": "http://www.shaanxiftz.gov.cn/",
+      "time": ""
+    },
+    {
+      "theme": "公用事业·电力改革",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "http://www.cec.org.cn/",
+      "title": "中国电力企业联合会 - 行业统计、政策研究、标准发布",
+      "url": "http://www.cec.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "公用事业·电力改革",
+      "company": "国家电网",
+      "kind": "company",
+      "source": "国家电网官网",
+      "site": "https://www.sgcc.com.cn/",
+      "title": "国家电网 - 电网建设、电力交易、绿色低碳、投资者关系",
+      "url": "https://www.sgcc.com.cn/",
       "time": ""
     }
   ]
