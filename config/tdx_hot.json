@@ -1,214 +1,214 @@
 {
-  "updated_at": "2026-12-14 09:15:00",
-  "source": "通达信MCP(tdx_screener) | 今日涨停 | 30条",
+  "updated_at": "2026-12-14 10:08",
+  "source": "通达信MCP(tdx_screener) | 桥接写入",
   "items": [
     {
-      "title": "西安饮食 涨停（新零售.国企改革）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000721.html",
+      "title": "浙大网新 涨停（芯片/低空经济/人工智能/华为概念/软件服务/高校背景）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600797.html",
       "source": "通达信涨停",
       "rank": 1
     },
     {
-      "title": "九安医疗 涨停（新零售.非周期股）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,002432.html",
+      "title": "德赛西威 涨停（人形机器人/非周期股）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,002920.html",
       "source": "通达信涨停",
       "rank": 2
     },
     {
-      "title": "富奥股份 涨停（汽车零部件.机器人概念）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000030.html",
+      "title": "九安医疗 涨停（非周期股/新零售/专项贷款）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,002432.html",
       "source": "通达信涨停",
       "rank": 3
     },
     {
-      "title": "金健米业 涨停（新零售.国企改革.俄乌冲突影响）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600127.html",
+      "title": "长城汽车 涨停（非周期股/乘用车/机器人概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,601633.html",
       "source": "通达信涨停",
       "rank": 4
     },
     {
-      "title": "峨眉山A 涨停（旅游.旅游概念）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000888.html",
+      "title": "云鼎科技 涨停（机器人概念/国企改革/数字孪生/空间计算）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,000409.html",
       "source": "通达信涨停",
       "rank": 5
     },
     {
-      "title": "冰山冷热 涨停（储能.通用设备.体育概念.地热能）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000530.html",
+      "title": "五洲新春 涨停（人形机器人/风电/机器人概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,603667.html",
       "source": "通达信涨停",
       "rank": 6
     },
     {
-      "title": "东信和平 涨停（数字货币.量子科技.国企改革）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,002017.html",
+      "title": "沃格光电 涨停（存储芯片/芯片/华为概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,603773.html",
       "source": "通达信涨停",
       "rank": 7
     },
     {
-      "title": "浙大网新 涨停（芯片.低空经济.AI智能体.人工智能.华为概念.软件服务）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600797.html",
+      "title": "金开新能 涨停（储能/风电/国企改革/华为概念/电力/DeepSeek概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600821.html",
       "source": "通达信涨停",
       "rank": 8
     },
     {
-      "title": "领先股份 涨停（存储芯片.芯片.华为概念）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,603991.html",
+      "title": "中恒电气 涨停（储能/数字孪生/华为概念/百度概念/拼多多概念/其他发电设备）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,002364.html",
       "source": "通达信涨停",
       "rank": 9
     },
     {
-      "title": "长虹美菱 涨停（昨日断板.量子科技.国企改革.白色家电）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000521.html",
+      "title": "华电辽能 涨停（储能/风电/国企改革/电力/超临界发电）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600396.html",
       "source": "通达信涨停",
       "rank": 10
     },
     {
-      "title": "杭钢股份 涨停（国企改革.智慧城市.阿里概念.普钢.DeepSeek概念）",
-      "pub": "2026-12-11",
+      "title": "杭钢股份 涨停（普钢/算力租赁/国企改革）",
+      "pub": "2026-12-14",
       "url": "https://guba.eastmoney.com/list,600126.html",
       "source": "通达信涨停",
       "rank": 11
     },
     {
-      "title": "青岛食品 涨停（新零售.活跃小盘非融）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,001219.html",
+      "title": "劲旅环境 涨停（机器人概念/活跃小盘非融/微小盘股/微盘精选）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,001230.html",
       "source": "通达信涨停",
       "rank": 12
     },
     {
-      "title": "传智教育 涨停（人形机器人.短剧游戏）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,003032.html",
+      "title": "西安饮食 涨停（新零售/国企改革/首发经济）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,000721.html",
       "source": "通达信涨停",
       "rank": 13
     },
     {
-      "title": "华电辽能 涨停（储能.国企改革.风电.电力.超临界发电）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600396.html",
+      "title": "浙数文化 涨停（网络游戏/算力租赁/国企改革）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600633.html",
       "source": "通达信涨停",
       "rank": 14
     },
     {
-      "title": "国芳集团 涨停（新零售.电商概念）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,601086.html",
+      "title": "梦网科技 涨停（算力租赁/跨境电商/电商概念/人工智能/机器人概念/元宇宙概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,002123.html",
       "source": "通达信涨停",
       "rank": 15
     },
     {
-      "title": "百洋股份 涨停（微盘精选.微小盘股.饲料）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,002696.html",
+      "title": "东方明珠 涨停（网络游戏/国企改革/智慧城市）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600637.html",
       "source": "通达信涨停",
       "rank": 16
     },
     {
-      "title": "华翔股份 涨停（机器人概念.通用设备.3D打印）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,603112.html",
+      "title": "传化智联 涨停（人形机器人/无人驾驶/华为概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,002010.html",
       "source": "通达信涨停",
       "rank": 17
     },
     {
-      "title": "航锦科技 涨停（存储芯片.芯片.国企改革）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000818.html",
+      "title": "嘉立创 涨停（人形机器人/元器件/小米概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,001232.html",
       "source": "通达信涨停",
       "rank": 18
     },
     {
-      "title": "每日互动 涨停（AI智能体.智慧城市.信创.机器人概念.华为概念.虚拟数字人）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,300766.html",
+      "title": "航锦科技 涨停（CPO概念/存储芯片）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,000818.html",
       "source": "通达信涨停",
       "rank": 19
     },
     {
-      "title": "陕西金叶 涨停（微小盘股.创投概念.包装印刷）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000812.html",
+      "title": "传智教育 涨停（人形机器人/机器人概念/短剧游戏）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,003032.html",
       "source": "通达信涨停",
       "rank": 20
     },
     {
-      "title": "中百集团 涨停（免税概念.新零售）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000759.html",
+      "title": "东瑞股份 涨停（粤港澳/养殖业/猪肉）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,001201.html",
       "source": "通达信涨停",
       "rank": 21
     },
     {
-      "title": "协和电子 涨停（活跃小盘非融.元器件.摩根中国A股基金持股）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,605258.html",
+      "title": "电魂网络 涨停（网络游戏/短剧游戏/创投概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,603258.html",
       "source": "通达信涨停",
       "rank": 22
     },
     {
-      "title": "南宁百货 涨停（免税概念.新零售）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600712.html",
+      "title": "四方股份 涨停（储能/风电/电网设备/人工智能/机器人概念/拟发行H股）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,601126.html",
       "source": "通达信涨停",
       "rank": 23
     },
     {
-      "title": "信雅达 涨停（量子科技.AI智能体.人工智能.华为概念.软件服务.互联网征信）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600571.html",
+      "title": "国茂股份 涨停（人形机器人/通用设备/减速器/机器人概念）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,603915.html",
       "source": "通达信涨停",
       "rank": 24
     },
     {
-      "title": "华新精科 涨停（工业母机.人形机器人）",
-      "pub": "2026-12-11",
+      "title": "华新精科 涨停（人形机器人/储能/机器人概念）",
+      "pub": "2026-12-14",
       "url": "https://guba.eastmoney.com/list,603370.html",
       "source": "通达信涨停",
       "rank": 25
     },
     {
-      "title": "一鸣食品 涨停（新零售.电商概念.冷链物流）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,605179.html",
+      "title": "华光环能 涨停（储能/国企改革/智慧城市/专精特新/生物质能/电力）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600475.html",
       "source": "通达信涨停",
       "rank": 26
     },
     {
-      "title": "红太阳 涨停（国企改革.乡村振兴.农用化工.虫害防治）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000525.html",
+      "title": "东尼电子 涨停（光伏/股权转让/消费电子概念/扣非亏损/消费电子/第三代半导体）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,603595.html",
       "source": "通达信涨停",
       "rank": 27
     },
     {
-      "title": "天山生物 涨停（新零售.微小盘股）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,300313.html",
+      "title": "兰石重装 涨停（储能/专用设备/国企改革/机器人概念/航空发动机）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,603169.html",
       "source": "通达信涨停",
       "rank": 28
     },
     {
-      "title": "好当家 涨停（新零售.昨日断板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600467.html",
+      "title": "首开股份 涨停（国企改革/房地产开发/冰雪产业/体育概念/宇树机器人）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600376.html",
       "source": "通达信涨停",
       "rank": 29
     },
     {
-      "title": "横店影视 涨停（短剧游戏.虚拟现实）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,603103.html",
+      "title": "大晟文化 涨停（网络游戏/微小盘股）",
+      "pub": "2026-12-14",
+      "url": "https://guba.eastmoney.com/list,600892.html",
       "source": "通达信涨停",
       "rank": 30
     }

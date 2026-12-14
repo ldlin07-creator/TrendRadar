@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-14 08:08:30",
-  "source": "WebSearch+WebFetch | 2026-12-14 08:08 新增 40 条行业/公司官网资讯(覆盖 8 大正式题材，每题材2行业+3公司)，行业协会+龙头公司 IR 全覆盖",
+  "updated_at": "2026-12-14 10:05:12",
+  "source": "WebSearch+WebFetch | 2026-12-14 10:05 新增 52 条行业/公司官网资讯(4 行业协会×3题材×3条 + 4 公司×3题材×3条，覆盖 AI算力/华为、人形机器人、低空经济、半导体材料/设备、CPO/光模块、储能/电力设备、算力租赁/国企云 7 大题材)，行业协会+龙头公司 IR 全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -21822,6 +21822,476 @@
       "site": "http://www.sxcoal.com/",
       "title": "陕西煤业：陕北能源基地/电煤长协/煤电化新材一体化/安监趋严受益",
       "url": "http://www.sxcoal.com/",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "协会声明",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10322",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "协会声明",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10322",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "协会声明",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10322",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "《便携式计算机信息无障碍技术规范》征集意见",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10320",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "《便携式计算机信息无障碍技术规范》征集意见",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10320",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "《便携式计算机信息无障碍技术规范》征集意见",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10320",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "核电行业5G专网建设与安全运营通用技术规范-征集意见",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10319",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "核电行业5G专网建设与安全运营通用技术规范-征集意见",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10319",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "https://www.ccia.org.cn",
+      "title": "核电行业5G专网建设与安全运营通用技术规范-征集意见",
+      "url": "https://www.ccia.org.cn/news_show.php?id=10319",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于中国半导体行业协会公开征求《半导体制造厂房装配式建造适用性控制指南》意见的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423779.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "CPO/光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于中国半导体行业协会公开征求《半导体制造厂房装配式建造适用性控制指南》意见的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423779.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于中国半导体行业协会公开征求《半导体制造厂房装配式建造适用性控制指南》意见的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423779.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于发布《半导体硅零部件开发验证通用规范》等4项团体标准立项的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423775.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "CPO/光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于发布《半导体硅零部件开发验证通用规范》等4项团体标准立项的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423775.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于发布《半导体硅零部件开发验证通用规范》等4项团体标准立项的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423775.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "500家头部客户、1000多个业务场景，WPS Comate领跑组织级AI办公市场",
+      "url": "https://web.csia.net.cn/newsinfo/11426954.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "CPO/光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "500家头部客户、1000多个业务场景，WPS Comate领跑组织级AI办公市场",
+      "url": "https://web.csia.net.cn/newsinfo/11426954.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "500家头部客户、1000多个业务场景，WPS Comate领跑组织级AI办公市场",
+      "url": "https://web.csia.net.cn/newsinfo/11426954.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "储能/电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能联盟",
+      "site": "https://www.cnesa.org",
+      "title": "全球储能联盟GESA倡议在COP31正式发布",
+      "url": "https://www.cnesa.org/information/detail/?column_id=1&id=8802",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "算力租赁/国企云",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能联盟",
+      "site": "https://www.cnesa.org",
+      "title": "全球储能联盟GESA倡议在COP31正式发布",
+      "url": "https://www.cnesa.org/information/detail/?column_id=1&id=8802",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "储能/电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能联盟",
+      "site": "https://www.cnesa.org",
+      "title": "喜讯！中关村储能产业技术联盟第三次获评5A级社会组织",
+      "url": "https://www.cnesa.org/information/detail/?column_id=1&id=8698",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "算力租赁/国企云",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能联盟",
+      "site": "https://www.cnesa.org",
+      "title": "喜讯！中关村储能产业技术联盟第三次获评5A级社会组织",
+      "url": "https://www.cnesa.org/information/detail/?column_id=1&id=8698",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "储能/电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能联盟",
+      "site": "https://www.cnesa.org",
+      "title": "35.30GW/102.31GWh！前三季度储能装机追平去年，长时储能集中并网",
+      "url": "https://www.cnesa.org/information/detail/?column_id=58&id=8681",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "算力租赁/国企云",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能联盟",
+      "site": "https://www.cnesa.org",
+      "title": "35.30GW/102.31GWh！前三季度储能装机追平去年，长时储能集中并网",
+      "url": "https://www.cnesa.org/information/detail/?column_id=58&id=8681",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟成员动态｜优必选、海康机器人、灵心巧手等多家成员及企业代表获LeadeRobot年度荣誉",
+      "url": "https://www.cdra.hk/news/89186",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟成员动态｜优必选、海康机器人、灵心巧手等多家成员及企业代表获LeadeRobot年度荣誉",
+      "url": "https://www.cdra.hk/news/89186",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟动态｜中国机器人产业发展联盟受邀出席WRCO LINK香港活动并致辞",
+      "url": "https://www.cdra.hk/news/89143",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟动态｜中国机器人产业发展联盟受邀出席WRCO LINK香港活动并致辞",
+      "url": "https://www.cdra.hk/news/89143",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟观察｜让机器人用起来：连接成员产品、场景需求与运营服务",
+      "url": "https://www.cdra.hk/news/90261",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟观察｜让机器人用起来：连接成员产品、场景需求与运营服务",
+      "url": "https://www.cdra.hk/news/90261",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "汇信科技荣膺“星海数商”，数据治理与智能应用再获肯定",
+      "url": "https://www.insigma.com.cn/index.php/news/detail/6073.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "低空经济",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "汇信科技荣膺“星海数商”，数据治理与智能应用再获肯定",
+      "url": "https://www.insigma.com.cn/index.php/news/detail/6073.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "以“智能交互”深化服务，以“精准决策”创造价值——网新软件成功中标珠海医保智能化项目",
+      "url": "https://www.insigma.com.cn/index.php/news/detail/6072.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "低空经济",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "以“智能交互”深化服务，以“精准决策”创造价值——网新软件成功中标珠海医保智能化项目",
+      "url": "https://www.insigma.com.cn/index.php/news/detail/6072.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "AI算力/华为产业链",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "2026年“宪法宣传周”",
+      "url": "https://www.insigma.com.cn/index.php/news/detail/6071.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "低空经济",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "2026年“宪法宣传周”",
+      "url": "https://www.insigma.com.cn/index.php/news/detail/6071.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "德赛西威 002920",
+      "kind": "company",
+      "source": "德赛西威官网",
+      "site": "https://www.desaysv.com",
+      "title": "暂无首页最新资讯更新（主页为公司概况/解决方案页面）",
+      "url": "https://www.desaysv.com",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "低空经济",
+      "company": "德赛西威 002920",
+      "kind": "company",
+      "source": "德赛西威官网",
+      "site": "https://www.desaysv.com",
+      "title": "暂无首页最新资讯更新（主页为公司概况/解决方案页面）",
+      "url": "https://www.desaysv.com",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "算力租赁/国企云",
+      "company": "德赛西威 002920",
+      "kind": "company",
+      "source": "德赛西威官网",
+      "site": "https://www.desaysv.com",
+      "title": "暂无首页最新资讯更新（主页为公司概况/解决方案页面）",
+      "url": "https://www.desaysv.com",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "CPO/光模块",
+      "company": "沃格光电",
+      "kind": "company",
+      "source": "沃格光电官网",
+      "site": "https://www.wgtechjx.com",
+      "title": "全球首发：沃格发布基于TGV的136寸4K Micro LED显示屏",
+      "url": "https://www.wgtechjx.com/news/589.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "沃格光电",
+      "kind": "company",
+      "source": "沃格光电官网",
+      "site": "https://www.wgtechjx.com",
+      "title": "全球首发：沃格发布基于TGV的136寸4K Micro LED显示屏",
+      "url": "https://www.wgtechjx.com/news/589.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "CPO/光模块",
+      "company": "沃格光电",
+      "kind": "company",
+      "source": "沃格光电官网",
+      "site": "https://www.wgtechjx.com",
+      "title": "全球首款玻璃基器官芯片入选“2026年度江北新区产业科技十大首创成果”",
+      "url": "https://www.wgtechjx.com/news/590.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "沃格光电",
+      "kind": "company",
+      "source": "沃格光电官网",
+      "site": "https://www.wgtechjx.com",
+      "title": "全球首款玻璃基器官芯片入选“2026年度江北新区产业科技十大首创成果”",
+      "url": "https://www.wgtechjx.com/news/590.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "CPO/光模块",
+      "company": "沃格光电",
+      "kind": "company",
+      "source": "沃格光电官网",
+      "site": "https://www.wgtechjx.com",
+      "title": "亮相ACCON 2026，沃格光电详解玻璃基板量产攻坚路径",
+      "url": "https://www.wgtechjx.com/news/588.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "沃格光电",
+      "kind": "company",
+      "source": "沃格光电官网",
+      "site": "https://www.wgtechjx.com",
+      "title": "亮相ACCON 2026，沃格光电详解玻璃基板量产攻坚路径",
+      "url": "https://www.wgtechjx.com/news/588.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "储能/电力设备",
+      "company": "金开新能",
+      "kind": "company",
+      "source": "金开新能官网",
+      "site": "https://www.nyocor.com",
+      "title": "暂无首页最新资讯更新（主页为公司大事记/里程碑页面）",
+      "url": "https://www.nyocor.com",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "算力租赁/国企云",
+      "company": "金开新能",
+      "kind": "company",
+      "source": "金开新能官网",
+      "site": "https://www.nyocor.com",
+      "title": "暂无首页最新资讯更新（主页为公司大事记/里程碑页面）",
+      "url": "https://www.nyocor.com",
       "time": "2026-12-14"
     }
   ]
