@@ -1,27 +1,34 @@
 {
-  "updated_at": "2026-12-14 14:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 本轮水位2026-12-14 13:08:00-14:00:00返回空(无新增)",
+  "updated_at": "2026-12-14 16:08:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
   "items": [
     {
-      "title": "【债市观察】会议再提“降准降息” 长端利率续创新低",
-      "pub": "2026-12-14 11:19:11",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557206540352937984/1",
+      "title": "债市日报：12月14日",
+      "pub": "2026-12-14 15:24:22",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557295356556713984/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "【央行圆桌汇】美联储加息靴子落地（2026.12.14）",
-      "pub": "2026-12-14 11:18:33",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557208677942370304/1",
+      "title": "科创板收盘播报：科创综指跌0.51% 元器件股表现强势",
+      "pub": "2026-12-14 15:23:31",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557294495491268608/1",
       "source": "新华财经",
       "rank": 2
     },
     {
-      "title": "驳斥传言 伊拉克称无意退出欧佩克",
-      "pub": "2026-12-14 11:09:09",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557229240585150464/1",
-      "source": "新华社",
+      "title": "【新华500】新华500指数（989001）14日涨0.21%",
+      "pub": "2026-12-14 15:17:31",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557292274170650624/1",
+      "source": "新华财经",
       "rank": 3
+    },
+    {
+      "title": "首席债市岁望｜裴佳敏：2027年REITs扩容与分化并行 哑铃型配置或更稳妥",
+      "pub": "2026-12-14 15:15:20",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557278869669994496/1",
+      "source": "新华财经",
+      "rank": 4
     }
   ]
 }

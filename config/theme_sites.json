@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-14 14:31:50",
-  "source": "WebSearch+WebFetch | 2026-12-14 14:31:50 新增 62 条行业/公司官网资讯(8 行业协会x3条 + 40 公司x1条，覆盖 8 大题材)",
+  "updated_at": "2026-12-14 16:19:10",
+  "source": "WebSearch+WebFetch | 2026-12-14 16:19:10 新增 13 条行业/公司官网资讯(6 行业协会x1条 + 6 公司x1条，覆盖 6 大题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -24022,6 +24022,136 @@
       "site": "https://www.luanhn.com",
       "title": "潞安环能官网 - 煤炭/煤化工/新材料一体化",
       "url": "https://www.luanhn.com",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟 (CRIA)",
+      "site": "http://cria.mei.net.cn",
+      "title": "中国机器人产业联盟官网 - 行业标准、统计、展览、国际合作",
+      "url": "http://cria.mei.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电工技术学会微特电机专业委员会",
+      "site": "https://ces.org.cn",
+      "title": "中国电工技术学会微特电机专委会 - 空心杯/微特电机标准制定、学术交流",
+      "url": "https://ces.org.cn/html/report/17070612-1.htm",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·机器人",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanac.com.cn",
+      "title": "浙江田中精机股份有限公司 - 空心杯电机、精密绕线机、自动化产线",
+      "url": "https://www.tanac.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "轮毂电机·机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工程学会 (SAE-China)",
+      "site": "http://csae.sae-china.org",
+      "title": "中国汽车工程学会 - 轮毂电机/电动轮团体标准制定机构",
+      "url": "http://csae.sae-china.org/a3974.html",
+      "time": ""
+    },
+    {
+      "theme": "轮毂电机·机器人",
+      "company": "圣龙股份 603178",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "宁波圣龙汽车动力系统股份有限公司 - 新能源电子泵、动力系统、轮毂电机布局",
+      "url": "https://www.sheng-long.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电动汽车充电基础设施促进联盟 (中国充电联盟/EVCIPA)",
+      "site": "http://www.evcipa.org.cn",
+      "title": "中国充电联盟官网 - 充电基础设施标准、星级场站、液冷超充技术路线",
+      "url": "http://www.evcipa.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "双杰电气 300444",
+      "kind": "company",
+      "source": "双杰电气官网",
+      "site": "https://www.sojoline.com",
+      "title": "北京双杰电气股份有限公司 - 液冷超充、储能、配电自动化、智能电气",
+      "url": "https://www.sojoline.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "",
+      "kind": "industry",
+      "source": "电力规划设计总院 (电规总院)",
+      "site": "https://www.eppei.ceec.net.cn",
+      "title": "电力规划设计总院 - 国家能源电力规划研究主力军、十五五规划、电力市场、特高压",
+      "url": "https://www.eppei.ceec.net.cn/col/col50109/index.html",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "华电能源 600726",
+      "kind": "company",
+      "source": "华电能源官网",
+      "site": "http://www.hdenergy.com",
+      "title": "华电能源股份有限公司 - 煤电热一体化、黑龙江统调煤电三分之一、供热1.47亿平米",
+      "url": "http://www.hdenergy.com",
+      "time": ""
+    },
+    {
+      "theme": "蜜雪冰城概念·消费",
+      "company": "",
+      "kind": "industry",
+      "source": "中国连锁经营协会 (CCFA)",
+      "site": "http://www.ccfa.org.cn",
+      "title": "中国连锁经营协会官网 - 餐饮连锁标准、下沉市场报告、蜜雪冰城案例收录",
+      "url": "http://www.ccfa.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "蜜雪冰城概念·消费",
+      "company": "海融科技 300915",
+      "kind": "company",
+      "source": "海融科技官网",
+      "site": "https://www.hiroad.sh.cn",
+      "title": "上海海融食品科技股份有限公司 - 植脂奶油行业标准起草单位、蜜雪冰城供应链核心",
+      "url": "https://www.hiroad.sh.cn",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会 (中电联)",
+      "site": "https://cec.org.cn",
+      "title": "中国电力企业联合会 - 算电协同国家战略牵头、绿电直连、算力用电指数发布",
+      "url": "https://cec.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "中国能建 601868",
+      "kind": "company",
+      "source": "中国能建官网",
+      "site": "https://www.ceec.net.cn",
+      "title": "中国能源建设股份有限公司 - 世界500强、全产业链能源建设、算力中心EPC、绿电供给",
+      "url": "https://www.ceec.net.cn",
       "time": ""
     }
   ]
