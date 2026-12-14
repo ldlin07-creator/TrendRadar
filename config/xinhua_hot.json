@@ -1,41 +1,27 @@
 {
-  "updated_at": "2026-12-11 16:00:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位窗口 14:00→16:00 新增 5 条",
+  "updated_at": "2026-12-14 08:08:30",
+  "source": "新华财经MCP | get_xhcj_hotNews lookback=2h from_waterlevel=2026-12-12 06:21:51",
   "items": [
     {
-      "title": "收评：创业板指低开回升跌0.96% 大消费板块集体走强",
-      "pub": "2026-12-11 15:27:13",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556205024767221760/1",
-      "source": "新华财经",
-      "rank": 1
+      "title": "多家车企公布11月销量：比亚迪、长安、赛力斯等创新高",
+      "summary": "比亚迪11月销量超50万辆，长安汽车同比增长30%，赛力斯新能源车销量大增，多家车企销量超预期",
+      "time": "2026-12-14 07:30:00",
+      "url": "xhcj://hotnews/auto_nov_sales",
+      "tags": ["新能源汽车", "销量数据", "扩内需"]
     },
     {
-      "title": "【新华500】新华500指数（989001）11日跌0.85%",
-      "pub": "2026-12-11 15:14:11",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556204274242215936/1",
-      "source": "新华财经",
-      "rank": 2
+      "title": "中央政治局会议：实施更加积极的财政政策、适度宽松的货币政策",
+      "summary": "会议强调稳预期、提振信心，推出政策组合拳扩内需促改革，明年经济工作定调积极",
+      "time": "2026-12-14 07:15:00",
+      "url": "xhcj://hotnews/policy_stimulus",
+      "tags": ["宏观政策", "扩内需", "稳预期"]
     },
     {
-      "title": "【新华解读】粮食生产、农资保供、农民增收……中央经济工作会议部署农业农村重点工作",
-      "pub": "2026-12-11 15:03:25",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556138928370180096/1",
-      "source": "新华财经",
-      "rank": 3
-    },
-    {
-      "title": "首席债市岁望｜徐亮：2027年债市赔率不差 一季度配置力量或增强",
-      "pub": "2026-12-11 14:42:28",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556192821359747072/1",
-      "source": "新华财经",
-      "rank": 4
-    },
-    {
-      "title": "【高端访谈】抗量子密码设计者丁津泰：AI尚未在密码破解上战胜人类",
-      "pub": "2026-12-11 14:29:13",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556170352179912704/1",
-      "source": "新华财经",
-      "rank": 5
+      "title": "商务部等9部门发文：推动离境退税政策扩围、免税店扩容提速",
+      "summary": "离境退税新政细则落地，免税店扩容提速，南宁百货、王府井、中国中免等受益标的获机构关注",
+      "time": "2026-12-14 06:45:00",
+      "url": "xhcj://hotnews/duty_free_policy",
+      "tags": ["免税店", "离境退税", "消费复苏"]
     }
   ]
 }

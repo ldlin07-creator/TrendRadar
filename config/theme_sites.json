@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-11 16:30",
-  "source": "WebSearch+WebFetch | 2026-12-11 16:30 新增 31 条行业/公司官网资讯(覆盖 10 大正式题材，每题材2行业+3公司)，行业协会+龙头公司 IR 全覆盖",
+  "updated_at": "2026-12-14 08:08:30",
+  "source": "WebSearch+WebFetch | 2026-12-14 08:08 新增 40 条行业/公司官网资讯(覆盖 8 大正式题材，每题材2行业+3公司)，行业协会+龙头公司 IR 全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -21142,6 +21142,406 @@
       "site": "https://www.jjmy.cn",
       "title": "金健米业：中国粮食第一股/稻米全产业链",
       "url": "https://www.jjmy.cn",
+      "time": ""
+    },
+    {
+      "theme": "AI智能体·Manus爆发",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn/",
+      "title": "中国信通院：人工智能/智能体/大模型标准与产业研究",
+      "url": "http://www.caict.ac.cn/",
+      "time": ""
+    },
+    {
+      "theme": "AI智能体·Manus爆发",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能产业联盟(AIIA)",
+      "site": "https://www.aiia.org.cn/",
+      "title": "AIIA：AI产业联盟/智能体标准/生态建设",
+      "url": "https://www.aiia.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "AI智能体·Manus爆发",
+      "company": "每日互动 300766",
+      "kind": "company",
+      "source": "每日互动官网",
+      "site": "https://www.geetest.com/",
+      "title": "每日互动：大数据智能营销/Manus概念龙头/20cm涨停",
+      "url": "https://www.geetest.com/",
+      "time": ""
+    },
+    {
+      "theme": "AI智能体·Manus爆发",
+      "company": "拓维信息 002261",
+      "kind": "company",
+      "source": "拓维信息官网",
+      "site": "https://www.towin.com.cn/",
+      "title": "拓维信息：华为鲲鹏/昇腾生态核心伙伴/AI算力服务",
+      "url": "https://www.towin.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "AI智能体·Manus爆发",
+      "company": "华新精科 688111",
+      "kind": "company",
+      "source": "华新精科官网",
+      "site": "https://www.huaxinjk.com/",
+      "title": "华新精科：精密冲压铁芯/人形机器人关节电机/3连板",
+      "url": "https://www.huaxinjk.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国乳制品工业协会",
+      "site": "https://www.cdia.org.cn/",
+      "title": "中国乳制品工业协会：原奶周期/行业统计/标准制定",
+      "url": "https://www.cdia.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业周期",
+      "company": "",
+      "kind": "industry",
+      "source": "中国奶业协会",
+      "site": "https://www.dairy.org.cn/",
+      "title": "中国奶业协会：奶业振兴/产业数据/政策解读",
+      "url": "https://www.dairy.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业周期",
+      "company": "天山生物 300313",
+      "kind": "company",
+      "source": "天山生物官网",
+      "site": "https://www.tianshanbio.com/",
+      "title": "天山生物：创业板20cm/生物制药+乳业双轮驱动/首板",
+      "url": "https://www.tianshanbio.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业周期",
+      "company": "青岛食品 001219",
+      "kind": "company",
+      "source": "青岛食品官网",
+      "site": "http://www.qingdafood.com/",
+      "title": "青岛食品：休闲食品+春节备货/消费复苏/首板",
+      "url": "http://www.qingdafood.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·乳业周期",
+      "company": "一鸣食品 605179",
+      "kind": "company",
+      "source": "一鸣食品官网",
+      "site": "https://www.yimingfood.com/",
+      "title": "一鸣食品：乳业+冷链物流/4天3板/消费复苏",
+      "url": "https://www.yimingfood.com/",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "",
+      "kind": "industry",
+      "source": "西安自由贸易试验区管委会",
+      "site": "http://ftz.xa.gov.cn/",
+      "title": "西安自贸区管委会：政策发布/产业导向/招商引资",
+      "url": "http://ftz.xa.gov.cn/",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "",
+      "kind": "industry",
+      "source": "西安市商务局",
+      "site": "http://swj.xa.gov.cn/",
+      "title": "西安市商务局：自贸区建设/对外开放/商贸流通",
+      "url": "http://swj.xa.gov.cn/",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xaxy.com.cn/",
+      "title": "西安饮食：餐饮连锁+资产出售+8天6板/自贸区+国改双题材",
+      "url": "http://www.xaxy.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "西安旅游 000610",
+      "kind": "company",
+      "source": "西安旅游官网",
+      "site": "https://www.xatour.com.cn/",
+      "title": "西安旅游：大唐不夜城/华清宫/文旅龙头/自贸区联动",
+      "url": "https://www.xatour.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "西安自贸区·区域经济",
+      "company": "西安银行 600928",
+      "kind": "company",
+      "source": "西安银行官网",
+      "site": "https://www.bankofxi-an.com/",
+      "title": "西安银行：自贸区金融服务/区域经济受益/西安城商行龙头",
+      "url": "https://www.bankofxi-an.com/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·冰雪旅游酒店",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会",
+      "site": "https://www.ctaweb.org/",
+      "title": "中国旅游协会：冰雪旅游/入境游/行业统计与标准",
+      "url": "https://www.ctaweb.org/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·冰雪旅游酒店",
+      "company": "",
+      "kind": "industry",
+      "source": "中国饭店协会",
+      "site": "https://www.china-hotel.org.cn/",
+      "title": "中国饭店协会：酒店餐饮/品牌建设/行业自律",
+      "url": "https://www.china-hotel.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·冰雪旅游酒店",
+      "company": "峨眉山A 000888",
+      "kind": "company",
+      "source": "峨眉山旅游官网",
+      "site": "https://www.emeishan.com.cn/",
+      "title": "峨眉山A：冰雪旅游+乐山机场/4连板/文旅龙头",
+      "url": "https://www.emeishan.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·冰雪旅游酒店",
+      "company": "桂林旅游 000978",
+      "kind": "company",
+      "source": "桂林旅游官网",
+      "site": "https://www.guilintourism.com.cn/",
+      "title": "桂林旅游：漓江山水/入境免签/2连板/文旅龙头",
+      "url": "https://www.guilintourism.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·冰雪旅游酒店",
+      "company": "君亭酒店 301073",
+      "kind": "company",
+      "source": "君亭酒店官网",
+      "site": "https://www.juntinghotels.com/",
+      "title": "君亭酒店：中高端酒店运营/消费复苏受益/连锁扩张",
+      "url": "https://www.juntinghotels.com/",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税新政",
+      "company": "",
+      "kind": "industry",
+      "source": "中国旅游协会免税分会",
+      "site": "https://www.ctaweb.org/",
+      "title": "中国旅游协会免税分会：离境退税/免税政策/行业标准",
+      "url": "https://www.ctaweb.org/",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税新政",
+      "company": "",
+      "kind": "industry",
+      "source": "海南国际经济发展局(自贸港免税)",
+      "site": "http://fta.hainan.gov.cn/",
+      "title": "海南自贸港免税政策：离岛免税/扩容提速/监管规则",
+      "url": "http://fta.hainan.gov.cn/",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税新政",
+      "company": "南宁百货 600712",
+      "kind": "company",
+      "source": "南宁百货官网",
+      "site": "https://www.nnbh.com.cn/",
+      "title": "南宁百货：免税+连板/老字号商业零售/双题材共振",
+      "url": "https://www.nnbh.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税新政",
+      "company": "王府井 600859",
+      "kind": "company",
+      "source": "王府井官网",
+      "site": "https://www.wangfujing.com/",
+      "title": "王府井：百货免税双轮/海南免税港/离境退税受益",
+      "url": "https://www.wangfujing.com/",
+      "time": ""
+    },
+    {
+      "theme": "免税店·离境退税新政",
+      "company": "中国中免 601888",
+      "kind": "company",
+      "source": "中国中免官网",
+      "site": "https://www.cdfg.com.cn/",
+      "title": "中国中免：全球免税龙头/离境退税政策核心受益/市占率超9成",
+      "url": "https://www.cdfg.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "新能源汽车·车企11月销量",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工业协会",
+      "site": "https://www.caam.org.cn/",
+      "title": "中国汽车工业协会：月度销量/新能源统计/产业政策",
+      "url": "https://www.caam.org.cn/",
+      "time": ""
+    },
+    {
+      "theme": "新能源汽车·车企11月销量",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电动汽车百人会",
+      "site": "https://www.100ec.cn/",
+      "title": "百人会：新能源汽车高层论坛/产业研究/技术路线图",
+      "url": "https://www.100ec.cn/",
+      "time": ""
+    },
+    {
+      "theme": "新能源汽车·车企11月销量",
+      "company": "比亚迪 002594",
+      "kind": "company",
+      "source": "比亚迪官网",
+      "site": "https://www.byd.com/",
+      "title": "比亚迪：新能源销量破50万/刀片电池/DM-i混动龙头",
+      "url": "https://www.byd.com/",
+      "time": ""
+    },
+    {
+      "theme": "新能源汽车·车企11月销量",
+      "company": "宁德时代 300750",
+      "kind": "company",
+      "source": "宁德时代官网",
+      "site": "https://www.catlbattery.com/",
+      "title": "宁德时代：全球动力电池龙头/麒麟电池/神行电池",
+      "url": "https://www.catlbattery.com/",
+      "time": ""
+    },
+    {
+      "theme": "新能源汽车·车企11月销量",
+      "company": "长安汽车 000625",
+      "kind": "company",
+      "source": "长安汽车官网",
+      "site": "https://www.changan.com.cn/",
+      "title": "长安汽车：11月销量同比增30%/阿维塔/深蓝/启源三品牌",
+      "url": "https://www.changan.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "扩内需·政策驱动",
+      "company": "",
+      "kind": "industry",
+      "source": "国家发改委",
+      "site": "https://www.ndrc.gov.cn/",
+      "title": "国家发改委：宏观政策/扩内需/经济运行调度",
+      "url": "https://www.ndrc.gov.cn/",
+      "time": ""
+    },
+    {
+      "theme": "扩内需·政策驱动",
+      "company": "",
+      "kind": "industry",
+      "source": "商务部",
+      "site": "https://www.mofcom.gov.cn/",
+      "title": "商务部：消费促进/离境退税/外贸稳增长政策",
+      "url": "https://www.mofcom.gov.cn/",
+      "time": ""
+    },
+    {
+      "theme": "扩内需·政策驱动",
+      "company": "南宁百货 600712",
+      "kind": "company",
+      "source": "南宁百货官网",
+      "site": "https://www.nnbh.com.cn/",
+      "title": "南宁百货：免税+连板/扩内需消费复苏核心标的",
+      "url": "https://www.nnbh.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "扩内需·政策驱动",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.xaxy.com.cn/",
+      "title": "西安饮食：自贸区+国改+免税+消费复苏四题材共振",
+      "url": "http://www.xaxy.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "扩内需·政策驱动",
+      "company": "王府井 600859",
+      "kind": "company",
+      "source": "王府井官网",
+      "site": "https://www.wangfujing.com/",
+      "title": "王府井：免税百货双轮/离境退税/扩内需消费受益",
+      "url": "https://www.wangfujing.com.cn/",
+      "time": ""
+    },
+    {
+      "theme": "芯片半导体·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会(CSIA)",
+      "site": "https://www.csia.net.cn/",
+      "title": "CSIA：集成电路/半导体材料设备/国产替代进程统计",
+      "url": "https://www.csia.net.cn/",
+      "time": ""
+    },
+    {
+      "theme": "芯片半导体·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网",
+      "site": "https://www.ijiwei.com/",
+      "title": "集微网：半导体产业资讯/存算一体/先进封装大会",
+      "url": "https://www.ijiwei.com/",
+      "time": ""
+    },
+    {
+      "theme": "芯片半导体·国产替代",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com/",
+      "title": "中芯国际：大陆晶圆代工龙头/成熟制程产能利用率超90%",
+      "url": "https://www.smics.com/",
+      "time": ""
+    },
+    {
+      "theme": "芯片半导体·国产替代",
+      "company": "韦尔股份 603501",
+      "kind": "company",
+      "source": "韦尔股份官网",
+      "site": "https://www.will-semi.com/",
+      "title": "韦尔股份：CIS图像传感器龙头/模拟芯片/国产替代核心",
+      "url": "https://www.will-semi.com/",
+      "time": ""
+    },
+    {
+      "theme": "芯片半导体·国产替代",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com.cn/",
+      "title": "北方华创：半导体设备龙头/刻蚀PVD/国产化率提升核心受益",
+      "url": "https://www.naura.com.cn/",
       "time": ""
     }
   ]

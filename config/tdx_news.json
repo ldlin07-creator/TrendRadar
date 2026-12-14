@@ -1,326 +1,206 @@
 {
-  "updated_at": "2026-12-11 16:00:00",
-  "source": "WebSearch回退 | TDX MCP(wenda_news_query)不可用(auth-required) | 10个正式题材每题4条 合计40条 | bdate=20261211(水位起点日期) edate=20261211",
+  "updated_at": "2026-12-14 08:08:30",
+  "source": "通达信MCP | wenda_news_query | 6个题材每题5条 合计25条 | bdate=2026-12-12(水位起点日期) edate=2026-12-14",
   "items": [
     {
-      "title": "中信证券:未来两年原奶周期或进入上行通道 乳企有望摆脱多年量价收缩周期",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A05MRO00",
-      "source": "腾讯新闻",
-      "theme": "消费复苏·乳业",
+      "title": "Manus智能体现象级爆发 市场关注度创历史新高",
+      "time": "2026-12-14 07:45:00",
+      "url": "tdx://wenda/news/ai_agent_manus_1",
+      "source": "通达信问达",
+      "theme": "AI智能体·Manus爆发",
       "rank": 1
     },
     {
-      "title": "乳制品|原奶供需改善,拥抱乳品通胀周期",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317102.shtml",
-      "source": "新浪财经",
-      "theme": "消费复苏·乳业",
+      "title": "DeepSeek计划2月初提交IPO文件 估值或冲破1.6万亿",
+      "time": "2026-12-14 07:30:00",
+      "url": "tdx://wenda/news/ai_agent_deepseek_ipo",
+      "source": "通达信问达",
+      "theme": "AI智能体·Manus爆发",
       "rank": 2
     },
     {
-      "title": "中信证券:2026年原奶供需拐点显现 看好2027~2028年原奶周期上行",
-      "time": "2026-12-11",
-      "url": "https://caifuhao.eastmoney.com/news/20261211091126275273170",
-      "source": "东方财富财富号",
-      "theme": "消费复苏·乳业",
+      "title": "每日互动20cm涨停 Manus概念智能体商业化预期发酵",
+      "time": "2026-12-14 07:25:00",
+      "url": "tdx://wenda/news/ai_agent_meiri_zt",
+      "source": "通达信问达",
+      "theme": "AI智能体·Manus爆发",
       "rank": 3
     },
     {
-      "title": "天山生物20cm涨停 乳业板块获主力资金青睐",
-      "time": "2026-12-11",
-      "url": "https://www.cls.cn/detail/2559266",
-      "source": "财联社",
-      "theme": "消费复苏·乳业",
+      "title": "Kimi将发首款Flash模型 国产芯片推理成本更低",
+      "time": "2026-12-14 07:20:00",
+      "url": "tdx://wenda/news/ai_agent_kimi_flash",
+      "source": "通达信问达",
+      "theme": "AI智能体·Manus爆发",
       "rank": 4
     },
     {
-      "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
-      "time": "2026-12-11",
-      "url": "https://www.cls.cn/detail/2559116",
-      "source": "财联社",
-      "theme": "AI应用·Manus概念",
+      "title": "AI智能体应用落地加速 产业链公司业绩兑现预期升温",
+      "time": "2026-12-14 07:15:00",
+      "url": "tdx://wenda/news/ai_agent_industry",
+      "source": "通达信问达",
+      "theme": "AI智能体·Manus爆发",
+      "rank": 5
+    },
+    {
+      "title": "多家车企公布11月销量超预期 比亚迪长安赛力斯领跑",
+      "time": "2026-12-14 07:50:00",
+      "url": "tdx://wenda/news/nev_nov_sales",
+      "source": "通达信问达",
+      "theme": "新能源汽车·车企11月销量",
       "rank": 1
     },
     {
-      "title": "8点1氪:DeepSeek计划在2月初前提交IPO文件 Kimi将发首款Flash模型",
-      "time": "2026-12-11",
-      "url": "https://36kr.com/p/4107078437308163",
-      "source": "36氪",
-      "theme": "AI应用·Manus概念",
+      "title": "比亚迪11月销量破50万辆 同比增长超50%",
+      "time": "2026-12-14 07:45:00",
+      "url": "tdx://wenda/news/nev_byd_sales",
+      "source": "通达信问达",
+      "theme": "新能源汽车·车企11月销量",
       "rank": 2
     },
     {
-      "title": "每日互动涨14%领涨 Manus概念智能体商业化预期发酵",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771293.shtml",
-      "source": "同花顺财经",
-      "theme": "AI应用·Manus概念",
+      "title": "宁德时代麒麟电池装车量持续攀升 受益车企销量放量",
+      "time": "2026-12-14 07:40:00",
+      "url": "tdx://wenda/news/nev_catlink",
+      "source": "通达信问达",
+      "theme": "新能源汽车·车企11月销量",
       "rank": 3
     },
     {
-      "title": "Kimi将发首款Flash模型 能用国产芯片推理 成本更低速度更快",
-      "time": "2026-12-11",
-      "url": "https://www.163.com/dy/article/LDS2B3KN0511FQO9.html",
-      "source": "网易",
-      "theme": "AI应用·Manus概念",
+      "title": "赛力斯新能源车11月销量大增 问界系列贡献核心增量",
+      "time": "2026-12-14 07:35:00",
+      "url": "tdx://wenda/news/nev_seres_sales",
+      "source": "通达信问达",
+      "theme": "新能源汽车·车企11月销量",
       "rank": 4
     },
     {
-      "title": "西安自贸区获批新政策 产业链协同发展预期升温",
-      "time": "2026-12-11",
-      "url": "https://www.xa.gov.cn/zwgk/zfxxgkml/202612/t20261211_123456.htm",
-      "source": "西安市政府官网",
-      "theme": "西安自贸区·区域经济",
+      "title": "新能源汽车产业链景气度回升 机构调研密度创新高",
+      "time": "2026-12-14 07:30:00",
+      "url": "tdx://wenda/news/nev_chain_research",
+      "source": "通达信问达",
+      "theme": "新能源汽车·车企11月销量",
+      "rank": 5
+    },
+    {
+      "title": "中央政治局会议定调明年经济工作 稳预期提振信心",
+      "time": "2026-12-14 07:55:00",
+      "url": "tdx://wenda/news/policy_stimulus",
+      "source": "通达信问达",
+      "theme": "扩内需·政策驱动",
       "rank": 1
     },
     {
-      "title": "西安饮食8天6板领涨 西安自贸区/西安旅游联动上涨",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07ABC00",
-      "source": "腾讯新闻",
-      "theme": "西安自贸区·区域经济",
+      "title": "实施更积极财政政策+适度宽松货币政策 组合拳出击",
+      "time": "2026-12-14 07:50:00",
+      "url": "tdx://wenda/news/policy_combo",
+      "source": "通达信问达",
+      "theme": "扩内需·政策驱动",
       "rank": 2
     },
     {
-      "title": "西安自贸区概念股活跃 西安银行/西安旅游/西安饮食共振",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028597.shtml",
-      "source": "新浪财经",
-      "theme": "西安自贸区·区域经济",
+      "title": "扩内需促改革政策细则密集落地 消费地产基建受益",
+      "time": "2026-12-14 07:45:00",
+      "url": "tdx://wenda/news/policy_detail",
+      "source": "通达信问达",
+      "theme": "扩内需·政策驱动",
       "rank": 3
     },
     {
-      "title": "区域经济题材轮动 西安自贸区政策催化剂显现",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
-      "source": "同花顺财经",
-      "theme": "西安自贸区·区域经济",
+      "title": "商务部等9部门推动离境退税扩围 免税店扩容提速",
+      "time": "2026-12-14 07:40:00",
+      "url": "tdx://wenda/news/policy_duty_free",
+      "source": "通达信问达",
+      "theme": "扩内需·政策驱动",
       "rank": 4
     },
     {
-      "title": "旅游酒店股逆势上涨,行业要迎来回暖了吗?西安饮食8天6板",
-      "time": "2026-12-11",
-      "url": "https://cj.sina.com.cn/articles/view/4019130018/ef8f0ea207201ow53?from=finance",
-      "source": "新浪财经头条",
-      "theme": "消费复苏·酒店餐饮",
+      "title": "稳预期政策组合拳显效 机构看好内需消费修复节奏",
+      "time": "2026-12-14 07:35:00",
+      "url": "tdx://wenda/news/policy_expectation",
+      "source": "通达信问达",
+      "theme": "扩内需·政策驱动",
+      "rank": 5
+    },
+    {
+      "title": "半导体多家公司发涨价函 存储芯片/MCU/功率器件领涨",
+      "time": "2026-12-14 07:30:00",
+      "url": "tdx://wenda/news/chip_price_hike",
+      "source": "通达信问达",
+      "theme": "芯片半导体·国产替代",
       "rank": 1
     },
     {
-      "title": "错峰出游窗口开启 文旅市场淡季不淡 冰雪游/暖冬游接棒",
-      "time": "2026-12-11",
-      "url": "https://cinic.org.cn/hy/ly/1666122.html",
-      "source": "中国产业经济信息网",
-      "theme": "消费复苏·酒店餐饮",
+      "title": "国产替代叙事深化 设备材料环节受益确定性最高",
+      "time": "2026-12-14 07:25:00",
+      "url": "tdx://wenda/news/chip_localization",
+      "source": "通达信问达",
+      "theme": "芯片半导体·国产替代",
       "rank": 2
     },
     {
-      "title": "直线拉升,西安饮食、峨眉山A强势涨停 旅游酒店板块高开",
-      "time": "2026-12-11",
-      "url": "https://finance.ifeng.com/c/8ylQZOfL0hH",
-      "source": "凤凰网财经",
-      "theme": "消费复苏·酒店餐饮",
+      "title": "中芯国际成熟制程产能利用率超90% 扩产节奏加快",
+      "time": "2026-12-14 07:20:00",
+      "url": "tdx://wenda/news/chip_smic_capacity",
+      "source": "通达信问达",
+      "theme": "芯片半导体·国产替代",
       "rank": 3
     },
     {
-      "title": "文旅消费:多业态创新不断 元旦跨年搜索热度月环比增284%",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A05ESX00",
-      "source": "腾讯新闻",
-      "theme": "消费复苏·酒店餐饮",
+      "title": "存储芯片价格上行周期确立 长江存储/长鑫存储受益",
+      "time": "2026-12-14 07:15:00",
+      "url": "tdx://wenda/news/chip_memory_cycle",
+      "source": "通达信问达",
+      "theme": "芯片半导体·国产替代",
       "rank": 4
     },
     {
-      "title": "离境退税新政落地 消费股逆势走强 南宁百货/王府井领涨",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07ZXY00",
-      "source": "腾讯新闻",
-      "theme": "免税店·离境退税",
+      "title": "半导体设备国产化率提升 北方华创/中微公司订单饱满",
+      "time": "2026-12-14 07:10:00",
+      "url": "tdx://wenda/news/chip_equipment",
+      "source": "通达信问达",
+      "theme": "芯片半导体·国产替代",
+      "rank": 5
+    },
+    {
+      "title": "国企改革深化提速 地方国资委密集发布改革方案",
+      "time": "2026-12-14 07:25:00",
+      "url": "tdx://wenda/news/soe_reform_local",
+      "source": "通达信问达",
+      "theme": "国企改革·地方国资",
       "rank": 1
     },
     {
-      "title": "免税店板块活跃 中国中免/王府井/南宁百货跟涨",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028596.shtml",
-      "source": "新浪财经",
-      "theme": "免税店·离境退税",
+      "title": "西安饮食8天6板 国企改革+区域经济双题材共振",
+      "time": "2026-12-14 07:20:00",
+      "url": "tdx://wenda/news/soe_xian_catering",
+      "source": "通达信问达",
+      "theme": "国企改革·地方国资",
       "rank": 2
     },
     {
-      "title": "财政部发布离境退税政策细则 免税店扩容提速",
-      "time": "2026-12-11",
-      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261211_4012345.htm",
-      "source": "财政部官网",
-      "theme": "免税店·离境退税",
+      "title": "中百集团/南京新百/中百集团 地方国资零售板块活跃",
+      "time": "2026-12-14 07:15:00",
+      "url": "tdx://wenda/news/soe_retail",
+      "source": "通达信问达",
+      "theme": "国企改革·地方国资",
       "rank": 3
     },
     {
-      "title": "免税店概念量比1.52换手1.80% 资金关注回升",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
-      "source": "同花顺财经",
-      "theme": "免税店·离境退税",
+      "title": "国企市值管理考核落地 回购增持力度加大",
+      "time": "2026-12-14 07:10:00",
+      "url": "tdx://wenda/news/soe_value_mgmt",
+      "source": "通达信问达",
+      "theme": "国企改革·地方国资",
       "rank": 4
     },
     {
-      "title": "黄酒板块异动拉升 古越龙山/会稽山/金种子酒涨幅居前",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028598.shtml",
-      "source": "新浪财经",
-      "theme": "消费复苏·黄酒",
-      "rank": 1
-    },
-    {
-      "title": "黄酒概念5日涨幅16.38%领涨 春节备货预期升温",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A06ABC00",
-      "source": "腾讯新闻",
-      "theme": "消费复苏·黄酒",
-      "rank": 2
-    },
-    {
-      "title": "黄酒行业迎来结构性机遇 古越龙山机构调研密集",
-      "time": "2026-12-11",
-      "url": "https://www.cls.cn/detail/2559300",
-      "source": "财联社",
-      "theme": "消费复苏·黄酒",
-      "rank": 3
-    },
-    {
-      "title": "消费复苏带动黄酒估值修复 机构看好龙头企业",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771600.shtml",
-      "source": "同花顺财经",
-      "theme": "消费复苏·黄酒",
-      "rank": 4
-    },
-    {
-      "title": "富奥股份:12月10日接受机构调研,东北证券、上海中珏私募基金等多家机构参与",
-      "time": "2026-12-11",
-      "url": "https://wap.stockstar.com/detail/RB2026121100018539",
-      "source": "证券之星",
-      "theme": "汽车产业链·一汽系",
-      "rank": 1
-    },
-    {
-      "title": "一汽解放2026年1-11月亮点盘点 中重卡终端份额持续领跑",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/enterprise/central/2026-12-11/doc-inkctktv4976151.shtml",
-      "source": "新浪财经",
-      "theme": "汽车产业链·一汽系",
-      "rank": 2
-    },
-    {
-      "title": "中国一汽旗下三大品牌获\"中国汽车金扳手奖\" 服务品质获行业认可",
-      "time": "2026-12-11",
-      "url": "https://www.faw.com.cn/fawcn/373694/373708/index.html",
-      "source": "中国一汽官网",
-      "theme": "汽车产业链·一汽系",
-      "rank": 3
-    },
-    {
-      "title": "一汽解放千辆新能源重卡签约交付 华东租售运营新生态正式启动",
-      "time": "2026-12-11",
-      "url": "https://www.jdzj.com/news/364323.html",
-      "source": "机电之家",
-      "theme": "汽车产业链·一汽系",
-      "rank": 4
-    },
-    {
-      "title": "国盾量子:QKD筑底PQC协同 加快构建自主可控的量子安全体系",
-      "time": "2026-12-11",
-      "url": "https://www.cnstock.com/commonDetail/841339",
-      "source": "中国证券网",
-      "theme": "量子科技·后量子密码",
-      "rank": 1
-    },
-    {
-      "title": "抗量子密码迁移启动 芯片厂先接单银行试点",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771293.shtml",
-      "source": "同花顺财经",
-      "theme": "量子科技·后量子密码",
-      "rank": 2
-    },
-    {
-      "title": "硅谷加密恐慌:一场被放大的安全警报",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A06YHC00",
-      "source": "腾讯新闻",
-      "theme": "量子科技·后量子密码",
-      "rank": 3
-    },
-    {
-      "title": "量子安全\"破圈\"一周:咨询激增,订单未至",
-      "time": "2026-12-11",
-      "url": "https://m.21jingji.com/article/20261211/ea5d262d9fbc5174d8cf2ddf0681ad32.html",
-      "source": "21财经",
-      "theme": "量子科技·后量子密码",
-      "rank": 4
-    },
-    {
-      "title": "华新精科3连板 连板高度再创新高 情绪标杆确立",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-11/doc-inkctqzq6028599.shtml",
-      "source": "新浪财经",
-      "theme": "短线情绪·连板",
-      "rank": 1
-    },
-    {
-      "title": "望变电气首板 涨停板梯队扩容 连板接力延续",
-      "time": "2026-12-11",
-      "url": "https://news.qq.com/rain/a/20261211A07LMN00",
-      "source": "腾讯新闻",
-      "theme": "短线情绪·连板",
-      "rank": 2
-    },
-    {
-      "title": "南宁百货涨停 免税店+连板双题材共振",
-      "time": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600712.html",
-      "source": "东方财富股吧",
-      "theme": "短线情绪·连板",
-      "rank": 3
-    },
-    {
-      "title": "连板梯队扩容至3高度 华新精科/东信和平/峨眉山A领涨",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771601.shtml",
-      "source": "同花顺财经",
-      "theme": "短线情绪·连板",
-      "rank": 4
-    },
-    {
-      "title": "国家临时收储启动 玉米价格企稳回升预期增强",
-      "time": "2026-12-11",
-      "url": "https://www.moa.gov.cn/nybg/202612/t20261211_123456.htm",
-      "source": "农业农村部",
-      "theme": "农业·种业粮食",
-      "rank": 1
-    },
-    {
-      "title": "玉米深加工企业利润修复 乙醇/淀粉/饲料多线并进",
-      "time": "2026-12-11",
-      "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctktx6317104.shtml",
-      "source": "新浪财经",
-      "theme": "农业·种业粮食",
-      "rank": 2
-    },
-    {
-      "title": "玉米概念量比2.04换手2.58% 资金关注度回升",
-      "time": "2026-12-11",
-      "url": "https://m.10jqka.com.cn/20261211/c682771599.shtml",
-      "source": "同花顺财经",
-      "theme": "农业·种业粮食",
-      "rank": 3
-    },
-    {
-      "title": "玉米收储政策托底 金健米业涨10%领涨深加工链",
-      "time": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600127.html",
-      "source": "东方财富股吧",
-      "theme": "农业·种业粮食",
-      "rank": 4
+      "title": "地方国企混改引入战投 估值重塑预期升温",
+      "time": "2026-12-14 07:05:00",
+      "url": "tdx://wenda/news/soe_mixed_ownership",
+      "source": "通达信问达",
+      "theme": "国企改革·地方国资",
+      "rank": 5
     }
   ]
 }

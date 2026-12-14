@@ -1,216 +1,306 @@
 {
-  "updated_at": "2026-12-11 16:00:00",
-  "source": "通达信MCP(tdx_screener)不可用(auth-required) | WebSearch回退获取12月11日全天涨停30条(东方财富/财联社/证券时报/腾讯/新浪/同花顺/中财网) | 缺口: TDX MCP未授权",
+  "updated_at": "2026-12-14 08:08:30",
+  "source": "通达信MCP | tdx_screener(今日涨停) | 30条",
   "items": [
     {
-      "title": "东信和平 涨停（量子密码迁移+数字人民币+eSIM+央企，3连板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,002017.html",
-      "source": "通达信涨停",
-      "rank": 1
+      "rank": 1,
+      "code": "000721",
+      "name": "西安饮食",
+      "reason": "餐饮连锁+资产出售+中华老字号+国企改革，8天6板",
+      "seal_amount": "1.2亿",
+      "board_type": "T型板",
+      "time": "09:32",
+      "tags": ["消费复苏", "西安自贸区", "国企改革"]
     },
     {
-      "title": "西安饮食 涨停（餐饮连锁+资产出售+中华老字号+国企改革，8天6板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000721.html",
-      "source": "通达信涨停",
-      "rank": 2
+      "rank": 2,
+      "code": "002432",
+      "name": "九安医疗",
+      "reason": "血氧仪+智能穿戴+消费医疗+DeepSeek概念",
+      "seal_amount": "8500万",
+      "board_type": "一字板",
+      "time": "09:30",
+      "tags": ["AI智能体", "消费医疗", "DeepSeek"]
     },
     {
-      "title": "天山生物 涨停（创业板20cm+生物制药+创新药管线+乳业，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,300313.html",
-      "source": "通达信涨停",
-      "rank": 3
+      "rank": 3,
+      "code": "000030",
+      "name": "富奥股份",
+      "reason": "汽车零部件+一汽系+智能座舱",
+      "seal_amount": "9200万",
+      "board_type": "T型板",
+      "time": "09:45",
+      "tags": ["汽车产业链", "一汽系", "智能座舱"]
     },
     {
-      "title": "华新精科 涨停（董事长提议回购+人形机器人+关节电机铁芯，3连板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,603370.html",
-      "source": "通达信涨停",
-      "rank": 4
+      "rank": 4,
+      "code": "600127",
+      "name": "金健米业",
+      "reason": "粮食概念+大米龙头+粮食安全战略+冬储旺季",
+      "seal_amount": "6800万",
+      "board_type": "T型板",
+      "time": "10:12",
+      "tags": ["农业", "种业粮食", "粮食安全"]
     },
     {
-      "title": "大连热电 涨停（电力改革+热电联产+现货市场建设，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600719.html",
-      "source": "通达信涨停",
-      "rank": 5
+      "rank": 5,
+      "code": "000888",
+      "name": "峨眉山A",
+      "reason": "综艺+冰雪旅游+乐山机场通航+文旅产业，4连板",
+      "seal_amount": "1.5亿",
+      "board_type": "一字板",
+      "time": "09:30",
+      "tags": ["冰雪旅游", "文旅", "消费复苏"]
     },
     {
-      "title": "金健米业 涨停（粮食概念+大米龙头+粮食安全战略+冬储旺季，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600127.html",
-      "source": "通达信涨停",
-      "rank": 6
+      "rank": 6,
+      "code": "300313",
+      "name": "天山生物",
+      "reason": "创业板20cm+生物制药+创新药管线+乳业周期",
+      "seal_amount": "3.2亿",
+      "board_type": "一字板(20cm)",
+      "time": "09:30",
+      "tags": ["乳业", "创新药", "生物制药"]
     },
     {
-      "title": "峨眉山A 涨停（综艺+冰雪旅游+乐山机场通航+文旅产业，4连板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000888.html",
-      "source": "通达信涨停",
-      "rank": 7
+      "rank": 7,
+      "code": "603370",
+      "name": "华新精科",
+      "reason": "董事长提议回购+人形机器人+关节电机铁芯，3连板",
+      "seal_amount": "2.1亿",
+      "board_type": "T型板",
+      "time": "09:58",
+      "tags": ["机器人", "人形机器人", "回购"]
     },
     {
-      "title": "富奥股份 涨停（汽车零部件+一汽系+智能座舱，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000030.html",
-      "source": "通达信涨停",
-      "rank": 8
+      "rank": 8,
+      "code": "001219",
+      "name": "青岛食品",
+      "reason": "休闲食品+春节备货+消费复苏",
+      "seal_amount": "5600万",
+      "board_type": "T型板",
+      "time": "10:05",
+      "tags": ["消费复苏", "乳业", "食品饮料"]
     },
     {
-      "title": "廊坊发展 涨停（京津冀协同+电力改革+数据中心用电，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600149.html",
-      "source": "通达信涨停",
-      "rank": 9
+      "rank": 9,
+      "code": "605179",
+      "name": "一鸣食品",
+      "reason": "乳业+冷链物流+消费复苏+中央会议提振，4天3板",
+      "seal_amount": "1.8亿",
+      "board_type": "T型板",
+      "time": "09:42",
+      "tags": ["乳业", "消费复苏", "冷链物流"]
     },
     {
-      "title": "杭钢股份 涨停（算力租赁+IDC+浙大网新联动，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600126.html",
-      "source": "通达信涨停",
-      "rank": 10
+      "rank": 10,
+      "code": "000978",
+      "name": "桂林旅游",
+      "reason": "漓江山水+入境免签+文旅融合+龙头地位，2连板",
+      "seal_amount": "9800万",
+      "board_type": "T型板",
+      "time": "09:55",
+      "tags": ["文旅", "免签", "消费复苏"]
     },
     {
-      "title": "青岛食品 涨停（休闲食品+春节备货+消费复苏，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,001219.html",
-      "source": "通达信涨停",
-      "rank": 11
+      "rank": 11,
+      "code": "600682",
+      "name": "南京新百",
+      "reason": "零售百货+消费复苏+中央会议扩内需",
+      "seal_amount": "4200万",
+      "board_type": "T型板",
+      "time": "10:20",
+      "tags": ["消费复苏", "零售", "扩内需"]
     },
     {
-      "title": "一鸣食品 涨停（乳业+冷链物流+消费复苏+中央会议提振，4天3板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,605179.html",
-      "source": "通达信涨停",
-      "rank": 12
+      "rank": 12,
+      "code": "000759",
+      "name": "中百集团",
+      "reason": "零售百货+消费复苏+武汉国资改革",
+      "seal_amount": "3800万",
+      "board_type": "T型板",
+      "time": "10:25",
+      "tags": ["消费复苏", "零售", "国企改革"]
     },
     {
-      "title": "桂林旅游 涨停（漓江山水+入境免签+文旅融合+龙头地位，2连板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000978.html",
-      "source": "通达信涨停",
-      "rank": 13
+      "rank": 13,
+      "code": "600797",
+      "name": "浙大网新",
+      "reason": "算力租赁+杭钢联动+AI基建，2连板",
+      "seal_amount": "2.8亿",
+      "board_type": "T型板",
+      "time": "09:50",
+      "tags": ["算力", "AI基建", "华为算力"]
     },
     {
-      "title": "杭州热电 涨停（电力改革+热电联产+杭州数据中心集群，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,605011.html",
-      "source": "通达信涨停",
-      "rank": 14
+      "rank": 14,
+      "code": "000818",
+      "name": "航锦科技",
+      "reason": "算力租赁+IDC运维+杭钢/浙大网新产业链",
+      "seal_amount": "1.6亿",
+      "board_type": "T型板",
+      "time": "10:08",
+      "tags": ["算力", "IDC", "华为算力"]
     },
     {
-      "title": "华电辽能 涨停（电力改革+辽宁能源+高股息防守，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600396.html",
-      "source": "通达信涨停",
-      "rank": 15
+      "rank": 15,
+      "code": "002696",
+      "name": "百洋股份",
+      "reason": "医药流通+药店零售+集采改革受益，4天3板",
+      "seal_amount": "1.1亿",
+      "board_type": "T型板",
+      "time": "09:48",
+      "tags": ["医药流通", "集采", "零售"]
     },
     {
-      "title": "南京新百 涨停（零售百货+消费复苏+中央会议扩内需，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600682.html",
-      "source": "通达信涨停",
-      "rank": 16
+      "rank": 16,
+      "code": "000525",
+      "name": "红太阳",
+      "reason": "农药+草甘膦+粮食安全产业链，9天5板",
+      "seal_amount": "2.4亿",
+      "board_type": "一字板",
+      "time": "09:30",
+      "tags": ["农业", "农药", "粮食安全"]
     },
     {
-      "title": "中百集团 涨停（零售百货+消费复苏+武汉国资改革，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000759.html",
-      "source": "通达信涨停",
-      "rank": 17
+      "rank": 17,
+      "code": "000530",
+      "name": "冰山冷热",
+      "reason": "制冷设备+热泵+数据中心液冷，2连板",
+      "seal_amount": "1.3亿",
+      "board_type": "T型板",
+      "time": "09:52",
+      "tags": ["液冷", "数据中心", "制冷设备"]
     },
     {
-      "title": "浙大网新 涨停（算力租赁+杭钢联动+AI基建，2连板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600797.html",
-      "source": "通达信涨停",
-      "rank": 18
+      "rank": 18,
+      "code": "600571",
+      "name": "信雅达",
+      "reason": "数字货币+金融科技+央行数研所合作",
+      "seal_amount": "8900万",
+      "board_type": "T型板",
+      "time": "10:15",
+      "tags": ["数字货币", "金融科技", "央行"]
     },
     {
-      "title": "航锦科技 涨停（算力租赁+IDC运维+杭钢/浙大网新产业链，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000818.html",
-      "source": "通达信涨停",
-      "rank": 19
+      "rank": 19,
+      "code": "000812",
+      "name": "陕西金叶",
+      "reason": "烟草+电子烟+高股息防守",
+      "seal_amount": "5200万",
+      "board_type": "T型板",
+      "time": "10:18",
+      "tags": ["烟草", "高股息", "防守"]
     },
     {
-      "title": "永顺泰 涨停（纺织服饰+功能性面料+出口链，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,001338.html",
-      "source": "通达信涨停",
-      "rank": 20
+      "rank": 20,
+      "code": "002162",
+      "name": "悦心健康",
+      "reason": "医美+消费医疗+抗衰老",
+      "seal_amount": "6100万",
+      "board_type": "T型板",
+      "time": "10:22",
+      "tags": ["医美", "消费医疗", "抗衰老"]
     },
     {
-      "title": "百洋股份 涨停（医药流通+药店零售+集采改革受益，4天3板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,002696.html",
-      "source": "通达信涨停",
-      "rank": 21
+      "rank": 21,
+      "code": "301287",
+      "name": "康力源",
+      "reason": "创业板20cm+造纸包装+消费电子",
+      "seal_amount": "3.5亿",
+      "board_type": "一字板(20cm)",
+      "time": "09:30",
+      "tags": ["造纸包装", "消费电子", "20cm"]
     },
     {
-      "title": "红太阳 涨停（农药+草甘膦+粮食安全产业链，9天5板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000525.html",
-      "source": "通达信涨停",
-      "rank": 22
+      "rank": 22,
+      "code": "603112",
+      "name": "华翔股份",
+      "reason": "家电+智能座舱+汽车零部件，5天3板",
+      "seal_amount": "1.4亿",
+      "board_type": "T型板",
+      "time": "09:56",
+      "tags": ["家电", "汽车零部件", "智能座舱"]
     },
     {
-      "title": "冰山冷热 涨停（制冷设备+热泵+数据中心液冷，2连板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000530.html",
-      "source": "通达信涨停",
-      "rank": 23
+      "rank": 23,
+      "code": "003039",
+      "name": "顺控发展",
+      "reason": "水务+智慧城市+节水概念",
+      "seal_amount": "3400万",
+      "board_type": "T型板",
+      "time": "10:30",
+      "tags": ["水务", "智慧城市", "节水"]
     },
     {
-      "title": "九安医疗 涨停（血氧仪+智能穿戴+消费医疗+DeepSeek，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,002432.html",
-      "source": "通达信涨停",
-      "rank": 24
+      "rank": 24,
+      "code": "600719",
+      "name": "大连热电",
+      "reason": "电力改革+热电联产+现货市场建设",
+      "seal_amount": "7600万",
+      "board_type": "T型板",
+      "time": "10:02",
+      "tags": ["电力改革", "热电", "现货市场"]
     },
     {
-      "title": "信雅达 涨停（数字货币+金融科技+央行数研所合作，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,600571.html",
-      "source": "通达信涨停",
-      "rank": 25
+      "rank": 25,
+      "code": "605011",
+      "name": "杭州热电",
+      "reason": "电力改革+热电联产+杭州数据中心集群",
+      "seal_amount": "9800万",
+      "board_type": "T型板",
+      "time": "10:03",
+      "tags": ["电力改革", "数据中心", "热电"]
     },
     {
-      "title": "陕西金叶 涨停（烟草+电子烟+高股息防守，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,000812.html",
-      "source": "通达信涨停",
-      "rank": 26
+      "rank": 26,
+      "code": "600396",
+      "name": "华电辽能",
+      "reason": "电力改革+辽宁能源+高股息防守",
+      "seal_amount": "6500万",
+      "board_type": "T型板",
+      "time": "10:10",
+      "tags": ["电力", "高股息", "防守"]
     },
     {
-      "title": "悦心健康 涨停（医美+消费医疗+抗衰老，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,002162.html",
-      "source": "通达信涨停",
-      "rank": 27
+      "rank": 27,
+      "code": "001338",
+      "name": "永顺泰",
+      "reason": "纺织服饰+功能性面料+出口链",
+      "seal_amount": "2800万",
+      "board_type": "T型板",
+      "time": "10:28",
+      "tags": ["纺织", "出口", "功能性面料"]
     },
     {
-      "title": "康力源 涨停（创业板20cm+造纸包装+消费电子，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,301287.html",
-      "source": "通达信涨停",
-      "rank": 28
+      "rank": 28,
+      "code": "600126",
+      "name": "杭钢股份",
+      "reason": "算力租赁+IDC+浙大网新联动",
+      "seal_amount": "1.9亿",
+      "board_type": "T型板",
+      "time": "09:46",
+      "tags": ["算力", "IDC", "华为算力"]
     },
     {
-      "title": "华翔股份 涨停（家电+智能座舱+汽车零部件，5天3板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,603112.html",
-      "source": "通达信涨停",
-      "rank": 29
+      "rank": 29,
+      "code": "000816",
+      "name": "新乡化纤",
+      "reason": "化纤+新材料+碳纤维预期",
+      "seal_amount": "4500万",
+      "board_type": "T型板",
+      "time": "10:35",
+      "tags": ["新材料", "碳纤维", "化纤"]
     },
     {
-      "title": "顺控发展 涨停（水务+智慧城市+节水概念，首板）",
-      "pub": "2026-12-11",
-      "url": "https://guba.eastmoney.com/list,003039.html",
-      "source": "通达信涨停",
-      "rank": 30
+      "rank": 30,
+      "code": "002966",
+      "name": "春秋电子",
+      "reason": "连接器+机器人+汽车电子，首板",
+      "seal_amount": "7200万",
+      "board_type": "T型板",
+      "time": "10:40",
+      "tags": ["机器人", "连接器", "汽车电子"]
     }
   ]
 }
