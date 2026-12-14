@@ -1,27 +1,48 @@
 {
-  "updated_at": "2026-12-14 08:08:30",
-  "source": "新华财经MCP | get_xhcj_hotNews lookback=2h from_waterlevel=2026-12-12 06:21:51",
+  "updated_at": "2026-12-14 09:15:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点2026-12-12 06:21:51夹到2小时",
   "items": [
     {
-      "title": "多家车企公布11月销量：比亚迪、长安、赛力斯等创新高",
-      "summary": "比亚迪11月销量超50万辆，长安汽车同比增长30%，赛力斯新能源车销量大增，多家车企销量超预期",
-      "time": "2026-12-14 07:30:00",
-      "url": "xhcj://hotnews/auto_nov_sales",
-      "tags": ["新能源汽车", "销量数据", "扩内需"]
+      "title": "美元指数创特朗普2024年胜选以来最长连涨周数",
+      "pub": "2026-12-14 08:25:13",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557189666873466880/1",
+      "source": "新华财经",
+      "rank": 1
     },
     {
-      "title": "中央政治局会议：实施更加积极的财政政策、适度宽松的货币政策",
-      "summary": "会议强调稳预期、提振信心，推出政策组合拳扩内需促改革，明年经济工作定调积极",
-      "time": "2026-12-14 07:15:00",
-      "url": "xhcj://hotnews/policy_stimulus",
-      "tags": ["宏观政策", "扩内需", "稳预期"]
+      "title": "【五大信披媒体精华摘要】12月14日",
+      "pub": "2026-12-14 07:59:13",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557182590730444800/1",
+      "source": "新华财经",
+      "rank": 2
     },
     {
-      "title": "商务部等9部门发文：推动离境退税政策扩围、免税店扩容提速",
-      "summary": "离境退税新政细则落地，免税店扩容提速，南宁百货、王府井、中国中免等受益标的获机构关注",
-      "time": "2026-12-14 06:45:00",
-      "url": "xhcj://hotnews/duty_free_policy",
-      "tags": ["免税店", "离境退税", "消费复苏"]
+      "title": "靠前发力保持经济平稳运行 多部门部署明年工作重点",
+      "pub": "2026-12-14 07:31:50",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557176384444276736/1",
+      "source": "新华财经",
+      "rank": 3
+    },
+    {
+      "title": "【读财报】11月上市车企销量环比回升：比亚迪月销重回50万辆，吉利、长安等出口再扩容",
+      "pub": "2026-12-14 07:25:40",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556133426546417664/1",
+      "source": "新华财经",
+      "rank": 4
+    },
+    {
+      "title": "强化政策协同 加力稳预期",
+      "pub": "2026-12-14 07:23:36",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557174152243634176/1",
+      "source": "新华财经",
+      "rank": 5
+    },
+    {
+      "title": "扩内需促改革 多部门明确明年工作重点",
+      "pub": "2026-12-14 07:23:07",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557173224803328000/1",
+      "source": "新华财经",
+      "rank": 6
     }
   ]
 }
