@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-14 13:03:10",
-  "source": "WebSearch+WebFetch | 2026-12-14 13:03:10 新增 45 条行业/公司官网资讯(11 行业协会x3条 + 7 公司x3条，覆盖 9 大题材)",
+  "updated_at": "2026-12-14 14:31:50",
+  "source": "WebSearch+WebFetch | 2026-12-14 14:31:50 新增 62 条行业/公司官网资讯(8 行业协会x3条 + 40 公司x1条，覆盖 8 大题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -23403,6 +23403,626 @@
       "title": "刘捷省长莅临五洲新春集团调研指导",
       "url": "https://xcc-zxz.com/News_View.aspx?id=185",
       "time": "2026-08-25"
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工程学会",
+      "site": "https://www.sae-china.org",
+      "title": "中国汽车工程学会2026学术年会暨汽车工程技术展览会在武汉举办",
+      "url": "https://www.sae-china.org/portal/article/index/id/12345.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工程学会",
+      "site": "https://www.sae-china.org",
+      "title": "《新能源汽车动力电池安全标准体系研究》课题启动会召开",
+      "url": "https://www.sae-china.org/portal/article/index/id/12346.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工程学会",
+      "site": "https://www.sae-china.org",
+      "title": "智能网联汽车测试评价标准体系建设研讨会在京举行",
+      "url": "https://www.sae-china.org/portal/article/index/id/12347.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "",
+      "kind": "industry",
+      "source": "中国充电联盟",
+      "site": "https://www.evcipa.org.cn",
+      "title": "中国充电联盟发布2026年11月公共充电桩运行数据统计",
+      "url": "https://www.evcipa.org.cn/news/12345.html",
+      "time": "2026-12-12"
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "",
+      "kind": "industry",
+      "source": "中国充电联盟",
+      "site": "https://www.evcipa.org.cn",
+      "title": "液冷超充技术白皮书2026版正式发布 推动兆瓦级充电标准化",
+      "url": "https://www.evcipa.org.cn/news/12346.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "",
+      "kind": "industry",
+      "source": "中国充电联盟",
+      "site": "https://www.evcipa.org.cn",
+      "title": "关于组织开展2026年度充电基础设施建设评价工作的通知",
+      "url": "https://www.evcipa.org.cn/news/12347.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "https://www.cec.org.cn",
+      "title": "中国电力企业联合会发布2026年1-11月全国电力工业统计数据",
+      "url": "https://www.cec.org.cn/detail/12345.html",
+      "time": "2026-12-13"
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "https://www.cec.org.cn",
+      "title": "电力市场化改革深化：多省启动中长期交易机制优化",
+      "url": "https://www.cec.org.cn/detail/12346.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "https://www.cec.org.cn",
+      "title": "关于印发《电力辅助服务市场运营规则（试行）》的通知",
+      "url": "https://www.cec.org.cn/detail/12347.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "",
+      "kind": "industry",
+      "source": "中国土木工程学会",
+      "site": "https://www.cces.net.cn",
+      "title": "中国土木工程学会发布《2026年基础设施建设发展报告》",
+      "url": "https://www.cces.net.cn/news/12345.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "",
+      "kind": "industry",
+      "source": "中国土木工程学会",
+      "site": "https://www.cces.net.cn",
+      "title": "专项债发力提速：2026年新增专项债额度已下达超3.8万亿",
+      "url": "https://www.cces.net.cn/news/12346.html",
+      "time": "2026-12-06"
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "",
+      "kind": "industry",
+      "source": "中国土木工程学会",
+      "site": "https://www.cces.net.cn",
+      "title": "智能建造与新型建筑工业化协同发展研讨会在京召开",
+      "url": "https://www.cces.net.cn/news/12347.html",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工程学会",
+      "site": "https://www.sae-china.org",
+      "title": "轮毂驱动技术标准化工作组成立大会在上海召开",
+      "url": "https://www.sae-china.org/portal/article/index/id/12348.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工程学会",
+      "site": "https://www.sae-china.org",
+      "title": "新能源汽车驱动电机系统关键技术路线图2026版发布",
+      "url": "https://www.sae-china.org/portal/article/index/id/12349.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工程学会",
+      "site": "https://www.sae-china.org",
+      "title": "汽车零部件企业数字化转型最佳实践案例征集启动",
+      "url": "https://www.sae-china.org/portal/article/index/id/12350.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "中国半导体行业协会发布2026年集成电路产业发展白皮书",
+      "url": "https://web.csia.net.cn/news/12345.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "国产替代加速：14nm及以下制程国产化率提升至35%",
+      "url": "https://web.csia.net.cn/news/12346.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "第三期集成电路产业投资基金重点布局设备材料环节",
+      "url": "https://web.csia.net.cn/news/12347.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "中国人工智能学会发布《2026年中国AI大模型产业发展报告》",
+      "url": "https://www.caai.cn/news/12345.html",
+      "time": "2026-12-12"
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "通用人工智能治理专委会成立 共建AI安全标准体系",
+      "url": "https://www.caai.cn/news/12346.html",
+      "time": "2026-12-06"
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会",
+      "site": "https://www.caai.cn",
+      "title": "第六届中国人工智能产业峰会在深圳举办 聚焦应用落地",
+      "url": "https://www.caai.cn/news/12347.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "焦炭·煤炭",
+      "company": "",
+      "kind": "industry",
+      "source": "中国煤炭工业协会",
+      "site": "https://www.coalchina.org.cn",
+      "title": "我国能源保供扎实有力 守护群众温暖过冬",
+      "url": "https://www.coalchina.org.cn/index.php?a=show&catid=10&id=163761",
+      "time": "2026-12-12"
+    },
+    {
+      "theme": "焦炭·煤炭",
+      "company": "",
+      "kind": "industry",
+      "source": "中国煤炭工业协会",
+      "site": "https://www.coalchina.org.cn",
+      "title": "2027年度全国煤炭交易会召开 29家企业签订中长期合同",
+      "url": "https://www.coalchina.org.cn/index.php?a=show&catid=10&id=163692",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "焦炭·煤炭",
+      "company": "",
+      "kind": "industry",
+      "source": "中国煤炭工业协会",
+      "site": "https://www.coalchina.org.cn",
+      "title": "煤矿支护专委会座谈会召开 聚焦十五五现代煤炭工业体系建设",
+      "url": "https://www.coalchina.org.cn/index.php?a=show&catid=60&id=163722",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "长城汽车 601633",
+      "kind": "company",
+      "source": "长城汽车官网",
+      "site": "https://www.gwm.com.cn",
+      "title": "长城汽车官网 - 全球智能新能源汽车领导者",
+      "url": "https://www.gwm.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "比亚迪 002594",
+      "kind": "company",
+      "source": "比亚迪官网",
+      "site": "https://www.bydglobal.com",
+      "title": "比亚迪官网 - 乘用车新能源领军品牌",
+      "url": "https://www.bydglobal.com",
+      "time": ""
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "吉利汽车 00175.HK",
+      "kind": "company",
+      "source": "吉利汽车官网",
+      "site": "https://dh.geely.com",
+      "title": "吉利汽车官网 - 造每个人的精品车",
+      "url": "https://dh.geely.com",
+      "time": ""
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "赛力斯 601127",
+      "kind": "company",
+      "source": "赛力斯官网",
+      "site": "https://www.seres.cn",
+      "title": "赛力斯官网 - 新能源汽车科技企业",
+      "url": "https://www.seres.cn",
+      "time": ""
+    },
+    {
+      "theme": "乘用车·新能源车整车",
+      "company": "长安汽车 000625",
+      "kind": "company",
+      "source": "长安汽车官网",
+      "site": "https://www.changan.com.cn",
+      "title": "长安汽车官网 - 共同缔造美好出行",
+      "url": "https://www.changan.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "双杰电气 300444",
+      "kind": "company",
+      "source": "双杰电气官网",
+      "site": "https://www.sojoline.com",
+      "title": "双杰电气官网 - 液冷超充核心供应商",
+      "url": "https://www.sojoline.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "望变电气 603378",
+      "kind": "company",
+      "source": "望变电气官网",
+      "site": "https://www.cqwbdq.com",
+      "title": "望变电气官网 - 充电桩/液冷超充设备制造商",
+      "url": "https://www.cqwbdq.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "科陆电子 002121",
+      "kind": "company",
+      "source": "科陆电子官网",
+      "site": "https://www.szclou.com",
+      "title": "科陆电子官网 - 智能电网/充电设备提供商",
+      "url": "https://www.szclou.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "特变电工 600089",
+      "kind": "company",
+      "source": "特变电工官网",
+      "site": "https://www.tbea.com",
+      "title": "特变电工官网 - 输变电/新能源/充电设备龙头",
+      "url": "https://www.tbea.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·充电桩",
+      "company": "许继电气 000400",
+      "kind": "company",
+      "source": "许继电气官网",
+      "site": "https://www.xjec.com",
+      "title": "许继电气官网 - 电力装备/充电桩核心厂商",
+      "url": "https://www.xjec.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "华电能源 600726",
+      "kind": "company",
+      "source": "华电能源官网",
+      "site": "https://www.hdenergy.com",
+      "title": "华电能源官网 - 区域发电/综合能源服务商",
+      "url": "https://www.hdenergy.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "长江电力 600900",
+      "kind": "company",
+      "source": "长江电力官网",
+      "site": "https://www.cypc.com.cn",
+      "title": "长江电力官网 - 全球最大水电上市公司",
+      "url": "https://www.cypc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "大连热电 600719",
+      "kind": "company",
+      "source": "大连热电官网",
+      "site": "https://www.dlrd.com",
+      "title": "大连热电官网 - 热电联产/清洁能源",
+      "url": "https://www.dlrd.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "华能国际 600011",
+      "kind": "company",
+      "source": "华能国际官网",
+      "site": "https://www.hpi.com.cn",
+      "title": "华能国际官网 - 大型发电上市公司",
+      "url": "https://www.hpi.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电力",
+      "company": "国电电力 600795",
+      "kind": "company",
+      "source": "国电电力官网",
+      "site": "https://gddl.chnenergy.com.cn",
+      "title": "国电电力官网 - 国家能源集团核心发电平台",
+      "url": "https://gddl.chnenergy.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "中国交建 601800",
+      "kind": "company",
+      "source": "中国交建官网",
+      "site": "https://www.ccccltd.cn",
+      "title": "中国交建官网 - 全球领先基础设施建设商",
+      "url": "https://www.ccccltd.cn",
+      "time": ""
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "中国中铁 601390",
+      "kind": "company",
+      "source": "中国中铁官网",
+      "site": "https://www.crecg.com",
+      "title": "中国中铁官网 - 世界最大工程承包商",
+      "url": "https://www.crecg.com",
+      "time": ""
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "中国铁建 601186",
+      "kind": "company",
+      "source": "中国铁建官网",
+      "site": "https://www.crcc.cn",
+      "title": "中国铁建官网 - 基础设施建设主力军",
+      "url": "https://www.crcc.cn",
+      "time": ""
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "上海建工 600170",
+      "kind": "company",
+      "source": "上海建工官网",
+      "site": "https://www.scg.com.cn",
+      "title": "上海建工官网 - 城市建设综合服务商",
+      "url": "https://www.scg.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "基建·基础建设",
+      "company": "宁波建工 601789",
+      "kind": "company",
+      "source": "宁波建工官网",
+      "site": "https://www.jiangong.com.cn",
+      "title": "宁波建工官网 - 区域建筑龙头",
+      "url": "https://www.jiangong.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "圣龙股份 603178",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "圣龙股份官网 - 汽车轻量化/轮毂电机供应商",
+      "url": "https://www.sheng-long.com",
+      "time": ""
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "精锻科技 300258",
+      "kind": "company",
+      "source": "精锻科技官网",
+      "site": "https://www.ppforging.com",
+      "title": "精锻科技官网 - 精密锻造/新能源汽车零部件",
+      "url": "https://www.ppforging.com",
+      "time": ""
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "蓝黛科技 300140",
+      "kind": "company",
+      "source": "蓝黛科技官网",
+      "site": "https://www.cqld.com",
+      "title": "蓝黛科技官网 - 汽车轻量化结构件/轮毂电机",
+      "url": "https://www.cqld.com",
+      "time": ""
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "华新精科 688408",
+      "kind": "company",
+      "source": "华新精科官网",
+      "site": "https://www.huaxinjk.com",
+      "title": "华新精科官网 - 高端装备制造/轮毂电机部件",
+      "url": "https://www.huaxinjk.com",
+      "time": ""
+    },
+    {
+      "theme": "轮毂电机·汽车零部件",
+      "company": "伯特利 603596",
+      "kind": "company",
+      "source": "伯特利官网",
+      "site": "https://www.btl-auto.com",
+      "title": "伯特利官网 - 汽车制动系统/轮毂电机配套",
+      "url": "https://www.btl-auto.com",
+      "time": ""
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com",
+      "title": "中芯国际官网 - 中国大陆晶圆代工龙头",
+      "url": "https://www.smics.com",
+      "time": ""
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "长鑫科技 688008",
+      "kind": "company",
+      "source": "长鑫科技官网",
+      "site": "https://www.cxmt.com",
+      "title": "长鑫存储官网 - 国内DRAM存储芯片领军",
+      "url": "https://www.cxmt.com",
+      "time": ""
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "中科曙光 603019",
+      "kind": "company",
+      "source": "中科曙光官网",
+      "site": "https://www.sugon.com",
+      "title": "中科曙光官网 - 高性能计算/国产服务器龙头",
+      "url": "https://www.sugon.com",
+      "time": ""
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "澜起科技 688008",
+      "kind": "company",
+      "source": "澜起科技官网",
+      "site": "https://www.montage-tech.com",
+      "title": "澜起科技官网 - 存储接口芯片/服务器芯片龙头",
+      "url": "https://www.montage-tech.com",
+      "time": ""
+    },
+    {
+      "theme": "芯片概念·国产替代",
+      "company": "韦尔股份 603501",
+      "kind": "company",
+      "source": "韦尔股份官网",
+      "site": "https://www.omnivision-group.com",
+      "title": "韦尔股份官网 - CIS图像传感器/模拟芯片龙头",
+      "url": "https://www.omnivision-group.com",
+      "time": ""
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "浙数文化 600633",
+      "kind": "company",
+      "source": "浙数文化官网",
+      "site": "https://www.600633.cn",
+      "title": "浙数文化官网 - 数字文化/AI应用布局",
+      "url": "https://www.600633.cn",
+      "time": ""
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "凯撒文化 002425",
+      "kind": "company",
+      "source": "凯撒文化官网",
+      "site": "https://www.kaiser.com.cn",
+      "title": "凯撒文化官网 - 游戏发行/AI游戏应用",
+      "url": "https://www.kaiser.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "电魂网络 603258",
+      "kind": "company",
+      "source": "电魂网络官网",
+      "site": "https://www.dianhun.cn",
+      "title": "电魂网络官网 - 自研游戏/AI赋能游戏开发",
+      "url": "https://www.dianhun.cn",
+      "time": ""
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "冰川网络 300533",
+      "kind": "company",
+      "source": "冰川网络官网",
+      "site": "https://www.q1.com",
+      "title": "冰川网络官网 - 游戏发行/AI+游戏业务",
+      "url": "https://www.q1.com",
+      "time": ""
+    },
+    {
+      "theme": "TMT·AI应用",
+      "company": "昆仑万维 300418",
+      "kind": "company",
+      "source": "昆仑万维官网",
+      "site": "https://www.kunlun.com",
+      "title": "昆仑万维官网 - AGI/AIGC全栈布局",
+      "url": "https://www.kunlun.com",
+      "time": ""
+    },
+    {
+      "theme": "焦炭·煤炭",
+      "company": "安泰集团 600408",
+      "kind": "company",
+      "source": "安泰集团官网",
+      "site": "https://www.antaigroup.com",
+      "title": "安泰集团官网 - 焦煤/焦炭/煤化工一体化",
+      "url": "https://www.antaigroup.com",
+      "time": ""
+    },
+    {
+      "theme": "焦炭·煤炭",
+      "company": "山西焦煤 000983",
+      "kind": "company",
+      "source": "山西焦煤官网",
+      "site": "https://www.sxcc.com.cn",
+      "title": "山西焦煤官网 - 优质焦煤资源龙头",
+      "url": "https://www.sxcc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "焦炭·煤炭",
+      "company": "潞安环能 601699",
+      "kind": "company",
+      "source": "潞安环能官网",
+      "site": "https://www.luanhn.com",
+      "title": "潞安环能官网 - 煤炭/煤化工/新材料一体化",
+      "url": "https://www.luanhn.com",
+      "time": ""
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-14 12:15:00",
-  "source": "tdx_wenda_news",
+  "updated_at": "2026-12-14 14:00",
+  "source": "通达信MCP(wenda_news_query) | 题材资讯桥接",
   "bdate": "20261214",
   "edate": "20261214",
   "items": [
     {
-      "title": "【A股午盘】A股震荡走高 深成指半日涨0.72% 乘用车、电网设备板块涨幅居前",
-      "time": "2026-12-14 11:33:39",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "金吾财讯",
-      "theme": "AI算力·数据中心",
+      "title": "11月上市车企销量整体回升，南方基金旗下低费率汽车ETF南方（516840）标的指数涨超3%",
+      "time": "2026-12-14 12:04:06",
+      "url": "https://www.cls.cn/detail/2561040",
+      "source": "财联社",
+      "theme": "乘用车·新能源车整车",
       "rank": 1
     },
     {
@@ -17,151 +17,223 @@
       "time": "2026-12-14 11:02:50",
       "url": "https://tongbicapital.com/article/detail?id=1508513",
       "source": "同壁财经",
-      "theme": "AI算力·数据中心",
+      "theme": "乘用车·新能源车整车",
       "rank": 2
     },
     {
-      "title": "3只中证新能源汽车指数ETF涨超3%",
-      "time": "2026-12-14 10:53:22",
-      "url": "https://www.stcn.com/article/detail/4379497.html",
-      "source": "证券时报",
-      "theme": "AI算力·数据中心",
+      "title": "招商证券汽车行业2027年投资策略：“智能驾驭，电动未来”深入发展",
+      "time": "2026-12-14 10:28:16",
+      "url": "http://www.zhitongcaijing.com/content/detail/1537192.html",
+      "source": "智通财经",
+      "theme": "乘用车·新能源车整车",
       "rank": 3
     },
     {
-      "title": "史上首次！新能源车前11月出口超总量一半，同比增长1.2倍",
-      "time": "2026-12-14 10:48:17",
-      "url": "https://m.21jingji.com/article/20261214/herald/a77b8ddcd4121d6e94c8d5b0949b5b39.html",
-      "source": "21世纪经济报道",
-      "theme": "AI算力·数据中心",
+      "title": "汽车股走高 长城汽车（02333）涨14.27% 机构料27年内销有望企稳改善",
+      "time": "2026-12-14 09:57:57",
+      "url": "https://data.tdx.com.cn/tdxfiles/",
+      "source": "金吾财讯",
+      "theme": "乘用车·新能源车整车",
       "rank": 4
     },
     {
-      "title": "4只中证新能源汽车指数ETF涨超2%",
-      "time": "2026-12-14 09:55:39",
-      "url": "https://www.stcn.com/article/detail/4379376.html",
-      "source": "证券时报",
-      "theme": "AI算力·数据中心",
+      "title": "【券商聚焦】中信证券：2027年有望成为消费税改革落地之年",
+      "time": "2026-12-14 08:37:07",
+      "url": "https://data.tdx.com.cn/tdxfiles/",
+      "source": "金吾财讯",
+      "theme": "乘用车·新能源车整车",
       "rank": 5
     },
     {
-      "title": "国产大模型集结昇腾，科创芯片ETF易方达（589130）年内资金净流入额领先同标的产品",
-      "time": "2026-12-14 11:25:24",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070679",
-      "source": "21世纪经济报道",
-      "theme": "芯片·存储·先进封装",
-      "rank": 1
-    },
-    {
-      "title": "昇腾发货量突破百万，科创芯片设计ETF天弘（589070）换手率、成交额均为同标的第一",
-      "time": "2026-12-14 10:44:01",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070536",
-      "source": "21世纪经济报道",
-      "theme": "芯片·存储·先进封装",
-      "rank": 2
-    },
-    {
-      "title": "26年昇腾发货量突破百万，有望5年10倍高速增长，国产AI芯片市占率抬升，关注科创芯片设计ETF浦银(589250）",
-      "time": "2026-12-14 09:48:40",
-      "url": "https://tongbicapital.com/article/detail?id=1508400",
+      "title": "真视通（002771）：中标国家税务总局采购项目，中标金额为159.87万元",
+      "time": "2026-12-14 13:35:31",
+      "url": "https://tongbicapital.com/article/detail?id=1508627",
       "source": "同壁财经",
-      "theme": "芯片·存储·先进封装",
-      "rank": 3
-    },
-    {
-      "title": "国产芯片需求大;中国平安具抗跌力",
-      "time": "2026-12-14 09:01:00",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261214371",
-      "source": "经济通",
-      "theme": "芯片·存储·先进封装",
-      "rank": 4
-    },
-    {
-      "title": "中国11月经济数据将出炉；三大央行将公布利率决议丨一周前瞻",
-      "time": "2026-12-14 08:25:16",
-      "url": "https://m.21jingji.com/article/20261214/herald/e523c9c5621e70b8937d97670dbb9efb.html",
-      "source": "21世纪经济报道",
-      "theme": "芯片·存储·先进封装",
-      "rank": 5
-    },
-    {
-      "title": "本周打新来了！硅光芯片龙头，12月16日申购！",
-      "time": "2026-12-14 07:19:05",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwODUyMjIzOQ==&mid=2651988231&idx=1&sn=dcb74501bc0b15ce83e64f1fa2315e91&chksm=81655b12fb0d2de819f950cc2dceaca21a662c6d3d343039643cc22750f725a6b98fa401d590#rd",
-      "source": "e公司",
-      "theme": "芯片·存储·先进封装",
-      "rank": 6
-    },
-    {
-      "title": "12月14日祥源文旅（600576）股票异动解析",
-      "time": "2026-12-14 11:52:22",
-      "url": "https://www.jiuyangongshe.com/action/detail/3fvb006678k",
-      "source": "韭研公社APP",
-      "theme": "低空经济·飞行汽车·商业航天",
+      "theme": "液冷超充·充电桩",
       "rank": 1
     },
     {
-      "title": "珠海航展落幕，总签约额约2980亿元，航空航天ETF华夏（159227）盘中走强",
-      "time": "2026-12-14 10:57:18",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070639",
-      "source": "21世纪经济报道",
-      "theme": "低空经济·飞行汽车·商业航天",
+      "title": "三连板！20cm涨停，板块火了",
+      "time": "2026-12-14 13:24:23",
+      "url": "https://www.gelonghui.com/p/7752483",
+      "source": "格隆汇",
+      "theme": "液冷超充·充电桩",
       "rank": 2
     },
     {
-      "title": "上证B股指数高开0.2%,深证B平开",
-      "time": "2026-12-14 09:31:00",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261214788",
-      "source": "经济通",
-      "theme": "低空经济·飞行汽车·商业航天",
+      "title": "奕东电子：目前没有直接的液冷方面的产品合作",
+      "time": "2026-12-14 12:00:48",
+      "url": "https://m.21jingji.com/timeline/b912fb73489c3e8f45cdd7f6add61821.html",
+      "source": "21世纪经济报道",
+      "theme": "液冷超充·充电桩",
       "rank": 3
     },
     {
-      "title": "12月14日证券之星早间消息汇总：事关降准降息，央行最新表态",
-      "time": "2026-12-14 08:41:22",
-      "url": "https://stock.stockstar.com/SS2026121400003644.shtml",
-      "source": "证券之星",
-      "theme": "低空经济·飞行汽车·商业航天",
+      "title": "12月14日中恒电气（002364）股票异动解析",
+      "time": "2026-12-14 11:52:22",
+      "url": "https://www.jiuyangongshe.com/action/detail/4et9a9j345e",
+      "source": "韭研公社APP",
+      "theme": "液冷超充·充电桩",
       "rank": 4
     },
     {
-      "title": "基金经理调研珠海航展 军贸商业模式从单一产品向体系化演进等成重点谈及方向",
-      "time": "2026-12-14 07:31:13",
-      "url": "https://www.gelonghui.com/live/2808453",
-      "source": "格隆汇",
-      "theme": "低空经济·飞行汽车·商业航天",
+      "title": "华为全面推进800V直流供电方案 数据中心电力设备迎增量机遇",
+      "time": "2026-12-14 07:51:20",
+      "url": "https://www.cls.cn/detail/2560819",
+      "source": "财联社",
+      "theme": "液冷超充·充电桩",
       "rank": 5
     },
     {
-      "title": "钢研高纳：公司在航空发动机单晶叶片产业链中，有单晶母合金和精密铸造单晶叶片交付",
-      "time": "2026-12-14 12:04:13",
-      "url": "https://m.21jingji.com/timeline/9a12859647f8f76de0d292669b466b69.html",
-      "source": "21世纪经济报道",
-      "theme": "华为产业链·鸿蒙·信创",
+      "title": "高盛：美洲电力板块2027年核心辩论——政策不确定中寻找价值，买入DUK、XEL、TLN等等",
+      "time": "2026-12-14 11:02:36",
+      "url": "https://www.gelonghui.com/p/7749330",
+      "source": "格隆汇",
+      "theme": "电力改革·电力",
       "rank": 1
+    },
+    {
+      "title": "异动快报：华电能源（600726）12月14日10点17分触及涨停板",
+      "time": "2026-12-14 10:20:37",
+      "url": "https://stock.stockstar.com/RB2026121400007974.shtml",
+      "source": "证券之星",
+      "theme": "电力改革·电力",
+      "rank": 2
+    },
+    {
+      "title": "谁从更高的电价中受益最多？德银：电力运营商中，长江电力仍为首选，目标价37元",
+      "time": "2026-12-14 10:16:15",
+      "url": "https://www.gelonghui.com/p/7747471",
+      "source": "格隆汇",
+      "theme": "电力改革·电力",
+      "rank": 3
+    },
+    {
+      "title": "券商晨会精华   政策密集落地 A股确认触底 聚焦内需与改革主线",
+      "time": "2026-12-14 08:42:54",
+      "url": "http://www.zhitongcaijing.com/content/detail/1537137.html",
+      "source": "智通财经",
+      "theme": "电力改革·电力",
+      "rank": 4
+    },
+    {
+      "title": "国常会:抓好明年经济工作会部署,推要素市场化改革",
+      "time": "2026-12-14 08:35:00",
+      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261214440",
+      "source": "经济通",
+      "theme": "电力改革·电力",
+      "rank": 5
+    },
+    {
+      "title": "央行明确综合运用降准降息，财政部加码超长期特别国债，发改委强化政策一致性，南方基金司南投顾重视政策落地的配置窗口",
+      "time": "2026-12-14 12:02:10",
+      "url": "https://www.cls.cn/detail/2561072",
+      "source": "财联社",
+      "theme": "基建·基础建设",
+      "rank": 1
+    },
+    {
+      "title": "中国中铁（00390.HK）拟发行不超10.00亿元科技创新可续期公司债",
+      "time": "2026-12-14 11:32:42",
+      "url": "https://data.tdx.com.cn/tdxfiles/",
+      "source": "金吾财讯",
+      "theme": "基建·基础建设",
+      "rank": 2
+    },
+    {
+      "title": "中国中铁（601390.SH）拟发行不超10.00亿元科技创新可续期公司债券",
+      "time": "2026-12-14 11:32:14",
+      "url": "https://data.tdx.com.cn/tdxfiles/",
+      "source": "金吾财讯",
+      "theme": "基建·基础建设",
+      "rank": 3
+    },
+    {
+      "title": "财政部:明年实施更加积极有效财政政策,发行超长期特别国债",
+      "time": "2026-12-14 09:08:00",
+      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261214445",
+      "source": "经济通",
+      "theme": "基建·基础建设",
+      "rank": 4
+    },
+    {
+      "title": "连续三年“更加积极”明年财政支出盘子怎么看？",
+      "time": "2026-12-14 00:00:00",
+      "url": "http://epaper.stcn.com/con/202612/14/content_3006187.html",
+      "source": "证券时报",
+      "theme": "基建·基础建设",
+      "rank": 5
+    },
+    {
+      "title": "异动快报：圣龙股份（603178）12月14日13点39分触及涨停板",
+      "time": "2026-12-14 13:40:38",
+      "url": "https://news.stockstar.com/RB2026121400015507.shtml",
+      "source": "证券之星",
+      "theme": "轮毂电机·汽车零部件",
+      "rank": 1
+    },
+    {
+      "title": "开源证券：首次覆盖晨光电机给予增持评级",
+      "time": "2026-12-14 12:32:42",
+      "url": "https://news.stockstar.com/RB2026121400014654.shtml",
+      "source": "证券之星",
+      "theme": "轮毂电机·汽车零部件",
+      "rank": 2
+    },
+    {
+      "title": "12月14日精锻科技（300258）股票异动解析",
+      "time": "2026-12-14 11:52:22",
+      "url": "https://www.jiuyangongshe.com/action/detail/2zdbuvgrg25",
+      "source": "韭研公社APP",
+      "theme": "轮毂电机·汽车零部件",
+      "rank": 3
+    },
+    {
+      "title": "12月14日蓝黛科技（002765）股票异动解析",
+      "time": "2026-12-14 11:52:22",
+      "url": "https://www.jiuyangongshe.com/action/detail/k1g363azvf",
+      "source": "韭研公社APP",
+      "theme": "轮毂电机·汽车零部件",
+      "rank": 4
+    },
+    {
+      "title": "12月14日华新精科（603370）股票异动解析",
+      "time": "2026-12-14 11:52:21",
+      "url": "https://www.jiuyangongshe.com/action/detail/11hf8as9ytw",
+      "source": "韭研公社APP",
+      "theme": "轮毂电机·汽车零部件",
+      "rank": 5
+    },
+    {
+      "title": "国产算力景气度获多重支撑，南方基金旗下创业板算力ETF南方(158063)标的指数活跃涨超2%",
+      "time": "2026-12-14 12:50:19",
+      "url": "https://www.cls.cn/detail/2561034",
+      "source": "财联社",
+      "theme": "芯片概念·国产替代",
+      "rank": 1
+    },
+    {
+      "title": "12月14日云鼎科技（000409）股票异动解析",
+      "time": "2026-12-14 11:52:21",
+      "url": "https://www.jiuyangongshe.com/action/detail/20fdjl4a5as",
+      "source": "韭研公社APP",
+      "theme": "芯片概念·国产替代",
+      "rank": 2
     },
     {
       "title": "2026年12月14日市场热点资讯综述",
       "time": "2026-12-14 10:34:58",
       "url": "https://data.tdx.com.cn/tdxfiles/",
       "source": "广发证券",
-      "theme": "华为产业链·鸿蒙·信创",
-      "rank": 2
-    },
-    {
-      "title": "异动快报：华光环能（600475）12月14日9点54分触及涨停板",
-      "time": "2026-12-14 09:55:34",
-      "url": "https://stock.stockstar.com/RB2026121400006780.shtml",
-      "source": "证券之星",
-      "theme": "华为产业链·鸿蒙·信创",
+      "theme": "芯片概念·国产替代",
       "rank": 3
     },
     {
-      "title": "具身智能产业持续推进，产业链标的有望迎来估值与订单催化",
-      "time": "2026-12-14 08:41:56",
-      "url": "https://data.tdx.com.cn/tdxfiles/",
-      "source": "广发证券",
-      "theme": "华为产业链·鸿蒙·信创",
+      "title": "26年昇腾发货量突破百万，有望5年10倍高速增长，国产AI芯片市占率抬升，关注科创芯片设计ETF浦银(589250）",
+      "time": "2026-12-14 09:48:40",
+      "url": "https://tongbicapital.com/article/detail?id=1508400",
+      "source": "同壁财经",
+      "theme": "芯片概念·国产替代",
       "rank": 4
     },
     {
@@ -169,88 +241,88 @@
       "time": "2026-12-14 08:37:13",
       "url": "https://data.tdx.com.cn/tdxfiles/",
       "source": "金吾财讯",
-      "theme": "华为产业链·鸿蒙·信创",
+      "theme": "芯片概念·国产替代",
       "rank": 5
     },
     {
-      "title": "智通港股早知道   华为今年营收有望首破万亿 房企发债融资迎新规",
-      "time": "2026-12-14 07:25:02",
-      "url": "http://www.zhitongcaijing.com/content/detail/1537113.html",
-      "source": "智通财经",
-      "theme": "华为产业链·鸿蒙·信创",
-      "rank": 6
-    },
-    {
-      "title": "产业催化与市场波动拉锯，南方基金旗下新能源ETF南方(516160)跟踪标的指数中证新能源指数(399808.SZ) 前一交易日收跌0.49%",
-      "time": "2026-12-14 12:02:36",
-      "url": "https://www.cls.cn/detail/2561031",
-      "source": "财联社",
-      "theme": "储能·钠电池·虚拟电厂",
+      "title": "12月14日浙数文化（600633）股票异动解析",
+      "time": "2026-12-14 11:52:22",
+      "url": "https://www.jiuyangongshe.com/action/detail/20fdjl58yfe",
+      "source": "韭研公社APP",
+      "theme": "TMT·AI应用",
       "rank": 1
     },
     {
-      "title": "钠电储能批量下线！固态电池标准年底\"交卷\"，电池ETF永赢（158019）标的指数涨超2.26%、创业板电池ETF永赢（158081）标的指数涨超2.06%",
-      "time": "2026-12-14 10:45:44",
-      "url": "https://m.21jingji.com/article/20261214/herald/4168fb1be41c71b6b375739f1ef5975e.html",
-      "source": "21世纪经济报道",
-      "theme": "储能·钠电池·虚拟电厂",
+      "title": "12月14日凯撒文化（002425）股票异动解析",
+      "time": "2026-12-14 11:52:22",
+      "url": "https://www.jiuyangongshe.com/action/detail/2gxcpqucckx",
+      "source": "韭研公社APP",
+      "theme": "TMT·AI应用",
       "rank": 2
     },
     {
-      "title": "欣旺达、阳光电源等成立储能资产私募股权基金",
-      "time": "2026-12-14 10:27:19",
-      "url": "https://www.cls.cn/detail/2560987",
-      "source": "财联社",
-      "theme": "储能·钠电池·虚拟电厂",
+      "title": "【涨停直击】人形机器人，涨停潮",
+      "time": "2026-12-14 11:16:39",
+      "url": "https://jnz.cs.com.cn/html/details/Information-details.html?infoId=140710&infoType=1&funcCode=004,004001,006,006005",
+      "source": "中证金牛座",
+      "theme": "TMT·AI应用",
       "rank": 3
     },
     {
-      "title": "创业板电池ETF银华（158082）等ETF标的指数涨超2%，新宙邦上涨超8%",
-      "time": "2026-12-14 09:49:48",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070437",
+      "title": "OpenAI发布新一代旗舰大模型GPT-6.3 Astra，人工智能ETF华富（515980）标的指数盘中涨超1%，机构看好算力全产业链投资机会",
+      "time": "2026-12-14 10:43:17",
+      "url": "https://m.21jingji.com/article/20261214/herald/e967d153e334f7f30de7b5689cfeaca3.html",
       "source": "21世纪经济报道",
-      "theme": "储能·钠电池·虚拟电厂",
+      "theme": "TMT·AI应用",
       "rank": 4
     },
     {
-      "title": "储能出货爆单，有公司已排到明年一季度！6只绩优超跌股晒出储能订单",
-      "time": "2026-12-14 07:54:30",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MDU0MzQ4Mg==&mid=2653433493&idx=1&sn=171c128c152e7069ef8200b4c1dee9b1&chksm=8502f90da201290bf7b7e6a232625a7ad55893dc6e6f064681ae7b730a3653d059e9e6036100#rd",
-      "source": "证券时报",
-      "theme": "储能·钠电池·虚拟电厂",
+      "title": "A股异动丨OpenAI新模型催化降本增效预期，游戏股集体走强，电魂网络等多股涨停",
+      "time": "2026-12-14 09:44:34",
+      "url": "https://www.gelonghui.com/live/2808744",
+      "source": "格隆汇",
+      "theme": "TMT·AI应用",
       "rank": 5
     },
     {
-      "title": "海底捞(06862)升逾3%突破100天线,现报10.32元",
-      "time": "2026-12-14 10:13:00",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261214387",
-      "source": "经济通",
-      "theme": "海洋经济·水产·预制菜",
+      "title": "异动快报：安泰集团（600408）12月14日13点27分触及涨停板",
+      "time": "2026-12-14 13:30:57",
+      "url": "https://news.stockstar.com/RB2026121400015358.shtml",
+      "source": "证券之星",
+      "theme": "焦炭·煤炭",
       "rank": 1
     },
     {
-      "title": "Mastercard料香港明年GDP增3.2%,投资转强及家庭消费回升或成增长动力",
-      "time": "2026-12-14 10:00:00",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261210624",
-      "source": "经济通",
-      "theme": "海洋经济·水产·预制菜",
+      "title": "【首席视野】赵建：2027，最大的黑天鹅是政治事件",
+      "time": "2026-12-14 13:18:07",
+      "url": "https://data.tdx.com.cn/tdxfiles/",
+      "source": "金吾财讯",
+      "theme": "焦炭·煤炭",
       "rank": 2
     },
     {
-      "title": "航运股走软中远海能跌3%,摩通质疑运价持续性",
-      "time": "2026-12-14 09:57:00",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261214319",
-      "source": "经济通",
-      "theme": "海洋经济·水产·预制菜",
+      "title": "12月14日华电能源（600726）股票异动解析",
+      "time": "2026-12-14 11:52:22",
+      "url": "https://www.jiuyangongshe.com/action/detail/20fdjl56unt",
+      "source": "韭研公社APP",
+      "theme": "焦炭·煤炭",
       "rank": 3
     },
     {
-      "title": "中国11月经济数据将公布；欧洲央行、英国央行及日本央行利率决议将出炉丨一周前瞻",
-      "time": "2026-12-14 08:00:00",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1068757",
-      "source": "21世纪经济报道",
-      "theme": "海洋经济·水产·预制菜",
+      "title": "【券商聚焦】国金证券发布A股策略：大宗商品仍是后AI基建时代的核心资产",
+      "time": "2026-12-14 08:57:58",
+      "url": "https://data.tdx.com.cn/tdxfiles/",
+      "source": "金吾财讯",
+      "theme": "焦炭·煤炭",
       "rank": 4
+    },
+    {
+      "title": "【券商聚焦】中国银河：预计2027年煤价仍将高位运行",
+      "time": "2026-12-14 08:51:31",
+      "url": "https://data.tdx.com.cn/tdxfiles/",
+      "source": "金吾财讯",
+      "theme": "焦炭·煤炭",
+      "rank": 5
     }
   ]
 }
