@@ -1,20 +1,27 @@
 {
-  "updated_at": "2026-12-14 11:08",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 本轮水位2026-12-14 09:25:44-11:08:00新增2条",
+  "updated_at": "2026-12-14 12:15",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 本轮水位2026-12-14 10:48:54-12:15:00新增3条",
   "items": [
     {
-      "title": "【商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单】据商务部消息，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。本公告自公布之日起正式实施。",
-      "pub": "2026-12-14 10:14:29",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557216226259607552/1",
+      "title": "【债市观察】会议再提“降准降息” 长端利率续创新低",
+      "pub": "2026-12-14 11:19:11",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557206540352937984/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "一周流动性观察 | 央行公开市场维持常规续作 资金利率低位企稳",
-      "pub": "2026-12-14 09:47:43",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557190656892788736/1",
+      "title": "【央行圆桌汇】美联储加息靴子落地（2026.12.14）",
+      "pub": "2026-12-14 11:18:33",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557208677942370304/1",
       "source": "新华财经",
       "rank": 2
+    },
+    {
+      "title": "驳斥传言 伊拉克称无意退出欧佩克",
+      "pub": "2026-12-14 11:09:09",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557229240585150464/1",
+      "source": "新华社",
+      "rank": 3
     }
   ]
 }

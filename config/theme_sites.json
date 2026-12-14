@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-14 11:29:19",
-  "source": "WebSearch+WebFetch | 2026-12-14 11:29:19 新增 66 条行业/公司官网资讯(8 行业协会×3条 + 14 公司×3条，覆盖 8 大题材)，行业协会+龙头公司 IR 全覆盖",
+  "updated_at": "2026-12-14 13:03:10",
+  "source": "WebSearch+WebFetch | 2026-12-14 13:03:10 新增 45 条行业/公司官网资讯(11 行业协会x3条 + 7 公司x3条，覆盖 9 大题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -22953,6 +22953,456 @@
       "title": "周剑2026 APEC分享：人形机器人赋能亚太制造业转型升级",
       "url": "https://mp.weixin.qq.com/s/uqzT23XVRRP6Ca8w5mbN-g",
       "time": "2026-11-17"
+    },
+    {
+      "theme": "AI算力·数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会数据中心委员会",
+      "site": "https://cidc.org.cn",
+      "title": "年度会议通知 | 2026年度全体工作会议将于12月11日召开",
+      "url": "https://www.cidc.org.cn//news/20261201/1312352405928542208.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "AI算力·数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会数据中心委员会",
+      "site": "https://cidc.org.cn",
+      "title": "从算力供给到词元工厂，中国词元工厂产业链深度研究报告即将发布",
+      "url": "https://www.cidc.org.cn//news/20261128/1311382733838090240.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "AI算力·数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会数据中心委员会",
+      "site": "https://cidc.org.cn",
+      "title": "智算中心800V直流供电系统技术要求标准评审会顺利召开",
+      "url": "https://www.cidc.org.cn//news/20261128/1311381841344724992.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://zria.org.cn",
+      "title": "具身智能产业创新与基础设施技术交流会在杭举办",
+      "url": "https://zria.org.cn/index/xhdt/938.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://zria.org.cn",
+      "title": "征求汽轮机厂站具身智能四足巡检机器狗技术规范意见",
+      "url": "https://zria.org.cn/index/qtgg/939.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://zria.org.cn",
+      "title": "浙江省经信厅关于开展2026年工业智能体平台遴选申报工作",
+      "url": "https://zria.org.cn/index/qtgg/936.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息协会",
+      "site": "https://ciia.org.cn",
+      "title": "中国信息协会助残助老机器人领域再添标准支撑",
+      "url": "https://www.ciia.org.cn/site/content/43610.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息协会",
+      "site": "https://ciia.org.cn",
+      "title": "征集人工智能智能体可信匿名化与交互技术要求团体标准参编",
+      "url": "https://www.ciia.org.cn/site/content/42058.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息协会",
+      "site": "https://ciia.org.cn",
+      "title": "2026中国信息协会数据要素应用创新大赛决赛在京举办",
+      "url": "https://www.ciia.org.cn/site/content/43620.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "芯片/存储/先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市存储器行业协会",
+      "site": "https://gmif.com.cn",
+      "title": "AI存储驱动未来 第五届GMIF2026全球存储器行业创新峰会",
+      "url": "https://gmif.com.cn/",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "芯片/存储/先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市存储器行业协会",
+      "site": "https://gmif.com.cn",
+      "title": "在AI基础设施新周期重新理解存储价值",
+      "url": "https://gmif.com.cn/",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "芯片/存储/先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市存储器行业协会",
+      "site": "https://gmif.com.cn",
+      "title": "从AI训练走向规模化推理 存储正在成为关键基础设施",
+      "url": "https://gmif.com.cn/",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "https://zgdkfzxh.com",
+      "title": "无人机配送行业标准终于来了 对你我影响有多大",
+      "url": "https://zgdkfzxh.com/?yhbz/551.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "https://zgdkfzxh.com",
+      "title": "无人机驾驶证考试 技术创新如何改变拿证方式",
+      "url": "https://zgdkfzxh.com/?jscx/549.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "https://zgdkfzxh.com",
+      "title": "中国低空发展协会组织低空经济专题交流活动",
+      "url": "https://zgdkfzxh.com/?gongzuo/145.html",
+      "time": "2026-02-07"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空器拥有者及驾驶员协会",
+      "site": "https://aopa.org.cn",
+      "title": "中国AOPA召开2027年度工作座谈会",
+      "url": "https://www.aopa.org.cn/",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空器拥有者及驾驶员协会",
+      "site": "https://aopa.org.cn",
+      "title": "全国第二个智能无人机科创实验室落户河南淮阳中学",
+      "url": "https://www.aopa.org.cn/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空器拥有者及驾驶员协会",
+      "site": "https://aopa.org.cn",
+      "title": "中国AOPA出席第三届中国民航标准化国际论坛",
+      "url": "https://www.aopa.org.cn/",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "华为产业链/鸿蒙/信创",
+      "company": "",
+      "kind": "industry",
+      "source": "信息技术应用创新工作委员会",
+      "site": "https://itaic.org.cn",
+      "title": "智赋创新 自立强基 2026通明湖论坛在北京开幕",
+      "url": "https://itaic.org.cn/itaic/c100003/202612/3ef3d3f73c9c46038417690939ff24f8.shtml",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "华为产业链/鸿蒙/信创",
+      "company": "",
+      "kind": "industry",
+      "source": "信息技术应用创新工作委员会",
+      "site": "https://itaic.org.cn",
+      "title": "基础软硬件与人工智能融合发展分论坛成功召开",
+      "url": "https://itaic.org.cn/itaic/c100003/202612/859d43e0c1dd4912bc1fb8109a0e94e7.shtml",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "华为产业链/鸿蒙/信创",
+      "company": "",
+      "kind": "industry",
+      "source": "信息技术应用创新工作委员会",
+      "site": "https://itaic.org.cn",
+      "title": "数字筑基 AI赋能工业高质量发展分论坛成功召开",
+      "url": "https://itaic.org.cn/itaic/c100003/202612/2809e34c505143f2b08644e75fadcdb9.shtml",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "储能/钠电池/虚拟电厂",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://ciaps.org.cn",
+      "title": "聚焦2027年产业趋势与政策走向 共商行业高质量发展",
+      "url": "https://mp.weixin.qq.com/s/nXmeIBhFQA2mHjyu5aFlLw",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "储能/钠电池/虚拟电厂",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://ciaps.org.cn",
+      "title": "2026第六批团体标准征求意见的通知",
+      "url": "https://www.ciaps.org.cn/news/show-htm-itemid-40366.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "储能/钠电池/虚拟电厂",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://ciaps.org.cn",
+      "title": "我国首个新型储能人工智能数据分析平台投用",
+      "url": "https://mp.weixin.qq.com/s/1x7dglLVokSrEJEiVmk9ow",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "海洋经济/水产/预制菜",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "https://cappma.org.cn",
+      "title": "联学全会精神 党建业务共促 三方联合开展主题党日",
+      "url": "https://cappma.org.cn/view.php?id=7882",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "海洋经济/水产/预制菜",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "https://cappma.org.cn",
+      "title": "欢迎参展 关于邀请参加2027年SIAL西雅国际食品展",
+      "url": "https://cappma.org.cn/view.php?id=7888",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "海洋经济/水产/预制菜",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "https://cappma.org.cn",
+      "title": "展会 参展报名 欢迎加入2027俄罗斯渔业博览会中国水产国家展团",
+      "url": "https://cappma.org.cn/view.php?id=7887",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "华为产业链/鸿蒙/信创",
+      "company": "神州数码 000034",
+      "kind": "company",
+      "source": "神州数码官网",
+      "site": "https://digitalchina.com",
+      "title": "神州数码荣获2026年度行业AI大模型实践典范奖",
+      "url": "https://www.digitalchina.com/aboutus/news/details1230.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "华为产业链/鸿蒙/信创",
+      "company": "神州数码 000034",
+      "kind": "company",
+      "source": "神州数码官网",
+      "site": "https://digitalchina.com",
+      "title": "AI在场 7x24小时在线诊断 神州数码助力新能源车企重塑售后诊断",
+      "url": "https://www.digitalchina.com/aboutus/news/details1229.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "华为产业链/鸿蒙/信创",
+      "company": "神州数码 000034",
+      "kind": "company",
+      "source": "神州数码官网",
+      "site": "https://digitalchina.com",
+      "title": "神州数码王冰峰出席第24届年度管理大会 分享AI时代企业如何重构竞争力",
+      "url": "https://www.digitalchina.com/aboutus/news/details1228.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "盟升电子 688311",
+      "kind": "company",
+      "source": "盟升电子官网",
+      "site": "https://microwave-signal.com",
+      "title": "2026国际妇女节 敬时代芳华 筑盟心同梦",
+      "url": "https://mp.weixin.qq.com/s/mpIhBjvfdfe-2vd67ATaMg",
+      "time": "2026-03-08"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "盟升电子 688311",
+      "kind": "company",
+      "source": "盟升电子官网",
+      "site": "https://microwave-signal.com",
+      "title": "万马同盟序 合力共升腾 盟升电子2026新春年会盛典",
+      "url": "https://mp.weixin.qq.com/s/1Qcvr8SohAtMgYF6g_be_g",
+      "time": "2026-01-29"
+    },
+    {
+      "theme": "低空经济/飞行汽车/商业航天",
+      "company": "盟升电子 688311",
+      "kind": "company",
+      "source": "盟升电子官网",
+      "site": "https://microwave-signal.com",
+      "title": "乘势而上 共赴未来 盟升电子与四川能投发展达成深度战略合作",
+      "url": "https://mp.weixin.qq.com/s/8l3DHmceEbM1IwKNYONJVQ",
+      "time": "2025-12-29"
+    },
+    {
+      "theme": "AI算力·数据中心",
+      "company": "寒武纪 688256",
+      "kind": "company",
+      "source": "寒武纪官网",
+      "site": "https://cambricon.com",
+      "title": "关于警惕冒用寒武纪公司名义进行虚假招聘的声明",
+      "url": "https://cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=53",
+      "time": "2024-10-09"
+    },
+    {
+      "theme": "AI算力·数据中心",
+      "company": "寒武纪 688256",
+      "kind": "company",
+      "source": "寒武纪官网",
+      "site": "https://cambricon.com",
+      "title": "公司声明 提高警惕 谨防诈骗",
+      "url": "https://cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=52",
+      "time": "2022-10-25"
+    },
+    {
+      "theme": "AI算力·数据中心",
+      "company": "寒武纪 688256",
+      "kind": "company",
+      "source": "寒武纪官网",
+      "site": "https://cambricon.com",
+      "title": "2022 WAIC 寒武纪展现全算力产品实力 用芯助力行业快速升级",
+      "url": "https://cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=51",
+      "time": "2022-09-02"
+    },
+    {
+      "theme": "新能源车/智能网联",
+      "company": "比亚迪 002594",
+      "kind": "company",
+      "source": "比亚迪官网",
+      "site": "https://bydglobal.com",
+      "title": "王传福荣获2026中国汽车工业最高荣誉饶斌奖",
+      "url": "https://www.bydglobal.com/cn/news",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "新能源车/智能网联",
+      "company": "比亚迪 002594",
+      "kind": "company",
+      "source": "比亚迪官网",
+      "site": "https://bydglobal.com",
+      "title": "比亚迪成为2026年APEC会议官方合作伙伴",
+      "url": "https://www.bydglobal.com/cn/news",
+      "time": "2026-10-17"
+    },
+    {
+      "theme": "新能源车/智能网联",
+      "company": "比亚迪 002594",
+      "kind": "company",
+      "source": "比亚迪官网",
+      "site": "https://bydglobal.com",
+      "title": "比亚迪率先承诺为城市领航安全兜底 发布中国首款4nm智驾芯片",
+      "url": "https://www.bydglobal.com/cn/news",
+      "time": "2026-05-29"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://inovance.com",
+      "title": "汇川技术亮相工博会 让智能扎根制造现场",
+      "url": "https://mp.weixin.qq.com/s/DejhwmvWzHmWaimfRj8l_g",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://inovance.com",
+      "title": "Make Intelligence REAL 汇川技术工博会4大亮点高能剧透",
+      "url": "https://mp.weixin.qq.com/s/M3zunr1dbF2EW9jx4ntxtA",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://inovance.com",
+      "title": "一图看懂 汇川技术2026年上半年经营业绩",
+      "url": "https://mp.weixin.qq.com/s/89mkBhc464So32Dy7PzCNQ",
+      "time": "2026-08-30"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "五洲新春 603667",
+      "kind": "company",
+      "source": "五洲新春官网",
+      "site": "https://xcc-zxz.com",
+      "title": "五洲新春受邀参加小鹏集团首届机器人供应链合作伙伴大会",
+      "url": "https://xcc-zxz.com/News_View.aspx?id=188",
+      "time": "2026-09-30"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "五洲新春 603667",
+      "kind": "company",
+      "source": "五洲新春官网",
+      "site": "https://xcc-zxz.com",
+      "title": "广东省佛山市市长牟治平一行莅临五洲新春",
+      "url": "https://xcc-zxz.com/News_View.aspx?id=187",
+      "time": "2026-09-18"
+    },
+    {
+      "theme": "人形机器人/具身智能",
+      "company": "五洲新春 603667",
+      "kind": "company",
+      "source": "五洲新春官网",
+      "site": "https://xcc-zxz.com",
+      "title": "刘捷省长莅临五洲新春集团调研指导",
+      "url": "https://xcc-zxz.com/News_View.aspx?id=185",
+      "time": "2026-08-25"
     }
   ]
 }
