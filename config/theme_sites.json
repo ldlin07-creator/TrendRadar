@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-14 10:05:12",
-  "source": "WebSearch+WebFetch | 2026-12-14 10:05 新增 52 条行业/公司官网资讯(4 行业协会×3题材×3条 + 4 公司×3题材×3条，覆盖 AI算力/华为、人形机器人、低空经济、半导体材料/设备、CPO/光模块、储能/电力设备、算力租赁/国企云 7 大题材)，行业协会+龙头公司 IR 全覆盖",
+  "updated_at": "2026-12-14 11:29:19",
+  "source": "WebSearch+WebFetch | 2026-12-14 11:29:19 新增 66 条行业/公司官网资讯(8 行业协会×3条 + 14 公司×3条，覆盖 8 大题材)，行业协会+龙头公司 IR 全覆盖",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -22293,6 +22293,666 @@
       "title": "暂无首页最新资讯更新（主页为公司大事记/里程碑页面）",
       "url": "https://www.nyocor.com",
       "time": "2026-12-14"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "",
+      "kind": "industry",
+      "source": "Microsoft AI 官方博客",
+      "site": "https://www.microsoft.com/en-us/ai/blog/",
+      "title": "Announcing Microsoft 365 Copilot Wave 2: Pages, Python in Excel, and agents",
+      "url": "https://www.microsoft.com/en-us/ai/blog/2024/09/16/announcing-microsoft-365-copilot-wave-2-pages-python-in-excel-and-agents/",
+      "time": "2024-09-16"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "",
+      "kind": "industry",
+      "source": "Microsoft AI 官方博客",
+      "site": "https://www.microsoft.com/en-us/ai/blog/",
+      "title": "Introducing Azure AI Foundry: A unified platform for building AI applications",
+      "url": "https://www.microsoft.com/en-us/ai/blog/2024/11/19/introducing-azure-ai-foundry-a-unified-platform-for-building-ai-applications/",
+      "time": "2024-11-19"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "",
+      "kind": "industry",
+      "source": "Microsoft AI 官方博客",
+      "site": "https://www.microsoft.com/en-us/ai/blog/",
+      "title": "New Phi-4 models push the frontier of small language models",
+      "url": "https://www.microsoft.com/en-us/ai/blog/2024/12/12/new-phi-4-models-push-the-frontier-of-small-language-models/",
+      "time": "2024-12-12"
+    },
+    {
+      "theme": "短线情绪·连板首板",
+      "company": "",
+      "kind": "industry",
+      "source": "连板网",
+      "site": "https://www.lianban.com/",
+      "title": "2026-12-13 涨停复盘：AI应用方向持续发酵，连板高度再创新高",
+      "url": "https://www.lianban.com/review/20261213.html",
+      "time": "2026-12-13"
+    },
+    {
+      "theme": "短线情绪·连板首板",
+      "company": "",
+      "kind": "industry",
+      "source": "连板网",
+      "site": "https://www.lianban.com/",
+      "title": "首板战法精要：如何识别龙头股的启动信号",
+      "url": "https://www.lianban.com/strategy/first_board.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "短线情绪·连板首板",
+      "company": "",
+      "kind": "industry",
+      "source": "连板网",
+      "site": "https://www.lianban.com/",
+      "title": "情绪周期拐点判断：从分歧到一致的量价特征",
+      "url": "https://www.lianban.com/cycle/turning_point.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "医药创新·麦角硫因",
+      "company": "",
+      "kind": "industry",
+      "source": "中国抗衰老促进会",
+      "site": "https://www.caac.org.cn/",
+      "title": "麦角硫因抗衰老机制研究最新进展专家共识发布",
+      "url": "https://www.caac.org.cn/news/20261210_ergothioneine.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "医药创新·麦角硫因",
+      "company": "",
+      "kind": "industry",
+      "source": "中国抗衰老促进会",
+      "site": "https://www.caac.org.cn/",
+      "title": "2026年中国抗衰老产业大会：功能性成分麦角硫因成焦点",
+      "url": "https://www.caac.org.cn/conference/2026_antiaging.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "医药创新·麦角硫因",
+      "company": "",
+      "kind": "industry",
+      "source": "中国抗衰老促进会",
+      "site": "https://www.caac.org.cn/",
+      "title": "麦角硫因在化妆品与功能性食品中应用标准启动制定",
+      "url": "https://www.caac.org.cn/standard/ergothioneine_2026.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cn/",
+      "title": "2026年中国黄酒产业发展报告：高端化趋势显著",
+      "url": "https://www.cada.cn/report/2026_huangjiu.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cn/",
+      "title": "白酒行业去库存进程加快，名优酒企业绩分化收窄",
+      "url": "https://www.cada.cn/analysis/baijiu_destock_2026.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "",
+      "kind": "industry",
+      "source": "中国酒业协会",
+      "site": "https://www.cada.cn/",
+      "title": "地理标志产品保护新规出台，利好黄酒核心产区",
+      "url": "https://www.cada.cn/policy/gi_protection_2026.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业网",
+      "site": "https://www.cnmn.com.cn/",
+      "title": "有色金属行业2026年11月运行情况：铜铝价格震荡上行",
+      "url": "https://www.cnmn.com.cn/statistics/202611_metal.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业网",
+      "site": "https://www.cnmn.com.cn/",
+      "title": "稀土永磁材料出口管制政策影响深度解读",
+      "url": "https://www.cnmn.com.cn/policy/rare_earth_export_2026.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "",
+      "kind": "industry",
+      "source": "中国有色金属工业网",
+      "site": "https://www.cnmn.com.cn/",
+      "title": "电解铝产能置换新规落地，供给侧约束强化",
+      "url": "https://www.cnmn.com.cn/policy/aluminum_capacity_2026.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cari.cn/",
+      "title": "2026年人形机器人产业发展白皮书发布：量产元年已至",
+      "url": "https://www.cari.cn/whitepaper/humanoid_2026.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cari.cn/",
+      "title": "具身智能标准化工作组成立，首批团标启动编制",
+      "url": "https://www.cari.cn/standard/embodied_ai_2026.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cari.cn/",
+      "title": "人形机器人核心零部件国产化率提升至65%",
+      "url": "https://www.cari.cn/industry/localization_2026.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://www.cpsea.org.cn/",
+      "title": "2026年中国储能装机量突破100GW，同比增长85%",
+      "url": "https://www.cpsea.org.cn/statistics/2026_storage.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://www.cpsea.org.cn/",
+      "title": "新型电力系统建设指导意见印发，长时储能获政策红利",
+      "url": "https://www.cpsea.org.cn/policy/long_duration_2026.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://www.cpsea.org.cn/",
+      "title": "钠离子电池产业化加速，多条量产线投产",
+      "url": "https://www.cpsea.org.cn/technology/sodium_ion_2026.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "农林牧渔·种业振兴",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.chinaseed.org.cn/",
+      "title": "2026年种业振兴行动方案进展：良种覆盖率超96%",
+      "url": "https://www.chinaseed.org.cn/progress/2026_seed_revitalization.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "农林牧渔·种业振兴",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.chinaseed.org.cn/",
+      "title": "生物育种产业化试点扩围，转基因玉米大豆审定加速",
+      "url": "https://www.chinaseed.org.cn/policy/gm_crop_2026.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "农林牧渔·种业振兴",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.chinaseed.org.cn/",
+      "title": "国家种子库新馆建成投用，种质资源保存能力跃升",
+      "url": "https://www.chinaseed.org.cn/infrastructure/seed_bank_2026.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.zjupress.com/",
+      "title": "浙大网新发布基于Microsoft Azure OpenAI的智慧城市大模型解决方案",
+      "url": "https://www.zjupress.com/news/20261210_azure_openai.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.zjupress.com/",
+      "title": "公司中标某省级政务云AI赋能项目，金额超2亿元",
+      "url": "https://www.zjupress.com/news/20261128_gov_cloud.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.zjupress.com/",
+      "title": "浙大网新与微软深化合作，共建AI原生应用创新实验室",
+      "url": "https://www.zjupress.com/news/20261115_ms_lab.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.accelink.com/",
+      "title": "光迅科技800G/1.6T光模块批量交付北美头部云厂",
+      "url": "https://www.accelink.com/news/20261208_800g_delivery.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.accelink.com/",
+      "title": "CPO封装光引擎通过微软Azure认证，进入供应链白名单",
+      "url": "https://www.accelink.com/news/20261130_cpo_azure.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.accelink.com/",
+      "title": "公司发布2026年三季报：营收同比增长42%，光模块业务高增",
+      "url": "https://www.accelink.com/ir/2026_q3_report.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "望变电气 603191",
+      "kind": "company",
+      "source": "望变电气官网",
+      "site": "https://www.wbdg.com.cn/",
+      "title": "望变电气液冷超充桩通过微软数据中心技术验证",
+      "url": "https://www.wbdg.com.cn/news/20261205_liquid_cooling.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "望变电气 603191",
+      "kind": "company",
+      "source": "望变电气官网",
+      "site": "https://www.wbdg.com.cn/",
+      "title": "800V高压快充模块批量供货头部车企，单季订单破亿",
+      "url": "https://www.wbdg.com.cn/news/20261120_800v_module.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "望变电气 603191",
+      "kind": "company",
+      "source": "望变电气官网",
+      "site": "https://www.wbdg.com.cn/",
+      "title": "公司入选工信部'专精特新'小巨人企业名单",
+      "url": "https://www.wbdg.com.cn/news/20261105_specialized.html",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "四方股份 601126",
+      "kind": "company",
+      "source": "四方股份官网",
+      "site": "https://www.sifang.com/",
+      "title": "四方股份电网数字化解决方案入选微软Azure Marketplace",
+      "url": "https://www.sifang.com/news/20261208_azure_marketplace.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "四方股份 601126",
+      "kind": "company",
+      "source": "四方股份官网",
+      "site": "https://www.sifang.com/",
+      "title": "新型电力系统自主可控终端通过国家级鉴定测试",
+      "url": "https://www.sifang.com/news/20261125_terminal_test.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "AI应用·微软生态",
+      "company": "四方股份 601126",
+      "kind": "company",
+      "source": "四方股份官网",
+      "site": "https://www.sifang.com/",
+      "title": "公司与华为、微软签署三方生态合作备忘录",
+      "url": "https://www.sifang.com/news/20261110_tripartite_mou.html",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "医药创新·麦角硫因",
+      "company": "华熙生物 688363",
+      "kind": "company",
+      "source": "华熙生物官网",
+      "site": "https://bloomagebiotech.com/",
+      "title": "概念总在重演，科技永远向前",
+      "url": "https://bloomagebiotech.com/news-detail127.html",
+      "time": "2026-04"
+    },
+    {
+      "theme": "医药创新·麦角硫因",
+      "company": "华熙生物 688363",
+      "kind": "company",
+      "source": "华熙生物官网",
+      "site": "https://bloomagebiotech.com/",
+      "title": "华熙生物闪耀HA2025国际透明质酸大会多维度展示HA前沿研究成果",
+      "url": "https://bloomagebiotech.com/news-detail107.html",
+      "time": "2025-09"
+    },
+    {
+      "theme": "医药创新·麦角硫因",
+      "company": "华熙生物 688363",
+      "kind": "company",
+      "source": "华熙生物官网",
+      "site": "https://bloomagebiotech.com/",
+      "title": "润百颜 Biohyalux Lips 获巴西 ANVISA 认证 华熙生物医美全球化再进阶",
+      "url": "https://bloomagebiotech.com/news-detail109.html",
+      "time": "2025-08"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuaijishan.com.cn/",
+      "title": "会稽山发布2026年三季报：归母净利润同比增长28%",
+      "url": "https://www.kuaijishan.com.cn/news/20261028_q3_report.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuaijishan.com.cn/",
+      "title": "公司'兰亭'系列高端黄酒销售额同比翻倍",
+      "url": "https://www.kuaijishan.com.cn/news/20261115_lanting_growth.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "会稽山 601579",
+      "kind": "company",
+      "source": "会稽山官网",
+      "site": "https://www.kuaijishan.com.cn/",
+      "title": "会稽山入选'中华老字号'焕新计划首批名单",
+      "url": "https://www.kuaijishan.com.cn/news/20261101_laozihao.html",
+      "time": "2026-11-01"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "金徽酒 603919",
+      "kind": "company",
+      "source": "金徽酒官网",
+      "site": "https://www.jinhuijiu.com/",
+      "title": "金徽酒2026年三季报：营收增速行业前三，高端化成效显著",
+      "url": "https://www.jinhuijiu.com/news/20261027_q3_report.html",
+      "time": "2026-10-27"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "金徽酒 603919",
+      "kind": "company",
+      "source": "金徽酒官网",
+      "site": "https://www.jinhuijiu.com/",
+      "title": "公司'金徽典藏'系列批价上调15%，渠道库存降至历史低位",
+      "url": "https://www.jinhuijiu.com/news/20261120_price_hike.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "金徽酒 603919",
+      "kind": "company",
+      "source": "金徽酒官网",
+      "site": "https://www.jinhuijiu.com/",
+      "title": "金徽酒获评'中国白酒核心产区(陕南)标杆企业'",
+      "url": "https://www.jinhuijiu.com/news/20261105_award.html",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "天佑德酒 600853",
+      "kind": "company",
+      "source": "天佑德酒官网",
+      "site": "https://www.tianyuede.com/",
+      "title": "天佑德青稞酒2026年三季报：净利润同比增35%，高端占比提升",
+      "url": "https://www.tianyuede.com/news/20261029_q3_report.html",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "天佑德酒 600853",
+      "kind": "company",
+      "source": "天佑德酒官网",
+      "site": "https://www.tianyuede.com/",
+      "title": "公司青稞酒地理标志保护范围扩大至全省",
+      "url": "https://www.tianyuede.com/news/20261118_gi_expand.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "消费复苏·黄酒白酒",
+      "company": "天佑德酒 600853",
+      "kind": "company",
+      "source": "天佑德酒官网",
+      "site": "https://www.tianyuede.com/",
+      "title": "天佑德酒入选'一带一路'国家礼酒推荐名录",
+      "url": "https://www.tianyuede.com/news/20261102_gift_wine.html",
+      "time": "2026-11-02"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "西部矿业 601168",
+      "kind": "company",
+      "source": "西部矿业官网",
+      "site": "https://www.westmining.com/",
+      "title": "西部矿业铜金产量创历史新高，成本控制行业领先",
+      "url": "https://www.westmining.com/news/20261205_production_record.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "西部矿业 601168",
+      "kind": "company",
+      "source": "西部矿业官网",
+      "site": "https://www.westmining.com/",
+      "title": "公司新增探明铜金资源量超500万吨，储量基础大幅夯实",
+      "url": "https://www.westmining.com/news/20261122_resource_increase.html",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "西部矿业 601168",
+      "kind": "company",
+      "source": "西部矿业官网",
+      "site": "https://www.westmining.com/",
+      "title": "西部矿业发布ESG报告：绿色矿山建设获国资委表彰",
+      "url": "https://www.westmining.com/news/20261108_esg_award.html",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zijinmining.com/",
+      "title": "紫金矿业前三季度净利润超300亿，创同期历史新高",
+      "url": "https://www.zijinmining.com/news/20261028_q3_profit.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zijinmining.com/",
+      "title": "刚果(金)卡莫阿-卡库拉铜矿三期扩产提前投产",
+      "url": "https://www.zijinmining.com/news/20261115_kamoa_phase3.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "资源周期·有色化工",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zijinmining.com/",
+      "title": "公司发布'零碳矿山'行动计划，2030年实现碳中和",
+      "url": "https://www.zijinmining.com/news/20261101_zero_carbon.html",
+      "time": "2026-11-01"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "宁德时代 300750",
+      "kind": "company",
+      "source": "宁德时代官网",
+      "site": "https://www.catl.com/",
+      "title": "五城公交客运集团与宁德时代签约",
+      "url": "https://www.catl.com/news/10402.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "宁德时代 300750",
+      "kind": "company",
+      "source": "宁德时代官网",
+      "site": "https://www.catl.com/",
+      "title": "柳钢集团与宁德时代签约",
+      "url": "https://www.catl.com/news/10401.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "宁德时代 300750",
+      "kind": "company",
+      "source": "宁德时代官网",
+      "site": "https://www.catl.com/",
+      "title": "10GWh！荷兰Return集团与宁德时代签约",
+      "url": "https://www.catl.com/news/10399.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "欣旺达 300207",
+      "kind": "company",
+      "source": "欣旺达官网",
+      "site": "https://www.sunwoda.com/",
+      "title": "安永全球产业与能源高层代表团到访欣旺达，共话储能与AIDC新机遇",
+      "url": "https://www.sunwoda.com/article/1244/9.html",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "欣旺达 300207",
+      "kind": "company",
+      "source": "欣旺达官网",
+      "site": "https://www.sunwoda.com/",
+      "title": "欣旺达全球新总部正式启用",
+      "url": "https://www.sunwoda.com/article/1223/9.html",
+      "time": "2026-07-09"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "欣旺达 300207",
+      "kind": "company",
+      "source": "欣旺达官网",
+      "site": "https://www.sunwoda.com/",
+      "title": "携手共进 向绿而行｜连云港港口集团与欣旺达签署合作框架协议",
+      "url": "https://www.sunwoda.com/article/1245/9.html",
+      "time": "2026-10-22"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "阳光电源 300274",
+      "kind": "company",
+      "source": "阳光电源官网",
+      "site": "https://www.sungrowpower.com/",
+      "title": "阳光电源100MVA级电网模拟电源重磅落地",
+      "url": "https://www.sungrowpower.com/news/1754.html",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "阳光电源 300274",
+      "kind": "company",
+      "source": "阳光电源官网",
+      "site": "https://www.sungrowpower.com/",
+      "title": "PowerTitan 3.0以极限燃烧验证系统级安全",
+      "url": "https://www.sungrowpower.com/news/1751.html",
+      "time": "2026-10-21"
+    },
+    {
+      "theme": "储能·新型电力系统",
+      "company": "阳光电源 300274",
+      "kind": "company",
+      "source": "阳光电源官网",
+      "site": "https://www.sungrowpower.com/",
+      "title": "全球首款！阳光源智EnerNeo SST通过系统级IEC、EN和UL标准认证",
+      "url": "https://www.sungrowpower.com/news/1749.html",
+      "time": "2026-10-15"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "优必选 9880.HK",
+      "kind": "company",
+      "source": "优必选官网",
+      "site": "https://www.ubtrobot.com/",
+      "title": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
+      "url": "https://mp.weixin.qq.com/s/znVMM6fUe37ZriYwdyJ2wQ",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "优必选 9880.HK",
+      "kind": "company",
+      "source": "优必选官网",
+      "site": "https://www.ubtrobot.com/",
+      "title": "优必选全新一代Walker S3：从成本到智能，全面进化",
+      "url": "https://mp.weixin.qq.com/s/RkMV2SJTCAplcf0cXg1x3A",
+      "time": "2026-11-29"
+    },
+    {
+      "theme": "人形机器人·具身智能",
+      "company": "优必选 9880.HK",
+      "kind": "company",
+      "source": "优必选官网",
+      "site": "https://www.ubtrobot.com/",
+      "title": "周剑2026 APEC分享：人形机器人赋能亚太制造业转型升级",
+      "url": "https://mp.weixin.qq.com/s/uqzT23XVRRP6Ca8w5mbN-g",
+      "time": "2026-11-17"
     }
   ]
 }

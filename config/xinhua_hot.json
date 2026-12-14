@@ -1,48 +1,20 @@
 {
-  "updated_at": "2026-12-14 10:05:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 本轮查询水位2026-12-14 09:25:44-10:01:01返回空数据，保留上轮数据并标注缺口",
+  "updated_at": "2026-12-14 11:08",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 本轮水位2026-12-14 09:25:44-11:08:00新增2条",
   "items": [
     {
-      "title": "美元指数创特朗普2024年胜选以来最长连涨周数",
-      "pub": "2026-12-14 08:25:13",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557189666873466880/1",
+      "title": "【商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单】据商务部消息，根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。本公告自公布之日起正式实施。",
+      "pub": "2026-12-14 10:14:29",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557216226259607552/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "【五大信披媒体精华摘要】12月14日",
-      "pub": "2026-12-14 07:59:13",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557182590730444800/1",
+      "title": "一周流动性观察 | 央行公开市场维持常规续作 资金利率低位企稳",
+      "pub": "2026-12-14 09:47:43",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557190656892788736/1",
       "source": "新华财经",
       "rank": 2
-    },
-    {
-      "title": "靠前发力保持经济平稳运行 多部门部署明年工作重点",
-      "pub": "2026-12-14 07:31:50",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557176384444276736/1",
-      "source": "新华财经",
-      "rank": 3
-    },
-    {
-      "title": "【读财报】11月上市车企销量环比回升：比亚迪月销重回50万辆，吉利、长安等出口再扩容",
-      "pub": "2026-12-14 07:25:40",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/556133426546417664/1",
-      "source": "新华财经",
-      "rank": 4
-    },
-    {
-      "title": "强化政策协同 加力稳预期",
-      "pub": "2026-12-14 07:23:36",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557174152243634176/1",
-      "source": "新华财经",
-      "rank": 5
-    },
-    {
-      "title": "扩内需促改革 多部门明确明年工作重点",
-      "pub": "2026-12-14 07:23:07",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557173224803328000/1",
-      "source": "新华财经",
-      "rank": 6
     }
   ]
 }

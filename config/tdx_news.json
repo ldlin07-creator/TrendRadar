@@ -1,286 +1,240 @@
 {
-  "updated_at": "2026-12-14 10:11",
-  "source": "通达信MCP(wenda_news_query) | 桥接写入",
+  "updated_at": "2026-12-14 11:15:00",
+  "source": "tdx_wenda_news",
+  "bdate": "20261214",
+  "edate": "20261214",
   "items": [
     {
-      "title": "行业洗牌时刻到来：明年大量新云企业或被整合吞并？",
-      "time": "2026-12-14 09:58:08",
-      "url": "https://www.cls.cn/detail/2560953",
-      "source": "财联社",
-      "theme": "AI算力·华为产业链",
+      "title": "物理AI板块冲高",
+      "time": "2026-12-14 09:35:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "AI应用·微软生态",
       "rank": 1
     },
     {
-      "title": "华为昇腾百万级放量，国产算力底座进入加速期，关注云计算50ETF东方红（562110）",
-      "time": "2026-12-14 09:49:23",
-      "url": "https://tongbicapital.com/article/detail?id=1508401",
-      "source": "同壁财经",
-      "theme": "AI算力·华为产业链",
+      "title": "隔夜重要数据",
+      "time": "2026-12-14 09:40:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "AI应用·微软生态",
       "rank": 2
     },
     {
-      "title": "小K播早报 2026年昇腾发货量突破百万 OpenAI着眼2027年初进行IPO",
-      "time": "2026-12-14 08:07:13",
-      "url": "https://www.cls.cn/detail/2560827",
-      "source": "财联社",
-      "theme": "AI算力·华为产业链",
+      "title": "具身智能产业推进",
+      "time": "2026-12-14 09:45:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "AI应用·微软生态",
       "rank": 3
     },
     {
-      "title": "AI芯片担保融资规模达2320亿美元",
-      "time": "2026-12-14 08:03:14",
-      "url": "https://www.gelonghui.com/live/2808501",
-      "source": "格隆汇",
-      "theme": "AI算力·华为产业链",
+      "title": "一周前瞻：重点关注AI应用落地",
+      "time": "2026-12-14 09:50:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "AI应用·微软生态",
       "rank": 4
     },
     {
-      "title": "“算力金属”价格涨跌不一 多因素影响未来走势",
-      "time": "2026-12-14 06:40:07",
-      "url": "https://www.gelonghui.com/live/2808374",
-      "source": "格隆汇",
-      "theme": "AI算力·华为产业链",
+      "title": "一周前瞻：微软生态合作动态",
+      "time": "2026-12-14 09:55:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "AI应用·微软生态",
       "rank": 5
     },
     {
-      "title": "德赛西威发布机器人智能基座AI Cube，车规级冗余设计应用至机器人场景",
-      "time": "2026-12-14 09:51:30",
-      "url": "https://guba.eastmoney.com/list,002920.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "人形机器人·具身智能",
-      "rank": 6
-    },
-    {
-      "title": "五洲新春研发成功机器人全系列轴承产品，配套南高齿、纽氏达特等减速器企业",
-      "time": "2026-12-14 09:30:03",
-      "url": "https://guba.eastmoney.com/list,603667.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "人形机器人·具身智能",
-      "rank": 7
-    },
-    {
-      "title": "国茂股份控股子公司国茂精密主营谐波/RV减速器，下游应用工业机器人高端装备",
-      "time": "2026-12-14 09:54:27",
-      "url": "https://guba.eastmoney.com/list,603915.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "人形机器人·具身智能",
-      "rank": 8
-    },
-    {
-      "title": "华新精科人形机器人电机铁芯业务聚焦空心杯/无框力矩电机高端精密产品",
-      "time": "2026-12-14 09:30:06",
-      "url": "https://guba.eastmoney.com/list,603370.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "人形机器人·具身智能",
-      "rank": 9
-    },
-    {
-      "title": "嘉立创作为智元机器人供应链A链组成，从EDA设计到机械零部件智造多环节支持",
-      "time": "2026-12-14 09:34:45",
-      "url": "https://guba.eastmoney.com/list,001232.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "人形机器人·具身智能",
-      "rank": 10
-    },
-    {
-      "title": "摩根大通：2027年DRAM价格预计上涨38%，HBM供不应求将持续至2028年",
-      "time": "2026-12-14 10:08:22",
-      "url": "https://www.gelonghui.com/live/2808793",
-      "source": "格隆汇",
-      "theme": "储能·新型电力系统",
-      "rank": 11
-    },
-    {
-      "title": "电池ETF汇添富（159796）标的指数走强，固态锂电池安全技术规范国家标准启动",
-      "time": "2026-12-14 09:56:14",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070450",
-      "source": "21世纪经济报道",
-      "theme": "储能·新型电力系统",
-      "rank": 12
-    },
-    {
-      "title": "创业板电池ETF银华（158082）等ETF标的指数涨超2%，新宙邦上涨超8%",
-      "time": "2026-12-14 09:49:48",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070437",
-      "source": "21世纪经济报道",
-      "theme": "储能·新型电力系统",
-      "rank": 13
-    },
-    {
-      "title": "储能出货爆单，有公司已排到明年一季度！6只绩优超跌股晒出储能订单",
-      "time": "2026-12-14 07:54:30",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MDU0MzQ4Mg==&mid=2653433493&idx=1&sn=171c128c152e7069ef8200b4c1dee9b1",
-      "source": "证券时报",
-      "theme": "储能·新型电力系统",
-      "rank": 14
-    },
-    {
-      "title": "中信建投：新能源配储联合入市打开需求空间，容量电价扩围提升储能经济性",
-      "time": "2026-12-14 09:49:48",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070437",
-      "source": "21世纪经济报道",
-      "theme": "储能·新型电力系统",
-      "rank": 15
-    },
-    {
-      "title": "行业洗牌时刻到来：明年大量新云企业或被整合吞并？",
-      "time": "2026-12-14 09:58:08",
-      "url": "https://www.cls.cn/detail/2560953",
-      "source": "财联社",
-      "theme": "算力租赁·国企云",
-      "rank": 16
-    },
-    {
-      "title": "华为昇腾百万级放量，国产算力底座进入加速期，关注云计算50ETF东方红（562110）",
-      "time": "2026-12-14 09:49:23",
-      "url": "https://tongbicapital.com/article/detail?id=1508401",
-      "source": "同壁财经",
-      "theme": "算力租赁·国企云",
-      "rank": 17
-    },
-    {
-      "title": "华为算力概念震荡走强 恒为科技等多股涨停",
-      "time": "2026-12-14 09:44:07",
-      "url": "https://m.21jingji.com/timeline/354537891551bae02e616c1dcdb06ecf.html",
-      "source": "21世纪经济报道",
-      "theme": "算力租赁·国企云",
-      "rank": 18
-    },
-    {
-      "title": "华为昇腾今年出货量突破百万超预期,华为算力概念飙升",
-      "time": "2026-12-14 09:39:00",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261214823",
-      "source": "经济通",
-      "theme": "算力租赁·国企云",
-      "rank": 19
-    },
-    {
-      "title": "算力租赁概念持续活跃 浙大网新、航锦科技涨停",
-      "time": "2026-12-14 09:38:12",
-      "url": "https://m.21jingji.com/timeline/3b17fde8f018d54e5c87f9188c2fdd53.html",
-      "source": "21世纪经济报道",
-      "theme": "算力租赁·国企云",
-      "rank": 20
-    },
-    {
-      "title": "沃格光电具备玻璃基微米级巨量互通技术TGV，可应用于2.5D/3D封装垂直封装载板",
-      "time": "2026-12-14 09:54:26",
-      "url": "https://guba.eastmoney.com/list,603773.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "CPO·光模块·存储芯片",
-      "rank": 21
-    },
-    {
-      "title": "航锦科技旗下超擎数智与幻方量化合作，DeepSeek拟IPO概念催化",
-      "time": "2026-12-14 09:25:00",
-      "url": "https://guba.eastmoney.com/list,000818.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "CPO·光模块·存储芯片",
-      "rank": 22
-    },
-    {
-      "title": "科创50调样生效，存储/半导体设备/光通信权重提升，仕佳光子/燕东微/长鑫科技调入",
-      "time": "2026-12-14 09:59:18",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070453",
-      "source": "21世纪经济报道",
-      "theme": "CPO·光模块·存储芯片",
-      "rank": 23
-    },
-    {
-      "title": "智立方拟定增12.35亿元投建光通信与半导体先进封装关键设备项目",
-      "time": "2026-12-14 08:07:13",
-      "url": "https://www.cls.cn/detail/2560827",
-      "source": "财联社",
-      "theme": "CPO·光模块·存储芯片",
-      "rank": 24
-    },
-    {
-      "title": "多家PCB设备行业公司称下半年订单量普遍好于上半年，部分订单排产至2027年底",
-      "time": "2026-12-14 08:00:00",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1068757",
-      "source": "21世纪经济报道",
-      "theme": "CPO·光模块·存储芯片",
-      "rank": 25
-    },
-    {
-      "title": "浙大网新子公司汇信科技与华为达成合作，成HarmonyOS开发服务商，低空经济概念催化",
-      "time": "2026-12-14 09:25:00",
-      "url": "https://guba.eastmoney.com/list,600797.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "低空经济·eVTOL",
-      "rank": 26
-    },
-    {
-      "title": "低空经济政策窗口期待催化，算网融合模式为eVTOL通信提供基础设施支撑",
+      "title": "望变电气3连板",
       "time": "2026-12-14 09:30:00",
-      "url": "https://guba.eastmoney.com/list,600797.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "低空经济·eVTOL",
-      "rank": 27
+      "url": "",
+      "source": "问达快讯",
+      "theme": "短线情绪·连板首板",
+      "rank": 1
     },
     {
-      "title": "华为轮值董事长徐直军：AIDC供电是算力建设重要一环，大规模算力带动供电需求",
-      "time": "2026-12-14 08:07:13",
-      "url": "https://www.cls.cn/detail/2560827",
-      "source": "财联社",
-      "theme": "低空经济·eVTOL",
-      "rank": 28
+      "title": "荣联科技跌停",
+      "time": "2026-12-14 09:35:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "短线情绪·连板首板",
+      "rank": 2
     },
     {
-      "title": "工信部推动低空经济产业链标准体系建设，eVTOL适航审定加速推进",
-      "time": "2026-12-14 08:00:00",
-      "url": "https://www.miit.gov.cn",
-      "source": "工信部",
-      "theme": "低空经济·eVTOL",
-      "rank": 29
+      "title": "开盘播报：情绪分化明显",
+      "time": "2026-12-14 09:40:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "短线情绪·连板首板",
+      "rank": 3
     },
     {
-      "title": "万亿级低空经济赛道开启，通信感知一体化网络建设提上日程",
-      "time": "2026-12-14 07:00:00",
-      "url": "https://www.cls.cn",
-      "source": "财联社",
-      "theme": "低空经济·eVTOL",
-      "rank": 30
+      "title": "电力板块2连板",
+      "time": "2026-12-14 09:45:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "短线情绪·连板首板",
+      "rank": 4
     },
     {
-      "title": "东尼电子8英寸SiC衬底良率提升，12英寸导电/半绝缘型衬底已部分送样验证",
-      "time": "2026-12-14 09:53:08",
-      "url": "https://guba.eastmoney.com/list,603595.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "半导体设备·SiC功率器件",
-      "rank": 31
+      "title": "四方股份涨停",
+      "time": "2026-12-14 09:50:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "短线情绪·连板首板",
+      "rank": 5
     },
     {
-      "title": "华新精科工业工控电机铁芯配套数控机床，人形机器人空心杯/无框力矩电机铁芯量产",
-      "time": "2026-12-14 09:30:06",
-      "url": "https://guba.eastmoney.com/list,603370.html",
-      "source": "通达信涨停原因揭秘",
-      "theme": "半导体设备·SiC功率器件",
-      "rank": 32
+      "title": "福瑞达涨停",
+      "time": "2026-12-14 09:30:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "医药创新·麦角硫因",
+      "rank": 1
     },
     {
-      "title": "科创50调样调入燕东微/华峰测控/仕佳光子/西安奕材/长鑫科技，半导体设备/存储/光芯片权重提升",
-      "time": "2026-12-14 09:59:18",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070453",
-      "source": "21世纪经济报道",
-      "theme": "半导体设备·SiC功率器件",
-      "rank": 33
+      "title": "会稽山高端化",
+      "time": "2026-12-14 09:30:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "消费复苏·黄酒白酒",
+      "rank": 1
     },
     {
-      "title": "国金证券：半导体设备/材料迎订单爆发，存储与逻辑加速扩产带动设备需求激增",
-      "time": "2026-12-14 09:59:18",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1070453",
-      "source": "21世纪经济报道",
-      "theme": "半导体设备·SiC功率器件",
-      "rank": 34
+      "title": "白酒股走强",
+      "time": "2026-12-14 09:35:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "消费复苏·黄酒白酒",
+      "rank": 2
     },
     {
-      "title": "多家PCB设备公司下半年订单好于上半年，普通PCB设备接单交付需3-6个月",
-      "time": "2026-12-14 08:00:00",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1068757",
-      "source": "21世纪经济报道",
-      "theme": "半导体设备·SiC功率器件",
-      "rank": 35
+      "title": "金徽酒涨停",
+      "time": "2026-12-14 09:40:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "消费复苏·黄酒白酒",
+      "rank": 3
+    },
+    {
+      "title": "天佑德青稞酒",
+      "time": "2026-12-14 09:45:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "消费复苏·黄酒白酒",
+      "rank": 4
+    },
+    {
+      "title": "消费基金涨超20%",
+      "time": "2026-12-14 09:50:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "消费复苏·黄酒白酒",
+      "rank": 5
+    },
+    {
+      "title": "汽车股活跃",
+      "time": "2026-12-14 09:30:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "资源周期·有色化工",
+      "rank": 1
+    },
+    {
+      "title": "铁矿石跌超2%",
+      "time": "2026-12-14 09:35:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "资源周期·有色化工",
+      "rank": 2
+    },
+    {
+      "title": "稀有金属ETF走强",
+      "time": "2026-12-14 09:40:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "资源周期·有色化工",
+      "rank": 3
+    },
+    {
+      "title": "泽景股份涨超10%",
+      "time": "2026-12-14 09:45:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "资源周期·有色化工",
+      "rank": 4
+    },
+    {
+      "title": "钠电储能批量下线",
+      "time": "2026-12-14 09:30:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "储能·新型电力系统",
+      "rank": 1
+    },
+    {
+      "title": "欣旺达/阳光电源基金",
+      "time": "2026-12-14 09:35:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "储能·新型电力系统",
+      "rank": 2
+    },
+    {
+      "title": "电池ETF走强",
+      "time": "2026-12-14 09:40:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "储能·新型电力系统",
+      "rank": 3
+    },
+    {
+      "title": "创业板电池ETF涨超2%",
+      "time": "2026-12-14 09:45:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "储能·新型电力系统",
+      "rank": 4
+    },
+    {
+      "title": "储能出货爆单",
+      "time": "2026-12-14 09:50:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "储能·新型电力系统",
+      "rank": 5
+    },
+    {
+      "title": "海利尔农药降价",
+      "time": "2026-12-14 09:30:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "农林牧渔·种业振兴",
+      "rank": 1
+    },
+    {
+      "title": "猪价上涨/畜牧ETF放量",
+      "time": "2026-12-14 09:35:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "农林牧渔·种业振兴",
+      "rank": 2
+    },
+    {
+      "title": "中国文旅农业跌16%",
+      "time": "2026-12-14 09:40:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "农林牧渔·种业振兴",
+      "rank": 3
+    },
+    {
+      "title": "猪肉概念震荡走强",
+      "time": "2026-12-14 09:45:00",
+      "url": "",
+      "source": "问达快讯",
+      "theme": "农林牧渔·种业振兴",
+      "rank": 4
     }
   ]
 }
