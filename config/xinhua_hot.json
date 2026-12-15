@@ -1,20 +1,41 @@
 {
-  "updated_at": "2026-12-15 10:15",
+  "updated_at": "2026-12-15 11:10",
   "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
   "items": [
     {
-      "title": "主动ETF最新调仓揭秘 两大方向获集中增持",
-      "pub": "2026-12-15 08:56:12",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557560167441997824/1",
+      "title": "国家统计局：2026年1—11月份社会消费品零售总额增长1.0%",
+      "pub": "2026-12-15 10:18:37",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557579969090478080/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "【五大信披媒体精华摘要】12月15日",
-      "pub": "2026-12-15 08:04:09",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557546040685944832/1",
+      "title": "国家统计局：11月份规上工业原煤生产同比下降 电力生产由降转增",
+      "pub": "2026-12-15 10:12:53",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557577488310657024/1",
       "source": "新华财经",
       "rank": 2
+    },
+    {
+      "title": "【11月份我国工业机器人产量同比增长17.2%】国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，我国装备制造业和高技术制造业支撑明显，工业机器人产量同比增长17.2%，3D打印设备、锂离子电池产量同比分别增长75.3%、27.7%。",
+      "pub": "2026-12-15 10:09:05",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557578347644002304/1",
+      "source": "新华财经",
+      "rank": 3
+    },
+    {
+      "title": "【11月份全国规模以上工业增加值同比增长4.6%】国家统计局发布的数据显示，11月份，全国规模以上工业增加值同比增长4.6%，环比增长0.31%。",
+      "pub": "2026-12-15 10:03:14",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557576219290574848/1",
+      "source": "新华财经",
+      "rank": 4
+    },
+    {
+      "title": "【1—11月份社会消费品零售总额同比增长1.0%】国家统计局发布的数据显示，1—11月份，社会消费品零售总额460560亿元，同比增长1.0%。",
+      "pub": "2026-12-15 10:02:52",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557576476800163840/1",
+      "source": "新华财经",
+      "rank": 5
     }
   ]
 }
