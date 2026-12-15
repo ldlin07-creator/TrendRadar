@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-15 09:45:23",
-  "source": "WebSearch+WebFetch | 2026-12-15 09:45:23 新增 50 条行业/公司官网资讯(覆盖 8 大正式题材)",
+  "updated_at": "2026-12-15 12:22:57",
+  "source": "WebSearch+WebFetch | 2026-12-15 12:22:57 新增 28 条行业/公司官网资讯(覆盖 8 大正式题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -25453,6 +25453,286 @@
       "title": "工业富联股份有限公司 - AI服务器/云服务/工业互联网龙头、英伟达/华为昇腾AI服务器核心代工、涨停",
       "url": "https://www.ifpgroup.com",
       "time": ""
+    },
+    {
+      "theme": "人形机器人·空心杯·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会",
+      "site": "http://www.cgmia.org.cn",
+      "title": "中国通用机械工业协会 - 机器人产业分会/人形机器人/空心杯电机/减速器产业链协同创新平台",
+      "url": "http://www.cgmia.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·空心杯·减速器",
+      "company": "方正电机 002196",
+      "kind": "company",
+      "source": "方正电机官网",
+      "site": "http://www.fdm.com.cn",
+      "title": "方正电机 - 空心杯电机/无框力矩电机/人形机器人关节模组/投资者关系",
+      "url": "http://www.fdm.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·空心杯·减速器",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "http://www.moons.com.cn",
+      "title": "鸣志电器 - 空心杯电机/步进电机/伺服电机/人形机器人关节驱动核心供应商",
+      "url": "http://www.moons.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·空心杯·减速器",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "http://www.zd-motor.com",
+      "title": "中大力德 - 谐波减速器/行星滚柱丝杠/人形机器人关节组件/投资者关系",
+      "url": "http://www.zd-motor.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "固态电池·锂电池·钠电池",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电池工业协会",
+      "site": "http://www.chinabattery.org.cn",
+      "title": "中国电池工业协会 - 固态电池/钠离子电池/锂电池产业链标准制定/统计分析权威平台",
+      "url": "http://www.chinabattery.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "固态电池·锂电池·钠电池",
+      "company": "宁德时代 300750",
+      "kind": "company",
+      "source": "宁德时代官网",
+      "site": "https://www.catlb.com",
+      "title": "宁德时代 - 固态电池/麒麟电池/神行电池/储能电池/全球动力电池龙头 投资者关系",
+      "url": "https://www.catlb.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "固态电池·锂电池·钠电池",
+      "company": "亿纬锂能 300014",
+      "kind": "company",
+      "source": "亿纬锂能官网",
+      "site": "https://www.evebattery.com",
+      "title": "亿纬锂能 - 圆柱电池/方形电池/固态电池/钠离子电池/消费/动力/储能全场景布局",
+      "url": "https://www.evebattery.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "存储芯片·芯片·国企改革",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "中国半导体行业协会 - 存储芯片/集成电路设计制造封测/国产替代/产业链统计分析权威平台",
+      "url": "https://www.csia.net.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "存储芯片·芯片·国企改革",
+      "company": "长鑫存储 (未上市)",
+      "kind": "company",
+      "source": "长鑫存储官网",
+      "site": "https://www.cxmt.com",
+      "title": "长鑫存储 - 国产DRAM龙头/LPDDR5X量产/存储芯片国产替代核心力量",
+      "url": "https://www.cxmt.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "存储芯片·芯片·国企改革",
+      "company": "长江存储 (未上市)",
+      "kind": "company",
+      "source": "长江存储官网",
+      "site": "https://www.ymtc.com",
+      "title": "长江存储 - 国产NAND Flash龙头/Xtacking架构/232层量产/存储芯片自主可控核心",
+      "url": "https://www.ymtc.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "https://www.cec.org.cn",
+      "title": "中国电力企业联合会 - 电力改革/特高压/新型电力系统/寒潮用电保供/行业统计权威发布",
+      "url": "https://www.cec.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "中国西电 601179",
+      "kind": "company",
+      "source": "中国西电官网",
+      "site": "http://www.xdect.com.cn",
+      "title": "中国西电 - 特高压输变电装备/柔性直流/换流阀/电网核心设备龙头 投资者关系",
+      "url": "http://www.xdect.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "国电南瑞 600406",
+      "kind": "company",
+      "source": "国电南瑞官网",
+      "site": "https://www.naritech.cn",
+      "title": "国电南瑞 - 电网自动化/继电保护/特高压二次系统/数字化电网龙头 投资者关系",
+      "url": "https://www.naritech.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "机器人概念·智能机器·专用设备",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://www.szrobotics.cn",
+      "title": "深圳市机器人协会 - 工业机器人/服务机器人/特种机器人/智能制造装备/产业链协同创新平台",
+      "url": "https://www.szrobotics.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "机器人概念·智能机器·专用设备",
+      "company": "埃斯顿 002747",
+      "kind": "company",
+      "source": "埃斯顿官网",
+      "site": "https://www.estun.com",
+      "title": "埃斯顿 - 工业机器人/运动控制/人形机器人本体/控制系统/投资者关系",
+      "url": "https://www.estun.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "机器人概念·智能机器·专用设备",
+      "company": "埃夫特 688165",
+      "kind": "company",
+      "source": "埃夫特官网",
+      "site": "https://www.efort.com.cn",
+      "title": "埃夫特 - 工业机器人/焊接/搬运/打磨/人形机器人核心零部件/投资者关系",
+      "url": "https://www.efort.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "新能源车·储能·热管理",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能产业技术联盟",
+      "site": "https://www.cnesa.org",
+      "title": "中关村储能产业技术联盟 - 储能技术/热管理/新能源车电池系统/产业链标准制定权威平台",
+      "url": "https://www.cnesa.org",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "新能源车·储能·热管理",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工业协会",
+      "site": "https://www.caam.org.cn",
+      "title": "中国汽车工业协会 - 新能源车产销数据/热管理系统/储能装车/行业统计分析权威发布",
+      "url": "https://www.caam.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "新能源车·储能·热管理",
+      "company": "三花智控 002050",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.sanhua.com",
+      "title": "三花智控 - 热管理/流体控制/新能源车热泵/人形机器人灵巧手/投资者关系",
+      "url": "https://www.sanhua.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "新能源车·储能·热管理",
+      "company": "宁德时代 300750",
+      "kind": "company",
+      "source": "宁德时代官网",
+      "site": "https://www.catlb.com",
+      "title": "宁德时代 - 储能电池/麒麟电池/神行电池/热管理系统集成/全球动力电池龙头",
+      "url": "https://www.catlb.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷·昇腾生态",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市人工智能产业协会",
+      "site": "https://www.szaicx.cn",
+      "title": "深圳市人工智能产业协会 - AI算力/液冷散热/昇腾生态/大模型训练推理/产业链协同创新平台",
+      "url": "https://www.szaicx.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷·昇腾生态",
+      "company": "",
+      "kind": "industry",
+      "source": "昇腾社区",
+      "site": "https://www.hiascend.com",
+      "title": "昇腾社区 - 昇腾AI处理器/昇腾AI服务器/昇腾大模型/开发者生态/华为国产算力核心平台",
+      "url": "https://www.hiascend.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷·昇腾生态",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.ifpgroup.com",
+      "title": "工业富联 - AI服务器/液冷散热/昇腾AI服务器代工/英伟达GB200/投资者关系",
+      "url": "https://www.ifpgroup.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷·昇腾生态",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.innolight.com",
+      "title": "中际旭创 - 光模块/800G/1.6T/液冷光模块/AI算力互联核心龙头 投资者关系",
+      "url": "https://www.innolight.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷·昇腾生态",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.accelink.com",
+      "title": "光迅科技 - 光模块/光芯片/光器件/AI算力数据中心互联/液冷光模块布局 投资者关系",
+      "url": "https://www.accelink.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·免税·餐饮",
+      "company": "",
+      "kind": "industry",
+      "source": "中国免税品协会",
+      "site": "http://www.chinadfa.org",
+      "title": "中国免税品协会 - 免税行业/离岛免税/消费复苏/行业统计政策研究权威平台",
+      "url": "http://www.chinadfa.org",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·免税·餐饮",
+      "company": "中国中免 601888",
+      "kind": "company",
+      "source": "中国中免官网",
+      "site": "https://www.ctgdutyfree.com.cn",
+      "title": "中国中免 - 离岛免税/机场免税/市内免税/消费复苏核心龙头 投资者关系",
+      "url": "https://www.ctgdutyfree.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·免税·餐饮",
+      "company": "王府井 600859",
+      "kind": "company",
+      "source": "王府井官网",
+      "site": "https://www.wfj.com.cn",
+      "title": "王府井 - 免税经营/百货零售/消费复苏/迪拜免税合作/投资者关系",
+      "url": "https://www.wfj.com.cn",
+      "time": "2026-12-15"
     }
   ]
 }
