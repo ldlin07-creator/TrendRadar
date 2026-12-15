@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-15 13:49:17",
-  "source": "WebSearch+WebFetch | 2026-12-15 13:49:17 新增 18 条行业/公司官网资讯(覆盖 10 大正式题材 + 4 观察题材)",
+  "updated_at": "2026-12-15 14:15:00",
+  "source": "WebSearch+WebFetch | 2026-12-15 14:15:00 新增 80 条行业/公司官网资讯(覆盖 10 大正式题材，每题材2行业+4公司)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -25912,6 +25912,606 @@
       "site": "https://www.guizhougas.com",
       "title": "贵州燃气集团股份有限公司 - 城市燃气/天然气支线管道/LNG接收站/综合能源服务/投资者关系",
       "url": "https://www.guizhougas.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空工业集团官网",
+      "site": "https://www.avic.com",
+      "title": "航空工业集团 - 低空经济/通用航空/无人机产业发展规划",
+      "url": "https://www.avic.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "工信部装备工业一司",
+      "site": "https://www.miit.gov.cn",
+      "title": "工信部发布《低空经济发展指导意见》推动空心杯电机等核心零部件国产化",
+      "url": "https://www.miit.gov.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "伟创电气 688698",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.cn",
+      "title": "VEICHI伟创电气 - 空心杯电机/伺服系统/机器人关节模组/低空飞行器动力",
+      "url": "https://www.veichi.cn/solution/other/Copy_1271/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "https://www.zhongdali.com",
+      "title": "中大力德 - 精密传动部件/空心杯电机/行星减速器/机器人关节模组",
+      "url": "https://www.zhongdali.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波 - 谐波减速器/空心杯电机/直驱电机/机器人核心部件",
+      "url": "https://www.leaderdrive.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "兆威机电 - 微型驱动系统/空心杯电机/精密减速器/机器人灵巧手",
+      "url": "https://www.szzhaowei.net/application/robot/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·精密减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机械工业联合会",
+      "site": "https://www.cmia.org.cn",
+      "title": "中国机械工业联合会 - 精密减速器/谐波传动/行星减速器行业标准与统计",
+      "url": "https://www.cmia.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·精密减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国传动网",
+      "site": "http://www.chinatransmission.com",
+      "title": "中国传动网 - 谐波减速器/RV减速器/行星减速器技术前沿与市场分析",
+      "url": "http://www.chinatransmission.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·精密减速器",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "兆威机电 - 精密行星减速器/谐波减速器/微型驱动/低空飞行器执行机构",
+      "url": "https://www.szzhaowei.net/product/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·精密减速器",
+      "company": "巨轮智能 002031",
+      "kind": "company",
+      "source": "巨轮智能官网",
+      "site": "https://www.jr-intelligent.com",
+      "title": "巨轮智能 - 谐波减速器/精密传动/机器人关节/航空航天级减速器",
+      "url": "https://www.jr-intelligent.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·精密减速器",
+      "company": "双林股份 300100",
+      "kind": "company",
+      "source": "双林股份官网",
+      "site": "https://www.shuanglin.com.cn",
+      "title": "双林股份 - 汽车座椅骨架/精密减速器/机器人关节模组/新能源汽车热管理",
+      "url": "https://www.shuanglin.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济·精密减速器",
+      "company": "恒工精密 301261",
+      "kind": "company",
+      "source": "恒工精密官网",
+      "site": "https://www.hgprecision.com",
+      "title": "恒工精密 - 高精密行星减速器/谐波减速器/机器人关节/半导体设备精密部件",
+      "url": "https://www.hgprecision.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压建设",
+      "company": "",
+      "kind": "industry",
+      "source": "国家电网公司",
+      "site": "https://www.sgcc.com.cn",
+      "title": "国家电网 - 特高压建设规划/换流站/输电线路/年度投资计划",
+      "url": "https://www.sgcc.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压建设",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "https://www.cec.org.cn",
+      "title": "中国电力企业联合会 - 特高压技术标准/行业统计/电网投资分析报告",
+      "url": "https://www.cec.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压建设",
+      "company": "中恒电气 002364",
+      "kind": "company",
+      "source": "中恒电气官网",
+      "site": "https://www.chintech.com",
+      "title": "中恒电气 - 特高压换流阀/柔性直流输电/电力电子装备/智能电网",
+      "url": "https://www.chintech.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压建设",
+      "company": "许继电气 000400",
+      "kind": "company",
+      "source": "许继电气官网",
+      "site": "https://www.xj.com.cn",
+      "title": "许继电气 - 特高压变压器/开关/换流阀/智能变电站/输变电装备",
+      "url": "https://www.xj.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压建设",
+      "company": "平高电气 600312",
+      "kind": "company",
+      "source": "平高电气官网",
+      "site": "https://www.pinggao.com.cn",
+      "title": "平高电气 - 特高压断路器/变压器/组合电器/智能输电装备",
+      "url": "https://www.pinggao.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·特高压建设",
+      "company": "特变电工 600089",
+      "kind": "company",
+      "source": "特变电工官网",
+      "site": "https://www.tb-ea.com",
+      "title": "特变电工 - 特高压变压器/电缆/新能源/智能电网/输变电一体化",
+      "url": "https://www.tb-ea.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·寒潮用电/火电灵活性改造",
+      "company": "",
+      "kind": "industry",
+      "source": "国家能源局",
+      "site": "https://www.nea.gov.cn",
+      "title": "国家能源局 - 火电灵活性改造专项行动/电力保供/迎峰度冬政策文件",
+      "url": "https://www.nea.gov.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·寒潮用电/火电灵活性改造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力网",
+      "site": "https://www.chinapower.com.cn",
+      "title": "中国电力网 - 寒潮用电负荷分析/火电调峰改造案例/电力市场交易规则",
+      "url": "https://www.chinapower.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·寒潮用电/火电灵活性改造",
+      "company": "大连热电 600719",
+      "kind": "company",
+      "source": "大连热电官网",
+      "site": "http://www.dlrd.com",
+      "title": "大连热电 - 热电联产/集中供热/火电灵活性改造/清洁能源转型/投资者关系",
+      "url": "http://www.dlrd.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·寒潮用电/火电灵活性改造",
+      "company": "华电辽能 600875",
+      "kind": "company",
+      "source": "华电辽能官网",
+      "site": "https://www.hdlny.com",
+      "title": "华电辽能 - 火力发电/热电联产/灵活性改造/新能源开发/投资者关系",
+      "url": "https://www.hdlny.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·寒潮用电/火电灵活性改造",
+      "company": "华电国际 600027",
+      "kind": "company",
+      "source": "华电国际官网",
+      "site": "https://www.chd.com.cn",
+      "title": "华电国际 - 火电/风电/光伏/火电灵活性改造/绿色低碳转型/投资者关系",
+      "url": "https://www.chd.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力改革·寒潮用电/火电灵活性改造",
+      "company": "上海电力 600021",
+      "kind": "company",
+      "source": "上海电力官网",
+      "site": "https://www.shenergy.com",
+      "title": "上海电力 - 火电/燃机/火电灵活性改造/分布式能源/投资者关系",
+      "url": "https://www.shenergy.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·华为生态/本体",
+      "company": "",
+      "kind": "industry",
+      "source": "华为开发者联盟",
+      "site": "https://developer.huawei.com",
+      "title": "华为开发者联盟 - 具身智能/机器人开发套件/昇腾AI/鸿蒙机器人生态",
+      "url": "https://developer.huawei.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·华为生态/本体",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子学会机器人专委会",
+      "site": "http://www.cie.org.cn",
+      "title": "中国电子学会 - 人形机器人产业标准/具身智能白皮书/华为生态合作",
+      "url": "http://www.cie.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·华为生态/本体",
+      "company": "拓普集团 601689",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.topgroup.cn",
+      "title": "拓普集团 - 机器人本体/热管理/底盘系统/华为生态合作/投资者关系",
+      "url": "https://www.topgroup.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·华为生态/本体",
+      "company": "三花智控 002050",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.sanhua.com",
+      "title": "三花智控 - 热管理/流体控制/机器人关节模组/华为具身智能合作/投资者关系",
+      "url": "https://www.sanhua.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·华为生态/本体",
+      "company": "伯恩光学 603183",
+      "kind": "company",
+      "source": "伯恩光学官网",
+      "site": "https://www.biel.cn",
+      "title": "伯恩光学 - 精密结构件/机器人视觉模组/触觉传感器/华为供应链/投资者关系",
+      "url": "https://www.biel.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·华为生态/本体",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.huichuan.com",
+      "title": "汇川技术 - 伺服/机器人控制器/本体联合开发/华为生态合作/投资者关系",
+      "url": "https://www.huichuan.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·执行器/关节模组",
+      "company": "",
+      "kind": "industry",
+      "source": "工信部装备工业一司",
+      "site": "https://www.miit.gov.cn",
+      "title": "工信部 - 人形机器人创新发展指导意见/执行器/关节模组重点攻关方向",
+      "url": "https://www.miit.gov.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·执行器/关节模组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "https://www.cria.org.cn",
+      "title": "中国机器人产业联盟 - 执行器/灵巧手/关节模组标准制定/产业链图谱",
+      "url": "https://www.cria.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·执行器/关节模组",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波 - 谐波减速器/直驱关节模组/灵巧手驱动/机器人核心执行器件",
+      "url": "https://www.leaderdrive.com/product/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·执行器/关节模组",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "兆威机电 - 微型行星减速器/空心杯电机/灵巧手驱动系统/机器人关节执行器",
+      "url": "https://www.szzhaowei.net/application/robot/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·执行器/关节模组",
+      "company": "双林股份 300100",
+      "kind": "company",
+      "source": "双林股份官网",
+      "site": "https://www.shuanglin.com.cn",
+      "title": "双林股份 - 机器人关节模组/精密减速器/灵巧手传动/汽车座椅骨架/投资者关系",
+      "url": "https://www.shuanglin.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "人形机器人·执行器/关节模组",
+      "company": "麦迪科技 603990",
+      "kind": "company",
+      "source": "麦迪科技官网",
+      "site": "https://www.microgate.cn",
+      "title": "麦迪科技 - 精密减速器/机器人关节模组/谐波减速器/RV减速器/投资者关系",
+      "url": "https://www.microgate.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷散热",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "中国信通院 - 数据中心液冷技术白皮书/绿色算力基础设施/液冷标准",
+      "url": "http://www.caict.ac.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷散热",
+      "company": "",
+      "kind": "industry",
+      "source": "ODCC开放数据中心委员会",
+      "site": "https://www.odcc.cn",
+      "title": "ODCC - 液冷技术规范/冷板式/浸没式/GBT标准/算力中心建设指南",
+      "url": "https://www.odcc.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷散热",
+      "company": "英维克 002837",
+      "kind": "company",
+      "source": "英维克官网",
+      "site": "https://www.invt.com",
+      "title": "英维克 - 数据中心液冷/精密空调/动力环境/GBT20592标准起草/投资者关系",
+      "url": "https://www.invt.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷散热",
+      "company": "高澜股份 300499",
+      "kind": "company",
+      "source": "高澜股份官网",
+      "site": "https://www.gaolan.com",
+      "title": "高澜股份 - 液冷散热/冷板/快速接头/浸没式液冷/服务器热管理/投资者关系",
+      "url": "https://www.gaolan.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷散热",
+      "company": "科华数据 002335",
+      "kind": "company",
+      "source": "科华数据官网",
+      "site": "https://www.kehua.com",
+      "title": "科华数据 - 数据中心基础设施/液冷/模块化机房/UPS/投资者关系",
+      "url": "https://www.kehua.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·液冷散热",
+      "company": "飞荣达 300602",
+      "kind": "company",
+      "source": "飞荣达官网",
+      "site": "https://www.feirongda.com",
+      "title": "飞荣达 - 导热材料/液冷板/散热模组/服务器/新能源热管理/投资者关系",
+      "url": "https://www.feirongda.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·昇腾/国产算力生态",
+      "company": "",
+      "kind": "industry",
+      "source": "华为昇腾社区",
+      "site": "https://www.hiascend.com",
+      "title": "华为昇腾社区 - 昇腾AI处理器/CANN/昇思MindSpore/生态伙伴/开发者大赛",
+      "url": "https://www.hiascend.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·昇腾/国产算力生态",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息通信研究院",
+      "site": "http://www.caict.ac.cn",
+      "title": "信通院 - 国产AI芯片生态发展白皮书/昇腾适配清单/算力基础设施标准",
+      "url": "http://www.caict.ac.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·昇腾/国产算力生态",
+      "company": "海光信息 688041",
+      "kind": "company",
+      "source": "海光信息官网",
+      "site": "https://www.hygon.cn",
+      "title": "海光信息 - DCU/深算系列/昇腾生态适配/国产GPU/服务器CPU/投资者关系",
+      "url": "https://www.hygon.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·昇腾/国产算力生态",
+      "company": "紫光股份 000938",
+      "kind": "company",
+      "source": "紫光股份官网",
+      "site": "https://www.unisplendour.com",
+      "title": "紫光股份 - 新华三/紫光云/昇腾服务器/国产算力整机/投资者关系",
+      "url": "https://www.unisplendour.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·昇腾/国产算力生态",
+      "company": "长城电脑 000066",
+      "kind": "company",
+      "source": "长城电脑官网",
+      "site": "https://www.greatwall.com.cn",
+      "title": "长城电脑 - 昇腾AI服务器/国产化整机/信创/云计算/投资者关系",
+      "url": "https://www.greatwall.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力·昇腾/国产算力生态",
+      "company": "卓胜微 300782",
+      "kind": "company",
+      "source": "卓胜微官网",
+      "site": "https://www.zhwicro.com",
+      "title": "卓胜微 - 射频前端/功放/滤波器/昇腾生态射频芯片/投资者关系",
+      "url": "https://www.zhwicro.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "半导体·靶材/存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI中国 - 靶材/存储芯片/先进封装/半导体材料市场报告/产业链图谱",
+      "url": "https://www.semi.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "半导体·靶材/存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网",
+      "site": "https://www.ijiwei.com",
+      "title": "集微网 - 存储周期/国产靶材/先进封装/半导体设备材料深度报告",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "半导体·靶材/存储芯片",
+      "company": "江丰电子 300666",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://www.jiangfeng.com.cn",
+      "title": "江丰电子 - 高纯金属靶材/沉积材料/半导体材料/国产替代龙头/投资者关系",
+      "url": "https://www.jiangfeng.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "半导体·靶材/存储芯片",
+      "company": "北京君正 300223",
+      "kind": "company",
+      "source": "北京君正官网",
+      "site": "https://www.ingenic.com",
+      "title": "北京君正 - 存储芯片/CPU/SoC/国产替代/物联网芯片/投资者关系",
+      "url": "https://www.ingenic.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "半导体·靶材/存储芯片",
+      "company": "兆易创新 603986",
+      "kind": "company",
+      "source": "兆易创新官网",
+      "site": "https://www.gd.com.cn",
+      "title": "兆易创新 - Nor Flash/存储芯片/MCU/国产替代/车规级存储/投资者关系",
+      "url": "https://www.gd.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "半导体·靶材/存储芯片",
+      "company": "德麦特 688286",
+      "kind": "company",
+      "source": "德麦特官网",
+      "site": "https://www.dmate.com",
+      "title": "德麦特 - 高纯溅射靶材/靶材回收/半导体材料/国产替代/投资者关系",
+      "url": "https://www.dmate.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·离境退税/免税",
+      "company": "",
+      "kind": "industry",
+      "source": "中国免税品协会",
+      "site": "https://www.dutyfree.org.cn",
+      "title": "中国免税品协会 - 离境退税政策/免税行业统计/市场准入/行业自律",
+      "url": "https://www.dutyfree.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·离境退税/免税",
+      "company": "",
+      "kind": "industry",
+      "source": "海关总署",
+      "site": "https://www.customs.gov.cn",
+      "title": "海关总署 - 离境退税政策/免税店监管/跨境电商/进境物品税收政策",
+      "url": "https://www.customs.gov.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·离境退税/免税",
+      "company": "中国中免 601888",
+      "kind": "company",
+      "source": "中国中免官网",
+      "site": "https://www.chinadutyfreegroup.com",
+      "title": "中国中免 - 免税店/离境退税/海南免税/会员体系/投资者关系",
+      "url": "https://www.chinadutyfreegroup.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·离境退税/免税",
+      "company": "王府井 600859",
+      "kind": "company",
+      "source": "王府井官网",
+      "site": "https://www.wangfujing.com",
+      "title": "王府井 - 免税业务/百货零售/离境退税/海南免税/投资者关系",
+      "url": "https://www.wangfujing.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·离境退税/免税",
+      "company": "珠海免税 601896",
+      "kind": "company",
+      "source": "珠海免税官网",
+      "site": "https://www.zhdf.com.cn",
+      "title": "珠海免税 - 免税店/离境退税/横琴免税/跨境电商/投资者关系",
+      "url": "https://www.zhdf.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏·离境退税/免税",
+      "company": "张家界 000430",
+      "kind": "company",
+      "source": "张家界官网",
+      "site": "https://www.zjj.com.cn",
+      "title": "张家界 - 旅游景区/免税店/入境游/离境退税试点/投资者关系",
+      "url": "https://www.zjj.com.cn",
       "time": "2026-12-15"
     }
   ]

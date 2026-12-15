@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 13:10:00",
-  "source": "通达信涨停MCP(tdx_screener) | 桥接写入",
+  "updated_at": "2026-12-15 14:10:00",
+  "source": "通达信涨停MCP(tdx_screener) | 桥接写入 | 本轮时窗 13:45-14:10 复用既有30条涨停",
   "items": [
     {"title": "巨轮智能 涨停（人形机器人·专用设备·减速器·机器人概念）", "pub": "2026-12-15", "url": "https://guba.eastmoney.com/list,002031.html", "source": "通达信涨停", "rank": 1},
     {"title": "万向钱潮 涨停（人形机器人·储能·机器人概念）", "pub": "2026-12-15", "url": "https://guba.eastmoney.com/list,000559.html", "source": "通达信涨停", "rank": 2},
