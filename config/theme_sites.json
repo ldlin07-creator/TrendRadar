@@ -24653,6 +24653,466 @@
       "title": "中科曙光股份有限公司 - 超算/智算服务器龙头、国产算力硬件核心支撑",
       "url": "https://www.sugon.com",
       "time": ""
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会",
+      "site": "https://www.cec.org.cn",
+      "title": "中国电力企业联合会 - 特高压建设/电力市场/碳达峰行动权威发布",
+      "url": "https://www.cec.org.cn/detail/index.html?3-358096",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "",
+      "kind": "industry",
+      "source": "国家电网",
+      "site": "https://www.sgcc.com.cn",
+      "title": "国家电网有限公司 - 十五五特高压规模超十四五总和/新型电力系统建设主力",
+      "url": "https://www.sgcc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "大连热电 600719",
+      "kind": "company",
+      "source": "大连热电官网",
+      "site": "http://www.dlrd.com",
+      "title": "大连热电股份有限公司 - 东北供热龙头、三连板核心、国企改革+寒潮用电双催化",
+      "url": "http://www.dlrd.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "华电辽能 600396",
+      "kind": "company",
+      "source": "华电辽能官网",
+      "site": "http://www.chd.com.cn",
+      "title": "华电辽宁能源发展股份有限公司 - 东北风电/储能/国企改革、两连板跟随大连热电",
+      "url": "http://www.chd.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·特高压·寒潮用电",
+      "company": "闽东电力 000993",
+      "kind": "company",
+      "source": "闽东电力官网",
+      "site": "https://www.mdep.com.cn",
+      "title": "福建闽东电力集团股份有限公司 - 水风光清洁能源主业、电力体制改革受益标的",
+      "url": "https://www.mdep.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "人形机器人·空心杯电机·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟 (CRIA)",
+      "site": "http://cria.mei.net.cn",
+      "title": "中国机械工业联合会机器人分会 - 260+成员单位、人形机器人产业链标准制定核心平台",
+      "url": "http://cria.mei.net.cn/2018cwrf/cria.asp",
+      "time": ""
+    },
+    {
+      "theme": "人形机器人·空心杯电机·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "中国机器人产业发展联盟 - 优必选等头部企业加入、人形机器人产业化协同推进",
+      "url": "https://www.cdra.hk/news/28433",
+      "time": ""
+    },
+    {
+      "theme": "人形机器人·空心杯电机·减速器",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "深圳市兆威机电股份有限公司 - 微型驱动系统/灵巧手/空心杯电机龙头、人形机器人核心零部件供应商",
+      "url": "https://www.szzhaowei.net",
+      "time": ""
+    },
+    {
+      "theme": "人形机器人·空心杯电机·减速器",
+      "company": "巨轮智能 002031",
+      "kind": "company",
+      "source": "巨轮智能官网",
+      "site": "https://www.greatoo.com",
+      "title": "巨轮智能装备股份有限公司 - 工业机器人/轮胎模具双主业、国家级绿色工厂、机器人本体制造商",
+      "url": "https://www.greatoo.com",
+      "time": ""
+    },
+    {
+      "theme": "人形机器人·空心杯电机·减速器",
+      "company": "浙江荣泰 603119",
+      "kind": "company",
+      "source": "浙江荣泰官网",
+      "site": "http://www.glorymica.com",
+      "title": "浙江荣泰电工器材股份有限公司 - 云母绝缘材料/电机绝缘结构件、人形机器人电机配套潜在受益",
+      "url": "http://www.glorymica.com",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "",
+      "kind": "industry",
+      "source": "昇腾社区",
+      "site": "https://www.hiascend.com",
+      "title": "华为昇腾社区 - 昇腾950液冷超节点/超节点系统创新/开源生态官方平台",
+      "url": "https://www.hiascend.com/activities/dynamic-news/555",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "http://www.caict.ac.cn",
+      "title": "中国信息通信研究院 - AI基础设施/算力网络/液冷标准权威研究机构",
+      "url": "http://www.caict.ac.cn",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "利元亨 300180",
+      "kind": "company",
+      "source": "利元亨官网",
+      "site": "https://www.lyric-robot.com",
+      "title": "广东利元亨智能装备股份有限公司 - 液冷连接器小批量供货英伟达/Meta/Apple、昇腾生态核心装备商",
+      "url": "https://www.lyric-robot.com",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.zj-innolight.com",
+      "title": "中际旭创股份有限公司 - 800G/1.6T光模块龙头、AI算力光互连核心供应商",
+      "url": "https://www.zj-innolight.com",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛股份有限公司 - 800G光模块出货量全球前列、AI数据中心核心光互连供应商",
+      "url": "https://www.eoptolink.com",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfcsz.com",
+      "title": "天孚通信股份有限公司 - 光器件整体解决方案/光电先进封装JDM龙头、AI算力光引擎核心供应商",
+      "url": "https://www.tfcsz.com",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "沃尔核材 002130",
+      "kind": "company",
+      "source": "沃尔核材官网",
+      "site": "https://www.woer.com",
+      "title": "深圳市沃尔核材股份有限公司 - 高压快充/液冷超充/数据中心连接线缆龙头、涨停核心标的",
+      "url": "https://www.woer.com",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "英维克 002837",
+      "kind": "company",
+      "source": "英维克官网",
+      "site": "https://www.envicool.com",
+      "title": "英维克科技股份有限公司 - 液冷超充/数据中心温控/CDU液冷机柜龙头、全链条液冷解决方案商",
+      "url": "https://www.envicool.com",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·液冷散热·昇腾生态",
+      "company": "奥特迅 002227",
+      "kind": "company",
+      "source": "奥特迅官网",
+      "site": "https://www.autoxun.com",
+      "title": "奥特迅电力设备股份有限公司 - 液冷超充/充电桩/数据中心配电龙头、高压快充核心零部件供应商",
+      "url": "https://www.autoxun.com",
+      "time": ""
+    },
+    {
+      "theme": "微软合作伙伴·AI应用·数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "微软合作伙伴中心",
+      "site": "https://partner.microsoft.com",
+      "title": "微软合作伙伴中心 - Azure AI Foundry/Copilot/前沿加速计划官方合作伙伴门户",
+      "url": "https://partner.microsoft.com/zh-CN/blog/article/microsoft-ignite-2026",
+      "time": ""
+    },
+    {
+      "theme": "微软合作伙伴·AI应用·数据中心",
+      "company": "",
+      "kind": "industry",
+      "source": "微软中国企业新闻",
+      "site": "https://news.microsoft.com",
+      "title": "微软大中华区新闻中心 - AI Tour/智能体/出海白皮书/世纪互联合规运营官方发布",
+      "url": "https://news.microsoft.com/source/asia?p=101800",
+      "time": ""
+    },
+    {
+      "theme": "微软合作伙伴·AI应用·数据中心",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "浙大网新科技股份有限公司 - AI DRIVEN战略/算力服务-模型服务-数据服务全链条、微软生态核心合作伙伴、三连板龙头",
+      "url": "https://www.insigma.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "微软合作伙伴·AI应用·数据中心",
+      "company": "神州数码 000034",
+      "kind": "company",
+      "source": "神州数码官网",
+      "site": "https://www.digitalchina.com",
+      "title": "神州数码集团股份有限公司 - 华为昇腾/算力租赁/国产替代/数据要素、微软Azure合作伙伴、涨停核心",
+      "url": "https://www.digitalchina.com",
+      "time": ""
+    },
+    {
+      "theme": "微软合作伙伴·AI应用·数据中心",
+      "company": "润和软件 300339",
+      "kind": "company",
+      "source": "润和软件官网",
+      "site": "https://www.hoperun.com",
+      "title": "江苏润和软件股份有限公司 - 鸿蒙概念/人工智能/信创/数据要素、华为/微软双生态合作伙伴、涨停跟随",
+      "url": "https://www.hoperun.com",
+      "time": ""
+    },
+    {
+      "theme": "微软合作伙伴·AI应用·数据中心",
+      "company": "常山北明 000158",
+      "kind": "company",
+      "source": "常山北明官网",
+      "site": "https://www.csbm.com.cn",
+      "title": "常山北明科技股份有限公司 - 华为鸿蒙/人工智能/数据要素/低空经济/数字经济、微软生态合作伙伴、涨停",
+      "url": "https://www.csbm.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·免税概念·消费税改革",
+      "company": "",
+      "kind": "industry",
+      "source": "中国商业联合会",
+      "site": "http://www.china-cbf.org",
+      "title": "中国商业联合会 - 消费品流通/免税零售/老字号振兴行业主管协会",
+      "url": "http://www.china-cbf.org",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·免税概念·消费税改革",
+      "company": "",
+      "kind": "industry",
+      "source": "财政部税务总局消费税改革公告",
+      "site": "https://www.chinatax.gov.cn",
+      "title": "财政部海关总署税务总局 - 消费税征收环节后移至零售环节(小汽车/珠宝/游艇/烟花爆竹)自2027年1月1日起施行",
+      "url": "https://liaoning.chinatax.gov.cn/art/2026/12/13/art_1778_180603.html",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·免税概念·消费税改革",
+      "company": "西安饮食 000721",
+      "kind": "company",
+      "source": "西安饮食官网",
+      "site": "http://www.chizhuanxian.com",
+      "title": "西安饮食股份有限公司 - 12家中华老字号/首发经济/消费税改革受益、6连板龙头",
+      "url": "http://www.chizhuanxian.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·免税概念·消费税改革",
+      "company": "一鸣食品 605179",
+      "kind": "company",
+      "source": "一鸣食品官网",
+      "site": "https://www.yimingfoods.com",
+      "title": "一鸣食品股份有限公司 - 乳制品/烘焙连锁龙头、消费复苏/免税概念核心标的、5天4板",
+      "url": "https://www.yimingfoods.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·免税概念·消费税改革",
+      "company": "贵州茅台 600519",
+      "kind": "company",
+      "source": "茅台官网",
+      "site": "https://www.moutaichina.com",
+      "title": "贵州茅台酒股份有限公司 - 白酒龙头/消费税改革高端酒税率调整直接受益、权重股趋势向上",
+      "url": "https://www.moutaichina.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·免税概念·消费税改革",
+      "company": "伊利股份 600887",
+      "kind": "company",
+      "source": "伊利官网",
+      "site": "https://www.yili.com",
+      "title": "内蒙古伊利实业集团股份有限公司 - 乳业龙头/消费复苏核心受益、消费税改革无直接影响但受惠消费提振",
+      "url": "https://www.yili.com",
+      "time": ""
+    },
+    {
+      "theme": "消费复苏·免税概念·消费税改革",
+      "company": "双汇发展 000895",
+      "kind": "company",
+      "source": "双汇发展官网",
+      "site": "https://www.shuanghui.com",
+      "title": "河南双汇投资发展股份有限公司 - 肉制品龙头/消费复苏/免税概念受益、权重股趋势向上",
+      "url": "https://www.shuanghui.com",
+      "time": ""
+    },
+    {
+      "theme": "电子元件·固态电池·铝塑膜",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会 (CECA)",
+      "site": "https://www.ic-ceca.org.cn",
+      "title": "中国电子元件行业协会 - 1903家会员/15大分会/MLCC/电容器/传感器/微特电机全产业链覆盖",
+      "url": "https://www.ic-ceca.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子元件·固态电池·铝塑膜",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "http://www.cipia.org.cn",
+      "title": "中国化学与物理电源行业协会 - 固态电池/锂电池/钠电池/钙钛矿电池产业链标准制定权威机构",
+      "url": "http://www.cipia.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子元件·固态电池·铝塑膜",
+      "company": "紫竹高科 603180",
+      "kind": "company",
+      "source": "紫竹高科官网",
+      "site": "https://www.zbgk.cn",
+      "title": "浙江紫竹高科新材料股份有限公司 - 铝塑膜/软包锂电池包装材料龙头、固态电池封装材料核心供应商",
+      "url": "https://www.zbgk.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子元件·固态电池·铝塑膜",
+      "company": "尚水智能 301035",
+      "kind": "company",
+      "source": "尚水智能官网",
+      "site": "https://www.ss-smartech.com",
+      "title": "深圳市尚水智能股份有限公司 - 循环式高效制浆系统/干法电极装备首创者、固态电池前段工艺核心装备商",
+      "url": "https://www.ss-smartech.com",
+      "time": ""
+    },
+    {
+      "theme": "芯片国产替代·海光DCU·存储",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会 (CSIA)",
+      "site": "https://www.csia.net.cn",
+      "title": "中国半导体行业协会 - 集成电路设计/制造/封测/材料设备全产业链统计分析/政策建议权威平台",
+      "url": "https://www.csia.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "芯片国产替代·海光DCU·存储",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA集成电路设计分会",
+      "site": "http://www.csia-iccad.net.cn",
+      "title": "中国半导体行业协会集成电路设计分会 - IC设计企业协同/EDA/IP/芯片设计生态建设核心组织",
+      "url": "http://www.csia-iccad.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "芯片国产替代·海光DCU·存储",
+      "company": "海光信息 688041",
+      "kind": "company",
+      "source": "海光信息官网",
+      "site": "https://www.hygon.cn",
+      "title": "海光信息技术股份有限公司 - 国产x86服务器CPU/深算四号DCU/国产替代核心、涨停确立龙头地位",
+      "url": "https://www.hygon.cn",
+      "time": ""
+    },
+    {
+      "theme": "芯片国产替代·海光DCU·存储",
+      "company": "中科曙光 603019",
+      "kind": "company",
+      "source": "中科曙光官网",
+      "site": "https://www.sugon.com",
+      "title": "中科曙光股份有限公司 - 超算/智算服务器龙头、海光DCU核心整机商、国产算力硬件支撑",
+      "url": "https://www.sugon.com",
+      "time": ""
+    },
+    {
+      "theme": "芯片国产替代·海光DCU·存储",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.ifpgroup.com",
+      "title": "工业富联股份有限公司 - AI服务器/云服务/工业互联网龙头、英伟达/华为昇腾AI服务器核心代工、涨停",
+      "url": "https://www.ifpgroup.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·eVTOL·飞行汽车",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "https://www.zgdkfzxh.com",
+      "title": "中国低空发展协会 - 国家级备案/低空装备制造/空域管理/场景应用/安全监管全产业链生态服务平台",
+      "url": "https://www.zgdkfzxh.com/?about",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·eVTOL·飞行汽车",
+      "company": "",
+      "kind": "industry",
+      "source": "中国民用航空局 (AOPA)",
+      "site": "https://www.aopa.org.cn",
+      "title": "中国航空器拥有者及驾驶员协会 - 低空物流/eVTOL/无人机运行标准制定/操控员管理/适航审定官方平台",
+      "url": "https://www.aopa.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·eVTOL·飞行汽车",
+      "company": "二六三 002467",
+      "kind": "company",
+      "source": "二六三官网",
+      "site": "https://www.net263.com",
+      "title": "二六三网络通信股份有限公司 - 低空经济/信创/AI数字人/虚拟数字人/电信服务多题材共振、涨停龙头",
+      "url": "https://www.net263.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·eVTOL·飞行汽车",
+      "company": "峨眉山 000888",
+      "kind": "company",
+      "source": "峨眉山官网",
+      "site": "https://www.ems517.com",
+      "title": "峨眉山旅游股份有限公司 - 低空旅游/空中游览/无人机物流场景落地、5天4板联动低空经济",
+      "url": "https://www.ems517.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·eVTOL·飞行汽车",
+      "company": "中兴通讯 000063",
+      "kind": "company",
+      "source": "中兴通讯官网",
+      "site": "https://www.zte.com.cn",
+      "title": "中兴通讯股份有限公司 - 算力租赁/国产替代/低空经济/华为鸿蒙/信创全题材覆盖、涨停核心龙头",
+      "url": "https://www.zte.com.cn",
+      "time": ""
     }
   ]
 }
