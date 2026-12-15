@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-15 12:22:57",
-  "source": "WebSearch+WebFetch | 2026-12-15 12:22:57 新增 28 条行业/公司官网资讯(覆盖 8 大正式题材)",
+  "updated_at": "2026-12-15 13:49:17",
+  "source": "WebSearch+WebFetch | 2026-12-15 13:49:17 新增 18 条行业/公司官网资讯(覆盖 10 大正式题材 + 4 观察题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -25732,6 +25732,186 @@
       "site": "https://www.wfj.com.cn",
       "title": "王府井 - 免税经营/百货零售/消费复苏/迪拜免税合作/投资者关系",
       "url": "https://www.wfj.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "http://www.cada.org.cn",
+      "title": "中国低空发展协会 - 低空经济/eVTOL/飞行汽车/行业标准制定/产业联盟权威平台",
+      "url": "http://www.cada.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力设备",
+      "company": "",
+      "kind": "industry",
+      "source": "北极星电力网",
+      "site": "https://www.bjx.com.cn",
+      "title": "北极星电力网 - 特高压/电网数字化/电力设备/新能源并网/行业资讯招标权威平台",
+      "url": "https://www.bjx.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "http://www.cari.org.cn",
+      "title": "中国机器人产业发展联盟 - 人形机器人/本体/灵巧手/执行器/产业链协同创新国家队平台",
+      "url": "http://www.cari.org.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "新能源车储能热管理",
+      "company": "",
+      "kind": "industry",
+      "source": "冷泉能控官网",
+      "site": "https://www.lengquanenergy.com",
+      "title": "冷泉能控 - 储能热管理/液冷散热/新能源车电池热管理/工业余热利用/核心技术方案商",
+      "url": "https://www.lengquanenergy.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "AI算力",
+      "company": "",
+      "kind": "industry",
+      "source": "微软合作伙伴中心",
+      "site": "https://partner.microsoft.com",
+      "title": "微软合作伙伴中心 - AI算力/云计算/Azure OpenAI/昇腾生态合作/全球生态伙伴权威平台",
+      "url": "https://partner.microsoft.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "消费复苏免税餐饮",
+      "company": "",
+      "kind": "industry",
+      "source": "TFWA免税协会",
+      "site": "https://www.tfwa.com",
+      "title": "TFWA世界免税协会 - 免税行业/离岛免税/消费复苏/全球免税展会/行业标准制定权威机构",
+      "url": "https://www.tfwa.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "港口航运",
+      "company": "铁流股份 300393",
+      "kind": "company",
+      "source": "铁流股份官网",
+      "site": "http://www.tieliu.com.cn",
+      "title": "铁流股份 - 智慧物流/港口航运/多式联运/供应链数字化/投资者关系",
+      "url": "http://www.tieliu.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力设备",
+      "company": "伟创电气 688698",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.cn",
+      "title": "VEICHI伟创电气官网-变频器、伺服系统、运动控制器专业制造商-官网",
+      "url": "https://www.veichi.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "具身智能",
+      "company": "伟创电气 688698",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.cn",
+      "title": "伟创电气 - 机器人核心零部件/伺服一体轮/旋转关节模组/伺服一体机/具身智能执行端方案",
+      "url": "https://www.veichi.cn/solution/other/Copy_1271/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "具身智能",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "深圳市兆威机电股份有限公司-微型驱动系统制造商",
+      "url": "https://www.szzhaowei.net",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "具身智能",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "兆威机电 - 灵巧手/ZWHAND系列/微型驱动模组/具身机器人核心部件/投资者关系",
+      "url": "https://www.szzhaowei.net/application/robot/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力设备",
+      "company": "大连热电 600719",
+      "kind": "company",
+      "source": "大连热电官网",
+      "site": "http://www.dlrd.com",
+      "title": "大连热电股份有限公司 - 热电联产/集中供热/清洁能源/电力生产/投资者关系",
+      "url": "http://www.dlrd.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "新能源车储能热管理",
+      "company": "上海洗霸 603200",
+      "kind": "company",
+      "source": "上海洗霸官网",
+      "site": "https://www.china-xiba.com",
+      "title": "上海洗霸科技股份有限公司 - 固态电池/氢电混动/锂离子固态电解质/新能源材料/投资者关系",
+      "url": "https://www.china-xiba.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "新能源车储能热管理",
+      "company": "尚水智能 301397",
+      "kind": "company",
+      "source": "尚水智能官网",
+      "site": "https://www.ss-smartech.com",
+      "title": "深圳市尚水智能股份有限公司 - 智能极片制造/干法电极/固态电池装备/新能源电池前段工艺整体解决方案",
+      "url": "https://www.ss-smartech.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "港口航运",
+      "company": "镇海股份 603637",
+      "kind": "company",
+      "source": "镇海股份官网",
+      "site": "https://izpec.com",
+      "title": "镇海石化工程股份有限公司 - 石化工程/EPC总承包/工程设计/港口码头工程/投资者关系",
+      "url": "https://izpec.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "具身智能",
+      "company": "紫竹高科 301323",
+      "kind": "company",
+      "source": "紫竹高科官网",
+      "site": "http://www.lnzzpf.com",
+      "title": "辽宁紫竹高科装备股份有限公司 - 桩工机械/农业机械/工程装备/高端制造/投资者关系",
+      "url": "http://www.lnzzpf.com",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "半导体国产替代",
+      "company": "福莱新材 605488",
+      "kind": "company",
+      "source": "福莱新材官网",
+      "site": "https://fulai.com.cn",
+      "title": "浙江福莱新材料股份有限公司 - 功能性涂布复合材料/电子级功能材料/柔性传感器/新材料研创/投资者关系",
+      "url": "https://fulai.com.cn",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电力设备",
+      "company": "贵州燃气 600903",
+      "kind": "company",
+      "source": "贵州燃气官网",
+      "site": "https://www.guizhougas.com",
+      "title": "贵州燃气集团股份有限公司 - 城市燃气/天然气支线管道/LNG接收站/综合能源服务/投资者关系",
+      "url": "https://www.guizhougas.com",
       "time": "2026-12-15"
     }
   ]
