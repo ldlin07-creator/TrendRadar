@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-14 16:19:10",
-  "source": "WebSearch+WebFetch | 2026-12-14 16:19:10 新增 13 条行业/公司官网资讯(6 行业协会x1条 + 6 公司x1条，覆盖 6 大题材)",
+  "updated_at": "2026-12-15 09:45:23",
+  "source": "WebSearch+WebFetch | 2026-12-15 09:45:23 新增 50 条行业/公司官网资讯(覆盖 8 大正式题材)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -24152,6 +24152,506 @@
       "site": "https://www.ceec.net.cn",
       "title": "中国能源建设股份有限公司 - 世界500强、全产业链能源建设、算力中心EPC、绿电供给",
       "url": "https://www.ceec.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "https://www.zgdkfzxh.com",
+      "title": "中国低空发展协会 - 低空经济全国性行业组织、政策研究与标准制定",
+      "url": "https://www.zgdkfzxh.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市低空经济产业协会",
+      "site": "https://slaeia.com",
+      "title": "深圳市低空经济产业协会 - 低空经济产业链协同、政策解读、会员服务",
+      "url": "https://slaeia.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://tanac.com.cn",
+      "title": "浙江田中精机股份有限公司 - 精密绕线机与空心杯电机核心装备龙头",
+      "url": "https://tanac.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "中信海直 000099",
+      "kind": "company",
+      "source": "中信海直官网",
+      "site": "https://www.citic-hmc.com",
+      "title": "中信海洋直升机股份有限公司 - 直升机制造与低空运营服务商",
+      "url": "https://www.citic-hmc.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·空心杯电机",
+      "company": "亿航智能 EH",
+      "kind": "company",
+      "source": "亿航智能官网",
+      "site": "https://www.ehang.com",
+      "title": "亿航智能 - 全球领先的自动驾驶载人级eVTOL研发商",
+      "url": "https://www.ehang.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·轮毂电机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国低空发展协会",
+      "site": "https://www.zgdkfzxh.com",
+      "title": "中国低空发展协会 - 低空装备制造与动力系统标准化推进",
+      "url": "https://www.zgdkfzxh.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·轮毂电机",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市低空经济产业协会",
+      "site": "https://slaeia.com",
+      "title": "深圳市低空经济产业协会 - eVTOL动力系统产业链对接",
+      "url": "https://slaeia.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·轮毂电机",
+      "company": "圣龙股份 603178",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "宁波圣龙汽车动力系统股份有限公司 - 汽车动力系统/轮毂电机核心零部件龙头",
+      "url": "https://www.sheng-long.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·轮毂电机",
+      "company": "伯特利 603596",
+      "kind": "company",
+      "source": "伯特利官网",
+      "site": "https://www.btl-auto.com",
+      "title": "伯特利汽车安全系统股份有限公司 - 制动系统/轮毂电机集成方案供应商",
+      "url": "https://www.btl-auto.com",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·轮毂电机",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术股份有限公司 - 伺服/变频/轮毂驱动控制核心供应商",
+      "url": "https://www.inovance.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·微软合作伙伴",
+      "company": "",
+      "kind": "industry",
+      "source": "微软合作伙伴中心",
+      "site": "https://partner.microsoft.com",
+      "title": "Microsoft AI Cloud Partner Program - AI解决方案合作伙伴生态、认证与市场推广",
+      "url": "https://partner.microsoft.com/zh-cn/explore/artificial-intelligence",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·微软合作伙伴",
+      "company": "浙大网新 600797",
+      "kind": "company",
+      "source": "浙大网新官网",
+      "site": "https://www.insigma.com.cn",
+      "title": "浙大网新科技股份有限公司 - 微软AI生态核心合作伙伴、数智化转型服务商",
+      "url": "https://www.insigma.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·微软合作伙伴",
+      "company": "东华软件 002065",
+      "kind": "company",
+      "source": "东华软件官网",
+      "site": "https://www.neusoft.com",
+      "title": "东华软件股份公司 - 微软Azure/动力平台合作伙伴、医疗健康数字化龙头",
+      "url": "https://www.neusoft.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·微软合作伙伴",
+      "company": "新致软件 688590",
+      "kind": "company",
+      "source": "新致软件官网",
+      "site": "https://www.newease.com",
+      "title": "新致软件股份有限公司 - 微软Dynamics 365/金融科技核心合作伙伴",
+      "url": "https://www.newease.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·微软合作伙伴",
+      "company": "汉得信息 300170",
+      "kind": "company",
+      "source": "汉得信息官网",
+      "site": "https://www.handin.com",
+      "title": "汉得信息技术股份有限公司 - 微软云/AI大模型落地实施服务商",
+      "url": "https://www.handin.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·机器人数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://www.zria.org.cn",
+      "title": "浙江省机器人产业发展协会 - 具身智能/机器人数据产业链协同、西湖论坛主办方",
+      "url": "https://www.zria.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·机器人数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://szrobotics.cn",
+      "title": "深圳市机器人协会 - 机器人全产业链服务、具身智能数据标准制定",
+      "url": "https://szrobotics.cn",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·机器人数据采集",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市人工智能产业协会",
+      "site": "https://szaicx.com",
+      "title": "深圳市人工智能产业协会 - 具身智能数据质量与交付标准牵头、两周一链供需对接",
+      "url": "https://szaicx.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·机器人数据采集",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com",
+      "title": "北京海天瑞声科技股份有限公司 - AI训练数据/具身智能数据采集龙头、微软合作伙伴",
+      "url": "https://www.haitianruisheng.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·机器人数据采集",
+      "company": "云从科技 688327",
+      "kind": "company",
+      "source": "云从科技官网",
+      "site": "https://www.yunt.cn",
+      "title": "云从科技集团股份有限公司 - 具身智能多模态数据/人机交互数据平台",
+      "url": "https://www.yunt.cn",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·机器人数据采集",
+      "company": "拓普集团 601689",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.topgroup.cn",
+      "title": "宁波拓普集团股份有限公司 - 机器人传感器/数据采集硬件核心供应商",
+      "url": "https://www.topgroup.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子·元件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会 (CECA)",
+      "site": "https://www.ic-ceca.org.cn",
+      "title": "中国电子元件行业协会 - 电阻/电容/电感/连接器/传感器全产业链行业组织",
+      "url": "https://www.ic-ceca.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子·元件",
+      "company": "立讯精密 002475",
+      "kind": "company",
+      "source": "立讯精密官网",
+      "site": "https://www.luxshare-ict.com",
+      "title": "立讯精密工业股份有限公司 - 连接器/声学/电机/线缆全球龙头、电子元件行业骨干企业第1名",
+      "url": "https://www.luxshare-ict.com",
+      "time": ""
+    },
+    {
+      "theme": "电子·元件",
+      "company": "歌尔股份 002241",
+      "kind": "company",
+      "source": "歌尔股份官网",
+      "site": "https://www.goertek.com",
+      "title": "歌尔股份有限公司 - 声学/光学/微电子/精密制造龙头、VR/AR核心供应链",
+      "url": "https://www.goertek.com",
+      "time": ""
+    },
+    {
+      "theme": "电子·元件",
+      "company": "鹏鼎控股 002938",
+      "kind": "company",
+      "source": "鹏鼎控股官网",
+      "site": "https://www.avaryholding.com",
+      "title": "鹏鼎控股(深圳)股份有限公司 - PCB/载板全球龙头、AI服务器高阶板卡核心供应商",
+      "url": "https://www.avaryholding.com",
+      "time": ""
+    },
+    {
+      "theme": "电子·元件",
+      "company": "沪电股份 002463",
+      "kind": "company",
+      "source": "沪电股份官网",
+      "site": "https://www.hd-pcb.com",
+      "title": "上海沪电电子股份有限公司 - 高多层PCB/载板龙头、AI算力基础设施核心受益",
+      "url": "https://www.hd-pcb.com",
+      "time": ""
+    },
+    {
+      "theme": "电子·元件",
+      "company": "生益电子 601831",
+      "kind": "company",
+      "source": "生益电子官网",
+      "site": "https://www.sytech.cn",
+      "title": "生益电子股份有限公司 - CCL覆铜板龙头、高频高速材料AI服务器首选供应商",
+      "url": "https://www.sytech.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子·元件",
+      "company": "江化微 603078",
+      "kind": "company",
+      "source": "江化微官网",
+      "site": "https://www.jianghuawei.com",
+      "title": "江苏江化微电子材料股份有限公司 - 半导体湿法化学品/光刻胶配套国产替代龙头",
+      "url": "https://www.jianghuawei.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会 (中电联)",
+      "site": "https://www.cec.org.cn",
+      "title": "中国电力企业联合会 - 电力现货市场/绿电交易/算电协同国家标准牵头单位",
+      "url": "https://www.cec.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "华电能源 600726",
+      "kind": "company",
+      "source": "华电能源官网",
+      "site": "http://www.hdenergy.com",
+      "title": "华电能源股份有限公司 - 煤电热一体化、黑龙江统调煤电三分之一、电力现货市场核心标的",
+      "url": "http://www.hdenergy.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "长源电力 000966",
+      "kind": "company",
+      "source": "长源电力官网",
+      "site": "https://www.cypc.com.cn",
+      "title": "广东长源电力集团股份有限公司 - 广东电力现货市场首批试点、燃气/新能源多元化布局",
+      "url": "https://www.cypc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "明星电力 600101",
+      "kind": "company",
+      "source": "明星电力官网",
+      "site": "https://www.mxpower.com.cn",
+      "title": "明星电力股份有限公司 - 山西电力现货市场核心标的、煤电联营模式先行者",
+      "url": "https://www.mxpower.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "桂冠电力 600236",
+      "kind": "company",
+      "source": "桂冠电力官网",
+      "site": "https://www.gd-power.com",
+      "title": "广西桂冠电力股份有限公司 - 广西水电龙头、绿电直供/算电协同核心资源端",
+      "url": "https://www.gd-power.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "国投电力 600886",
+      "kind": "company",
+      "source": "国投电力官网",
+      "site": "https://www.sdpower.com.cn",
+      "title": "国家开发投资集团电力股份有限公司 - 国家队电力央企、多区域电力现货市场布局",
+      "url": "https://www.sdpower.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·电网",
+      "company": "上海电力 600021",
+      "kind": "company",
+      "source": "上海电力官网",
+      "site": "https://www.shenergy.com",
+      "title": "上海电力股份有限公司 - 上海电力现货市场核心、燃气/新能源/储能全产业链",
+      "url": "https://www.shenergy.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "",
+      "kind": "industry",
+      "source": "中国制冷空调工业协会 (CRAA)",
+      "site": "http://www.chinacraa.org",
+      "title": "中国制冷空调工业协会 - 液冷散热/热管理行业标准制定、产业链协同平台",
+      "url": "http://www.chinacraa.org",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "腾龙股份 603158",
+      "kind": "company",
+      "source": "腾龙股份官网",
+      "site": "http://www.cztl.com",
+      "title": "常州腾龙汽车零部件股份有限公司 - 汽车热管理/液冷管路龙头、超充液冷连接器核心供应商",
+      "url": "http://www.cztl.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "天博智能 301303",
+      "kind": "company",
+      "source": "天博智能官网",
+      "site": "https://www.qftemb.com",
+      "title": "天博智能科技(山东)股份有限公司 - 汽车热管理零部件/电子水阀/液冷温控阀龙头",
+      "url": "https://www.qftemb.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "英维克 002837",
+      "kind": "company",
+      "source": "英维克官网",
+      "site": "https://www.invt.com",
+      "title": "英维克科技股份有限公司 - 液冷超充模块/功率模块/热管理系统集成商",
+      "url": "https://www.invt.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "科华数据 002335",
+      "kind": "company",
+      "source": "科华数据官网",
+      "site": "https://www.kehua.com",
+      "title": "科华数据股份有限公司 - 精密空调/液冷机房/超充站储能一体化解决方案",
+      "url": "https://www.kehua.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "申菱环境 603355",
+      "kind": "company",
+      "source": "申菱环境官网",
+      "site": "https://www.shenling.com",
+      "title": "广东申菱环境系统股份有限公司 - 数据中心液冷/浸没式液冷/CDU核心设备商",
+      "url": "https://www.shenling.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "高兰股份 300499",
+      "kind": "company",
+      "source": "高兰股份官网",
+      "site": "https://www.gaolan.com",
+      "title": "浙江高兰股份有限公司 - 液冷超充枪/液冷管/连接器核心零部件供应商",
+      "url": "https://www.gaolan.com",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·新基建",
+      "company": "飞荣达 300602",
+      "kind": "company",
+      "source": "飞荣达官网",
+      "site": "https://www.frdong.com",
+      "title": "深圳市飞荣达科技股份有限公司 - 散热模组/液冷板/热管理结构件龙头",
+      "url": "https://www.frdong.com",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国算力网 (鹏城实验室)",
+      "site": "https://www.c2net.cn",
+      "title": "中国算力网 - 国家级异构算力互联互通平台、东数西算调度枢纽",
+      "url": "https://www.c2net.cn",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电力企业联合会 (中电联)",
+      "site": "https://www.cec.org.cn",
+      "title": "中国电力企业联合会 - 算电协同国家标准/绿电直供交易规则制定牵头",
+      "url": "https://www.cec.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "云鼎科技 688413",
+      "kind": "company",
+      "source": "云鼎科技官网",
+      "site": "https://www.yundingkeji.cn",
+      "title": "山东云鼎科技股份有限公司 - 山东能源数智化/矿山AI/算电协同平台核心建设方、华为深度合作",
+      "url": "https://www.yundingkeji.cn",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "华光环能 600475",
+      "kind": "company",
+      "source": "华光环能官网",
+      "site": "https://www.wxboiler.com",
+      "title": "无锡华光环保能源集团股份有限公司 - 绿色微电网/余热发电/算力园区能源配套EPC龙头",
+      "url": "https://www.wxboiler.com",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "中国能建 601868",
+      "kind": "company",
+      "source": "中国能建官网",
+      "site": "https://www.ceec.net.cn",
+      "title": "中国能源建设股份有限公司 - 世界500强、算力中心EPC总承包/绿电直供一体化服务商",
+      "url": "https://www.ceec.net.cn",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "润建股份 002929",
+      "kind": "company",
+      "source": "润建股份官网",
+      "site": "https://www.runjian.com",
+      "title": "杭州润建股份有限公司 - IDC数据中心/算力基础设施建设运营一体化服务商",
+      "url": "https://www.runjian.com",
+      "time": ""
+    },
+    {
+      "theme": "算电协同·算力",
+      "company": "中科曙光 603019",
+      "kind": "company",
+      "source": "中科曙光官网",
+      "site": "https://www.sugon.com",
+      "title": "中科曙光股份有限公司 - 超算/智算服务器龙头、国产算力硬件核心支撑",
+      "url": "https://www.sugon.com",
       "time": ""
     }
   ]
