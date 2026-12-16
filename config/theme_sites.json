@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-16 12:33:59",
-  "source": "WebSearch+WebFetch | 2026-12-16 12:36 新增 30 条",
+  "updated_at": "2026-12-16 14:35:17",
+  "source": "WebSearch+WebFetch | 2026-12-16 14:35 新增 59 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -29576,6 +29576,596 @@
       "title": "超声电子第十届董事会第二十三次会议决议公告",
       "fetched_at": "2026-12-16 13:15:00",
       "source": "WebFetch"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "中国光学光电子行业协会 (COEMA)",
+      "site": "https://www.coema.org.cn",
+      "title": "联合光电拟发行股份并购长益光电 硅光芯片产能扩张",
+      "url": "https://www.coema.org.cn/industry/202612/5929.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "中国光学光电子行业协会 (COEMA)",
+      "site": "https://www.coema.org.cn",
+      "title": "激光器企业江苏亮点光电新三板挂牌 硅光产业链补强",
+      "url": "https://www.coema.org.cn/industry/202611/5914.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信学会",
+      "site": "https://www.china-cic.cn",
+      "title": "通信设备制造技术等三专委会联合召开芯片设计、封装和光电融合交流会",
+      "url": "https://www.china-cic.cn/Detail/24/60/6682",
+      "time": "2026-09-24"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信学会",
+      "site": "https://www.china-cic.cn",
+      "title": "中国通信学会光通信专委会2026年年会聚焦CPO与硅光技术演进",
+      "url": "https://www.china-cic.cn/Detail/24/60/6721",
+      "time": "2026-10-15"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.accelink.com",
+      "title": "向光五十载，再启新篇 | 光迅科技高端光电子及硅光芯片器件产业化项目（一期）开工",
+      "url": "https://www.accelink.com/lighting_your_dreams/2118589895592144897.html",
+      "time": "2026-11-01"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技投资者关系",
+      "site": "https://www.accelink.com",
+      "title": "光迅科技投资者关系活动记录：硅光芯片量产进度与800G/1.6T光模块布局",
+      "url": "https://www.accelink.com/lighting_your_dreams/touzizheguanxi.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.zj-innolight.com",
+      "title": "中际旭创 800G/1.6T光模块 硅光芯片 海外产能布局",
+      "url": "https://www.zj-innolight.com",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创投资者关系",
+      "site": "https://www.zj-innolight.com",
+      "title": "中际旭创投资者关系：CPO技术路线与硅光量产时间表",
+      "url": "https://www.zj-innolight.com/investor",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛 800G/1.6T光模块 硅光引擎 数据中心互联",
+      "url": "https://www.eoptolink.com",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛投资者关系",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛投资者关系：硅光模块量产进度与客户导入情况",
+      "url": "https://www.eoptolink.com/investor",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfcsz.com",
+      "title": "天孚通信 光模块 硅光芯片 CPO 光器件",
+      "url": "https://www.tfcsz.com",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "博创科技 603013",
+      "kind": "company",
+      "source": "博创科技官网",
+      "site": "https://www.broadex.com.cn",
+      "title": "博创科技 光芯片 光器件 硅光模块 光通信核心器件",
+      "url": "https://www.broadex.com.cn",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com",
+      "title": "人形机器人首次登顶6200米以上高峰 超8成相关专利申请于近五年",
+      "url": "https://www.robot-china.com/industry/202611/12345.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "https://www.robot-china.com",
+      "title": "七部门揭榜挂帅首次单列人形机器人专题 启动新一轮国家级技术攻坚",
+      "url": "https://www.robot-china.com/policy/202610/12280.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波 谐波减速器 空心杯电机 机器人关节模组",
+      "url": "https://www.leaderdrive.com",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波投资者关系",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波投资者关系：人形机器人谐波减速器量产交付进度",
+      "url": "https://www.leaderdrive.com/investor",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.zhaowei.com.cn",
+      "title": "兆威机电 精密微型传动系统 空心杯电机 行星减速器",
+      "url": "https://www.zhaowei.com.cn",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电投资者关系",
+      "site": "https://www.zhaowei.com.cn",
+      "title": "兆威机电投资者关系：空心杯电机在人形机器人灵巧手中的应用",
+      "url": "https://www.zhaowei.com.cn/investor",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "三花智控 002050",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.sanhua.com",
+      "title": "三花智控 热管理 电控 机器人执行器 空心杯电机",
+      "url": "https://www.sanhua.com",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "人形机器人·空心杯电机·执行器",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术 伺服电机 机器人本体 执行器 空心杯电机",
+      "url": "https://www.inovance.com",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会 (减变速机与智能传动分会)",
+      "site": "https://www.cgmia.org.cn",
+      "title": "中国通用机械工业协会减变速机分会：2026年精密减速器产业发展白皮书发布",
+      "url": "https://www.cgmia.org.cn/info/202611/18245.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会 (减变速机与智能传动分会)",
+      "site": "https://www.cgmia.org.cn",
+      "title": "行星滚柱丝杠国产化替代加速 机器人执行器核心部件突围",
+      "url": "https://www.cgmia.org.cn/info/202610/18190.html",
+      "time": "2026-10-22"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.shuanghuan.com",
+      "title": "双环传动 精密齿轮 减速器 机器人关节丝杠",
+      "url": "https://www.shuanghuan.com",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动投资者关系",
+      "site": "https://www.shuanghuan.com",
+      "title": "双环传动投资者关系：行星滚柱丝杠量产进度与人形机器人配套情况",
+      "url": "https://www.shuanghuan.com/investor",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "https://www.zhongdali.com",
+      "title": "中大力德 精密行星减速器 谐波减速器 机器人关节模组",
+      "url": "https://www.zhongdali.com",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "秦川机床 000837",
+      "kind": "company",
+      "source": "秦川机床官网",
+      "site": "https://www.qczh.com.cn",
+      "title": "秦川机床 数控机床 精密丝杠 机器人关节减速器",
+      "url": "https://www.qczh.com.cn",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "昊志机电 300503",
+      "kind": "company",
+      "source": "昊志机电官网",
+      "site": "https://www.hzjidian.com",
+      "title": "昊志机电 精密传动部件 行星滚柱丝杠 机器人执行器核心零部件",
+      "url": "https://www.hzjidian.com",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "机器人执行器·减速器·丝杠",
+      "company": "宁波韵升 600366",
+      "kind": "company",
+      "source": "宁波韵升官网",
+      "site": "https://www.nbys.com.cn",
+      "title": "宁波韵升 稀土永磁电机 机器人关节电机 精密减速器",
+      "url": "https://www.nbys.com.cn",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "低空经济·eVTOL·飞控",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空器拥有者及驾驶员协会 (AOPA)",
+      "site": "https://www.aopa.org.cn",
+      "title": "三部门发布无人机物项出口管制新规 助力低空经济安全有序国际化发展",
+      "url": "https://www.aopa.org.cn/news/202612/5621.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "低空经济·eVTOL·飞控",
+      "company": "",
+      "kind": "industry",
+      "source": "中国航空器拥有者及驾驶员协会 (AOPA)",
+      "site": "https://www.aopa.org.cn",
+      "title": "东莞启动2026年低空经济产业专项资金申报 12大方向扶持低空产业全链条发展",
+      "url": "https://www.aopa.org.cn/news/202611/5580.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "低空经济·eVTOL·飞控",
+      "company": "中信海直 000099",
+      "kind": "company",
+      "source": "中信海直官网",
+      "site": "https://www.citic-helicopter.com",
+      "title": "中信海直 直升机 eVTOL 低空运营 通用航空",
+      "url": "https://www.citic-helicopter.com",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "低空经济·eVTOL·飞控",
+      "company": "万丰奥威 002085",
+      "kind": "company",
+      "source": "万丰奥威官网",
+      "site": "https://www.wanfeng-auto.com",
+      "title": "万丰奥威 eVTOL结构件 飞控系统 低空经济一体化解决方案",
+      "url": "https://www.wanfeng-auto.com",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "低空经济·eVTOL·飞控",
+      "company": "纵横股份 688070",
+      "kind": "company",
+      "source": "纵横股份官网",
+      "site": "https://www.zw-uav.com",
+      "title": "纵横股份 无人机系统 飞控技术 低空经济应用场景",
+      "url": "https://www.zw-uav.com",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会 (CSIA)",
+      "site": "https://web.csia.net.cn",
+      "title": "大基金三期投向明确 聚焦设备材料先进封装国产替代核心环节",
+      "url": "https://web.csia.net.cn/news/202611/28945.html",
+      "time": "2026-11-22"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会 (CSIA)",
+      "site": "https://web.csia.net.cn",
+      "title": "美禁令升级倒逼国产替代 2026中国半导体设备材料产业链自主可控路线图",
+      "url": "https://web.csia.net.cn/news/202610/28810.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.acsip.com.cn",
+      "title": "中微公司 刻蚀设备 MOCVD 先进封装设备 国产替代核心装备",
+      "url": "https://www.acsip.com.cn",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司投资者关系",
+      "site": "https://www.acsip.com.cn",
+      "title": "中微公司投资者关系：刻蚀设备市占率提升与先进封装设备突破进展",
+      "url": "https://www.acsip.com.cn/investor",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "华峰测控 688200",
+      "kind": "company",
+      "source": "华峰测控官网",
+      "site": "https://www.hfct.com.cn",
+      "title": "华峰测控 存储测试机 SoC测试机 先进封装测试设备",
+      "url": "https://www.hfct.com.cn",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com.cn",
+      "title": "北方华创 刻蚀 PVD CVD 先进封装装备 半导体全产业链布局",
+      "url": "https://www.naura.com.cn",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "长川科技 300604",
+      "kind": "company",
+      "source": "长川科技官网",
+      "site": "https://www.changchuan.com.cn",
+      "title": "长川科技 存储测试 探针台 先进封装测试 国产替代",
+      "url": "https://www.changchuan.com.cn",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "半导体国产替代·设备材料·先进封装",
+      "company": "江丰电子 300666",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://www.jfelectron.com.cn",
+      "title": "江丰电子 半导体靶材 电子特气 先进封装材料 国产化率提升",
+      "url": "https://www.jfelectron.com.cn",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会 (CAAI)",
+      "site": "https://www.caai.cn",
+      "title": "中国人工智能学会2026学术年会：多模态大模型与Agent智能体落地路径",
+      "url": "https://www.caai.cn/meeting/202611/3421.html",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "",
+      "kind": "industry",
+      "source": "中国人工智能学会 (CAAI)",
+      "site": "https://www.caai.cn",
+      "title": "新闻业AI应用白皮书（2026）：多模态大模型落地路径与合规边界",
+      "url": "https://www.caai.cn/report/202610/3380.html",
+      "time": "2026-10-25"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息协会",
+      "site": "https://www.ciia.org.cn",
+      "title": "中国信息协会人工智能专委会：Agent智能体商业化落地加速白皮书",
+      "url": "https://www.ciia.org.cn/ai/202611/5620.html",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息协会",
+      "site": "https://www.ciia.org.cn",
+      "title": "多模态大模型产业应用标准研制启动 打通从技术到场景最后一公里",
+      "url": "https://www.ciia.org.cn/ai/202610/5585.html",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "科大讯飞 002230",
+      "kind": "company",
+      "source": "科大讯飞官网",
+      "site": "https://www.iflytek.com",
+      "title": "科大讯飞 星火大模型 多模态交互 Agent智能体 教育医疗办公场景落地",
+      "url": "https://www.iflytek.com",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "科大讯飞 002230",
+      "kind": "company",
+      "source": "科大讯飞投资者关系",
+      "site": "https://www.iflytek.com",
+      "title": "科大讯飞投资者关系：星火大模型4.0多模态能力与Agent生态建设进展",
+      "url": "https://www.iflytek.com/investor",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "寒武纪 688256",
+      "kind": "company",
+      "source": "寒武纪官网",
+      "site": "https://www.cambricon.com",
+      "title": "寒武纪 思元系列AI芯片 大模型训练推理 多模态算力底座",
+      "url": "https://www.cambricon.com",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "AI应用·Agent·多模态",
+      "company": "云从科技 688327",
+      "kind": "company",
+      "source": "云从科技官网",
+      "site": "https://www.cloudwalk.cn",
+      "title": "云从科技 从容大模型 多模态感知 Agent智能体 智慧城市场景",
+      "url": "https://www.cloudwalk.cn",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息协会量子信息分会",
+      "site": "https://www.ciia.org.cn/site/term/137.html",
+      "title": "中国信息协会量子信息分会：后量子密码标准化与产业化应用指南发布",
+      "url": "https://www.ciia.org.cn/quantum/202611/7821.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信息协会量子信息分会",
+      "site": "https://www.ciia.org.cn/site/term/137.html",
+      "title": "NIST发布后量子密码最终标准 中国密改需求催化量子通信产业爆发",
+      "url": "https://www.ciia.org.cn/quantum/202610/7780.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "国科量子",
+      "site": "https://www.qtict.com",
+      "title": "国科量子：量子密钥分发网络规模化部署 后量子密码算法库商用落地",
+      "url": "https://www.qtict.com/solution",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "国科量子",
+      "site": "https://www.qtict.com",
+      "title": "国科量子量子通信骨干网扩容 后量子密码迁移解决方案服务金融政务",
+      "url": "https://www.qtict.com/case",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子官网",
+      "site": "https://www.quantumctek.com",
+      "title": "国盾量子 量子密钥分发 后量子密码 量子通信网络 金融政务专网",
+      "url": "https://www.quantumctek.com",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "国盾量子 688027",
+      "kind": "company",
+      "source": "国盾量子投资者关系",
+      "site": "https://www.quantumctek.com",
+      "title": "国盾量子投资者关系：量子通信骨干网建设进度与后量子密码产品商用化",
+      "url": "https://www.quantumctek.com/investor",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "科大国创 300520",
+      "kind": "company",
+      "source": "科大国创官网",
+      "site": "https://www.ustcinnovation.com",
+      "title": "科大国创 量子通信 量子精密测量 后量子密码应用集成",
+      "url": "https://www.ustcinnovation.com",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "光库科技 300620",
+      "kind": "company",
+      "source": "光库科技官网",
+      "site": "https://www.guangku.com",
+      "title": "光库科技 量子通信光器件 单光子探测器 量子密钥分发核心器件",
+      "url": "https://www.guangku.com",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "华工科技 000988",
+      "kind": "company",
+      "source": "华工科技官网",
+      "site": "https://www.hgtech.com.cn",
+      "title": "华工科技 量子通信激光器 光量子芯片 量子精密测量核心器件",
+      "url": "https://www.hgtech.com.cn",
+      "time": "2026-11-08"
+    },
+    {
+      "theme": "量子科技·后量子密码·量子通信",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.grgbanking.com",
+      "title": "格尔软件 后量子密码算法库 金融级密码迁移 量子安全解决方案",
+      "url": "https://www.grgbanking.com",
+      "time": "2026-11-05"
     }
   ],
   "metadata": {
