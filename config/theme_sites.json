@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-15 15:21",
-  "source": "WebSearch+WebFetch | 2026-12-15 14:15:00 新增 80 条行业/公司官网资讯(覆盖 10 大正式题材，每题材2行业+4公司)",
+  "updated_at": "2026-12-16 08:36",
+  "source": "WebSearch+WebFetch | 2026-12-16 08:36 新增 19 条（去重跳过 1 条）",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -27063,6 +27063,196 @@
       "title": "华胜天成 云服务 / 人工智能 / 算力业务",
       "url": "https://www.teamsun.com.cn",
       "time": "2026-11-20"
+    },
+    {
+      "theme": "空心杯电机·低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "昊锐电机官网",
+      "site": "https://www.haoruimotor.com",
+      "title": "专业生产直流空心杯电机-东莞市昊锐电机科技有限公司",
+      "url": "https://www.haoruimotor.com",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·低空经济",
+      "company": "",
+      "kind": "industry",
+      "source": "拓邦股份官网",
+      "site": "https://www.topbang.com.cn",
+      "title": "拓扑帮｜品牌排行榜_全行业品牌大全查询服务平台",
+      "url": "https://www.topbang.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·低空经济",
+      "company": "昊锐电机",
+      "kind": "company",
+      "source": "昊锐电机官网",
+      "site": "https://www.haoruimotor.com",
+      "title": "专业生产直流空心杯电机-东莞市昊锐电机科技有限公司",
+      "url": "https://www.haoruimotor.com",
+      "time": ""
+    },
+    {
+      "theme": "空心杯电机·低空经济",
+      "company": "拓邦股份 002139",
+      "kind": "company",
+      "source": "拓邦股份官网",
+      "site": "https://www.topbang.com.cn",
+      "title": "拓扑帮｜品牌排行榜_全行业品牌大全查询服务平台",
+      "url": "https://www.topbang.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "华为机器人·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "华为企业业务官网",
+      "site": "https://e.huawei.com",
+      "title": "华为企业业务官网-迈向行业全面智能化",
+      "url": "https://e.huawei.com",
+      "time": ""
+    },
+    {
+      "theme": "华为机器人·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "华为云官网",
+      "site": "https://www.huaweicloud.com",
+      "title": "华为云，用AI解行业难题-华为云",
+      "url": "https://www.huaweicloud.com",
+      "time": ""
+    },
+    {
+      "theme": "靶材·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "欧莱新材官网",
+      "site": "https://www.omat.com.cn",
+      "title": "欧莱新材官网 | 688530.SH 高性能溅射靶材与高纯金属材料制造商",
+      "url": "https://www.omat.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "靶材·半导体材料",
+      "company": "欧莱新材 688530",
+      "kind": "company",
+      "source": "欧莱新材官网",
+      "site": "https://www.omat.com.cn",
+      "title": "欧莱新材官网 | 688530.SH 高性能溅射靶材与高纯金属材料制造商",
+      "url": "https://www.omat.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "环动科技官网",
+      "site": "https://www.finemotion.com.cn",
+      "title": "浙江环动机器人关节科技股份有限公司",
+      "url": "https://www.finemotion.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "均普智能官网",
+      "site": "https://www.piagroup.com",
+      "title": "PIA Automation - PIA Group",
+      "url": "https://www.piagroup.com",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "开璇智能官网",
+      "site": "https://www.kaiserdrive.com",
+      "title": "谐波减速器, 旋转执行器, 机器人关节, 数控转台, 行星滚柱丝杠 – 江苏开璇智能科技有限公司",
+      "url": "https://www.kaiserdrive.com",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "环动科技",
+      "kind": "company",
+      "source": "环动科技官网",
+      "site": "https://www.finemotion.com.cn",
+      "title": "浙江环动机器人关节科技股份有限公司",
+      "url": "https://www.finemotion.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "开璇智能",
+      "kind": "company",
+      "source": "开璇智能官网",
+      "site": "https://www.kaiserdrive.com",
+      "title": "谐波减速器, 旋转执行器, 机器人关节, 数控转台, 行星滚柱丝杠 – 江苏开璇智能科技有限公司",
+      "url": "https://www.kaiserdrive.com",
+      "time": ""
+    },
+    {
+      "theme": "大基金二期·半导体设备",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI大半导体产业网",
+      "url": "https://www.semi.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "长鑫存储·存储芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "长鑫存储官网",
+      "site": "https://www.cxmt.com",
+      "title": "长鑫存储",
+      "url": "https://www.cxmt.com",
+      "time": ""
+    },
+    {
+      "theme": "长鑫存储·存储芯片",
+      "company": "长鑫存储 688825",
+      "kind": "company",
+      "source": "长鑫存储官网",
+      "site": "https://www.cxmt.com",
+      "title": "长鑫存储",
+      "url": "https://www.cxmt.com",
+      "time": ""
+    },
+    {
+      "theme": "电力改革·特高压",
+      "company": "",
+      "kind": "industry",
+      "source": "国家电网官网",
+      "site": "https://www.sgcc.com.cn",
+      "title": "国家电网有限公司",
+      "url": "https://www.sgcc.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "液冷超充·算力基建",
+      "company": "",
+      "kind": "industry",
+      "source": "京工电官网",
+      "site": "https://www.topower.com",
+      "title": "Welcome to Topower",
+      "url": "https://www.topower.com",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "深圳市兆威机电股份有限公司-微型驱动系统制造商",
+      "url": "https://www.szzhaowei.net",
+      "time": ""
     }
   ]
 }
