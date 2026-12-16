@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-16 08:36",
-  "source": "WebSearch+WebFetch | 2026-12-16 08:36 新增 19 条（去重跳过 1 条）",
+  "updated_at": "2026-12-16 09:38",
+  "source": "WebSearch+WebFetch | 2026-12-16 09:38 新增 55 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -27253,6 +27253,556 @@
       "title": "深圳市兆威机电股份有限公司-微型驱动系统制造商",
       "url": "https://www.szzhaowei.net",
       "time": ""
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人网",
+      "site": "https://www.aibangbots.com",
+      "title": "机器人关节动力心脏:8家上市企业布局人形机器人无框力矩电机",
+      "url": "https://www.aibangbots.com/a/9754",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟",
+      "site": "http://www.cria.org.cn",
+      "title": "中国机器人产业联盟官网 - 机器人产业权威平台",
+      "url": "http://www.cria.org.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.zwgear.com",
+      "title": "微型驱动系统解决方案-深圳市兆威机电股份有限公司",
+      "url": "https://www.zwgear.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "http://www.tianchenjm.com",
+      "title": "田中精机-精密传动部件专业制造商",
+      "url": "http://www.tianchenjm.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "http://www.leaderdrive.cn",
+      "title": "leaderdrive - 绿的谐波",
+      "url": "http://www.leaderdrive.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "http://www.zhongdali.com",
+      "title": "中大力德-精密减速器核心供应商",
+      "url": "http://www.zhongdali.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "http://www.mingzhi.cn",
+      "title": "鸣志电器-空心杯电机与运动控制专家",
+      "url": "http://www.mingzhi.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "富临精工 300432",
+      "kind": "company",
+      "source": "富临精工官网",
+      "site": "http://www.fulinpg.com",
+      "title": "富临精工-精密传动零部件领军企业",
+      "url": "http://www.fulinpg.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术(INOVANCE) - 推进工业文明 共创美好生活",
+      "url": "https://www.inovance.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "华为CloudRobo生态官网",
+      "site": "https://www.huaweicloud.com/solution/cloudrobo.html",
+      "title": "华为云CloudRobo - 机器人开发平台与生态",
+      "url": "https://www.huaweicloud.com/solution/cloudrobo.html",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人网-华为产业链深度",
+      "site": "https://www.aibangbots.com",
+      "title": "华为昇腾CloudRobo生态全景:从官方伙伴到核心零部件的完整投资图谱",
+      "url": "https://www.gelonghui.com/community/post/7521314",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术(INOVANCE) - 推进工业文明 共创美好生活",
+      "url": "https://www.inovance.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "http://www.leaderdrive.cn",
+      "title": "leaderdrive - 绿的谐波",
+      "url": "http://www.leaderdrive.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.gearsnet.com",
+      "title": "浙江双环传动机械股份有限公司",
+      "url": "https://www.gearsnet.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.zwgear.com",
+      "title": "微型驱动系统解决方案-深圳市兆威机电股份有限公司",
+      "url": "https://www.zwgear.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "http://www.zhongdali.com",
+      "title": "中大力德-精密减速器核心供应商",
+      "url": "http://www.zhongdali.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "伟创电气 688698",
+      "kind": "company",
+      "source": "伟创电气官网",
+      "site": "https://www.veichi.cn",
+      "title": "伟创电气-工业自动化与新能源汽车驱动专家",
+      "url": "https://www.veichi.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "禾川科技 688320",
+      "kind": "company",
+      "source": "禾川科技官网",
+      "site": "https://www.hcfa.cn",
+      "title": "禾川科技-无框力矩电机与关节模组领军企业",
+      "url": "https://www.hcfa.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "埃斯顿 002747",
+      "kind": "company",
+      "source": "埃斯顿官网",
+      "site": "https://www.estun.com",
+      "title": "埃斯顿-国产工业机器人龙头",
+      "url": "https://www.estun.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人网-一体化关节模组厂商名单",
+      "site": "https://www.aibangbots.com",
+      "title": "34家机器人一体化关节模组厂商名单",
+      "url": "https://www.aibangbots.com/a/12401",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机械通用零部件工业协会",
+      "site": "http://www.cmma.org.cn",
+      "title": "中国机械通用零部件工业协会齿轮与电驱动分会",
+      "url": "http://www.cmma.org.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "恒帅股份 300969",
+      "kind": "company",
+      "source": "恒帅股份官网",
+      "site": "https://www.motorpump.com",
+      "title": "恒帅股份-车用电机及清洗系统专家",
+      "url": "https://www.motorpump.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.gearsnet.com",
+      "title": "浙江双环传动机械股份有限公司",
+      "url": "https://www.gearsnet.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "http://www.leaderdrive.cn",
+      "title": "leaderdrive - 绿的谐波",
+      "url": "http://www.leaderdrive.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "秦川机床 000837",
+      "kind": "company",
+      "source": "秦川机床官网",
+      "site": "http://www.qinchuan.com",
+      "title": "秦川机床-高端机床与机器人减速器龙头",
+      "url": "http://www.qinchuan.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "http://www.zhongdali.com",
+      "title": "中大力德-精密减速器核心供应商",
+      "url": "http://www.zhongdali.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术(INOVANCE) - 推进工业文明 共创美好生活",
+      "url": "https://www.inovance.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.zwgear.com",
+      "title": "微型驱动系统解决方案-深圳市兆威机电股份有限公司",
+      "url": "https://www.zwgear.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "环动科技 (双环子公司)",
+      "kind": "company",
+      "source": "环动科技官网",
+      "site": "https://www.finemotion.com.cn",
+      "title": "浙江环动机器人关节科技股份有限公司-一体化关节模组",
+      "url": "https://www.finemotion.com.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI中国-全球半导体产业协会中国官网",
+      "url": "https://www.semi.org.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网-半导体材料专题",
+      "site": "https://www.ijiwei.com",
+      "title": "集微网-中国半导体产业垂直媒体",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子材料行业协会",
+      "site": "http://www.cemia.org.cn",
+      "title": "中国电子材料行业协会官网",
+      "url": "http://www.cemia.org.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "江丰电子 300666",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://www.kfmic.com",
+      "title": "宁波江丰电子材料股份有限公司",
+      "url": "https://www.kfmic.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "有研新材 600206",
+      "kind": "company",
+      "source": "有研新材官网",
+      "site": "http://www.griam.cn",
+      "title": "有研新材料股份有限公司-高纯金属溅射靶材",
+      "url": "http://www.griam.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "恩捷股份 002812",
+      "kind": "company",
+      "source": "恩捷股份官网",
+      "site": "http://www.semcorp.com",
+      "title": "恩捷股份-全球领先的锂电池隔膜供应商",
+      "url": "http://www.semcorp.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI中国-全球半导体产业协会中国官网",
+      "url": "https://www.semi.org.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "http://www.csia.net.cn",
+      "title": "中国半导体行业协会官网",
+      "url": "http://www.csia.net.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网-半导体设备专题",
+      "site": "https://www.ijiwei.com",
+      "title": "集微网-中国半导体产业垂直媒体",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com",
+      "title": "首页 - 北方华创",
+      "url": "https://www.naura.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "中微半导体设备(上海)股份有限公司",
+      "url": "https://www.amec-inc.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "精测电子 688686",
+      "kind": "company",
+      "source": "精测电子官网",
+      "site": "https://www.wuhanjingce.com",
+      "title": "武汉精测电子集团股份有限公司",
+      "url": "https://www.wuhanjingce.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "长川科技 300604",
+      "kind": "company",
+      "source": "长川科技官网",
+      "site": "https://www.hzcctech.com",
+      "title": "杭州长川科技股份有限公司",
+      "url": "https://www.hzcctech.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "拓荆科技 688072",
+      "kind": "company",
+      "source": "拓荆科技官网",
+      "site": "https://www.tokjing.com",
+      "title": "拓荆科技-薄膜沉积设备龙头",
+      "url": "https://www.tokjing.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "盛美上海 688082",
+      "kind": "company",
+      "source": "盛美上海官网",
+      "site": "https://www.acmresearch.com",
+      "title": "盛美上海-湿法清洗设备龙头",
+      "url": "https://www.acmresearch.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "华峰测控 688200",
+      "kind": "company",
+      "source": "华峰测控官网",
+      "site": "https://www.accutest.cn",
+      "title": "华峰测控-存储测试设备龙头",
+      "url": "https://www.accutest.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "",
+      "kind": "industry",
+      "source": "JEDEC固态技术协会",
+      "site": "https://www.jedec.org",
+      "title": "JEDEC-全球半导体标准制定组织",
+      "url": "https://www.jedec.org",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网-存储专题",
+      "site": "https://www.semi.org.cn",
+      "title": "SEMI中国-存储器产业专题",
+      "url": "https://www.semi.org.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "",
+      "kind": "industry",
+      "source": "集微网-存储器专题",
+      "site": "https://www.ijiwei.com",
+      "title": "集微网-存储器产业垂直媒体",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "长鑫存储 CXMT",
+      "kind": "company",
+      "source": "长鑫存储官网",
+      "site": "https://www.cxmt.com",
+      "title": "长鑫存储",
+      "url": "https://www.cxmt.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "北方华创 002371",
+      "kind": "company",
+      "source": "北方华创官网",
+      "site": "https://www.naura.com",
+      "title": "首页 - 北方华创",
+      "url": "https://www.naura.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "长川科技 300604",
+      "kind": "company",
+      "source": "长川科技官网",
+      "site": "https://www.hzcctech.com",
+      "title": "杭州长川科技股份有限公司",
+      "url": "https://www.hzcctech.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "中微公司 688012",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "中微半导体设备(上海)股份有限公司",
+      "url": "https://www.amec-inc.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "有研新材 600206",
+      "kind": "company",
+      "source": "有研新材官网",
+      "site": "http://www.griam.cn",
+      "title": "有研新材料股份有限公司-高纯金属溅射靶材",
+      "url": "http://www.griam.cn",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "拓荆科技 688072",
+      "kind": "company",
+      "source": "拓荆科技官网",
+      "site": "https://www.tokjing.com",
+      "title": "拓荆科技-薄膜沉积设备龙头",
+      "url": "https://www.tokjing.com",
+      "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "艾森股份 688720",
+      "kind": "company",
+      "source": "艾森股份官网",
+      "site": "https://www.aisen.com.cn",
+      "title": "艾森股份-半导体封测材料龙头",
+      "url": "https://www.aisen.com.cn",
+      "time": "2026-12-16 09:38"
     }
   ]
 }
