@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-16 10:27",
-  "source": "WebSearch+WebFetch | 2026-12-16 10:27 新增 90 条，跳过 0 条重复",
+  "updated_at": "2026-12-16 12:33:59",
+  "source": "WebSearch+WebFetch | 2026-12-16 12:36 新增 30 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -29081,12 +29081,282 @@
       "title": "胜宏科技投资者关系",
       "fetched_at": "2026-12-16 11:34:22",
       "source": "company_ir_registry"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "type": "industry_association",
+      "url": "https://mp.weixin.qq.com/s/7f_A3CTKIJ_edRzJd8-OKg",
+      "title": "官宣定档！FAIR plus 2027，4月21-23日深圳见！",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "type": "industry_association",
+      "url": "https://mp.weixin.qq.com/s/orwD0VJl-rSK0vjnCSU3Dg",
+      "title": "【智能机器人进百业】走进菜鸟｜具身智能的下半场，在真实场景里算账",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "type": "industry_association",
+      "url": "https://mp.weixin.qq.com/s/zJZOk-0FzX9Hax-uqOwTAw",
+      "title": "【供需对接】 “两周一链”第11期：聚焦具身智能数据采集：设备适配、真实场景与质量效率",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "覆铜板·PCB产业链上游材料",
+      "company": "",
+      "type": "industry_association",
+      "url": "http://www.chinaccl.cn/HYHD/hyhd410.htm",
+      "title": "CCLA成功举办“第二十七届覆铜板技术研讨会”",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "覆铜板·PCB产业链上游材料",
+      "company": "",
+      "type": "industry_association",
+      "url": "http://www.chinaccl.cn/HYHD/hyhd406.htm",
+      "title": "2026年中国覆铜板行业高层论坛成功召开",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "覆铜板·PCB产业链上游材料",
+      "company": "",
+      "type": "industry_association",
+      "url": "http://www.chinaccl.cn/HYHD/hyhd404.htm",
+      "title": "CCLA召开技术委员会第三届会议",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "",
+      "type": "industry_association",
+      "url": "https://web.csia.net.cn/newsinfo/11432312.html",
+      "title": "国产大模型跻身大模型综合能力榜单前列",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "CPO·光算力互连",
+      "company": "",
+      "type": "industry_association",
+      "url": "https://www.ccita.net/news/228.html",
+      "title": "我国自主制订的CPO技术标准 《半导体集成电路 光互连技术接口要求》 正式发布实施",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "CPO·光算力互连",
+      "company": "",
+      "type": "industry_association",
+      "url": "https://www.ccita.net/news/224.html",
+      "title": "中国首个原生Chiplet标准《小芯片接口总线技术要求》正式实施",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "CPO·光算力互连",
+      "company": "",
+      "type": "industry_association",
+      "url": "https://www.ccita.net/news/212.html",
+      "title": "中国首个原生Chiplet技术标准发布",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "",
+      "type": "industry_media",
+      "url": "https://www.nbd.com.cn/articles/2026-12-16/4679545.html",
+      "title": "告别“松发”迎来“恒力重工”：千亿资产、订单排至2030年，再砸170亿建智慧船厂",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "",
+      "type": "industry_media",
+      "url": "https://www.nbd.com.cn/articles/2026-12-16/4679635.html",
+      "title": "美股期货、半导体、存储股突然直线拉升！",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "",
+      "type": "industry_media",
+      "url": "https://www.nbd.com.cn/articles/2026-12-16/4679536.html",
+      "title": "看懂产业，才等得到“窗口”：平安银行服务新质生产力一线调研",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "迈为股份 300751.SZ",
+      "type": "company_ir",
+      "url": "https://www.moons.com.cn/",
+      "title": "迈为股份官网 - 精密运动控制核心部件供应商",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "兆威机电 003021.SZ",
+      "type": "company_ir",
+      "url": "https://www.szzhaowei.com/",
+      "title": "兆威机电官网 - 微型传动系统解决方案提供商",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人执行器·精密减速器",
+      "company": "中大力德 603921.SH",
+      "type": "company_ir",
+      "url": "https://www.zd-motor.com/",
+      "title": "中大力德官网 - 高精密减速器核心部件制造商",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "华为机器人·具身智能产业链",
+      "company": "领益智造 002600.SZ",
+      "type": "company_ir",
+      "url": "https://www.leaderdrive.cn/",
+      "title": "领益智造官网 - 精密制造与智能装备方案商",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "华为机器人·具身智能产业链",
+      "company": "拓斯达 300607.SZ",
+      "type": "company_ir",
+      "url": "https://www.topstarltd.com/",
+      "title": "拓斯达官网 - 工业机器人与注塑自动化整体方案商",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人执行器·精密减速器",
+      "company": "双林股份 300100.SZ",
+      "type": "company_ir",
+      "url": "https://www.shuanglin.com/",
+      "title": "双林股份官网 - 汽车零部件与精密传动系统",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "覆铜板·PCB产业链上游材料",
+      "company": "金宝电子 603771.SH",
+      "type": "company_ir",
+      "url": "https://www.kblaminates.com/",
+      "title": "金宝电子官网 - 覆铜板龙头企业",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "苏州赛腾 688092.SH",
+      "type": "company_ir",
+      "url": "https://www.syst.com.cn/",
+      "title": "苏州赛腾官网 - 半导体设备核心部件供应商",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "华为机器人·具身智能产业链",
+      "company": "诺力股份 603611.SH",
+      "type": "company_ir",
+      "url": "https://www.nouyatec.com/",
+      "title": "诺力股份官网 - 智能物流装备龙头",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "科凯微 688356.SH",
+      "type": "company_ir",
+      "url": "https://www.kfmic.com/",
+      "title": "科凯微官网 - 射频芯片与微波器件供应商",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "安集科技 688019.SH",
+      "type": "company_ir",
+      "url": "https://www.anjimicro.com/",
+      "title": "安集科技官网 - 功率半导体龙头",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "天孚通信 300394.SZ",
+      "type": "company_ir",
+      "url": "https://www.tfcsz.com/news/1092.html",
+      "title": "天孚通信荣获全球及中国光器件竞争力双十强",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "天孚通信 300394.SZ",
+      "type": "company_ir",
+      "url": "https://www.tfcsz.com/news/1087.html",
+      "title": "天孚通信：Just the beginning",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "天孚通信 300394.SZ",
+      "type": "company_ir",
+      "url": "https://www.tfcsz.com/news/1036.html",
+      "title": "天孚通信新总部(新一代光器件项目)开工",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "稀土永磁·稀土永磁电机",
+      "company": "鄂尔多斯 600295.SH",
+      "type": "company_ir",
+      "url": "https://www.chinaerdos.com",
+      "title": "鄂尔多斯官网 - 稀土永磁龙头（抓取失败）",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch_FAILED"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "源杰科技 688498.SH",
+      "type": "company_ir",
+      "url": "http://www.yuanjie-tech.com/",
+      "title": "源杰科技官网 - 光芯片龙头（抓取失败）",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch_FAILED"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "超声电子 000823.SZ",
+      "type": "company_ir",
+      "url": "http://www.chaosheng.com/",
+      "title": "超声电子官网 - PCB龙头（域名跳转，抓取失败）",
+      "fetched_at": "2026-12-16 12:36:24",
+      "source": "WebFetch_FAILED"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-16 11:34:22",
-    "total_items": 2912,
+    "last_updated": "2026-12-16 12:36:24",
+    "total_items": 2942,
     "unique_themes": 418,
-    "new_this_run": 42
+    "new_this_run": 30
   }
 }
