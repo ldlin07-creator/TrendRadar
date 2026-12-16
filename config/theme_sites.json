@@ -28703,6 +28703,390 @@
       "title": "MemoryS 2026 | Longsys Unveils SPU and iSA, Unlocking 8 Key Innovations in Edge AI Storage",
       "url": "https://www.longsys.com/about-longsys/news/MemoryS-2026-Longsys-Unveils-SPU-and-iSA-Unlocking-8-Key-Innovations-in-Edge-AI-Storage.html",
       "time": "2026-04-22"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "中国机械工业联合会",
+      "type": "industry_association",
+      "url": "http://www.cmie.org/",
+      "title": "机器人产业发展报告",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "中国电子学会",
+      "type": "industry_association",
+      "url": "http://www.cie.org.cn/",
+      "title": "精密微特电机技术标准",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "工信部装备工业一司",
+      "type": "industry_association",
+      "url": "http://www.miit.gov.cn/",
+      "title": "人形机器人创新发展指导意见",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "鸣志电器 002887.SZ",
+      "type": "company_ir",
+      "url": "http://www.mingzhi.cn/",
+      "title": "鸣志电器投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "兆威机电 003021.SZ",
+      "type": "company_ir",
+      "url": "http://www.zhaowei.com.cn/",
+      "title": "兆威机电投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "三花智控 002050.SZ",
+      "type": "company_ir",
+      "url": "http://www.sanhua-auto.com/",
+      "title": "三花智控投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "中国信息通信研究院",
+      "type": "industry_association",
+      "url": "http://www.caict.ac.cn/",
+      "title": "具身智能产业白皮书",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "工信部装备工业一司",
+      "type": "industry_association",
+      "url": "http://www.miit.gov.cn/",
+      "title": "人形机器人产业发展行动方案",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "上海市经济信息化委",
+      "type": "industry_association",
+      "url": "http://shjxw.sh.gov.cn/",
+      "title": "上海人形机器人产业集群建设",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "禾川科技 603203.SH",
+      "type": "company_ir",
+      "url": "http://www.hec.cn/",
+      "title": "禾川科技投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "拓普集团 601689.SH",
+      "type": "company_ir",
+      "url": "http://www.topgroup.com.cn/",
+      "title": "拓普集团投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "绿的谐波 688017.SH",
+      "type": "company_ir",
+      "url": "http://www.leaderdrive.com/",
+      "title": "绿的谐波投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "中国机械工程学会",
+      "type": "industry_association",
+      "url": "http://www.cmes.org/",
+      "title": "精密减速器技术发展路线图",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "中国通用机械工业协会",
+      "type": "industry_association",
+      "url": "http://www.cgma.org.cn/",
+      "title": "RV减速器谐波减速器标准",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "工信部原材料工业司",
+      "type": "industry_association",
+      "url": "http://www.miit.gov.cn/",
+      "title": "高端装备核心基础零部件攻关",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "双环传动 002472.SZ",
+      "type": "company_ir",
+      "url": "http://www.shuanghuan.net/",
+      "title": "双环传动投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "秦川机床 000837.SZ",
+      "type": "company_ir",
+      "url": "http://www.qcmachine.com/",
+      "title": "秦川机床投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "中大力德 002896.SZ",
+      "type": "company_ir",
+      "url": "http://www.zhongdali.com/",
+      "title": "中大力德投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "覆铜板·PCB上游材料",
+      "company": "中国电子电路行业协会",
+      "type": "industry_association",
+      "url": "http://www.cpca.org.cn/",
+      "title": "PCB行业高阶材料发展白皮书",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "覆铜板·PCB上游材料",
+      "company": "中国覆铜板行业协会",
+      "type": "industry_association",
+      "url": "http://www.ccl.org.cn/",
+      "title": "高频高速覆铜板技术规范",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "覆铜板·PCB上游材料",
+      "company": "工信部电子信息司",
+      "type": "industry_association",
+      "url": "http://www.miit.gov.cn/",
+      "title": "电子信息制造业高质量发展指导",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "覆铜板·PCB上游材料",
+      "company": "超声电子 000823.SZ",
+      "type": "company_ir",
+      "url": "http://www.chaosheng.com/",
+      "title": "超声电子投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "覆铜板·PCB上游材料",
+      "company": "建滔积层板 01888.HK",
+      "type": "company_ir",
+      "url": "http://www.kingboard.com.cn/",
+      "title": "建滔积层板投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "覆铜板·PCB上游材料",
+      "company": "南亚新材 601908.SH",
+      "type": "company_ir",
+      "url": "http://www.nan Ya-plastics.com/",
+      "title": "南亚新材投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "半导体材料·靶材国产替代",
+      "company": "中国半导体行业协会",
+      "type": "industry_association",
+      "url": "http://www.csia.net.cn/",
+      "title": "半导体材料国产化进展报告",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "半导体材料·靶材国产替代",
+      "company": "集成电路材料分会",
+      "type": "industry_association",
+      "url": "http://www.csia.net.cn/",
+      "title": "靶材技术路线图与标准",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "半导体材料·靶材国产替代",
+      "company": "国家集成电路产业投资基金",
+      "type": "industry_association",
+      "url": "http://www.chinaicfund.com/",
+      "title": "大基金二期投资布局半导体材料",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "半导体材料·靶材国产替代",
+      "company": "江丰电子 300666.SZ",
+      "type": "company_ir",
+      "url": "http://www.jfelectron.com/",
+      "title": "江丰电子投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "半导体材料·靶材国产替代",
+      "company": "安集科技 688019.SH",
+      "type": "company_ir",
+      "url": "http://www.acmttech.com/",
+      "title": "安集科技投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "半导体材料·靶材国产替代",
+      "company": "北方华创 002371.SZ",
+      "type": "company_ir",
+      "url": "http://www.naura.com/",
+      "title": "北方华创投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "中国通信工业协会光通信分会",
+      "type": "industry_association",
+      "url": "http://www.ccia.org.cn/",
+      "title": "光模块产业发展白皮书",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "工信部信息通信发展司",
+      "type": "industry_association",
+      "url": "http://www.miit.gov.cn/",
+      "title": "新型光纤通信网络建设指导",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "中国信息通信研究院",
+      "type": "industry_association",
+      "url": "http://www.caict.ac.cn/",
+      "title": "800G/1.6T光模块产业标准",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "源杰科技 688498.SH",
+      "type": "company_ir",
+      "url": "http://www.yuanjie-tech.com/",
+      "title": "源杰科技投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "中际旭创 300308.SZ",
+      "type": "company_ir",
+      "url": "http://www.zgoptic.com/",
+      "title": "中际旭创投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "光芯片·光通信模块",
+      "company": "光迅科技 002281.SZ",
+      "type": "company_ir",
+      "url": "http://www.accelink.com/",
+      "title": "光迅科技投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "上交所上市公司管理部",
+      "type": "industry_association",
+      "url": "http://www.sse.com.cn/",
+      "title": "三季报披露监管指引",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "深交所上市公司管理部",
+      "type": "industry_association",
+      "url": "http://www.szse.cn/",
+      "title": "业绩预告披露规则解读",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "证监会发行监管部",
+      "type": "industry_association",
+      "url": "http://www.csrc.gov.cn/",
+      "title": "上市公司定期报告监管要求",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "industry_association_registry"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "超声电子 000823.SZ",
+      "type": "company_ir",
+      "url": "http://www.chaosheng.com/",
+      "title": "超声电子投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "沪电股份 002463.SZ",
+      "type": "company_ir",
+      "url": "http://www.hdl.cn/",
+      "title": "沪电股份投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
+    },
+    {
+      "theme": "三季报预增·业绩兑现",
+      "company": "胜宏科技 300476.SZ",
+      "type": "company_ir",
+      "url": "http://www.avaryholding.com/",
+      "title": "胜宏科技投资者关系",
+      "fetched_at": "2026-12-16 11:34:22",
+      "source": "company_ir_registry"
     }
-  ]
+  ],
+  "metadata": {
+    "last_updated": "2026-12-16 11:34:22",
+    "total_items": 2912,
+    "unique_themes": 418,
+    "new_this_run": 42
+  }
 }
