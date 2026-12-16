@@ -29351,12 +29351,237 @@
       "title": "超声电子官网 - PCB龙头（域名跳转，抓取失败）",
       "fetched_at": "2026-12-16 12:36:24",
       "source": "WebFetch_FAILED"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "",
+      "type": "industry",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4244",
+      "title": "关于做好《中国机器人工业年鉴2026》编辑出版工作的通知",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "",
+      "type": "industry",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4244",
+      "title": "关于开展2025年度数据信息填报的通知",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "",
+      "type": "industry",
+      "url": "http://cria.mei.net.cn/news.asp?vid=4244",
+      "title": "《2025中国工业机器人产业市场报告》订阅通知",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "PCB/覆铜板产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://cpca.org.cn/news/show-5959.html",
+      "title": "中国电子电路行业协会第九届第二次常务理事会、第二届第二次监事会在深圳举办",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "PCB/覆铜板产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://cpca.org.cn/news/show-5958.html",
+      "title": "CPCA覆铜板分会换届工作会议于深圳顺利召开",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "PCB/覆铜板产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://cpca.org.cn/news/show-5957.html",
+      "title": "2026年下半年全国地方电子电路行业协会秘书长联席会在深召开",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "",
+      "type": "industry",
+      "url": "https://web.csia.net.cn/newsinfo/11423779.html",
+      "title": "关于中国半导体行业协会公开征求《半导体制造厂房装配式建造适用性控制指南（征求意见稿）》意见的公告",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "半导体材料/设备国产替代链",
+      "company": "",
+      "type": "industry",
+      "url": "https://web.csia.net.cn/newsinfo/11398629.html",
+      "title": "中国半导体行业协会关于发布团体标准立项的公告",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光模块/CPO产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://www.c-fol.net/news/194_202612/20261216111635.html",
+      "title": "硅光芯片企业羲禾科技科创板 IPO",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光模块/CPO产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://www.c-fol.net/news/3_202612/20261216101957.html",
+      "title": "艾迈斯欧司朗将在 CES 2027 展示数字光子技术：面向 AI、AR/VR 等多行业光学方案",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光模块/CPO产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://www.c-fol.net/news/11_202612/20261216100126.html",
+      "title": "欢迎频准激光加入和光荟：深耕超窄线宽精准激光，以自主技术突破高端光源进口依赖",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光模块/CPO产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://www.cace.org.cn/News/Ncontent?key=6b5bbbd24f93334af6a17e012ced2723",
+      "title": "中国通信企业协会传达学习中央经济工作会议精神",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光模块/CPO产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://www.cace.org.cn/News/Ncontent?key=8e911c43aaf172986828bfabdf9bd12c",
+      "title": "总结赋能启新程，共筑全光新底座 中国通信企业协会光电通信专业委员会2026年度会议在北京召开",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "光模块/CPO产业链",
+      "company": "",
+      "type": "industry",
+      "url": "https://www.cace.org.cn/News/Ncontent?key=bc1cdd1884f8a571e8cff947171115da",
+      "title": "以量子智算赋能未来产业创新发展，首届量子计算应用场景挑战赛全国总决赛圆满收官",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "禾川科技 688320.SH",
+      "type": "company_ir",
+      "url": "https://mp.weixin.qq.com/s/Gz3vVudQFNUV07hisI1zpQ",
+      "title": "聚势而行・智赋新程｜禾川科技新品发布暨全国渠道赋能巡讲圆满完成",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "禾川科技 688320.SH",
+      "type": "company_ir",
+      "url": "https://mp.weixin.qq.com/s/H6O5clT24uyebVCCH2iFrA",
+      "title": "禾心聚力 共驰新川｜禾川科技2026年全国经销商大会圆满召开",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "禾川科技 688320.SH",
+      "type": "company_ir",
+      "url": "https://mp.weixin.qq.com/s/uMWGyagGuWWeQefyQmvm5Q",
+      "title": "禾川科技荣膺CMCD2025年度运动控制领域创新产品奖",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "兆威机电 003021.SZ",
+      "type": "company_ir",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/zhao-wei-ji-dian-deng-lu-gang-jiao-suo-ah-shuang-shang-shi.html",
+      "title": "兆威机电登陆港交所，“A+H”双上市助推全球化战略",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "兆威机电 003021.SZ",
+      "type": "company_ir",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "兆威机电 003021.SZ",
+      "type": "company_ir",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/zai-yu-qian-xing-zhao-wei-ji-dian-zhan-huo-di-ba-jie-guang.html",
+      "title": "载誉前行！兆威机电斩获第八届广东省政府质量奖",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "绿的谐波 688017.SH",
+      "type": "company_ir",
+      "url": "http://leaderdrive.cn/newsPage",
+      "title": "展讯 | 金秋十月 共赴工博",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "绿的谐波 688017.SH",
+      "type": "company_ir",
+      "url": "http://leaderdrive.cn/newsPage",
+      "title": "展讯｜绿的谐波新品即将亮相底特律AUTOMATE展会",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "机器人/具身智能产业链",
+      "company": "绿的谐波 688017.SH",
+      "type": "company_ir",
+      "url": "http://leaderdrive.cn/newsPage",
+      "title": "展讯｜绿的谐波新品即将亮相德国纽伦堡自动化SPS展览会",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "PCB/覆铜板产业链",
+      "company": "超声电子 000823.SZ",
+      "type": "company_ir",
+      "url": "https://www.gd-goworld.com/gsggdl.php?sr=835",
+      "title": "超声电子股票交易异常波动公告",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
+    },
+    {
+      "theme": "PCB/覆铜板产业链",
+      "company": "超声电子 000823.SZ",
+      "type": "company_ir",
+      "url": "https://www.gd-goworld.com/gsggdl.php?sr=834",
+      "title": "超声电子第十届董事会第二十三次会议决议公告",
+      "fetched_at": "2026-12-16 13:15:00",
+      "source": "WebFetch"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-16 12:36:24",
-    "total_items": 2942,
+    "last_updated": "2026-12-16 13:15:00",
+    "total_items": 2967,
     "unique_themes": 418,
-    "new_this_run": 30
+    "new_this_run": 25
   }
 }

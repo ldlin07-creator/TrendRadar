@@ -1,34 +1,41 @@
 {
-  "updated_at": "2026-12-16 12:15:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 本轮水位 10:35-12:15 空窗口，保留既有",
+  "updated_at": "2026-12-16 13:01:03",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位 10:35 夹到 2h(11:01) | 新增1条",
   "items": [
+    {
+      "title": "午评：创业板指涨1.83% CPO、半导体、元器件板块涨幅靠前",
+      "pub": "2026-12-16 11:46:19",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557963420155174912/1",
+      "source": "新华财经",
+      "rank": 1
+    },
     {
       "title": "【五大信披媒体精华摘要】12月16日",
       "pub": "2026-12-16 08:05:12",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557908221944324096/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "光伏产业整合提速 增量转向融合与新需求",
       "pub": "2026-12-16 07:59:20",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557908154176954368/1",
       "source": "中国证券报",
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "【读财报】首批18只主动ETF透视：成立以来平均回报0.81% 永赢基金、华夏基金产品净值领跑",
       "pub": "2026-12-16 07:57:19",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557906971446288384/1",
       "source": "新华财经",
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "华泰柏瑞基金：A股配置吸引力持续增强 关注政策资源倾斜领域",
       "pub": "2026-12-16 07:47:41",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557798361743581184/1",
       "source": "新华财经",
-      "rank": 4
+      "rank": 5
     }
   ]
 }
