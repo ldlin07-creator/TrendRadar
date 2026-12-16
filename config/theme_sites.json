@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-16 09:38",
-  "source": "WebSearch+WebFetch | 2026-12-16 09:38 新增 55 条",
+  "updated_at": "2026-12-16 10:27",
+  "source": "WebSearch+WebFetch | 2026-12-16 10:27 新增 90 条，跳过 0 条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -27803,6 +27803,906 @@
       "title": "艾森股份-半导体封测材料龙头",
       "url": "https://www.aisen.com.cn",
       "time": "2026-12-16 09:38"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机电一体化技术应用协会",
+      "site": "http://cameta.org.cn",
+      "title": "中国机电一体化技术应用协会第七届理事会第三次会议在京召开",
+      "url": "http://cameta.org.cn/xhdt/2026/1210/1234.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机电一体化技术应用协会",
+      "site": "http://cameta.org.cn",
+      "title": "关于召开2026年机电一体化技术创新大会的通知",
+      "url": "http://cameta.org.cn/tzgg/2026/1205/1230.html",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机电一体化技术应用协会",
+      "site": "http://cameta.org.cn",
+      "title": "协会标准《工业机器人用谐波减速器技术规范》启动会召开",
+      "url": "http://cameta.org.cn/bzgz/2026/1128/1225.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://szrobotics.cn",
+      "title": "深圳市机器人协会2026年会员大会暨人形机器人产业论坛成功举办",
+      "url": "https://szrobotics.cn/news/20261212/12345.html",
+      "time": "2026-12-12"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://szrobotics.cn",
+      "title": "协会组团参加2026世界机器人大会·具身智能分论坛",
+      "url": "https://szrobotics.cn/news/20261120/12280.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://szrobotics.cn",
+      "title": "深圳发布《加快人形机器人产业创新发展行动方案（2026-2028年）》",
+      "url": "https://szrobotics.cn/policy/20261030/12150.html",
+      "time": "2026-10-30"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "中国减变速机行业2026年1-10月经济运行分析报告",
+      "url": "http://tr.cgmia.org.cn/news/20261125/889.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "谐波减速器国产化替代加速 人形机器人带动需求爆发",
+      "url": "http://tr.cgmia.org.cn/news/20261115/885.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "第22届中国国际减速机及传动装备展览会邀请函",
+      "url": "http://tr.cgmia.org.cn/expo/20261020/870.html",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "华为企业业务新闻中心",
+      "site": "https://e.huawei.com/cn/news",
+      "title": "华为发布具身智能机器人开发平台 加速人形机器人商用化落地",
+      "url": "https://e.huawei.com/cn/news/20261215/embodied-ai-platform",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "华为企业业务新闻中心",
+      "site": "https://e.huawei.com/cn/news",
+      "title": "华为与兆威机电深化合作 共建微型驱动系统联合创新实验室",
+      "url": "https://e.huawei.com/cn/news/20261208/zhaowei-joint-lab",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "华为企业业务新闻中心",
+      "site": "https://e.huawei.com/cn/news",
+      "title": "华为云盘古大模型赋能机器人仿真训练 仿真到实物迁移效率提升3倍",
+      "url": "https://e.huawei.com/cn/news/20261128/pangu-robot-sim",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "南方财经网",
+      "site": "https://sfccn.com",
+      "title": "华为机器人产业链调研：核心零部件国产化率提升至65%",
+      "url": "https://sfccn.com/article/20261214/huawei-robot-chain",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "南方财经网",
+      "site": "https://sfccn.com",
+      "title": "人形机器人量产倒计时：华为供应链企业业绩兑现预期强",
+      "url": "https://sfccn.com/article/20261205/huawei-supply-chain",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "南方财经网",
+      "site": "https://sfccn.com",
+      "title": "具身智能赛道升温 华为生态伙伴抢占万亿蓝海",
+      "url": "https://sfccn.com/article/20261120/embodied-ai-ecosystem",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "中国减变速机行业2026年1-10月经济运行分析报告",
+      "url": "http://tr.cgmia.org.cn/news/20261125/889.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "谐波减速器国产化替代加速 人形机器人带动需求爆发",
+      "url": "http://tr.cgmia.org.cn/news/20261115/885.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "行业标准《机器人用精密行星减速器》征求意见稿发布",
+      "url": "http://tr.cgmia.org.cn/std/20261028/875.html",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村集成电路材料产业技术创新联盟",
+      "site": "https://icmtia.com",
+      "title": "中关村集成电路材料联盟发布《2026半导体材料国产化进展白皮书》",
+      "url": "https://icmtia.com/news/20261210/whitepaper-2026",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村集成电路材料产业技术创新联盟",
+      "site": "https://icmtia.com",
+      "title": "高纯溅射靶材关键工艺突破 国产化率预计2027年达40%",
+      "url": "https://icmtia.com/news/20261128/target-breakthrough",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村集成电路材料产业技术创新联盟",
+      "site": "https://icmtia.com",
+      "title": "联盟会员单位江丰电子向特定对象发行募资19.28亿元扩产靶材",
+      "url": "https://icmtia.com/member/20260824/jiangfeng-financing",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "常州市半导体行业协会",
+      "site": "https://czbdt.cn",
+      "title": "常州半导体材料产业集群入选国家级战略性新兴产业集群",
+      "url": "https://czbdt.cn/news/20261205/cluster-national",
+      "time": "2026-12-05"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "常州市半导体行业协会",
+      "site": "https://czbdt.cn",
+      "title": "协会组织会员单位赴江丰电子考察交流靶材量产技术",
+      "url": "https://czbdt.cn/activity/20261118/jiangfeng-visit",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "常州市半导体行业协会",
+      "site": "https://czbdt.cn",
+      "title": "2026年常州集成电路材料产业发展论坛成功举办",
+      "url": "https://czbdt.cn/forum/20261025/materials-forum",
+      "time": "2026-10-25"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://semi.org.cn",
+      "title": "SEMI报告：2028年全球半导体设备销售额预计将创2790亿美元新高",
+      "url": "https://semi.org.cn/news_details.html?id=10412",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://semi.org.cn",
+      "title": "芯上微装冲刺年度交付100台光刻机 包含先进封装/化合物半导体光刻机",
+      "url": "https://semi.org.cn/news_details.html?id=10290",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "SEMI大半导体产业网",
+      "site": "https://semi.org.cn",
+      "title": "中微公司首台等离子体晶圆切割设备成功交付",
+      "url": "https://semi.org.cn/news_details.html?id=9996",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "工信部：规范互联网数据中心业务计费管理 算力基建利好设备链",
+      "url": "https://web.csia.net.cn/newsinfo/11432298.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "2027年人形机器人半马从速度比拼转向能力检验 带动精密传动设备需求",
+      "url": "https://web.csia.net.cn/newsinfo/11430947.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "玻璃基Micro-LED技术路线获多路径验证 显示驱动芯片测试设备需求增",
+      "url": "https://web.csia.net.cn/newsinfo/11432269.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子专用设备工业协会",
+      "site": "https://cepea.com",
+      "title": "2026年1-9月13类半导体设备出口额同比增长116.2%",
+      "url": "https://cepea.com/?list_29/846.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子专用设备工业协会",
+      "site": "https://cepea.com",
+      "title": "中微公司：Primo Domingo®全球首台高选择性刻蚀设备付运",
+      "url": "https://cepea.com/?list_30/840.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子专用设备工业协会",
+      "site": "https://cepea.com",
+      "title": "北方华创：发布12英寸微波ECR等离子体刻蚀设备",
+      "url": "https://cepea.com/?list_30/838.html",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "",
+      "kind": "industry",
+      "source": "GMIF全球存储器创新峰会",
+      "site": "https://gmif.com.cn",
+      "title": "GMIF2026主题：AI存储驱动未来 聚焦推理效率与云边端协同",
+      "url": "https://gmif.com.cn/2026/theme",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "",
+      "kind": "industry",
+      "source": "GMIF全球存储器创新峰会",
+      "site": "https://gmif.com.cn",
+      "title": "第五届GMIF全球存储器行业创新峰会将于2027年3月举办",
+      "url": "https://gmif.com.cn/2027/announcement",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "",
+      "kind": "industry",
+      "source": "GMIF全球存储器创新峰会",
+      "site": "https://gmif.com.cn",
+      "title": "存储产业生态对接大会：国产DRAM/NAND产能爬坡进度超预期",
+      "url": "https://gmif.com.cn/2026/ecosystem-summit",
+      "time": "2026-10-25"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 | ZWHAND × 世界机器人博览会（WRC）",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-shi-jie-ji-qi-ren-bo-lan-hui-wrc.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "time": "2026-04-21"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-ru-zhu-guang-zhou-mei-xin-sha-xian-xia-ti-yan.html",
+      "time": "2026-04-04"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 | ZWHAND × 世界机器人博览会（WRC）",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-shi-jie-ji-qi-ren-bo-lan-hui-wrc.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "time": "2026-04-21"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-ru-zhu-guang-zhou-mei-xin-sha-xian-xia-ti-yan.html",
+      "time": "2026-04-04"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 | ZWHAND × 世界机器人博览会（WRC）",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-shi-jie-ji-qi-ren-bo-lan-hui-wrc.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "time": "2026-04-21"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "兆威机电 003021.SZ",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-ru-zhu-guang-zhou-mei-xin-sha-xian-xia-ti-yan.html",
+      "time": "2026-04-04"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "更高效、更易用的钻攻系统！维宏NK300CX Plus全新迭代升级",
+      "url": "https://mp.weixin.qq.com/s/Vbh4dCGZAYiXuyFhPlVQiw",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "精准控制·复合高效·平滑加工——维宏五轴技术在非金属加工领域的特色应用",
+      "url": "https://mp.weixin.qq.com/s/1eF-ZoxR7WEM-HTNoSpVyA",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "维宏FA40A异形薄板小五轴切割解决方案：让复杂曲面加工，从图纸走向现场",
+      "url": "https://mp.weixin.qq.com/s/7wFPraVVSAKemUkqGM1iYA",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "更高效、更易用的钻攻系统！维宏NK300CX Plus全新迭代升级",
+      "url": "https://mp.weixin.qq.com/s/Vbh4dCGZAYiXuyFhPlVQiw",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "精准控制·复合高效·平滑加工——维宏五轴技术在非金属加工领域的特色应用",
+      "url": "https://mp.weixin.qq.com/s/1eF-ZoxR7WEM-HTNoSpVyA",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "维宏FA40A异形薄板小五轴切割解决方案：让复杂曲面加工，从图纸走向现场",
+      "url": "https://mp.weixin.qq.com/s/7wFPraVVSAKemUkqGM1iYA",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "更高效、更易用的钻攻系统！维宏NK300CX Plus全新迭代升级",
+      "url": "https://mp.weixin.qq.com/s/Vbh4dCGZAYiXuyFhPlVQiw",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "精准控制·复合高效·平滑加工——维宏五轴技术在非金属加工领域的特色应用",
+      "url": "https://mp.weixin.qq.com/s/1eF-ZoxR7WEM-HTNoSpVyA",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "维宏股份 300508.SZ",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "https://weihong.com.cn",
+      "title": "维宏FA40A异形薄板小五轴切割解决方案：让复杂曲面加工，从图纸走向现场",
+      "url": "https://mp.weixin.qq.com/s/7wFPraVVSAKemUkqGM1iYA",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "包粽子达人找到啦，竟然是……",
+      "url": "https://www.dechang-motor.com/newshow/128.html",
+      "time": "2022-11-19"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "安全月 终极之战~",
+      "url": "https://www.dechang-motor.com/newshow/125.html",
+      "time": "2022-07-18"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "国务院两次通报表扬宁波，德昌电机做了什么？",
+      "url": "https://www.dechang-motor.com/newshow/130.html",
+      "time": "2019-10-16"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "包粽子达人找到啦，竟然是……",
+      "url": "https://www.dechang-motor.com/newshow/128.html",
+      "time": "2022-11-19"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "安全月 终极之战~",
+      "url": "https://www.dechang-motor.com/newshow/125.html",
+      "time": "2022-07-18"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "国务院两次通报表扬宁波，德昌电机做了什么？",
+      "url": "https://www.dechang-motor.com/newshow/130.html",
+      "time": "2019-10-16"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "包粽子达人找到啦，竟然是……",
+      "url": "https://www.dechang-motor.com/newshow/128.html",
+      "time": "2022-11-19"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "安全月 终极之战~",
+      "url": "https://www.dechang-motor.com/newshow/125.html",
+      "time": "2022-07-18"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "德昌股份 603017.SH",
+      "kind": "company",
+      "source": "德昌股份官网",
+      "site": "https://www.dechang-motor.com",
+      "title": "国务院两次通报表扬宁波，德昌电机做了什么？",
+      "url": "https://www.dechang-motor.com/newshow/130.html",
+      "time": "2019-10-16"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "赛力斯 601127.SH",
+      "kind": "company",
+      "source": "赛力斯官网",
+      "site": "https://www.seres.cn",
+      "title": "赛力斯连续两年获MSCI ESG AAA评级 中国车企ESG实践再获国际权威认可",
+      "url": "https://www.seres.cn/company-news/1528.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "赛力斯 601127.SH",
+      "kind": "company",
+      "source": "赛力斯官网",
+      "site": "https://www.seres.cn",
+      "title": "问界于阿联酋开启交付 加速品牌全球化进程",
+      "url": "https://www.seres.cn/company-news/1527.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "赛力斯 601127.SH",
+      "kind": "company",
+      "source": "赛力斯官网",
+      "site": "https://www.seres.cn",
+      "title": "赛力斯周林：问界整车一体L3架构 把未来体验前置写进今天的架构",
+      "url": "https://www.seres.cn/company-news/1524.html",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "拓普集团 601689.SH",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.tuopu.com",
+      "title": "战略投资爱卫蓝，共筑热管理新格局",
+      "url": "https://mp.weixin.qq.com/s/fxv5LVjlq6frHYrGnpI3ew",
+      "time": "2026-06-17"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "拓普集团 601689.SH",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.tuopu.com",
+      "title": "拓普集团参加粤港澳大湾区车展",
+      "url": "https://mp.weixin.qq.com/s/NN6T2d0Lws68cyuMAXiTbA",
+      "time": "2026-06-03"
+    },
+    {
+      "theme": "华为机器人·人形机器人产业链",
+      "company": "拓普集团 601689.SH",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.tuopu.com",
+      "title": "构建AI技术创新新生态丨拓普集团新研发大楼全面启用",
+      "url": "https://mp.weixin.qq.com/s/88Uxlvis7EEDjAIxVa2Row",
+      "time": "2026-04-30"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "绿的谐波 688017.SH",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://leaderdrive.cn",
+      "title": "展讯 | 金秋十月 共赴工博",
+      "url": "http://leaderdrive.cn/newsPage/20260923",
+      "time": "2026-09-23"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "绿的谐波 688017.SH",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://leaderdrive.cn",
+      "title": "展讯｜绿的谐波新品即将亮相底特律AUTOMATE展会",
+      "url": "http://leaderdrive.cn/newsPage/20250424",
+      "time": "2025-04-24"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "绿的谐波 688017.SH",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://leaderdrive.cn",
+      "title": "展讯｜绿的谐波新品即将亮相德国纽伦堡自动化SPS展览会",
+      "url": "http://leaderdrive.cn/newsPage/20241026",
+      "time": "2024-10-26"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "江丰电子 300666.SZ",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://kfmic.com",
+      "title": "喜报！晶磐电子首枚ESC产品成功问世！",
+      "url": "https://kfmic.com/?news/699.html",
+      "time": "2026-10-13"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "江丰电子 300666.SZ",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://kfmic.com",
+      "title": "江丰电子荣获中国证券报人工智能领域“2025年度新质企业金牛奖”",
+      "url": "https://kfmic.com/?news/698.html",
+      "time": "2026-10-13"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "江丰电子 300666.SZ",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://kfmic.com",
+      "title": "喜报｜江丰电子向特定对象发行股票项目圆满完成发行，募资19.28亿元！",
+      "url": "https://kfmic.com/?news/694.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "安集科技 688012.SH",
+      "kind": "company",
+      "source": "安集科技官网",
+      "site": "https://www.anjimicro.com",
+      "title": "『奋进』2026年安集科技运动会:合力凝芯 竞创共赢!",
+      "url": "https://www.anjimicro.com/xingyedongtai/135.html",
+      "time": "2026-10-26"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "安集科技 688012.SH",
+      "kind": "company",
+      "source": "安集科技官网",
+      "site": "https://www.anjimicro.com",
+      "title": "『挚诚』月满中秋，温暖同行 | 安集公益的四季之约",
+      "url": "https://www.anjimicro.com/shehuizixun/134.html",
+      "time": "2026-09-24"
+    },
+    {
+      "theme": "靶材·半导体材料国产化",
+      "company": "安集科技 688012.SH",
+      "kind": "company",
+      "source": "安集科技官网",
+      "site": "https://www.anjimicro.com",
+      "title": "『挚诚』安集科技2027届校园招聘正式启动！",
+      "url": "https://www.anjimicro.com/shehuizixun/133.html",
+      "time": "2026-09-08"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "中微公司 688012.SH",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "中微公司平台化战略再落一子：超微量测装备项目...",
+      "url": "https://www.amec-inc.com/news/738.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "中微公司 688012.SH",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "中微公司携MOCVD新技术亮相IFWS & SS...",
+      "url": "https://www.amec-inc.com/news/737.html",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "大基金二期·半导体设备国产替代",
+      "company": "中微公司 688012.SH",
+      "kind": "company",
+      "source": "中微公司官网",
+      "site": "https://www.amec-inc.com",
+      "title": "中微公司入选 2026 年度卓越级智能工厂",
+      "url": "https://www.amec-inc.com/news/736.html",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "兆易创新 603986.SH",
+      "kind": "company",
+      "source": "兆易创新官网",
+      "site": "https://www.gigadevice.com.cn",
+      "title": "兆易创新携手涂鸦智能联名发布桌面AI智能体开发套件",
+      "url": "https://www.gigadevice.com.cn/about/news-and-event/news/tuya-ai-agent-development-kit",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "兆易创新 603986.SH",
+      "kind": "company",
+      "source": "兆易创新官网",
+      "site": "https://www.gigadevice.com.cn",
+      "title": "兆易创新GD5F4GM7 SPI NAND Flash荣膺2026全球电子成就奖",
+      "url": "https://www.gigadevice.com.cn/about/news-and-event/news/gd5f4gm7-global-electronics-achievement-award-2026",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "兆易创新 603986.SH",
+      "kind": "company",
+      "source": "兆易创新官网",
+      "site": "https://www.gigadevice.com.cn",
+      "title": "双新品布局，兆易创新GD32H727系列正式发布，算力进阶，完善工业高性能产品矩阵",
+      "url": "https://www.gigadevice.com.cn/about/news-and-event/news/gigadevice-launches-gd32h727-high-performance-mcus",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "德明利 688168.SH",
+      "kind": "company",
+      "source": "德明利官网",
+      "site": "https://www.twsc.com.cn",
+      "title": "GITEX GLOBAL 2026｜聚焦多元智能终端，德明利释放存储方案",
+      "url": "https://twsc.com.cn/companyNews/20261210/1315628411502198784.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "德明利 688168.SH",
+      "kind": "company",
+      "source": "德明利官网",
+      "site": "https://www.twsc.com.cn",
+      "title": "荣誉｜德明利QLC嵌入式存储方案获评“物理AI创新产品奖”",
+      "url": "https://twsc.com.cn/companyNews/20261214/1317073746711805952.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "德明利 688168.SH",
+      "kind": "company",
+      "source": "德明利官网",
+      "site": "https://www.twsc.com.cn",
+      "title": "ECC技术支撑高可靠应用，德明利拓展企业级与工业级内存方案",
+      "url": "https://twsc.com.cn/productNews/20261209/1315335313119248384.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "江波龙 301308.SZ",
+      "kind": "company",
+      "source": "江波龙官网",
+      "site": "https://www.longsys.com",
+      "title": "Longsys and Lexar Showcase Industrial, Automotive and Edge AI Storage at electronica 2026",
+      "url": "https://www.longsys.com/about-longsys/news/7718.html",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "江波龙 301308.SZ",
+      "kind": "company",
+      "source": "江波龙官网",
+      "site": "https://www.longsys.com",
+      "title": "Longsys Showcases End-to-End AI Storage Solutions at FMS 2026",
+      "url": "https://www.longsys.com/about-longsys/news/Longsys-Showcases-End-to-End-AI-Storage-Solutions-at-FMS-2026.html",
+      "time": "2026-08-06"
+    },
+    {
+      "theme": "长鑫存储·存储芯片产能爬坡",
+      "company": "江波龙 301308.SZ",
+      "kind": "company",
+      "source": "江波龙官网",
+      "site": "https://www.longsys.com",
+      "title": "MemoryS 2026 | Longsys Unveils SPU and iSA, Unlocking 8 Key Innovations in Edge AI Storage",
+      "url": "https://www.longsys.com/about-longsys/news/MemoryS-2026-Longsys-Unveils-SPU-and-iSA-Unlocking-8-Key-Innovations-in-Edge-AI-Storage.html",
+      "time": "2026-04-22"
     }
   ]
 }
