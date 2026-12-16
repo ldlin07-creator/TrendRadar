@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-16 14:35:17",
-  "source": "WebSearch+WebFetch | 2026-12-16 14:35 新增 59 条",
+  "updated_at": "2026-12-16 15:27:38",
+  "source": "WebSearch+WebFetch | 2026-12-16 15:27:38 新增 43 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -30166,6 +30166,436 @@
       "title": "格尔软件 后量子密码算法库 金融级密码迁移 量子安全解决方案",
       "url": "https://www.grgbanking.com",
       "time": "2026-11-05"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "传动网",
+      "site": "https://www.chuandong.com",
+      "title": "EtherCAT 频繁断网？可能是 EMC 在“捣乱”",
+      "url": "https://www.chuandong.com/news/news268726.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "传动网",
+      "site": "https://www.chuandong.com",
+      "title": "全链协同跨越物理AI鸿沟 ——E维智库2026硬科技峰会解码机器人量产通关密码",
+      "url": "https://www.chuandong.com/news/news268719.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "传动网",
+      "site": "https://www.chuandong.com",
+      "title": "全球人形机器人TOP5出炉：智元第一、宇树紧追",
+      "url": "https://www.chuandong.com/news/news268716.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://www.szrobotics.cn",
+      "title": "【智能机器人进百业】走进菜鸟｜具身智能的下半场，在真实场景里算账",
+      "url": "https://mp.weixin.qq.com/s/orwD0VJl-rSK0vjnCSU3Dg",
+      "time": ""
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://www.szrobotics.cn",
+      "title": "【供需对接】 “两周一链”第11期：聚焦具身智能数据采集：设备适配、真实场景与质量效率",
+      "url": "https://mp.weixin.qq.com/s/zJZOk-0FzX9Hax-uqOwTAw",
+      "time": ""
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市机器人协会",
+      "site": "https://www.szrobotics.cn",
+      "title": "【供需对接】2026\"机器人 +\" 应用推广系列活动・能源专场成功举办",
+      "url": "https://mp.weixin.qq.com/s/UhQlsOz3TI_c-T9KTouTzQ",
+      "time": ""
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "重齿公司齿轮箱装备成功助力首条全国产UTE产线正式投运",
+      "url": "https://tr.cgmia.org.cn/News/Detail/27234",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "南高齿与湘钢签署战略合作协议",
+      "url": "https://tr.cgmia.org.cn/News/Detail/27230",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通用机械工业协会减变速机分会",
+      "site": "http://tr.cgmia.org.cn",
+      "title": "游乐园里的诺德减速机：动力与安全双保障",
+      "url": "https://tr.cgmia.org.cn/News/Detail/27229",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "机器人·华为具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "华为企业业务官网",
+      "site": "https://e.huawei.com",
+      "title": "华为联合国地中心赋能具身智能，迈向行业规模化应用",
+      "url": "https://e.huawei.com/cn/case-studies/industries/manufacturing/202611-undp",
+      "time": ""
+    },
+    {
+      "theme": "机器人·华为具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "华为云官网",
+      "site": "https://www.huaweicloud.com",
+      "title": "华为云发布并开源昇腾原生具身世界模型CloudRobo-WM1.2",
+      "url": "https://www.huaweicloud.com/news/2026/20261116171910882.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·华为具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "华为企业业务官网",
+      "site": "https://e.huawei.com",
+      "title": "国地中心联合华为发布具身智能实训场样板点",
+      "url": "https://e.huawei.com/cn/news/2026/industries/manufacturing/national-geographic-center",
+      "time": ""
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市光学光电子行业协会",
+      "site": "https://www.szooia.org.cn",
+      "title": "全球知名OCS交换机厂商盘点，行业进入发展快车道",
+      "url": "http://www.szooia.org.cn/news/202512/202512291010151222.html",
+      "time": ""
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市光学光电子行业协会",
+      "site": "https://www.szooia.org.cn",
+      "title": "LightCounting：2025年光模块市场规模将突破230亿美元",
+      "url": "http://www.szooia.org.cn/news/202512/202512230227351221.html",
+      "time": ""
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市光学光电子行业协会",
+      "site": "https://www.szooia.org.cn",
+      "title": "LightCounting：2026硅光之年",
+      "url": "http://www.szooia.org.cn/news/202512/202512191133091220.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人灵巧手创新联盟",
+      "site": "https://www.robdhi.com",
+      "title": "再刷新全球触觉感知最大融资金额！帕西尼再获10亿元战略轮融资",
+      "url": "https://www.robdhi.com/index.php?c=show&id=238",
+      "time": "2026-09-16"
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人灵巧手创新联盟",
+      "site": "https://www.robdhi.com",
+      "title": "觅蜂科技荣获IFA 2026全球产品技术创新大奖",
+      "url": "https://www.robdhi.com/index.php?c=show&id=237",
+      "time": "2026-09-16"
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人灵巧手创新联盟",
+      "site": "https://www.robdhi.com",
+      "title": "智元机器人旗下灵巧手品牌“临界点（AGILINK）”连续完成两轮融资，加速产业布局",
+      "url": "https://www.robdhi.com/index.php?c=show&id=119",
+      "time": "2026-01-27"
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.ofweek.com",
+      "title": "2026，具身智能失意者“联盟”",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30717000.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.ofweek.com",
+      "title": "2.25亿元转让新兴资产，上海电气为何让机器人业务出表？",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30716999.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "",
+      "kind": "industry",
+      "source": "OFweek机器人网",
+      "site": "https://robot.ofweek.com",
+      "title": "宇树科技35亿理财，前三季度研发仅投2.63亿",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30716987.html",
+      "time": ""
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "PQCC后量子密码联盟",
+      "site": "https://pqcc.org",
+      "title": "December 2026 Heatmap: PQC Standardization and Adoption",
+      "url": "https://pqcc.org/december-2026-heatmap/",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "PQCC后量子密码联盟",
+      "site": "https://pqcc.org",
+      "title": "How to Accelerate Your PQC Migration",
+      "url": "https://pqcc.org/how-to-accelerate-your-pqc-migration/",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "PQCC后量子密码联盟",
+      "site": "https://pqcc.org",
+      "title": "PQC Capability Development Report",
+      "url": "https://pqcc.org/resources/",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "杭州后量子密码科技",
+      "site": "https://www.pqcai.cn",
+      "title": "杭州后量子密码科技获批2027年度浙江省“尖兵领雁+X”科技计划项目",
+      "url": "https://www.pqcai.cn/newsinfo/11427125.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "杭州后量子密码科技",
+      "site": "https://www.pqcai.cn",
+      "title": "近两成头部网站面临Chrome“停信”风险，P-256证书链更换进入倒计时",
+      "url": "https://www.pqcai.cn/newsinfo/11423954.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "",
+      "kind": "industry",
+      "source": "杭州后量子密码科技",
+      "site": "https://www.pqcai.cn",
+      "title": "后人工智能密码来了：当AI开始算密码的命",
+      "url": "https://www.pqcai.cn/newsinfo/11422403.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "https://www.moons.com.cn",
+      "title": "越南海防市人民委员会常务副主席一行莅临鸣志太仓园区参观访问",
+      "url": "https://www.moons.com.cn/news/2026-10-22",
+      "time": "2026-10-22"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "https://www.moons.com.cn",
+      "title": "鸣志总部暨研发中心项目主体结构顺利封顶",
+      "url": "https://www.moons.com.cn/news/2026-10-20",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "https://www.moons.com.cn",
+      "title": "深耕英国市场，携手共创未来｜鸣志英国开业庆典圆满举行",
+      "url": "https://www.moons.com.cn/news/2026-10-08",
+      "time": "2026-10-08"
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.gearsnet.com",
+      "title": "向新聚力 共享未来｜2026中国机械通用零部件工业协会齿轮与电驱动分会产业大会隆重举行",
+      "url": "https://www.gearsnet.com/news_details_22860.html?source=1",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.gearsnet.com",
+      "title": "双环传动子公司环智云创入选浙江省第七批省级工业互联网平台名单",
+      "url": "https://www.gearsnet.com/news_details_22858.html?source=1",
+      "time": "2026-11-10"
+    },
+    {
+      "theme": "机器人·执行器·减速器",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.gearsnet.com",
+      "title": "双环传动入选2026民营企业研发投入500家榜单",
+      "url": "https://www.gearsnet.com/news_details_22856.html?source=1",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "机器人·华为具身智能",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "2026 | ZWHAND × 世界机器人博览会（WRC）",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/2026zwhandx-shi-jie-ji-qi-ren-bo-lan-hui-wrc.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "机器人·华为具身智能",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "time": "2026-04-21"
+    },
+    {
+      "theme": "机器人·华为具身智能",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/2026zwhandx-ru-zhu-guang-zhou-mei-xin-sha-xian-xia-ti-yan.html",
+      "time": "2026-04-04"
+    },
+    {
+      "theme": "光芯片·CPO·硅光",
+      "company": "源杰科技 688498",
+      "kind": "company",
+      "source": "源杰科技官网",
+      "site": "https://www.yj-semitech.com",
+      "title": "源聚万芯·杰创未来 | 源杰半导体科技产业园(一期)正式项目启动",
+      "url": "https://www.yj-semitech.com/html/industry/356.html",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "天奇股份 002009",
+      "kind": "company",
+      "source": "天奇股份官网",
+      "site": "https://www.chinaconveyor.com",
+      "title": "上亿订单！天奇股份中标东南亚头部车企焊涂总一体化改造项目",
+      "url": "https://mp.weixin.qq.com/s/AfIat8Q01Ud9_nwRkRG9hw",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "天奇股份 002009",
+      "kind": "company",
+      "source": "天奇股份官网",
+      "site": "https://www.chinaconveyor.com",
+      "title": "深耕产教融合 | 天奇股份连中两所高校人工智能教育重点项目",
+      "url": "https://mp.weixin.qq.com/s/RHb1OoZB4_9Et2UwbiBGGA",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "机器人·数据采集·传感器",
+      "company": "天奇股份 002009",
+      "kind": "company",
+      "source": "天奇股份官网",
+      "site": "https://www.chinaconveyor.com",
+      "title": "省级认可+1！天奇股份获江苏省2026年前沿技术研发计划立项",
+      "url": "https://mp.weixin.qq.com/s/s26cGpcyZHLSn9BecVdt_Q",
+      "time": "2026-11-24"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件携手国泰海通共筑内生密码安全底座——基于安全内生的一体化密码服务创新项目荣获2025年度金融科技发展奖二等奖",
+      "url": "https://www.koal.com/news?id=wx-_oVf-hgpdcjKjrZC99c8kA",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "“产、学、研、用”四方共话抗量子密码迁移提速",
+      "url": "https://www.koal.com/news?id=wx-jXCrfGnSOKhrd8VNCSvVFw",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "量子科技·后量子密码",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件受邀参加端侧AI工作站系列技术规范第二次研讨会，助力端侧智能安全可信标准建设",
+      "url": "https://www.koal.com/news?id=wx-zqXra8k3q3tQjDGV6ciJoQ",
+      "time": "2026-12-03"
     }
   ],
   "metadata": {
