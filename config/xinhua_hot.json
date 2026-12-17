@@ -1,80 +1,13 @@
 {
-  "updated_at": "2026-12-17 11:06:30",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 10:37:30-11:06:00 空窗口，保留既有",
-  "gap": true,
-  "gap_reason": "MCP查询窗口 2026-12-17 10:37:30 至 11:06:00 返回空数组，疑似数据源未更新或窗口内无新资讯",
+  "updated_at": "2026-12-17 12:06:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 10:37:30-12:00:34",
   "items": [
     {
-      "title": "罗曼股份签下2.2亿元算力大单 配套1.8亿元设备采购",
-      "pub_time": "2026-12-09 00:30:00",
-      "source": "每日经济新闻",
-      "url": "https://stock.eastmoney.com/news/11215,202612083950409179.html",
+      "title": "【财经面对面】以郑州为支点增强全球供应链韧性——专访马士基高级副总裁克里斯托夫·赫曼",
+      "pub": "2026-12-17 11:02:47",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557984247273660416/1",
+      "source": "新华财经",
       "rank": 1
-    },
-    {
-      "title": "DeepSeek多起机器人布局曝光 具身智能版图渐显",
-      "pub_time": "2026-12-09 00:26:00",
-      "source": "第一财经",
-      "url": "https://stock.eastmoney.com/news/11134,202612083950428411.html",
-      "rank": 2
-    },
-    {
-      "title": "天元智能“二连板”后提示：前三季度“增收不增利” 跨界半导体收购存在商誉减值风险",
-      "pub_time": "2026-12-09 00:21:00",
-      "source": "每日经济新闻",
-      "url": "https://stock.eastmoney.com/news/11215,202612083950433483.html",
-      "rank": 3
-    },
-    {
-      "title": "从估值质疑到技术担忧 比特币创史上最长下跌周期",
-      "pub_time": "2026-12-09 00:18:00",
-      "source": "财联社",
-      "url": "https://futures.eastmoney.com/news/11233,202612083950414298.html",
-      "rank": 4
-    },
-    {
-      "title": "马斯克最新访谈释放重磅预言：AI奇点已经到来 SpaceX有望在2028年载人登月",
-      "pub_time": "2026-12-09 00:17:00",
-      "source": "财联社",
-      "url": "https://finance.eastmoney.com/news/11262,202612083950439993.html",
-      "rank": 5
-    },
-    {
-      "title": "工业和信息化部：加强新一代通信网规划建设",
-      "pub_time": "2026-12-09 00:13:00",
-      "source": "中国证券报·中证网",
-      "url": "https://finance.eastmoney.com/news/1355,202612083950413112.html",
-      "rank": 6
-    },
-    {
-      "title": "HappyWan冲线 阿里视频模型打团体赛",
-      "pub_time": "2026-12-09 00:10:00",
-      "source": "北京商报",
-      "url": "https://stock.eastmoney.com/news/11231,202612083950409895.html",
-      "rank": 7
-    },
-    {
-      "title": "约51亿元拟投向五个方向 千亿PCB龙头拟大手笔加码“追光”",
-      "pub_time": "2026-12-09 00:10:00",
-      "source": "中国证券报",
-      "url": "https://stock.eastmoney.com/news/11215,202612083950426679.html",
-      "rank": 8
-    },
-    {
-      "title": "功能糖龙头保龄宝拟易主！莆田纺织大佬跨界接盘 公司股价近日大涨",
-      "pub_time": "2026-12-09 00:04:00",
-      "source": "每日经济新闻",
-      "url": "https://stock.eastmoney.com/news/11215,202612083950429313.html",
-      "rank": 9
-    },
-    {
-      "title": "跨界“追光”收购江木智能60%股权 快意电梯为何连续两日股价大跌？",
-      "pub_time": "2026-12-09 00:01:00",
-      "source": "每日经济新闻",
-      "url": "https://stock.eastmoney.com/news/11215,202612093950442851.html",
-      "rank": 10
     }
-  ],
-  "preserved_from": "2026-12-17 10:07:00版本",
-  "note": "保留旧文件前10条作为兜底，标记gap不覆盖；待MCP数据源恢复后重新获取"
+  ]
 }
