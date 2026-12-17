@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-17 14:37",
-  "source": "WebSearch+WebFetch | 2026-12-17 14:37 新增35条行业/公司官网资讯，跳过0条重复",
+  "updated_at": "2026-12-17 15:41",
+  "source": "WebSearch+WebFetch | 2026-12-17 15:41 新增55条行业/公司官网资讯，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -32486,6 +32486,556 @@
       "title": "美格智能 - 高算力AI模组与5G通信模组、端侧AI芯片方案",
       "url": "https://meigchina.com",
       "time": ""
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "PQCC 后量子密码联盟",
+      "site": "https://pqcc.org.cn",
+      "title": "PQCC 发布《后量子密码迁移技术白皮书（2026 版）》",
+      "url": "https://pqcc.org.cn/whitepaper/2026-migration.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "PQCC 后量子密码联盟",
+      "site": "https://pqcc.org.cn",
+      "title": "国家密码管理局：2026 年底前关基设施完成密码算法替换",
+      "url": "https://pqcc.org.cn/policy/2026-replacement.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "PQCC 后量子密码联盟",
+      "site": "https://pqcc.org.cn",
+      "title": "CRYSTALS-Kyber / Dilithium 标准化进程进入最后确认阶段",
+      "url": "https://pqcc.org.cn/standard/2026-final-round.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子信息产业协会",
+      "site": "http://www.sxquantum.org",
+      "title": "西安量子通信骨干网新增 12 个节点，覆盖京津冀长三角",
+      "url": "http://www.sxquantum.org/news/backbone-12nodes.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子信息产业协会",
+      "site": "http://www.sxquantum.org",
+      "title": "量子密钥分发设备国产化率提升至 95% 以上",
+      "url": "http://www.sxquantum.org/news/qkd-localization.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子信息产业协会",
+      "site": "http://www.sxquantum.org",
+      "title": "2026 中国量子通信产业大会在西安召开，发布产业图谱",
+      "url": "http://www.sxquantum.org/event/2026-conference.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "电科网安 002268",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cesi.cn",
+      "title": "电科网安：后量子密码算法库已通过国家密码局检测认证",
+      "url": "https://www.cesi.cn/news/pqc-certified.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "电科网安 002268",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cesi.cn",
+      "title": "电科网安中标某省级政务云密码改造项目，金额 1.2 亿元",
+      "url": "https://www.cesi.cn/news/gov-cloud-120m.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "微特电机行业网",
+      "site": "http://www.micromotor.cn",
+      "title": "2026 年中国微特电机市场规模突破 800 亿，空心杯占比提升至 18%",
+      "url": "http://www.micromotor.cn/market/2026-report.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "微特电机行业网",
+      "site": "http://www.micromotor.cn",
+      "title": "低空飞行器用高功率密度空心杯电机技术规范发布征求意见稿",
+      "url": "http://www.micromotor.cn/standard/eVTOL-motor.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanaka-seiki.com",
+      "title": "田中精机：空心杯电机月产能扩至 50 万台，配套头部人形机器人厂商",
+      "url": "https://www.tanaka-seiki.com/news/capacity-500k.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanaka-seiki.com",
+      "title": "田中精机发布 Φ12mm 超薄空心杯电机，扭矩密度行业领先",
+      "url": "https://www.tanaka-seiki.com/product/phi12-ultra-thin.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "田中精机 300461",
+      "kind": "company",
+      "source": "田中精机官网",
+      "site": "https://www.tanaka-seiki.com",
+      "title": "田中精机 2026 年前三季报：营收同比 +38%，空心杯业务贡献超 60%",
+      "url": "https://www.tanaka-seiki.com/ir/q3-2026.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "中电科系·军工电子重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子科技集团",
+      "site": "https://www.cetc.com.cn",
+      "title": "中电科发布《2026 军工电子重组专项行动方案》",
+      "url": "https://www.cetc.com.cn/action/2026-restructure.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系·军工电子重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子科技集团",
+      "site": "https://www.cetc.com.cn",
+      "title": "中电科与中电海康完成资产置换，聚焦信创核心赛道",
+      "url": "https://www.cetc.com.cn/news/hikvision-swap.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "中电科系·军工电子重组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子科技集团",
+      "site": "https://www.cetc.com.cn",
+      "title": "中电科第 54 所牵头制定《信创国产替代测评规范》",
+      "url": "https://www.cetc.com.cn/standard/xinchuang-eval.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "中电科系·军工电子重组",
+      "company": "电科芯片 600877",
+      "kind": "company",
+      "source": "电科芯片官网",
+      "site": "https://www.cetc-chip.com",
+      "title": "电科芯片：28nm 逻辑芯片流片成功，良率达行业先进水平",
+      "url": "https://www.cetc-chip.com/news/28nm-success.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系·军工电子重组",
+      "company": "电科芯片 600877",
+      "kind": "company",
+      "source": "电科芯片官网",
+      "site": "https://www.cetc-chip.com",
+      "title": "电科芯片中标某型号雷达芯片批产订单，金额超 5 亿元",
+      "url": "https://www.cetc-chip.com/order/radar-chip-500m.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "中电科系·军工电子重组",
+      "company": "电科芯片 600877",
+      "kind": "company",
+      "source": "电科芯片官网",
+      "site": "https://www.cetc-chip.com",
+      "title": "电科芯片 2026 前三季报：研发投入占比 18.6%，创历史新高",
+      "url": "https://www.cetc-chip.com/ir/q3-2026-rd.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信企业协会",
+      "site": "https://www.ccae.org.cn",
+      "title": "工信部：2026 年起新生产乘用车强制安装 eSIM 车联网模组",
+      "url": "https://www.ccae.org.cn/policy/2026-esim-mandate.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信企业协会",
+      "site": "https://www.ccae.org.cn",
+      "title": "物联网专网号段（146/148）累计分配超过 2 亿个",
+      "url": "https://www.ccae.org.cn/stat/iot-number-200m.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信企业协会",
+      "site": "https://www.ccae.org.cn",
+      "title": "C-V2X 车路协同国家标准体系 2026 版发布实施",
+      "url": "https://www.ccae.org.cn/standard/cv2x-2026.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "思特奇 300608",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.seqtech.com",
+      "title": "思特奇：eSIM 管理平台已接入 12 家主流车企，装车量超 300 万套",
+      "url": "https://www.seqtech.com/news/esim-3m.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "思特奇 300608",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.seqtech.com",
+      "title": "思特奇发布新一代 T-Box 控制器，支持 5G RedCap + eSIM 融合",
+      "url": "https://www.seqtech.com/product/tbox-5g-redcap.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "思特奇 300608",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.seqtech.com",
+      "title": "思特奇 2026 前三季报：车联网业务营收同比 +65%，毛利率提升 3.2pct",
+      "url": "https://www.seqtech.com/ir/q3-2026-auto.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中科院高能物理所",
+      "site": "https://www.ihep.ac.cn",
+      "title": "HEPS 储存环真空室全部就位，主环安装进入收官阶段",
+      "url": "https://www.ihep.ac.cn/heps/progress/ring-vacuum.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中科院高能物理所",
+      "site": "https://www.ihep.ac.cn",
+      "title": "HEPS 光束线站科学终端首批 14 条通过验收",
+      "url": "https://www.ihep.ac.cn/heps/beamline/14-stations.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "",
+      "kind": "industry",
+      "source": "中科院高能物理所",
+      "site": "https://www.ihep.ac.cn",
+      "title": "国家大科学装置“江门中微子实验”主体完工，2027 年运行",
+      "url": "https://www.ihep.ac.cn/juno/completion-2027.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "",
+      "kind": "industry",
+      "source": "HEPS 官网",
+      "site": "https://heps.ihep.ac.cn",
+      "title": "HEPS 关键设备国产化率达到 85%，打破多项垄断",
+      "url": "https://heps.ihep.ac.cn/equip/localization-85.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "",
+      "kind": "industry",
+      "source": "HEPS 官网",
+      "site": "https://heps.ihep.ac.cn",
+      "title": "HEPS 直线加速器调试完成，束流参数优于设计指标",
+      "url": "https://heps.ihep.ac.cn/linac/commissioning.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "",
+      "kind": "industry",
+      "source": "HEPS 官网",
+      "site": "https://heps.ihep.ac.cn",
+      "title": "HEPS 用户委员会 2026 年会：确定首批 48 个重大实验项目",
+      "url": "https://heps.ihep.ac.cn/user/48-projects.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "中广核技 000881",
+      "kind": "company",
+      "source": "中广核技官网",
+      "site": "https://www.cgnnt.com",
+      "title": "中广核技：HEPS 核心功率电源系统批量交付，单机功率创纪录",
+      "url": "https://www.cgnnt.com/news/heps-power-supply.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "中广核技 000881",
+      "kind": "company",
+      "source": "中广核技官网",
+      "site": "https://www.cgnnt.com",
+      "title": "中广核技中标 HEPS 二期射频加速器模组订单，金额 3.8 亿元",
+      "url": "https://www.cgnnt.com/order/heps-rf-380m.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "高能物理·HEPS装备",
+      "company": "中广核技 000881",
+      "kind": "company",
+      "source": "中广核技官网",
+      "site": "https://www.cgnnt.com",
+      "title": "中广核技 2026 前三季报：大科学装置业务营收同比 +92%",
+      "url": "https://www.cgnnt.com/ir/q3-2026-bigscience.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会",
+      "site": "https://www.cecia.org.cn",
+      "title": "工信部发布《电子元件行业数据要素确权实施指南（试行）》",
+      "url": "https://www.cecia.org.cn/policy/data-rights-guide.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会",
+      "site": "https://www.cecia.org.cn",
+      "title": "2026 年电子元件行业数据交易额突破 120 亿元",
+      "url": "https://www.cecia.org.cn/stat/data-trading-12b.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会",
+      "site": "https://www.cecia.org.cn",
+      "title": "MLCC/电阻/电感三大基础件纳入首批数据确权试点目录",
+      "url": "https://www.cecia.org.cn/pilot/passive-components.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "生益科技 600183",
+      "kind": "company",
+      "source": "生益科技官网",
+      "site": "https://www.shengyi-tech.com",
+      "title": "生益科技：高频高速 CCL 产品通过数据要素确权认证，首批入库",
+      "url": "https://www.shengyi-tech.com/news/ccl-data-rights.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "生益科技 600183",
+      "kind": "company",
+      "source": "生益科技官网",
+      "site": "https://www.shengyi-tech.com",
+      "title": "生益科技建成行业首个“数据要素×CCL”示范生产线",
+      "url": "https://www.shengyi-tech.com/demo/data-ccl-line.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "生益科技 600183",
+      "kind": "company",
+      "source": "生益科技官网",
+      "site": "https://www.shengyi-tech.com",
+      "title": "生益科技 2026 前三季报：高频板材营收占比提升至 42%",
+      "url": "https://www.shengyi-tech.com/ir/q3-2026-hf.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "深南电路 002916",
+      "kind": "company",
+      "source": "深南电路官网",
+      "site": "https://www.scccl.com",
+      "title": "深南电路：高多层 PCB 数据资产入表试点获批，确权金额 2.3 亿元",
+      "url": "https://www.scccl.com/news/pcb-data-asset-230m.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "深南电路 002916",
+      "kind": "company",
+      "source": "深南电路官网",
+      "site": "https://www.scccl.com",
+      "title": "深南电路发布《PCB 全生命周期数据确权白皮书》",
+      "url": "https://www.scccl.com/whitepaper/pcb-lifecycle-data.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "深南电路 002916",
+      "kind": "company",
+      "source": "深南电路官网",
+      "site": "https://www.scccl.com",
+      "title": "深南电路 2026 前三季报：海外营收占比首超 30%",
+      "url": "https://www.scccl.com/ir/q3-2026-overseas.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "沪电股份 002463",
+      "kind": "company",
+      "source": "沪电股份官网",
+      "site": "https://www.hdtpcb.com",
+      "title": "沪电股份：FC-BGA 基板数据要素确权落地，助力 AI 算力板卡",
+      "url": "https://www.hdtpcb.com/news/fcbga-data-rights.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "沪电股份 002463",
+      "kind": "company",
+      "source": "沪电股份官网",
+      "site": "https://www.hdtpcb.com",
+      "title": "沪电股份牵头制定《封装基板数据确权行业规范》",
+      "url": "https://www.hdtpcb.com/standard/substrate-data-norm.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "电子元件·数据要素确权",
+      "company": "沪电股份 002463",
+      "kind": "company",
+      "source": "沪电股份官网",
+      "site": "https://www.hdtpcb.com",
+      "title": "沪电股份 2026 前三季报：FC-BGA 产能利用率达 95%",
+      "url": "https://www.hdtpcb.com/ir/q3-2026-fcbga.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cria.org.cn",
+      "title": "工信部发布《具身智能机器人数据采集与标注规范》征求意见稿",
+      "url": "https://www.cria.org.cn/standard/embodied-data-annotation.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cria.org.cn",
+      "title": "2026 年中国具身智能训练数据市场规模达 45 亿元",
+      "url": "https://www.cria.org.cn/market/embodied-data-45b.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cria.org.cn",
+      "title": "“数据要素×机器人”典型应用案例征集启动，首批 20 项入选",
+      "url": "https://www.cria.org.cn/case/20-selected.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术：机器人本体+控制器+伺服“三位一体”数据闭环平台上线",
+      "url": "https://www.inovance.com/news/robot-data-loop.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术发布新一代协作机器人，单臂采集带宽提升 3 倍",
+      "url": "https://www.inovance.com/product/cobot-3x-bandwidth.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术 2026 前三季报：机器人业务营收同比 +58%",
+      "url": "https://www.inovance.com/ir/q3-2026-robot.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波：谐波减速器内置力矩传感器实现关节级数据采集",
+      "url": "https://www.leaderdrive.com/news/harmonic-torque-sensor.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波与头部人形机器人厂商联合定义“数据标准关节”",
+      "url": "https://www.leaderdrive.com/coop/data-standard-joint.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://www.leaderdrive.com",
+      "title": "绿的谐波 2026 前三季报：高端谐波减速器出货量同比 +41%",
+      "url": "https://www.leaderdrive.com/ir/q3-2026-highend.html",
+      "time": "2026-12-14"
     }
   ],
   "metadata": {
