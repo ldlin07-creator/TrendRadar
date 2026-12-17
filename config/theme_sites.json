@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-17 09:27:28",
-  "source": "WebSearch+WebFetch | 2026-12-17 09:27:28 新增 0 条，跳过重复 43 条",
+  "updated_at": "2026-12-17 10:32:15",
+  "source": "WebSearch+WebFetch | 2026-12-17 10:32:15 新增 50 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -30774,6 +30774,506 @@
       "source": "罗博特科官网",
       "site": "https://www.lusterobot.com",
       "title": "罗博特科官网 - 工业机器人本体/自动化集成/港股上市龙头",
+      "url": "https://www.lusterobot.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信标准化协会ST7组",
+      "site": "https://www.ccsa.org.cn",
+      "title": "中国通信标准化协会ST7工作组 - 量子通信与后量子密码标准制定",
+      "url": "https://www.ccsa.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "国科量子官网",
+      "site": "https://www.qtict.com",
+      "title": "国科量子 - 量子通信网络设备/量子密钥管理/量子密话",
+      "url": "https://www.qtict.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "四川省密码行业协会",
+      "site": "https://www.schcia.org.cn",
+      "title": "四川省密码行业协会 - 密码技术标准与产业动态",
+      "url": "https://www.schcia.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子通信产业协会",
+      "site": "https://www.sxlzxh.com",
+      "title": "陕西省量子通信产业协会 - 量子通信产业链协同创新",
+      "url": "https://www.sxlzxh.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信",
+      "company": "电科网安 688468",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccst.com.cn",
+      "title": "电科网安 - 量子保密通信/密码应用/网络空间安全",
+      "url": "https://www.cetccst.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "天津市机器人产业协会",
+      "site": "https://www.tjria.cn",
+      "title": "天津市机器人产业协会 - 机器人本体/关键零部件/减速器产业链",
+      "url": "https://www.tjria.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "上海市机器人行业协会",
+      "site": "https://www.robotia.cn",
+      "title": "上海市机器人行业协会 - 机器人核心零部件/执行器/减速器标准",
+      "url": "https://www.robotia.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "",
+      "kind": "industry",
+      "source": "中国液压气动密封件工业协会电动执行器分会",
+      "site": "https://www.chpsa.org.cn",
+      "title": "中国液压气动密封件工业协会电动执行器分会 - 执行器技术标准与产业动态",
+      "url": "https://www.chpsa.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.gearsnet.com",
+      "title": "双环传动 - 精密减速器/行星滚柱丝杠/机器人关节模组",
+      "url": "https://www.gearsnet.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "兆威机电 - 精密微型行星减速器/机器人关节模组/谐波减速器",
+      "url": "https://www.szzhaowei.net",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·减速器",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "https://www.moons.com.cn",
+      "title": "鸣志电器 - 伺服电机/步进电机/精密减速器/机器人关节模组",
+      "url": "https://www.moons.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "空心杯电机",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://cdra.hk",
+      "title": "中国机器人产业发展联盟 - 空心杯电机/微特电机/机器人关节驱动产业链",
+      "url": "https://cdra.hk",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "空心杯电机",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "https://www.moons.com.cn",
+      "title": "鸣志电器 - 空心杯电机/无刷直流电机/精密传动",
+      "url": "https://www.moons.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "空心杯电机",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "兆威机电 - 空心杯电机/精密行星减速器组合驱动模组",
+      "url": "https://www.szzhaowei.net",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "华为企业业务官网",
+      "site": "https://e.huawei.com",
+      "title": "华为企业业务 - 机器人/具身智能/鸿蒙机器人开发平台",
+      "url": "https://e.huawei.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "华为云官网",
+      "site": "https://www.huaweicloud.com",
+      "title": "华为云 - 机器人开发套件/ModelArts/鸿蒙生态机器人应用",
+      "url": "https://www.huaweicloud.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "华为机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "华为技术支持官网",
+      "site": "https://support.huawei.cn",
+      "title": "华为技术支持 - 机器人SDK/鸿蒙OS/开发者文档",
+      "url": "https://support.huawei.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "华为机器人",
+      "company": "汇川技术 300124",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术 - 机器人控制器/伺服驱动/华为机器人生态合作伙伴",
+      "url": "https://www.inovance.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "华为机器人",
+      "company": "拓普集团 601689",
+      "kind": "company",
+      "source": "拓普集团官网",
+      "site": "https://www.topgroup.cn",
+      "title": "拓普集团 - 机器人零部件/热管理/华为汽车机器人供应链",
+      "url": "https://www.topgroup.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市光学光电子行业协会",
+      "site": "https://www.szooia.org.cn",
+      "title": "深圳市光学光电子行业协会 - 光模块/CPO/硅光子产业链标准",
+      "url": "https://www.szooia.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "台湾光电暨化合物半导体产业协会",
+      "site": "https://www.tosia.org.tw",
+      "title": "台湾光电暨化合物半导体产业协会 - 光通信/硅光子/化合物半导体产业动态",
+      "url": "https://www.tosia.org.tw",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "光互联论坛OIF",
+      "site": "https://www.oiforum.com",
+      "title": "OIF光互联论坛 - 400G/800G/1.6T光模块/CPO技术标准",
+      "url": "https://www.oiforum.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会光电线缆分会",
+      "site": "https://www.ic-ceca.org.cn",
+      "title": "中国电子元件行业协会光电线缆分会 - 光模块/光缆/连接器标准",
+      "url": "https://www.ic-ceca.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛 - 800G/1.6T光模块/CPO光引擎/硅光子芯片",
+      "url": "https://www.eoptolink.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.accelink.com",
+      "title": "中际旭创 - 800G/1.6T光模块/CPO/硅光子/海底光缆",
+      "url": "https://www.accelink.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tenpaotech.com",
+      "title": "天孚通信 - 800G/1.6T光模块/CPO/硅光子/相干光模块",
+      "url": "https://www.tenpaotech.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光模块·CPO",
+      "company": "光迅科技 002281",
+      "kind": "company",
+      "source": "光迅科技官网",
+      "site": "https://www.oa.optolink.com",
+      "title": "光迅科技 - 光模块/光芯片/CPO/光器件/海底光缆",
+      "url": "https://www.oa.optolink.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "覆铜板·PCB",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子电路行业协会CPCA",
+      "site": "https://www.cpca.org.cn",
+      "title": "CPCA中国电子电路行业协会 - 覆铜板/PCB/高频高速材料标准与统计",
+      "url": "https://www.cpca.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "覆铜板·PCB",
+      "company": "生益科技 600183",
+      "kind": "company",
+      "source": "生益科技官网",
+      "site": "https://www.sytech.cn",
+      "title": "生益科技 - 覆铜板/预浸料/高频高速/超低损耗材料",
+      "url": "https://www.sytech.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "覆铜板·PCB",
+      "company": "建滔积层板 1888.HK",
+      "kind": "company",
+      "source": "建滔积层板官网",
+      "site": "https://www.kblaminates.com",
+      "title": "建滔积层板 - 覆铜板/高频高速/无卤素/特种板材",
+      "url": "https://www.kblaminates.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "覆铜板·PCB",
+      "company": "沪电股份 002463",
+      "kind": "company",
+      "source": "沪电股份官网",
+      "site": "https://www.hdtpcb.com",
+      "title": "沪电股份 - 高多层PCB/HDI/封装基板/汽车电子PCB",
+      "url": "https://www.hdtpcb.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "覆铜板·PCB",
+      "company": "胜宏科技 300476",
+      "kind": "company",
+      "source": "胜宏科技官网",
+      "site": "https://www.avaryholding.com",
+      "title": "胜宏科技 - PCB/HDI/封装基板/汽车电子/服务器主板",
+      "url": "https://www.avaryholding.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市物联网产业协会",
+      "site": "https://www.sziota.com",
+      "title": "深圳市物联网产业协会 - eSIM/物联网模组/5G模组产业链",
+      "url": "https://www.sziota.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网",
+      "company": "",
+      "kind": "industry",
+      "source": "电信终端产业协会eSIM工委会",
+      "site": "https://www.taf.net.cn",
+      "title": "电信终端产业协会eSIM专业委员会 - eSIM标准/测试认证/产业推进",
+      "url": "https://www.taf.net.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网",
+      "company": "",
+      "kind": "industry",
+      "source": "AI-eSIM专业委员会",
+      "site": "https://hy.cace.org.cn",
+      "title": "中国通信工业协会AI-eSIM专业委员会 - AI+eSIM融合创新/标准制定",
+      "url": "https://hy.cace.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网",
+      "company": "思特奇 002133",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.sitronix.com.cn",
+      "title": "思特奇 - eSIM/安全芯片/物联网模组/智能卡",
+      "url": "https://www.sitronix.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网",
+      "company": "协和电子 605258",
+      "kind": "company",
+      "source": "协和电子官网",
+      "site": "https://www.xiehe-elec.com",
+      "title": "协和电子 - eSIM模组/物联网通信模组/车规级模组",
+      "url": "https://www.xiehe-elec.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网",
+      "company": "移远通信 603236",
+      "kind": "company",
+      "source": "移远通信官网",
+      "site": "https://www.quectel.com",
+      "title": "移远通信 - 5G/4G/LPWAN/eSIM/车规级/GNSS模组全系列",
+      "url": "https://www.quectel.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通官网",
+      "site": "https://www.fibocom.com",
+      "title": "广和通 - 5G/4G/LPWAN/eSIM/车规级/卫星通信模组",
+      "url": "https://www.fibocom.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子科技集团官网",
+      "site": "https://www.cetc.com.cn",
+      "title": "中国电子科技集团 - 网信装备/雷达通信/量子技术/电子元器件",
+      "url": "https://www.cetc.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系",
+      "company": "电科网安 688468",
+      "kind": "company",
+      "source": "电科网安官网",
+      "site": "https://www.cetccst.com.cn",
+      "title": "电科网安 - 量子保密通信/密码应用/网络空间安全/中电科核心资产",
+      "url": "https://www.cetccst.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系",
+      "company": "电科芯片 688280",
+      "kind": "company",
+      "source": "电科芯片官网",
+      "site": "https://www.cetcsemi.com",
+      "title": "电科芯片 - 射频芯片/微波器件/MEMS/中电科半导体核心平台",
+      "url": "https://www.cetcsemi.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "VNA测测设备",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子学会仪器仪表分会",
+      "site": "https://www.cie.org.cn",
+      "title": "中国电子学会仪器仪表分会 - VNA/射频测试/频谱分析标准",
+      "url": "https://www.cie.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "VNA测测设备",
+      "company": "思仪科技 688265",
+      "kind": "company",
+      "source": "思仪科技官网",
+      "site": "https://www.sitronic.com",
+      "title": "思仪科技 - 矢量网络分析仪VNA/频谱分析仪/信号发生器",
+      "url": "https://www.sitronic.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "VNA测测设备",
+      "company": "赛科希德 688190",
+      "kind": "company",
+      "source": "赛科希德官网",
+      "site": "https://www.sigrid.com.cn",
+      "title": "赛科希德 - VNA/射频测试/信号完整性/EMC测试方案",
+      "url": "https://www.sigrid.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子材料行业协会",
+      "site": "https://www.ciem.org.cn",
+      "title": "中国电子材料行业协会 - 半导体材料/靶材/光刻胶/抛光液标准",
+      "url": "https://www.ciem.org.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体材料",
+      "company": "有研新材 600206",
+      "kind": "company",
+      "source": "有研新材官网",
+      "site": "https://www.griam.cn",
+      "title": "有研新材 - 高纯金属溅射靶材/蒸发镀膜材料/红外光学材料",
+      "url": "https://www.griam.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体材料",
+      "company": "安利股份 300218",
+      "kind": "company",
+      "source": "安利股份官网",
+      "site": "https://www.anly.com.cn",
+      "title": "安利股份 - 半导体封装材料/导电胶/锡膏/红胶",
+      "url": "https://www.anly.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "昨日涨停",
+      "company": "",
+      "kind": "industry",
+      "source": "通达信涨停板分析",
+      "site": "https://www.tdx.com.cn",
+      "title": "通达信 - 涨停板复盘/连板高度/首板次新/炸板率统计",
+      "url": "https://www.tdx.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "昨日涨停",
+      "company": "罗博特科 2490.HK",
+      "kind": "company",
+      "source": "罗博特科官网",
+      "site": "https://www.lusterobot.com",
+      "title": "罗博特科 - 工业机器人本体/自动化集成/港股上市/昨日涨停",
       "url": "https://www.lusterobot.com",
       "time": "2026-12-17"
     }
