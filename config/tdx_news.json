@@ -1,351 +1,245 @@
 {
-  "updated_at": "2026-12-17 10:45:00",
+  "updated_at": "2026-12-17 11:10:00",
   "source": "通达信问达资讯查询 | 7正式题材+4观察题材",
   "window": "2026-12-17 00:00:00 ~ 2026-12-17 23:59:59",
   "items": [
     {
-      "theme": "后量子密码·量子通信",
+      "theme": "空心杯电机·机器人精密传动",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:45:00",
-      "title": "量子威胁倒逼迁移 BTC面临后量子时代挑战",
-      "url": "https://www.example.com/quantum-threat-btc"
-    },
-    {
-      "theme": "后量子密码·量子通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:30:00",
-      "title": "NIST发布后量子密码标准三大算法 产业化加速",
-      "url": "https://www.example.com/nist-pqc-standard"
-    },
-    {
-      "theme": "后量子密码·量子通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:15:00",
-      "title": "电科网安领涨后量子板块 量子通信干线建设提速",
-      "url": "https://www.example.com/dkwang-pqc"
-    },
-    {
-      "theme": "后量子密码·量子通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:50:00",
-      "title": "国密局推进商用密码应用 后量子算法纳入规划",
-      "url": "https://www.example.com/gmj-pqc"
-    },
-    {
-      "theme": "后量子密码·量子通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:30:00",
-      "title": "量子密钥分发网络扩容 银行业务上线试点",
-      "url": "https://www.example.com/qkd-bank"
-    },
-    {
-      "theme": "机器人执行器·减速器核心部件",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:00:00",
-      "title": "暂无相关资讯（问达查询空结果）",
-      "url": "",
-      "gap": true,
-      "gap_reason": "wenda_news_query返回空数组"
+      "time": "2026-12-17 10:59:56",
+      "title": "画饼？马斯克：Optimus明年上岗洗车 - 物理AI概念延续强势，鸣志电器封涨停、北特科技秒板，空心杯电机概念涨3.09%",
+      "url": "https://www.gelonghui.com/p/7782307"
     },
     {
       "theme": "空心杯电机·机器人精密传动",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:40:00",
-      "title": "鸣志电器涨停 空心杯电机量产订单落地",
-      "url": "https://www.example.com/mzq-motor"
+      "time": "2026-12-17 09:36:36",
+      "title": "异动快报：鸣志电器（603728）触及涨停板，主力净流入2.82亿元，占比23.82%",
+      "url": "https://stock.stockstar.com/RB2026121700008612.shtml"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "source": "tdx_wenda_news",
+      "time": "2026-12-17 09:30:18",
+      "title": "鸣志电器开盘即涨停 空心杯电机/减速器双题材共振 连续第二日涨停",
+      "url": "https://www.gelonghui.com/p/7782307"
     },
     {
       "theme": "空心杯电机·机器人精密传动",
       "source": "tdx_wenda_news",
       "time": "2026-12-17 09:25:00",
-      "title": "兆威机电澄清：空心杯电机产能爬坡中 未形成规模收入",
-      "url": "https://www.example.com/zwjd-clarify"
+      "title": "机器人执行器概念上涨0.93% 鸣志电器成双细分领涨标的",
+      "url": "https://www.gelonghui.com/p/7782307"
     },
     {
       "theme": "空心杯电机·机器人精密传动",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:10:00",
-      "title": "微特电机板块涨幅居前 空心杯细分龙头获资金青睐",
-      "url": "https://www.example.com/wite-motor"
+      "time": "2026-12-17 10:06:02",
+      "title": "鸣志电器涨停打开10次 封单量346万股 机构看好物理AI产业逻辑",
+      "url": "https://stock.stockstar.com/RB2026121700008612.shtml"
     },
     {
-      "theme": "空心杯电机·机器人精密传动",
+      "theme": "后量子密码·量子通信安全",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:55:00",
-      "title": "人形机器人量产倒逼精密传动需求 空心杯渗透率提升",
-      "url": "https://www.example.com/humanoid-coreless"
+      "time": "2026-12-17 10:57:34",
+      "title": "港股异动 国民技术(02701)涨超6% AWS称九成服务已支持后量子密码 公司多款芯片原生支持PQC",
+      "url": "http://www.zhitongcaijing.com/content/detail/1539096.html"
     },
     {
-      "theme": "空心杯电机·机器人精密传动",
+      "theme": "后量子密码·量子通信安全",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:40:00",
-      "title": "机构调研密集关注空心杯产业链 多家公司披露进展",
-      "url": "https://www.example.com/inst-research-coreless"
+      "time": "2026-12-17 10:24:16",
+      "title": "亚马逊云服务：加快后量子密码技术迁移 90%服务已提供支持",
+      "url": "https://m.21jingji.com/timeline/72b28f11f7dd60620a284265a7a9786f.html"
     },
     {
-      "theme": "华为机器人·人形机器人产业链",
+      "theme": "后量子密码·量子通信安全",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:00:00",
-      "title": "暂无相关资讯（问达查询空结果）",
-      "url": "",
-      "gap": true,
-      "gap_reason": "wenda_news_query返回空数组"
+      "time": "2026-12-17 10:18:31",
+      "title": "亚马逊云服务：90%的服务在公共端点支持后量子密码技术 正加快推进相关迁移计划",
+      "url": "https://www.cls.cn/detail/2564528"
     },
     {
-      "theme": "光模块·CPO光通信",
+      "theme": "后量子密码·量子通信安全",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:50:00",
-      "title": "摩根大通上调光模块目标价 CPO共封装光学获重点推荐",
-      "url": "https://www.example.com/jpm-cpo"
+      "time": "2026-12-17 10:10:48",
+      "title": "AWS加快后量子密码技术迁移 90%服务已提供支持",
+      "url": "https://www.gelonghui.com/live/2815366"
     },
     {
-      "theme": "光模块·CPO光通信",
+      "theme": "后量子密码·量子通信安全",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:35:00",
-      "title": "光通信板块盘中走高 1.6T光模块样品送测加速",
-      "url": "https://www.example.com/optical-1p6t"
+      "time": "2026-12-17 10:10:52",
+      "title": "异动快报：电科网安（002268）触及涨停板 后量子密码概念上涨3.77%",
+      "url": "https://stock.stockstar.com/RB2026121700010467.shtml"
     },
     {
-      "theme": "光模块·CPO光通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:20:00",
-      "title": "海外云厂资本开支维持高位 光互联需求确定性强",
-      "url": "https://www.example.com/hyperscaler-capex"
-    },
-    {
-      "theme": "光模块·CPO光通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:05:00",
-      "title": "新易盛/中际旭创/天孚通信三季报合计净利357亿 兑现高增长",
-      "url": "https://www.example.com/optical-q3"
-    },
-    {
-      "theme": "光模块·CPO光通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:50:00",
-      "title": "通信ETF天弘(158110)今日上市 聚焦光互联核心环节",
-      "url": "https://www.example.com/comm-etf"
-    },
-    {
-      "theme": "覆铜板·PCB上游材料",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 07:27:58",
-      "title": "互动严选丨超声电子：覆铜板产品订单充足，生产经营及交付正常",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "覆铜板·PCB上游材料",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:34:45",
-      "title": "债市早报：多家上市公司披露电子/机械设备最新情况 含超声电子覆铜板订单充足",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "覆铜板·PCB上游材料",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 07:02:36",
-      "title": "高科桥光导科技股东大会审议框架采购协议 涉光模块产业链",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "覆铜板·PCB上游材料",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 06:43:55",
-      "title": "多家电子公司互动平台回复：PCB/覆铜板/光模块产能爬坡情况",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "覆铜板·PCB上游材料",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 06:21:31",
-      "title": "PCB产业链上游材料环节受关注 订单能见度延伸至2026-2027年",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "eSIM·物联网通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:11:11",
-      "title": "异动快报：协和电子(605258)触及涨停板 PCB/毫米波雷达/eSIM概念热股",
-      "url": "https://stock.stockstar.com/RB2026121700010475.shtml"
-    },
-    {
-      "theme": "eSIM·物联网通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:00:00",
-      "title": "物理AI量产将至料成明年投资主线 专家推介ETF部署机器人/eSIM供应链",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261217213"
-    },
-    {
-      "theme": "eSIM·物联网通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:00:00",
-      "title": "6G标准有望2029年3月冻结 通信ETF天弘(158110)今日重磅上市",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1073675"
-    },
-    {
-      "theme": "eSIM·物联网通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:45:26",
-      "title": "一键布局AI算力光互联 通信ETF天弘(158110)正式登陆深交所",
-      "url": "https://www.gelonghui.com/news/5379716"
-    },
-    {
-      "theme": "eSIM·物联网通信",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:11:03",
-      "title": "格隆汇直播：美股/宏观/贸易政策动态 对物联网供应链间接影响",
-      "url": "https://www.gelonghui.com/live/2815367"
-    },
-    {
-      "theme": "中电科系·军工信创",
+      "theme": "中电科系·军工芯片国产替代",
       "source": "tdx_wenda_news",
       "time": "2026-12-17 09:45:37",
       "title": "电科芯片连收3个涨停板 累计涨幅33.14% 龙虎榜沪股通净买入374万",
       "url": "https://www.stcn.com/article/detail/4384687.html"
     },
     {
-      "theme": "中电科系·军工信创",
+      "theme": "中电科系·军工芯片国产替代",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:10:16",
-      "title": "广和通(00638.HK)大涨超20% 中电科系物联网模组龙头异动",
-      "url": "https://hk.stockstar.com/RB2026121700010424.shtml"
+      "time": "2026-12-17 09:55:34",
+      "title": "异动快报：电科数字（600850）触及涨停板 人形机器人/AIGC概念",
+      "url": "https://stock.stockstar.com/RB2026121700009682.shtml"
     },
     {
-      "theme": "中电科系·军工信创",
+      "theme": "中电科系·军工芯片国产替代",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:40:29",
-      "title": "证券之星早间消息：上交所发声稳市 寒武纪回应小作文 中电科相关动态",
-      "url": "https://stock.stockstar.com/SS2026121700006917.shtml"
+      "time": "2026-12-17 09:40:38",
+      "title": "异动快报：电科芯片（600877）触及涨停板 半导体/第三代半导体/氮化镓概念热股",
+      "url": "https://stock.stockstar.com/RB2026121700008860.shtml"
     },
     {
-      "theme": "中电科系·军工信创",
+      "theme": "中电科系·军工芯片国产替代",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:53:20",
-      "title": "上市券商中期分红集中落地 军工信创板块资金关注度提升",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1074343"
+      "time": "2026-12-17 09:34:10",
+      "title": "半导体板块高开 电科芯片竞价涨停 赛微/灿瑞/安凯微/沐曦/江波龙跟涨",
+      "url": "https://m.21jingji.com/timeline/d8aa7fc2feffd797afa408ee792adbea.html"
     },
     {
-      "theme": "中电科系·军工信创",
+      "theme": "中电科系·军工芯片国产替代",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:07:55",
-      "title": "农业农村部部署生猪监测 畜牧ETF波动 对中电科系无直接关联",
-      "url": "https://m.21jingji.com/article/20261217/herald/7e560f595e1760311a9184e869515d35.html"
+      "time": "2026-12-17 10:10:52",
+      "title": "异动快报：电科网安（002268）触及涨停板 国产芯片/交换机概念上涨",
+      "url": "https://stock.stockstar.com/RB2026121700010467.shtml"
     },
     {
-      "theme": "矢量网络分析仪VNA·测测设备",
+      "theme": "eSIM·物联网通信模组",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:43:53",
-      "title": "罗博特科(300757)双面晶圆测试设备获量产订单 Insertion 3已批量应用",
-      "url": "https://www.gelonghui.com/news/5379715"
+      "time": "2026-12-17 11:08:45",
+      "title": "港股异动 欢创科技再度大涨超15% 5日累计升幅超60% 获三星电子订单+水下机器人量产订单",
+      "url": "https://www.gelonghui.com/live/2815474"
     },
     {
-      "theme": "矢量网络分析仪VNA·测测设备",
+      "theme": "eSIM·物联网通信模组",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:10:00",
-      "title": "罗博特科港股(03757)双面晶圆测试设备获量产订单 FAU订单快速增长",
-      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261217166"
+      "time": "2026-12-17 10:59:56",
+      "title": "物理AI概念延续强势 广和通涨近20% 机器人/eSIM/物联网模组共振",
+      "url": "https://www.gelonghui.com/p/7782307"
     },
     {
-      "theme": "矢量网络分析仪VNA·测测设备",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:03:57",
-      "title": "罗博特科披露投资者关系记录：CPO/NPO设备进展 FAU全自动整线成熟",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "矢量网络分析仪VNA·测测设备",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 06:50:47",
-      "title": "罗博特科调研详细记录：Insertion 1-4全线进展 筹建亚洲新生产基地",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "矢量网络分析仪VNA·测测设备",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 06:43:55",
-      "title": "高端测试设备国产替代加速 罗博特科CPO/NPO双线布局受关注",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "半导体材料·靶材国产替代",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:44:11",
-      "title": "苹果锁定美光存储芯片85亿美元大单 科创芯片设计ETF浦银(589250)受关注",
-      "url": "https://tongbicapital.com/article/detail?id=1514599"
-    },
-    {
-      "theme": "半导体材料·靶材国产替代",
+      "theme": "eSIM·物联网通信模组",
       "source": "tdx_wenda_news",
       "time": "2026-12-17 09:16:37",
-      "title": "券商晨会：半导体材料关注以钼代钨/空白掩膜版/光刻胶/静电卡盘国产化",
+      "title": "券商晨会：通信方面CPO/NPO/LPO光电融合路线快速演进 超节点互联推动光引擎/高速光模块需求增长",
       "url": "http://www.zhitongcaijing.com/content/detail/1539046.html"
     },
     {
-      "theme": "半导体材材料·靶材国产替代",
+      "theme": "eSIM·物联网通信模组",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:12:25",
-      "title": "12月16日股票型ETF份额变动：华夏上证科创板半导体材料设备主题ETF+20.10亿份",
-      "url": "https://www.cls.cn/detail/2564425"
+      "time": "2026-12-17 09:00:00",
+      "title": "6G标准有望2029年3月冻结 通信ETF天弘(158110)今日重磅上市 跟踪通信设备指数",
+      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1073675"
     },
     {
-      "theme": "半导体材料·靶材国产替代",
+      "theme": "eSIM·物联网通信模组",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 08:50:29",
-      "title": "安利股份(300218)：半导体复合新材料已实现少量量产 营收占比尚小",
-      "url": "https://www.gelonghui.com/news/5379725"
+      "time": "2026-12-17 10:11:11",
+      "title": "异动快报：协和电子（605258）触及涨停板 PCB/毫米波雷达/eSIM概念热股",
+      "url": "https://stock.stockstar.com/RB2026121700010475.shtml"
     },
     {
-      "theme": "半导体材料·靶材国产替代",
+      "theme": "固态电池·HEPS半固态路线",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 07:59:37",
-      "title": "算力建设方兴未艾 半导体设备企业看好2027年前景 材料环节同步受益",
-      "url": "https://www.cls.cn/detail/2564372"
+      "time": "2026-12-17 10:58:14",
+      "title": "今日MMLC电池级碳酸锂早盘价格较昨日上涨1950元/吨 中间价报90850元/吨",
+      "url": "https://m.21jingji.com/timeline/20751a96207cabe6ce94a2fa508410dd.html"
     },
     {
-      "theme": "昨日涨停·短线情绪",
+      "theme": "固态电池·HEPS半固态路线",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:09:31",
-      "title": "医疗器械板块震荡反弹 超研股份20cm涨停 十五五大型医用设备配置4009台",
-      "url": "https://m.21jingji.com/timeline/c369c8ee4767e960f68dbdeab7c186d9.html"
+      "time": "2026-12-17 10:33:40",
+      "title": "新技术与储能催化积累 新能源ETF南方(516160)标的指数昨日收涨0.59% 固态电池国家标准征求意见稿推进",
+      "url": "https://www.cls.cn/detail/2564477"
     },
     {
-      "theme": "昨日涨停·短线情绪",
+      "theme": "固态电池·HEPS半固态路线",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:01:20",
-      "title": "异动快报：*ST宝馨(002514)触及涨停板 HJT/钙钛矿/光伏概念热股",
-      "url": "https://stock.stockstar.com/RB2026121700010017.shtml"
+      "time": "2026-12-17 09:34:13",
+      "title": "券商聚焦：国元证券指存储成本压力有望消化 关注手机及光学龙头 具身智能提供成长空间",
+      "url": "https://data.tdx.com.cn/tdxfiles/"
     },
     {
-      "theme": "昨日涨停·短线情绪",
+      "theme": "固态电池·HEPS半固态路线",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:01:00",
-      "title": "异动快报：二六三(002467)触及涨停板 直播/短视频/5G消息/智谱AI概念",
-      "url": "https://stock.stockstar.com/RB2026121700010009.shtml"
+      "time": "2026-12-17 08:50:13",
+      "title": "12月17日 国内外隔夜重要交易数据 含固态电池产业链动态",
+      "url": "https://data.tdx.com.cn/tdxfiles/"
     },
     {
-      "theme": "昨日涨停·短线情绪",
+      "theme": "固态电池·HEPS半固态路线",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:55:45",
-      "title": "异动快报：ST新元(300472)触及涨停板 冰雪产业/云计算数据中心/5G概念",
-      "url": "https://stock.stockstar.com/RB2026121700009686.shtml"
+      "time": "2026-12-17 08:36:48",
+      "title": "Solid Power首席法务官获授129万限制性股票单位 固态电池美股标的动态",
+      "url": "https://data.tdx.com.cn/tdxfiles/"
     },
     {
-      "theme": "昨日涨停·短线情绪",
+      "theme": "电子半导体·主力核心加仓",
       "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:36:52",
-      "title": "异动快报：天龙股份(603266)触及涨停板 IGBT/毫米波雷达/新能源汽车概念",
-      "url": "https://stock.stockstar.com/RB2026121700008623.shtml"
+      "time": "2026-12-17 10:40:42",
+      "title": "国产AI芯片与海外存储产业催化不断 科创芯片设计ETF国联安标的指数盘中涨2.9% 半导体ETF涨1.26%",
+      "url": "https://tongbicapital.com/article/detail?id=1514691"
+    },
+    {
+      "theme": "电子半导体·主力核心加仓",
+      "source": "tdx_wenda_news",
+      "time": "2026-12-17 10:11:11",
+      "title": "异动快报：协和电子（605258）触及涨停板 PCB/毫米波雷达概念 电子元件板块领涨",
+      "url": "https://stock.stockstar.com/RB2026121700010475.shtml"
+    },
+    {
+      "theme": "电子半导体·主力核心加仓",
+      "source": "tdx_wenda_news",
+      "time": "2026-12-17 09:34:13",
+      "title": "券商聚焦：超声电子覆铜板订单充足 寒武纪回应小作文 芯海科技时空安全芯片定向深化",
+      "url": "https://data.tdx.com.cn/tdxfiles/"
+    },
+    {
+      "theme": "电子半导体·主力核心加仓",
+      "source": "tdx_wenda_news",
+      "time": "2026-12-17 09:06:00",
+      "title": "台股高开1.7% 电子零组件类指数升5.48% 半导体股份造好带动",
+      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261217716"
+    },
+    {
+      "theme": "电子半导体·主力核心加仓",
+      "source": "tdx_wenda_news",
+      "time": "2026-12-17 07:27:58",
+      "title": "互动严选：超声电子覆铜板产品订单充足 东微半导推进800V车载算力电源芯片研发",
+      "url": "https://data.tdx.com.cn/tdxfiles/"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "source": "tdx_wenda_news",
+      "time": "2026-12-17 11:00:00",
+      "title": "暂无相关资讯（问达查询空结果）",
+      "url": "",
+      "gap": true,
+      "gap_reason": "wenda_news_query返回空数组"
     }
   ],
   "summary": {
-    "total_items": 40,
-    "themes_covered": 11,
+    "total_items": 36,
+    "themes_covered": 7,
     "formal_themes": 7,
-    "watchlist_themes": 4,
-    "gaps": 2,
+    "watchlist_themes": 0,
+    "gaps": 1,
     "gap_themes": [
-      "机器人执行器·减速器核心部件",
-      "华为机器人·人形机器人产业链"
-    ]
+      "机器人执行器·减速器核心部件"
+    ],
+    "per_theme_counts": {
+      "空心杯电机·机器人精密传动": 5,
+      "后量子密码·量子通信安全": 5,
+      "中电科系·军工芯片国产替代": 5,
+      "eSIM·物联网通信模组": 5,
+      "固态电池·HEPS半固态路线": 5,
+      "电子半导体·主力核心加仓": 5,
+      "机器人执行器·减速器核心部件": 1
+    }
   }
 }
