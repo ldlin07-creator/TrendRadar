@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-17 12:06:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 10:37:30-12:00:34",
+  "updated_at": "2026-12-17 14:07:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 10:37:30-14:07:00 (被夹到2小时 12:07:00-14:07:00)",
   "items": [
+    {
+      "title": "午评：沪指跌0.12% 消费电子股领涨 ST股领跌",
+      "pub": "2026-12-17 11:42:02",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558325375730786304/1",
+      "source": "新华财经",
+      "rank": 1
+    },
     {
       "title": "【财经面对面】以郑州为支点增强全球供应链韧性——专访马士基高级副总裁克里斯托夫·赫曼",
       "pub": "2026-12-17 11:02:47",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/557984247273660416/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 2
     }
   ]
 }
