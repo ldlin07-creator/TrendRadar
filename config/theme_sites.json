@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-16 15:27:38",
-  "source": "WebSearch+WebFetch | 2026-12-16 15:27:38 新增 43 条，跳过重复 0 条",
+  "updated_at": "2026-12-17 08:38:23",
+  "source": "WebSearch+WebFetch | 2026-12-17 08:38:23 新增 18 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -30596,12 +30596,192 @@
       "title": "格尔软件受邀参加端侧AI工作站系列技术规范第二次研讨会，助力端侧智能安全可信标准建设",
       "url": "https://www.koal.com/news?id=wx-zqXra8k3q3tQjDGV6ciJoQ",
       "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器官网",
+      "site": "https://www.moons.com.cn",
+      "title": "鸣志电器官网 - 空心杯电机/伺服电机/直驱电机产品与投资者关系",
+      "url": "https://www.moons.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "维宏股份 300582",
+      "kind": "company",
+      "source": "维宏股份官网",
+      "site": "http://www.weihong.com.cn",
+      "title": "维宏股份官网 - 运动控制/伺服驱动/空心杯电机应用",
+      "url": "http://www.weihong.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·空心杯电机",
+      "company": "雷赛智能 002979",
+      "kind": "company",
+      "source": "雷赛智能官网",
+      "site": "https://www.leisai.com",
+      "title": "雷赛智能官网 - 步进/伺服/直线/空心杯电机及运动控制方案",
+      "url": "https://www.leisai.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "兆威机电官网 - 精密减速器/行星减速器/谐波减速器核心零部件",
+      "url": "https://www.szzhaowei.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "双环传动 002472",
+      "kind": "company",
+      "source": "双环传动官网",
+      "site": "https://www.gearsnet.com",
+      "title": "双环传动官网 - 汽车齿轮/行星架/机器人关节减速器齿轮件",
+      "url": "https://www.gearsnet.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·执行器",
+      "company": "铁流股份 300393",
+      "kind": "company",
+      "source": "铁流股份官网",
+      "site": "https://www.chinaclutch.com",
+      "title": "铁流股份官网 - 离合器/制动器/机器人关节模组核心部件",
+      "url": "https://www.chinaclutch.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·华为链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "兆威机电官网 - 华为具身智能合作伙伴/精密减速器供应商",
+      "url": "https://www.szzhaowei.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "汇源通信 300581",
+      "kind": "company",
+      "source": "汇源通信官网",
+      "site": "https://www.schy.com.cn",
+      "title": "汇源通信官网 - 光器件/光模块/硅光芯片产品与投资者关系",
+      "url": "https://www.schy.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "航锦科技 000818",
+      "kind": "company",
+      "source": "航锦科技官网",
+      "site": "https://www.hangjintechnology.com",
+      "title": "航锦科技官网 - 光纤预制棒/光纤/光模块全产业链布局",
+      "url": "https://www.hangjintechnology.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "中兴通讯 000063",
+      "kind": "company",
+      "source": "中兴通讯官网",
+      "site": "https://www.zte.com.cn",
+      "title": "中兴通讯官网 - 光传送/光接入/800G光模块/硅光方案",
+      "url": "https://www.zte.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "光通信·光芯片",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfcsz.com",
+      "title": "天孚通信官网 - 高速光模块/硅光/相干光/光芯片核心供应商",
+      "url": "https://www.tfcsz.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "天奇股份 002009",
+      "kind": "company",
+      "source": "天奇股份官网",
+      "site": "https://www.chinaconveyor.com",
+      "title": "天奇股份官网 - 柔性制造/机器人视觉/力觉传感器集成方案",
+      "url": "https://www.chinaconveyor.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人·数据采集",
+      "company": "思特奇 002781",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.si-tech.com.cn",
+      "title": "思特奇官网 - 智能传感/视觉检测/机器人数据采集核心设备",
+      "url": "https://www.si-tech.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "通信设备",
+      "company": "中兴通讯 000063",
+      "kind": "company",
+      "source": "中兴通讯官网",
+      "site": "https://www.zte.com.cn",
+      "title": "中兴通讯官网 - 5G/低轨卫星/6G/通信设备全产品线",
+      "url": "https://www.zte.com.cn",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "通信设备",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfcsz.com",
+      "title": "天孚通信官网 - 光模块/相干光/通信设备核心光器件供应商",
+      "url": "https://www.tfcsz.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "通信设备",
+      "company": "青山纸业 600103",
+      "kind": "company",
+      "source": "青山纸业官网",
+      "site": "https://www.qingshanpaper.com",
+      "title": "青山纸业官网 - 特种纸/电子级铜箔基材/通信设备上游材料",
+      "url": "https://www.qingshanpaper.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "自动化设备",
+      "company": "睿能科技 301129",
+      "kind": "company",
+      "source": "睿能科技官网",
+      "site": "https://www.raynen-industrial.com",
+      "title": "睿能科技官网 - 工业机器人/自动化集成/智能制造装备",
+      "url": "https://www.raynen-industrial.com",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "自动化设备",
+      "company": "罗博特科 2490.HK",
+      "kind": "company",
+      "source": "罗博特科官网",
+      "site": "https://www.lusterobot.com",
+      "title": "罗博特科官网 - 工业机器人本体/自动化集成/港股上市龙头",
+      "url": "https://www.lusterobot.com",
+      "time": "2026-12-17"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-16 13:15:00",
-    "total_items": 2967,
+    "last_updated": "2026-12-17 08:38:23",
+    "total_items": 3087,
     "unique_themes": 418,
-    "new_this_run": 25
+    "new_this_run": 18
   }
 }

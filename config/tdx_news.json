@@ -1,244 +1,194 @@
 {
-  "source": "通达信题材资讯(wenda_news_query) | 本轮水位 2026-12-16 14:40-15:09",
-  "fetch_time": "2026-12-16 15:09",
-  "water_level_since": "2026-12-16 14:40:47",
+  "updated_at": "2026-12-17 08:00:26",
+  "source": "通达信问答资讯(wenda_news_query) | 查询日期2026-12-17 | 水位2026-12-17 00:17:39",
   "themes": {
     "机器人·空心杯电机": {
       "theme_rank": 1,
       "items": [
         {
-          "title": "12月16日鸣志电器（603728）股票异动解析：空心杯电机+人形机器人零部件全栈平台",
-          "time": "2026-12-16 11:52:32",
-          "url": "https://www.jiuyangongshe.com/action/detail/1hzhpaw7lab",
-          "source": "韭研公社APP",
-          "theme": "机器人·空心杯电机",
+          "title": "小K播早报 美股芯片股强劲反弹 Anthropic再谋170亿美元融资",
+          "time": "2026-12-17 08:24:44",
+          "url": "https://www.cls.cn/detail/2564401",
+          "source": "财联社",
+          "summary": "美股芯片股强劲反弹，费城半导体指数涨5.99%，AMD涨9.3%，ARM涨9.17%。存储概念股集体大涨，光通信股整体走高。美光与苹果达成约85亿美元战略合作。Optimus被曝明年上岗清洁Cybercab，SpaceX据悉正与博通合作开发自研AI芯片。",
           "rank": 1
         },
         {
-          "title": "大脑跃迁+灵巧手瓶颈突破！机器人ETF招商（560770）盘中放量冲7连升，鸣志电器涨停领攻",
-          "time": "2026-12-16 10:41:04",
-          "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1073177",
-          "source": "21世纪经济报道",
-          "theme": "机器人·空心杯电机",
-          "rank": 2
-        },
-        {
-          "title": "12月16日华之杰（603400）股票异动解析：三合一电机专为高性能机器人关节设计",
-          "time": "2026-12-16 11:52:32",
-          "url": "https://www.jiuyangongshe.com/action/detail/1hzhpaw71g7",
-          "source": "韭研公社APP",
-          "theme": "机器人·空心杯电机",
-          "rank": 3
-        },
-        {
-          "title": "12月16日铁流股份（603926）股票异动解析：空心电机轴+谐波减速器柔轮供应特斯拉",
-          "time": "2026-12-16 11:52:32",
-          "url": "https://www.jiuyangongshe.com/action/detail/2gxfzl8dr7q",
-          "source": "韭研公社APP",
-          "theme": "机器人·空心杯电机",
-          "rank": 4
-        },
-        {
-          "title": "汉姆电子是否布局减速机？维宏股份回应：联营公司提供灵巧手手指关节电机及模组",
-          "time": "2026-12-16 08:55:49",
-          "url": "https://www.gelonghui.com/live/2813098",
+          "title": "得州电网计划将数据中心审查推迟至明年4月",
+          "time": "2026-12-17 07:30:06",
+          "url": "https://www.gelonghui.com/live/2814986",
           "source": "格隆汇",
-          "theme": "机器人·空心杯电机",
-          "rank": 5
+          "summary": "得州电力可靠性委员会(ERCOT)计划于2027年4月开始审查拟接入电网的数据中心项目，使相关审查工作再推迟数月。",
+          "rank": 2
         }
       ],
-      "count": 5,
-      "note": "本轮水位查得 5 条，全部与空心杯电机/人形机器人/灵巧手核心相关"
+      "count": 2,
+      "note": "本轮查询返回非A股核心资讯，相关度较低"
     },
-    "机器人·执行器·减速器": {
+    "机器人·执行器": {
       "theme_rank": 2,
-      "items": [
-        {
-          "title": "12月16日兆威机电（003021）股票异动解析：精密行星减速器+机器人灵巧手核心驱动模组",
-          "time": "2026-12-16 11:52:32",
-          "url": "https://www.jiuyangongshe.com/action/detail/2gxfzl8cde8",
-          "source": "韭研公社APP",
-          "theme": "机器人·执行器·减速器",
-          "rank": 1
-        },
-        {
-          "title": "12月16日铁流股份（603926）股票异动解析：谐波减速器柔轮核心供应商+泰国150万产能扩产",
-          "time": "2026-12-16 11:52:32",
-          "url": "https://www.jiuyangongshe.com/action/detail/2gxfzl8dr7q",
-          "source": "韭研公社APP",
-          "theme": "机器人·执行器·减速器",
-          "rank": 2
-        },
-        {
-          "title": "汉姆电子是否布局减速机？维宏股份回应：微型伺服技术路线，功率密度高扭矩大",
-          "time": "2026-12-16 08:55:49",
-          "url": "https://www.gelonghui.com/live/2813098",
-          "source": "格隆汇",
-          "theme": "机器人·执行器·减速器",
-          "rank": 3
-        },
-        {
-          "title": "大脑跃迁+灵巧手瓶颈突破！机器人ETF招商（560770）盘中放量冲7连升，绿的谐波/昊志机电领涨",
-          "time": "2026-12-16 10:41:04",
-          "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1073177",
-          "source": "21世纪经济报道",
-          "theme": "机器人·执行器·减速器",
-          "rank": 4
-        }
-      ],
-      "count": 4,
-      "note": "本轮水位查得 4 条强相关，其余为医疗设备无关新闻"
+      "items": [],
+      "count": 0,
+      "note": "wenda_news_query(机器人执行器) 返回空结果"
     },
-    "机器人·华为具身智能": {
+    "机器人·华为链": {
       "theme_rank": 3,
       "items": [],
       "count": 0,
-      "note": "本轮水位 wenda_news_query(华为机器人) 返回空结果"
+      "note": "wenda_news_query(华为机器人) 返回空结果"
     },
-    "光芯片·CPO·硅光": {
+    "光通信·光芯片": {
       "theme_rank": 4,
       "items": [
         {
-          "title": "【券商聚焦】华福证券：AI产业双轮驱动通信行业 关注光硬件、中际旭创、新易盛、光迅科技、源杰科技等",
-          "time": "2026-12-16 14:12:44",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "光芯片·CPO·硅光",
+          "title": "小K播早报 美股芯片股强劲反弹 Anthropic再谋170亿美元融资",
+          "time": "2026-12-17 08:24:44",
+          "url": "https://www.cls.cn/detail/2564401",
+          "source": "财联社",
+          "summary": "寒武纪回应网络流传文章：目前公司经营、研发工作有序推进。京仪装备：科创半导体ETF华夏增持66.48万股持股比例增至5%。天孚通信：前期部分瓶颈物料供应情况已有所改善，CPO配套产品已进入批量交付阶段。中兴通讯：拟向长鑫香港发行1.48亿股新H股用于算力研发。美光与苹果达成约85亿美元战略合作。光通信股整体走高，Roundhill Photonics & Optics ETF涨8.32%。",
           "rank": 1
         },
         {
-          "title": "“光”，又亮了！源杰科技17.8亿大单引爆CPO，创业板人工智能ETF招商（159243）三连涨！天孚通信涨7.78%领攻",
-          "time": "2026-12-16 13:58:36",
-          "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1073455",
-          "source": "21世纪经济报道",
-          "theme": "光芯片·CPO·硅光",
+          "title": "美股芯片股大涨提振，韩国股市17日料高开，外资动向成关键",
+          "time": "2026-12-17 07:59:00",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "寒武纪回应网络流传文章，超颖电子在手订单能见度约20-26周，芯海科技时空安全芯片向关键基础设施场景定向深化，金宏气体新疆BOG提氦项目已通过安全验收，东微半导推进800V辅助电源芯片研发，海目星布局光栅端面耦合等下一代光互联工艺。费城半导体指数大涨5.99%，美光科技股价飙升7.87%。",
           "rank": 2
         },
         {
-          "title": "全国产超节点发布叠加Apple智能落地，算力供给与推理需求双催化，机构：强交付能力国产厂商正承接替代需求",
-          "time": "2026-12-16 13:53:06",
-          "url": "https://m.21jingji.com/article/20261216/herald/67acc30603dcda20b4c82e707af96c7a.html",
-          "source": "21世纪经济报道",
-          "theme": "光芯片·CPO·硅光",
+          "title": "利好突袭！清晨，全线拉升！芯片巨头，重大宣布",
+          "time": "2026-12-17 07:16:09",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652291486&idx=1&sn=7bf3d120d80bacf2a3f5b0d6342182fa&chksm=859ba406acda39fc9c65d732e04fdd98b0cd574cbc4ec5b7a1b1d958992ee4b31182d695679c#rd",
+          "source": "券商中国",
+          "summary": "美股芯片股集体走强，费城半导体指数大涨近6%。存储芯片、光通信等AI硬件股领涨。闪迪、希捷科技、西部数据涨超11%，SK海力士涨超9%，美光科技涨7.87%。光通信股Ciena涨超13%，Lumentum涨近8%，康宁、迈威尔科技涨超6%。美光与苹果达成85亿美元战略合作，特朗普表示愿意向中国出口更多芯片。",
           "rank": 3
         },
         {
-          "title": "直线拉涨！AI硬件走强，“易中天”大涨，源杰科技市值重回千亿，光模块出口1-10月同比增67%",
-          "time": "2026-12-16 13:12:33",
-          "url": "https://m.21jingji.com/article/20261216/herald/91707e86b5b5b3054be6c166583a60bb.html",
-          "source": "21世纪经济报道",
-          "theme": "光芯片·CPO·硅光",
+          "title": "美股收盘：芯片股强劲反弹费半暴涨6% 道指终结五连跌",
+          "time": "2026-12-17 06:27:05",
+          "url": "https://www.cls.cn/detail/2564337",
+          "source": "财联社",
+          "summary": "美光科技与苹果达成约85亿美元战略合作，将为苹果自研5G蜂窝基带芯片供应LPDDR5X内存。高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议。Anthropic携手Arm开发软件标准助力AI智能体远程操控实体设备。费城半导体指数涨5.99%，AMD涨9.3%，ARM涨9.17%，高通涨7.69%。光通信股整体走高，Roundhill Photonics & Optics ETF涨8.32%。",
           "rank": 4
         },
         {
-          "title": "【券商聚焦】上海证券：光网络设备量价齐升 维持电子行业增持，关注中际旭创、胜宏科技、东山精密等",
-          "time": "2026-12-16 14:09:52",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "光芯片·CPO·硅光",
+          "title": "芯片利好点燃美股 道指终结五连跌 费半暴涨6%",
+          "time": "2026-12-17 05:03:50",
+          "url": "https://www.gelonghui.com/live/2814810",
+          "source": "格隆汇",
+          "summary": "受AI交易回暖影响，美股三大指数集体收涨。美光科技与苹果达成85亿美元合作协议，提振存储芯片板块；特朗普表示愿意向中国出口更多芯片。费城半导体指数大涨6%。芯片股大涨，ARM、超微电脑涨超9%，高通涨超7%，英特尔涨超4%。存储股、光通信大幅上涨，Ciena涨超13%，闪迪、希捷科技、西部数据涨超11%。",
           "rank": 5
         }
       ],
       "count": 5,
-      "note": "本轮水位查得 6 条，保留 5 条与光芯片/CPO/高速光模块/硅光/全国产超节点核心相关"
+      "note": "本轮查得5条，涵盖光芯片/CPO/光通信/国产算力/美股芯片反弹等核心催化"
     },
-    "机器人·数据采集·传感器": {
+    "机器人·数据采集": {
       "theme_rank": 5,
-      "items": [
-        {
-          "title": "12月16日天奇股份（002009）股票异动解析：人形机器人装配线总承包+富士康战略合作共建数据采集中心",
-          "time": "2026-12-16 11:52:32",
-          "url": "https://www.jiuyangongshe.com/action/detail/2gxfzl8dr7q",
-          "source": "韭研公社APP",
-          "theme": "机器人·数据采集·传感器",
-          "rank": 1
-        },
-        {
-          "title": "2026年12月16日市场热点资讯综述：赛力斯AIROB人形机器人进入超级工厂真实产线，单机连续作业8小时",
-          "time": "2026-12-16 08:48:22",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "广发证券",
-          "theme": "机器人·数据采集·传感器",
-          "rank": 2
-        },
-        {
-          "title": "2026年12月16日市场热点资讯综述：昇腾950DT推理经济性数据，GB300一半HBM跑出3倍吞吐",
-          "time": "2026-12-16 08:48:22",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "广发证券",
-          "theme": "机器人·数据采集·传感器",
-          "rank": 3
-        },
-        {
-          "title": "OpenAI发布GPT-6.3 Astra：原生音视频理解、持续模式、工程与代码三项升级，对机器人能力形成直接催化",
-          "time": "2026-12-16 08:48:22",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "广发证券",
-          "theme": "机器人·数据采集·传感器",
-          "rank": 4
-        },
-        {
-          "title": "机器人概念在集体涨停后的次日分歧承接：AIROB产线验证（8小时连续作业）+GPT-6.3 Astra催化",
-          "time": "2026-12-16 08:48:22",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "广发证券",
-          "theme": "机器人·数据采集·传感器",
-          "rank": 5
-        }
-      ],
-      "count": 5,
-      "note": "本轮水位查得大量综述类资讯，保留 5 条与机器人数据采集/产线验证/AI模型赋能核心相关"
+      "items": [],
+      "count": 0,
+      "note": "wenda_news_query(机器人传感器) 返回空结果"
     },
-    "量子科技·后量子密码": {
+    "通信设备": {
       "theme_rank": 6,
       "items": [
         {
-          "title": "量子恐慌致 BTC 暴跌 30%，基金分化：中性策略逆势盈利，Anthropic发现加密漏洞引发恐慌",
-          "time": "2026-12-16 11:01:50",
-          "url": "http://www.zhitongcaijing.com/content/detail/1538509.html",
-          "source": "智通财经",
-          "theme": "量子科技·后量子密码",
+          "title": "小K播早报 美股芯片股强劲反弹 Anthropic再谋170亿美元融资",
+          "time": "2026-12-17 08:24:44",
+          "url": "https://www.cls.cn/detail/2564401",
+          "source": "财联社",
+          "summary": "行云科技：向VI客户提供算力服务器，合同金额约4.7亿元。天孚通信：前期部分瓶颈物料供应情况已有所改善，CPO配套产品已进入批量交付阶段。艾森股份：科创半导体ETF华夏增持126.33万股持股比例增至6.03%。中兴通讯：拟向长鑫香港发行1.48亿股新H股用于算力研发。光通信股整体走高。",
           "rank": 1
         },
         {
-          "title": "灰度揭秘 25 链抗量子现状：NEAR 已上线，比特币待提案，PQC 迁移路径分化",
-          "time": "2026-12-16 11:01:47",
-          "url": "http://www.zhitongcaijing.com/content/detail/1538507.html",
-          "source": "智通财经",
-          "theme": "量子科技·后量子密码",
+          "title": "中信证券：MATCH随NDAA重启众院审议，关注设备、核心零部件及耗材的国产替代",
+          "time": "2026-12-17 08:16:59",
+          "url": "https://www.gelonghui.com/live/2815101",
+          "source": "格隆汇",
+          "summary": "中信证券指出，MATCH随NDAA重启众院审议，草案拟收紧关键设备采购，存量维保仍需许可，国产设备、核心零部件及耗材有望加快导入。沿相关工序优先关注已有交付基础的企业。",
           "rank": 2
         },
         {
-          "title": "002212，猛拉涨停！封单超79万手：天融信直线涨停，潘建伟院士呼吁尽早部署PQC混合技术路线",
-          "time": "2026-12-16 10:20:12",
-          "url": "http://mp.weixin.qq.com/s?__biz=MzAwODUyMjIzOQ==&mid=2651988486&idx=1&sn=359026fed8b5ac8047314cd04b962c1a",
-          "source": "e公司",
-          "theme": "量子科技·后量子密码",
+          "title": "罗博特科(03757)双面晶圆测试设备获量产订单,Insertion 3已批量应用",
+          "time": "2026-12-17 08:10:00",
+          "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261217166",
+          "source": "经济通",
+          "summary": "罗博特科双面晶圆测试设备已完成客户可靠性验证并取得量产订单；Insertion 3晶粒测试设备已实现批量应用并取得多批次订单。公司正筹建亚洲新生产基地，展望2027-2028年FAU全自动化设备需求持续增加。",
           "rank": 3
         },
         {
-          "title": "量子科技概念局部回暖 天融信直线涨停，大豪科技/格尔软件/三未信安/奇安信跟涨",
-          "time": "2026-12-16 09:52:13",
-          "url": "https://m.21jingji.com/timeline/99d54cc4768bd6732d969579aac19203.html",
-          "source": "21世纪经济报道",
-          "theme": "量子科技·后量子密码",
+          "title": "授信评审席上多了几位内行：“六张网”成明年信贷重点 通信、算力专家坐镇评审",
+          "time": "2026-12-17 07:59:39",
+          "url": "https://www.cs.com.cn/yh/04/2026/12/17/detail_2026121710059830.html",
+          "source": "中国证券报·中证网",
+          "summary": "多家国有大行组建包含通信、算力、基建行业专家的授信评审团队，提升复合型新基建项目研判能力；积极承销通信产业科创债、数字经济专项债，降低龙头企业融资成本。新一代通信网涵盖通信基站、通信芯片、通信设备等上下游环节，是算力网、数字政务、工业数字化的通信底座。",
           "rank": 4
         },
         {
-          "title": "券商晨会精华：华泰证券：AI助力量子对密码“攻防”双线提速，谷歌估算13台量子计算机21秒破解比特币椭圆曲线",
-          "time": "2026-12-16 08:12:52",
-          "url": "https://www.cls.cn/detail/2563223",
-          "source": "财联社",
-          "theme": "量子科技·后量子密码",
+          "title": "国家卫健委：“十五五”时期拟新增配置大型医用设备4009台",
+          "time": "2026-12-17 00:00:00",
+          "url": "http://epaper.stcn.com/con/202612/17/content_3007640.html",
+          "source": "证券时报",
+          "summary": "国家卫生健康委印发“十五五”大型医用设备配置的规划数量和标准。十五五时期规划全国新增配置大型医用设备4009台，较十四五增长10%。甲类大型医用设备118台，乙类大型医用设备3891台。",
           "rank": 5
         }
       ],
       "count": 5,
-      "note": "本轮水位查得 5 条，全部与后量子密码/PQC/量子通信/抗量子区块链核心相关"
+      "note": "本轮查得5条，涵盖通信设备/算力服务器/半导体测试设备/新基建信贷/医疗设备配置等"
+    },
+    "自动化设备": {
+      "theme_rank": 7,
+      "items": [
+        {
+          "title": "罗博特科(03757)双面晶圆测试设备获量产订单,Insertion 3已批量应用",
+          "time": "2026-12-17 08:10:00",
+          "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261217166",
+          "source": "经济通",
+          "summary": "罗博特科双面晶圆测试设备已完成客户可靠性验证并取得量产订单；Insertion 3晶粒测试设备已实现批量应用并取得多批次订单。公司正筹建亚洲新生产基地，展望2027-2028年FAU全自动化设备需求持续增加。",
+          "rank": 1
+        },
+        {
+          "title": "罗博特科智能科技股份有限公司（03757.HK）披露投资者关系活动记录表 涉及CPO与NPO设备进展",
+          "time": "2026-12-17 08:03:57",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "罗博特科接待Temasek等机构调研。双面晶圆测试设备已完成客户端可靠性验证并获量产化订单；Insertion 3已在客户端批量应用并取得多批次订单；Insertion 4处于设计开发及客户协同推进阶段。CPO FAU方面，公司拥有成熟FAU全自动整线及定制化解决方案，FAU订单保持较快增长。NPO方面尚未形成最终定型设计方案，未进入实质量产阶段。",
+          "rank": 2
+        },
+        {
+          "title": "自动数据处理（ADP.US）副总裁Bonarti Michael A处置116.812股",
+          "time": "2026-12-17 05:32:34",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "自动数据处理(ADP.US)高管处置股份公告，包含罗博特科投资者关系活动记录表重复内容。",
+          "rank": 3
+        },
+        {
+          "title": "自动数据处理（ADP.US）高管Sreenivasa Kutam处置120.897股",
+          "time": "2026-12-17 05:32:32",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "自动数据处理(ADP.US)高管处置股份公告。",
+          "rank": 4
+        },
+        {
+          "title": "自动数据处理（ADP.US）执行副总裁Michaud Brian L.处置57.039股",
+          "time": "2026-12-17 05:31:57",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "自动数据处理(ADP.US)高管处置股份公告。",
+          "rank": 5
+        }
+      ],
+      "count": 5,
+      "note": "本轮查得5条，核心为罗博特科半导体自动化测试设备进展，其余为美股ADP高管减持非核心"
     }
   },
-  "total_items": 24,
+  "total_items": 22,
   "gaps": [
-    "机器人·华为具身智能：无资讯"
+    "机器人·执行器：无资讯",
+    "机器人·华为链：无资讯",
+    "机器人·数据采集：无资讯"
   ]
 }
