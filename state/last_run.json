@@ -1,7 +1,7 @@
 {
-  "last_run_at": "2026-12-17 15:44:13",
-  "last_archive": "20261217_0744.json.gz",
-  "gap_minutes": 55,
-  "status": "ok",
-  "updated_at": "2026-12-17 15:44:13"
+  "last_run_at": "2026-12-17 19:53:39",
+  "last_archive": "20261217_1153.json.gz",
+  "gap_minutes": 249,
+  "status": "gap",
+  "updated_at": "2026-12-17 19:53:39"
 }
