@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-17 10:32:15",
-  "source": "WebSearch+WebFetch | 2026-12-17 10:32:15 新增 50 条，跳过重复 0 条",
+  "updated_at": "2026-12-17 11:39:41",
+  "source": "WebSearch+WebFetch | 2026-12-17 11:39:41 新增 86 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -31276,6 +31276,866 @@
       "title": "罗博特科 - 工业机器人本体/自动化集成/港股上市/昨日涨停",
       "url": "https://www.lusterobot.com",
       "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国密码学会",
+      "site": "https://www.cacrnet.org.cn",
+      "title": "第十一届全国密码技术竞赛在湖南长沙落幕",
+      "url": "https://www.cacrnet.org.cn/site/content/1841.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国密码学会",
+      "site": "https://www.cacrnet.org.cn",
+      "title": "中国密码学会2026年大数据与人工智能安全青年学",
+      "url": "https://www.cacrnet.org.cn/site/content/1840.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国密码学会",
+      "site": "https://www.cacrnet.org.cn",
+      "title": "中国密码学会2026年密码算法学术会议召开",
+      "url": "https://www.cacrnet.org.cn/site/content/1839.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "商用密码标准研究院",
+      "site": "https://www.niccs.org.cn",
+      "title": "关于公布新一代商用密码算法全球征集活动公钥密码算法第一轮候选算法名单的通知",
+      "url": "https://www.niccs.org.cn/symmbzyjy/tzgg/pc/content/2100859557292625920/content_2100859557292625920.html",
+      "time": "2026-09-20"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "商用密码标准研究院",
+      "site": "https://www.niccs.org.cn",
+      "title": "关于公布新一代商用密码算法全球征集活动密码杂凑算法第一轮候选算法名单的通知",
+      "url": "https://www.niccs.org.cn/symmbzyjy/tzgg/pc/content/2100870458917867520/content_2100870458917867520.html",
+      "time": "2026-09-20"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "商用密码标准研究院",
+      "site": "https://www.niccs.org.cn",
+      "title": "关于对《分组密码算法提交要求（征求意见稿）》和《分组密码算法评估准则（征求意见稿）》征求意见的通知",
+      "url": "https://www.niccs.org.cn/symmbzyjy/tzgg/pc/content/2095697272613974016/content_2095697272613974016.html",
+      "time": "2026-09-04"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子通信产业协会",
+      "site": "https://www.sxlzxh.com",
+      "title": "西安市科学技术局关于征集2027年度“揭榜挂帅”制科技项目需求的通知",
+      "url": "https://www.sxlzxh.com/default/detaile/26121518GJGPv",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子通信产业协会",
+      "site": "https://www.sxlzxh.com",
+      "title": "关于开展2026年技术先进型服务企业认定工作的通知",
+      "url": "https://www.sxlzxh.com/default/detaile/26121518GBOp9",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子通信产业协会",
+      "site": "https://www.sxlzxh.com",
+      "title": "赵一德在调研量子产业发展时强调 深耕前沿赛道 加速产业集聚",
+      "url": "https://www.sxlzxh.com/default/detaile/26120914mJOAD",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "铸链计划｜阶段成效总结及“双 A”产业实践调研",
+      "url": "https://www.caict.ac.cn/xwdt/ynxw/202612/t20261214_750495.htm",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "超13万亿元！1—10月我国软件业务收入同比增长8.1%",
+      "url": "https://mp.weixin.qq.com/s/2yOVWFh--Rj49bCYnuOs_w",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "10月户均流量25.28GB创新高",
+      "url": "https://mp.weixin.qq.com/s/Al9m5Auef9P_g7YhCAgnsQ",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "国民技术",
+      "kind": "company",
+      "source": "国民技术",
+      "site": "https://www.nsingtech.com",
+      "title": "续航再突破，升级更无忧！N32L033超低功耗MCU重磅发布",
+      "url": "https://www.nsingtech.com/about/news/product/8322.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "国民技术",
+      "kind": "company",
+      "source": "国民技术",
+      "site": "https://www.nsingtech.com",
+      "title": "从光互联、AI 机器人到 CRA 、PQC——国民技术亮相德国慕尼黑electronica 2026",
+      "url": "https://www.nsingtech.com/about/news/product/8320.html",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "国民技术",
+      "kind": "company",
+      "source": "国民技术",
+      "site": "https://www.nsingtech.com",
+      "title": "数字电源 | 1kW非隔离双向DC-DC参考方案发布：超高升压比，95.1%峰值效率",
+      "url": "https://www.nsingtech.com/about/news/product/8124.html",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "电科芯片 600877",
+      "kind": "company",
+      "source": "电科芯片",
+      "site": "https://www.chiptechinc.com.cn",
+      "title": "公司北斗三号卫星短报文SiP模组斩获“2026强芯榜单TOP100”潜力新秀奖",
+      "url": "https://www.chiptechinc.com.cn/newsinfo/11308081.html",
+      "time": "2026-09-04"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "电科芯片 600877",
+      "kind": "company",
+      "source": "电科芯片",
+      "site": "https://www.chiptechinc.com.cn",
+      "title": "蝉联殊荣 科创不止步！子公司西南设计公司连续两年荣获“科技创新先进集体”荣誉称号",
+      "url": "https://www.chiptechinc.com.cn/newsinfo/11309509.html",
+      "time": "2026-09-02"
+    },
+    {
+      "theme": "后量子密码·量子通信安全",
+      "company": "电科芯片 600877",
+      "kind": "company",
+      "source": "电科芯片",
+      "site": "https://www.chiptechinc.com.cn",
+      "title": "重庆市委书记袁家军调研中电科芯片技术股份有限公司下属重庆西南集成电路设计有限责任公司",
+      "url": "https://www.chiptechinc.com.cn/newsinfo/11170772.html",
+      "time": "2026-05-19"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子科技集团",
+      "site": "https://www.cetc.com.cn",
+      "title": "以“智”制胜，中国电科携智能网信体系闪耀航展",
+      "url": "https://www.cetc.com.cn/zgdk/1592571/1592492/2133520/index.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子科技集团",
+      "site": "https://www.cetc.com.cn",
+      "title": "中国电科党组传达学习贯彻习近平总书记重要讲话、重要指示、重要文章精神",
+      "url": "https://www.cetc.com.cn/zgdk/1592571/1592492/2133292/index.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子科技集团",
+      "site": "https://www.cetc.com.cn",
+      "title": "助力乡村振兴 王利民赴河南省上蔡县调研定点帮扶工作",
+      "url": "https://www.cetc.com.cn/zgdk/1592571/1592492/2132735/index.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "国产大模型跻身大模型综合能力榜单前列",
+      "url": "https://web.csia.net.cn/newsinfo/11432312.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "工信部：规范互联网数据中心业务计费管理",
+      "url": "https://web.csia.net.cn/newsinfo/11432298.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "北京备案生成式人工智能大模型超300款",
+      "url": "https://web.csia.net.cn/newsinfo/11432293.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "电科数字 600850",
+      "kind": "company",
+      "source": "电科数字",
+      "site": "https://www.shecc.com",
+      "title": "中电科数字技术股份有限公司再度获评“软件企业”",
+      "url": "https://www.shecc.com/news/new001.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "电科数字 600850",
+      "kind": "company",
+      "source": "电科数字",
+      "site": "https://www.shecc.com",
+      "title": "中电科数字技术股份有限公司发布社会责任报告",
+      "url": "https://www.shecc.com/news/new002.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "电科数字 600850",
+      "kind": "company",
+      "source": "电科数字",
+      "site": "https://www.shecc.com",
+      "title": "中电科数字技术股份有限公司获评“上海市守合同重信用企业”",
+      "url": "https://www.shecc.com/news/new003.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "东方通信 600776",
+      "kind": "company",
+      "source": "东方通信",
+      "site": "https://www.eastcom.com",
+      "title": "重磅新品丨东方通信卫星融合PDT一体化基站BK350P1/BK370P1正式发布",
+      "url": "https://www.eastcom.com",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "东方通信 600776",
+      "kind": "company",
+      "source": "东方通信",
+      "site": "https://www.eastcom.com",
+      "title": "断网 断路 断电极端环境 筑牢现场指挥通信生命线",
+      "url": "https://www.eastcom.com",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "中电科系·军工芯片国产替代",
+      "company": "东方通信 600776",
+      "kind": "company",
+      "source": "东方通信",
+      "site": "https://www.eastcom.com",
+      "title": "三十而立 登高致远丨东方通信组织开展职工登山活动，庆祝上市三十周年！",
+      "url": "https://www.eastcom.com",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "电信终端产业协会",
+      "site": "https://www.taf.org.cn",
+      "title": "关于发布《高轨商业中继卫星系统产业化应用》的公告",
+      "url": "https://www.taf.org.cn/Post_detail.aspx?_NOTICE_ID=1074",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "电信终端产业协会",
+      "site": "https://www.taf.org.cn",
+      "title": "关于下达2026年第九批团体标准项目计划的公告",
+      "url": "https://www.taf.org.cn/Post_detail.aspx?_NOTICE_ID=1073",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "电信终端产业协会",
+      "site": "https://www.taf.org.cn",
+      "title": "2026年第三次全会会议通知",
+      "url": "https://www.taf.org.cn/Post_detail.aspx?_NOTICE_ID=1068",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信企业协会",
+      "site": "https://www.cace.org.cn",
+      "title": "关于2026年电信和互联网行业职业技能竞赛全国总决赛获奖名单的公告",
+      "url": "https://www.cace.org.cn/News/Ncontent?key=e233eb8e62148e91ebc676f70eac5128",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信企业协会",
+      "site": "https://www.cace.org.cn",
+      "title": "中国通信企业协会传达学习中央经济工作会议精神",
+      "url": "https://www.cace.org.cn/News/Ncontent?key=6b5bbbd24f93334af6a17e012ced2723",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信企业协会",
+      "site": "https://www.cace.org.cn",
+      "title": "总结赋能启新程，共筑全光新底座 中国通信企业协会光电通信专业委员会2026年度会议在北京召开",
+      "url": "https://www.cace.org.cn/News/Ncontent?key=8e911c43aaf172986828bfabdf9bd12c",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市物联网产业协会",
+      "site": "https://www.sziota.com",
+      "title": "深圳市物联网产业协会承办全国重点实验室技术成果大湾区对接大会",
+      "url": "https://www.sziota.com/NewsView/2171.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市物联网产业协会",
+      "site": "https://www.sziota.com",
+      "title": "深圳市物联网产业协会承办2026粤港澳院士峰会—未来电子信息专题研讨与产业对接活动",
+      "url": "https://www.sziota.com/NewsView/2169.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "深圳市物联网产业协会",
+      "site": "https://www.sziota.com",
+      "title": "【入会公示】深圳觅感科技有限公司加入深圳市物联网产业协会会员单位",
+      "url": "https://www.sziota.com/NewsView/2167.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "AI-eSIM专业委员会",
+      "site": "https://hy.cace.org.cn",
+      "title": "关于举办首期个人信息保护负责人（CCRC-PIPO）认证培训的通知",
+      "url": "https://hy.cace.org.cn/Msg/Msginfo?nkey=dc79160ddd1b3be29607188f9a0dba14",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "",
+      "kind": "industry",
+      "source": "AI-eSIM专业委员会",
+      "site": "https://hy.cace.org.cn",
+      "title": "关于举办WorkBuddy应用实战培训的通知",
+      "url": "https://hy.cace.org.cn/Msg/Msginfo?nkey=f1384d8188080f7435a6d331ca04a635",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通",
+      "site": "https://www.fibocom.com",
+      "title": "DDC2026地瓜机器人开发者大会｜广和通连接开发者创意，激发机器人创新",
+      "url": "https://www.fibocom.com/events/info_itemid_17014.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通",
+      "site": "https://www.fibocom.com",
+      "title": "广和通FG390率先支持U6G，助推5G-A FWA迈向万兆无线宽带",
+      "url": "https://www.fibocom.com/newscenter/info_itemid_16779.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通",
+      "site": "https://www.fibocom.com",
+      "title": "广和通出题，邀全球机器人团队揭榜",
+      "url": "https://www.fibocom.com/newscenter/info_itemid_15868.html",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "移远通信 603236",
+      "kind": "company",
+      "source": "移远通信",
+      "site": "https://www.quectel.com.cn",
+      "title": "移远XR算力单元重构空间计算体验，率先进入商用量产",
+      "url": "https://www.quectel.com.cn/news-and-pr/xr-computing-unit",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "移远通信 603236",
+      "kind": "company",
+      "source": "移远通信",
+      "site": "https://www.quectel.com.cn",
+      "title": "全球首家！移远自研DynaBlue协议栈通过蓝牙7.0 Host认证，为终端产品赢得7.0窗口期确定性",
+      "url": "https://www.quectel.com.cn/news-and-pr/self-developed-dynablue-bluetooth-protocol-stack",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "eSIM·物联网通信模组",
+      "company": "移远通信 603236",
+      "kind": "company",
+      "source": "移远通信",
+      "site": "https://www.quectel.com.cn",
+      "title": "获颁“地瓜首批战略方案商奖”！移远通信多款机器人产品亮相DDC 2026",
+      "url": "https://www.quectel.com.cn/news-and-pr/ddc-2026",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://www.ciaps.org.cn",
+      "title": "布鲁盖尔研究所分析欧盟对中国电动汽车征收关税的影响",
+      "url": "https://www.ciaps.org.cn/news/show-htm-itemid-39651.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://www.ciaps.org.cn",
+      "title": "俄罗斯汽车市场的中国黄金机遇",
+      "url": "https://www.ciaps.org.cn/news/show-htm-itemid-39550.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会",
+      "site": "https://www.ciaps.org.cn",
+      "title": "突发！欧委会主席宣布对中国电动汽车发起反补贴调查，欧盟中国商会发布声明",
+      "url": "https://www.ciaps.org.cn/news/show-htm-itemid-39529.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电池工业协会",
+      "site": "http://www.chinabattery.org",
+      "title": "2026第二十届动力锂电池论坛在京举办——陈立泉院士作专题报告",
+      "url": "http://www.chinabattery.org/content2/11/1102/1057234.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电池工业协会",
+      "site": "http://www.chinabattery.org",
+      "title": "滁州市委书记吴劲会见中国电池工业协会副理事长朱龙翔一行",
+      "url": "http://www.chinabattery.org/content2/11/1102/1057218.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电池工业协会",
+      "site": "http://www.chinabattery.org",
+      "title": "中国电池工业协会组织召开欧盟电池护照规则解读与企业落地实操专题会",
+      "url": "http://www.chinabattery.org/content2/11/1102/1057216.html",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "粉体网",
+      "site": "https://news.cnpowder.com.cn",
+      "title": "一台主机、一个附件、一个模块：欧美克中标锦州医科大学颗粒表征仪器采购项目",
+      "url": "https://news.cnpowder.com.cn/93065.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "粉体网",
+      "site": "https://news.cnpowder.com.cn",
+      "title": "百特BT-310 振实密度仪：把振实做成一道工序",
+      "url": "https://news.cnpowder.com.cn/93062.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "粉体网",
+      "site": "https://news.cnpowder.com.cn",
+      "title": "钠电规模化进阶｜派勒负极材料研磨产线解决方案，助力产业降本增效",
+      "url": "https://news.cnpowder.com.cn/93054.html",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "上海有色网",
+      "site": "https://news.smm.cn",
+      "title": "股价暴跌！欧洲汽车巨头Stellantis“现金流吃紧”，被曝推迟向供应商付款",
+      "url": "https://news.smm.cn/news/5NQDEZY4QF6M5GISXHOYLJP26FLLG6F5BSIGZ5Y",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "上海有色网",
+      "site": "https://news.smm.cn",
+      "title": "WBMS：2026年10月全球精炼镍供应过剩0.49万吨",
+      "url": "https://news.smm.cn/news/LS3Y3PELMEZWCXAYH7RDG5T3LFWWEROK7TIF3QY",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "",
+      "kind": "industry",
+      "source": "上海有色网",
+      "site": "https://news.smm.cn",
+      "title": "WBMS：2026年10月全球精炼锡供应短缺0.61万吨",
+      "url": "https://news.smm.cn/news/MM4R4N57CG5KF2QGZMNM54EZZZXATJDKI6QDJKQ",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "国光电器 002045",
+      "kind": "company",
+      "source": "国光电器",
+      "site": "https://www.ggec.com.cn",
+      "title": "国光电器助力阿里千问重磅新品上市，匠心打造全球首款原声AI耳夹式耳机",
+      "url": "https://www.ggec.com.cn/newsinfo/11368987.html",
+      "time": "2026-10-26"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "国光电器 002045",
+      "kind": "company",
+      "source": "国光电器",
+      "site": "https://www.ggec.com.cn",
+      "title": "氛围灯光中音扬声器获实用新型专利授权，车载声光一体化技术实现量产落地",
+      "url": "https://www.ggec.com.cn/newsinfo/11346809.html",
+      "time": "2026-10-08"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "国光电器 002045",
+      "kind": "company",
+      "source": "国光电器",
+      "site": "https://www.ggec.com.cn",
+      "title": "国光电器入选 “2026全国民营企业研发投入500家” 榜单",
+      "url": "https://www.ggec.com.cn/newsinfo/11346787.html",
+      "time": "2026-10-08"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "百利电气 600468",
+      "kind": "company",
+      "source": "百利电气",
+      "site": "http://www.benefo.tj.cn",
+      "title": "动态 | 以共建促发展 以合作谋新篇 百利电气与昆船集团座谈交流",
+      "url": "http://www.benefo.tj.cn/news_detail.aspx?detail=21858&parm=17147",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "百利电气 600468",
+      "kind": "company",
+      "source": "百利电气",
+      "site": "http://www.benefo.tj.cn",
+      "title": "新年传捷报！天津泵业消防泵产品成功入选国家工信部年度推广目录",
+      "url": "http://www.benefo.tj.cn/news_detail.aspx?detail=21859&parm=17147",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "固态电池·HEPS半固态路线",
+      "company": "百利电气 600468",
+      "kind": "company",
+      "source": "百利电气",
+      "site": "http://www.benefo.tj.cn",
+      "title": "动态 | 海水淡化创新联合体获批 天津泵业大步迈入新赛道",
+      "url": "http://www.benefo.tj.cn/news_detail.aspx?detail=21860&parm=17147",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子半导体·主力核心加仓",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会",
+      "site": "https://www.ic-ceca.org.cn",
+      "title": "Omdia：2026年第三季度美国PC出货量下滑13.6%，预计2027年将跌破6,000万台",
+      "url": "https://www.ic-ceca.org.cn/shichang/1777417.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子半导体·主力核心加仓",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会",
+      "site": "https://www.ic-ceca.org.cn",
+      "title": "Gartner ：2027 年全球智能机器人收入将达 540 亿美元",
+      "url": "https://www.ic-ceca.org.cn/shichang/1777420.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子半导体·主力核心加仓",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子元件行业协会",
+      "site": "https://www.ic-ceca.org.cn",
+      "title": "跨界追“光”：佳发教育拟投资英思嘉，获9.75%股权",
+      "url": "https://www.ic-ceca.org.cn/dongtai/1777418.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "电机博览会",
+      "site": "http://www.motor-expo.org",
+      "title": "两部门联合发布计量支撑产业新质生产力发展2026年度重点项目",
+      "url": "http://www.motor-expo.org/news.asp?id=2287",
+      "time": "2026-11-27"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "电机博览会",
+      "site": "http://www.motor-expo.org",
+      "title": "习近平主持亚太经合组织第三十三次领导人非正式会议",
+      "url": "http://www.motor-expo.org/news.asp?id=2285",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "电机博览会",
+      "site": "http://www.motor-expo.org",
+      "title": "中国工业互联网研究院举办“逐梦工业互联网 走好新的长征路”青年演讲比赛",
+      "url": "http://www.motor-expo.org/news.asp?id=2284",
+      "time": "2026-11-18"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "传动网",
+      "site": "https://www.chuandong.com",
+      "title": "摩根士丹利：2027年全球人形机器人产业展望",
+      "url": "https://www.chuandong.com/news/news268725.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "传动网",
+      "site": "https://www.chuandong.com",
+      "title": "还是顶不住，明年1月1号工控产品价格继续涨！",
+      "url": "https://www.chuandong.com/news/news268708.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "",
+      "kind": "industry",
+      "source": "传动网",
+      "site": "https://www.chuandong.com",
+      "title": "中国链 接世界｜SPS 2026收官：自动化竞争 正移向执行层",
+      "url": "https://www.chuandong.com/news/news268680.html",
+      "time": "2026-12-02"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器",
+      "site": "https://www.moons.com.cn",
+      "title": "越南海防市人民委员会常务副主席一行莅临鸣志太仓园区参观访问",
+      "url": "https://www.moons.com.cn/news/2026-10-22",
+      "time": "2026-10-22"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器",
+      "site": "https://www.moons.com.cn",
+      "title": "鸣志总部暨研发中心项目主体结构顺利封顶",
+      "url": "https://www.moons.com.cn/news/2026-10-20",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器",
+      "site": "https://www.moons.com.cn",
+      "title": "深耕英国市场，携手共创未来｜鸣志英国开业庆典圆满举行",
+      "url": "https://www.moons.com.cn/news/2026-10-08",
+      "time": "2026-10-08"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波",
+      "site": "https://www.leaderdrive.com",
+      "title": "See You at CIIF 2026 This October",
+      "url": "https://www.leaderdrive.com/news/31.html",
+      "time": "2026-09-26"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波",
+      "site": "https://www.leaderdrive.com",
+      "title": "Leaderdrive to Showcase Innovative Humanoid and Automotive Solutions at iREX 2025 in Tokyo",
+      "url": "https://www.leaderdrive.com/news/30.html",
+      "time": "2025-11-27"
+    },
+    {
+      "theme": "空心杯电机·机器人精密传动",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波",
+      "site": "https://www.leaderdrive.com",
+      "title": "Leaderdrive to Reveal Integrated Linear and Hydraulic Solutions at SPS 2025 in Nuremberg",
+      "url": "https://www.leaderdrive.com/news/29.html",
+      "time": "2025-11-14"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器",
+      "site": "https://www.moons.com.cn",
+      "title": "越南海防市人民委员会常务副主席一行莅临鸣志太仓园区参观访问",
+      "url": "https://www.moons.com.cn/news/2026-10-22",
+      "time": "2026-10-22"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器",
+      "site": "https://www.moons.com.cn",
+      "title": "鸣志总部暨研发中心项目主体结构顺利封顶",
+      "url": "https://www.moons.com.cn/news/2026-10-20",
+      "time": "2026-10-20"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "鸣志电器 603728",
+      "kind": "company",
+      "source": "鸣志电器",
+      "site": "https://www.moons.com.cn",
+      "title": "深耕英国市场，携手共创未来｜鸣志英国开业庆典圆满举行",
+      "url": "https://www.moons.com.cn/news/2026-10-08",
+      "time": "2026-10-08"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波",
+      "site": "https://www.leaderdrive.com",
+      "title": "See You at CIIF 2026 This October",
+      "url": "https://www.leaderdrive.com/news/31.html",
+      "time": "2026-09-26"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波",
+      "site": "https://www.leaderdrive.com",
+      "title": "Leaderdrive to Showcase Innovative Humanoid and Automotive Solutions at iREX 2025 in Tokyo",
+      "url": "https://www.leaderdrive.com/news/30.html",
+      "time": "2025-11-27"
+    },
+    {
+      "theme": "机器人执行器·减速器核心部件",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波",
+      "site": "https://www.leaderdrive.com",
+      "title": "Leaderdrive to Reveal Integrated Linear and Hydraulic Solutions at SPS 2025 in Nuremberg",
+      "url": "https://www.leaderdrive.com/news/29.html",
+      "time": "2025-11-14"
     }
   ],
   "metadata": {
