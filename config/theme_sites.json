@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-17 12:56:20",
-  "source": "WebSearch+WebFetch | 2026-12-17 12:56:20 新增 0 条，跳过重复 50 条",
+  "updated_at": "2026-12-17 14:37",
+  "source": "WebSearch+WebFetch | 2026-12-17 14:37 新增35条行业/公司官网资讯，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -32136,6 +32136,356 @@
       "title": "Leaderdrive to Reveal Integrated Linear and Hydraulic Solutions at SPS 2025 in Nuremberg",
       "url": "https://www.leaderdrive.com/news/29.html",
       "time": "2025-11-14"
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工业协会",
+      "site": "http://www.caam.org.cn",
+      "title": "中国汽车工业协会官网 - 智能网联汽车产业政策与标准",
+      "url": "http://www.caam.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信工业协会",
+      "site": "http://www.ccia.org.cn",
+      "title": "中国通信工业协会官网 - 通信设备与eSIM技术标准",
+      "url": "http://www.ccia.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "思特奇 300608",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.si-tech.com.cn",
+      "title": "思特奇 - 万物互联时代智慧运营专家、车联网解决方案",
+      "url": "https://www.si-tech.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通官网",
+      "site": "https://www.fibocom.com",
+      "title": "广和通 - 全球领先无线通信模组与AI解决方案提供商、车载模组",
+      "url": "https://www.fibocom.com",
+      "time": ""
+    },
+    {
+      "theme": "通信技术·eSIM车联网",
+      "company": "移远通信 603236",
+      "kind": "company",
+      "source": "移远通信官网",
+      "site": "https://www.quectel.com.cn",
+      "title": "移远通信 - 全球领先物联网模组与解决方案提供商、车规级模组",
+      "url": "https://www.quectel.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "军工电子·中电科系",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子信息行业联合会",
+      "site": "http://www.citif.org.cn",
+      "title": "中国电子信息行业联合会官网 - 军工电子与信创产业政策",
+      "url": "http://www.citif.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "军工电子·中电科系",
+      "company": "电科芯片",
+      "kind": "company",
+      "source": "电科芯片官网",
+      "site": "http://www.cetccq.com.cn",
+      "title": "中电科芯片技术(集团)有限公司 - 军用芯片与微电子核心供应商",
+      "url": "http://www.cetccq.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "军工电子·中电科系",
+      "company": "东方通信 600776",
+      "kind": "company",
+      "source": "东方通信官网",
+      "site": "https://www.eastcom.com",
+      "title": "东方通信股份有限公司 - 无线专网通信国家队、中电科系核心资产",
+      "url": "https://www.eastcom.com",
+      "time": ""
+    },
+    {
+      "theme": "军工电子·中电科系",
+      "company": "南京普天 600468",
+      "kind": "company",
+      "source": "南京普天官网",
+      "site": "http://www.postel.com.cn",
+      "title": "南京普天通信股份有限公司 - 中电科系通信装备核心上市平台",
+      "url": "http://www.postel.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "网络安全·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "中国网络安全产业联盟",
+      "site": "http://china-cia.org.cn",
+      "title": "中国网络安全产业联盟(CCIA)官网 - 网络安全与数据要素产业标准",
+      "url": "http://china-cia.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "网络安全·数据要素",
+      "company": "盛邦安全 688651",
+      "kind": "company",
+      "source": "盛邦安全官网",
+      "site": "https://www.webray.com.cn",
+      "title": "盛邦安全 - 网络空间测绘与资产测绘龙头、数据要素安全",
+      "url": "https://www.webray.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "网络安全·数据要素",
+      "company": "绿盟科技 300369",
+      "kind": "company",
+      "source": "绿盟科技官网",
+      "site": "https://www.nsfocus.com.cn",
+      "title": "绿盟科技 - 网络安全基础设施龙头、数据安全与威胁情报",
+      "url": "https://www.nsfocus.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "网络安全·数据要素",
+      "company": "海能达 002583",
+      "kind": "company",
+      "source": "海能达官网",
+      "site": "https://www.hytera.com",
+      "title": "海能达 - 专网通信龙头、数据加密与安全通信解决方案",
+      "url": "https://www.hytera.com",
+      "time": ""
+    },
+    {
+      "theme": "生物制药·动物保健",
+      "company": "",
+      "kind": "industry",
+      "source": "中国兽药协会",
+      "site": "http://www.cvda.org.cn",
+      "title": "中国兽药协会官网 - 兽药行业标准与非洲猪瘟疫苗动态",
+      "url": "http://www.cvda.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "生物制药·动物保健",
+      "company": "生物股份 600201",
+      "kind": "company",
+      "source": "金宇生物官网",
+      "site": "https://www.jinyu.com.cn",
+      "title": "金宇生物技术股份有限公司 - 非洲猪瘟疫苗龙头、动保行业龙头",
+      "url": "https://www.jinyu.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "生物制药·动物保健",
+      "company": "瑞普生物 300119",
+      "kind": "company",
+      "source": "瑞普生物官网",
+      "site": "http://www.ringpu.com",
+      "title": "瑞普生物股份有限公司 - A股首家兽药上市企业、动保一体化龙头",
+      "url": "http://www.ringpu.com",
+      "time": ""
+    },
+    {
+      "theme": "生物制药·动物保健",
+      "company": "华统股份 002840",
+      "kind": "company",
+      "source": "华统股份官网",
+      "site": "https://www.huatongmeat.com",
+      "title": "浙江华统肉制品股份有限公司 - 畜禽全产业链、动保板块布局",
+      "url": "https://www.huatongmeat.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·算力应用",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "中国信息通信研究院官网 - AI算力与人工智能产业政策权威发布",
+      "url": "https://www.caict.ac.cn",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·算力应用",
+      "company": "超研股份 301602",
+      "kind": "company",
+      "source": "超研股份官网",
+      "site": "https://www.siui.com.cn",
+      "title": "汕头市超声仪器研究所股份有限公司 - 医疗AI与超声设备龙头",
+      "url": "https://www.siui.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·算力应用",
+      "company": "统联精密 688210",
+      "kind": "company",
+      "source": "统联精密官网",
+      "site": "https://www.pu-sz.com",
+      "title": "深圳市泛海统联精密制造股份有限公司 - 精密零部件制造、AI算力硬件供应链",
+      "url": "https://www.pu-sz.com",
+      "time": ""
+    },
+    {
+      "theme": "人工智能·算力应用",
+      "company": "诺禾致源 688315",
+      "kind": "company",
+      "source": "诺禾致源官网",
+      "site": "https://cn.novogene.com",
+      "title": "北京诺禾致源科技股份有限公司 - 多组学测序服务、AI生命科学数据平台",
+      "url": "https://cn.novogene.com",
+      "time": ""
+    },
+    {
+      "theme": "电子元件·电子签名",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子学会",
+      "site": "https://www.cie.org.cn",
+      "title": "中国电子学会官网 - 电子签名与商用密码行业标准",
+      "url": "https://www.cie.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "电子元件·电子签名",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件股份有限公司 - 商用密码PKI龙头、电子签名与身份认证",
+      "url": "https://www.koal.com",
+      "time": ""
+    },
+    {
+      "theme": "电子元件·电子签名",
+      "company": "数字认证 300579",
+      "kind": "company",
+      "source": "数字认证官网",
+      "site": "https://www.bjca.cn",
+      "title": "北京数字认证股份有限公司 - CA认证龙头、电子签名与数据要素确权",
+      "url": "https://www.bjca.cn",
+      "time": ""
+    },
+    {
+      "theme": "仪器仪表·矢量网络分析",
+      "company": "",
+      "kind": "industry",
+      "source": "中国仪器仪表行业协会",
+      "site": "http://www.cima.org.cn",
+      "title": "中国仪器仪表行业协会官网 - 射频测试仪器与矢量网络分析仪标准",
+      "url": "http://www.cima.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "仪器仪表·矢量网络分析",
+      "company": "电科思仪 688422",
+      "kind": "company",
+      "source": "电科思仪官网",
+      "site": "https://ceyear.com",
+      "title": "中电科思仪科技股份有限公司 - 矢量网络分析仪龙头、6G预研测试设备",
+      "url": "https://ceyear.com",
+      "time": ""
+    },
+    {
+      "theme": "仪器仪表·矢量网络分析",
+      "company": "普源精电 688337",
+      "kind": "company",
+      "source": "普源精电官网",
+      "site": "https://www.rigol.com",
+      "title": "普源精电科技股份有限公司 - 矢量网络分析仪国产替代龙头、电子测量仪器",
+      "url": "https://www.rigol.com",
+      "time": ""
+    },
+    {
+      "theme": "智慧城市·数字孪生",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村智慧城市产业技术创新战略联盟",
+      "site": "https://www.cscity.org.cn",
+      "title": "中关村智慧城市产业技术创新战略联盟官网 - 数字孪生城市标准与示范",
+      "url": "https://www.cscity.org.cn",
+      "time": ""
+    },
+    {
+      "theme": "智慧城市·数字孪生",
+      "company": "思特奇 300608",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.si-tech.com.cn",
+      "title": "思特奇 - 城市中台与数字孪生平台、智慧城市解决方案",
+      "url": "https://www.si-tech.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "智慧城市·数字孪生",
+      "company": "易华录 300212",
+      "kind": "company",
+      "source": "易华录官网",
+      "site": "https://www.ehualu.com",
+      "title": "北京易华录信息技术股份有限公司 - 数据要素与数字孪生城市服务商",
+      "url": "https://www.ehualu.com",
+      "time": ""
+    },
+    {
+      "theme": "智慧城市·数字孪生",
+      "company": "数字政通 300075",
+      "kind": "company",
+      "source": "数字政通官网",
+      "site": "https://egova.com.cn",
+      "title": "北京数字政通科技股份有限公司 - 城市治理智能体与数字孪生底座",
+      "url": "https://egova.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "物联网·模组芯片",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村物联网产业联盟",
+      "site": "http://www.ziota.org",
+      "title": "中关村物联网产业联盟官网 - 物联网模组与芯片产业生态",
+      "url": "http://www.ziota.org",
+      "time": ""
+    },
+    {
+      "theme": "物联网·模组芯片",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通官网",
+      "site": "https://www.fibocom.com",
+      "title": "广和通 - 5G模组与AI模组龙头、物联网模组芯片全系列",
+      "url": "https://www.fibocom.com",
+      "time": ""
+    },
+    {
+      "theme": "物联网·模组芯片",
+      "company": "移远通信 603236",
+      "kind": "company",
+      "source": "移远通信官网",
+      "site": "https://www.quectel.com.cn",
+      "title": "移远通信 - 全球物联网模组出货量第一、模组芯片全栈布局",
+      "url": "https://www.quectel.com.cn",
+      "time": ""
+    },
+    {
+      "theme": "物联网·模组芯片",
+      "company": "美格智能",
+      "kind": "company",
+      "source": "美格智能官网",
+      "site": "https://meigchina.com",
+      "title": "美格智能 - 高算力AI模组与5G通信模组、端侧AI芯片方案",
+      "url": "https://meigchina.com",
+      "time": ""
     }
   ],
   "metadata": {
