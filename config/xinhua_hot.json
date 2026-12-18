@@ -1,69 +1,20 @@
 {
-  "updated_at": "2026-12-18 11:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 09:00:00-11:00:00(水位早于2小时前，夹至2小时) | 本轮返回空数组，保留上轮条目",
+  "updated_at": "2026-12-18 12:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 10:00:29-12:00:29(水位早于2小时前，夹至2小时)",
   "items": [
     {
-      "title": "【财经分析】欧洲央行年内三度加息 明年又将如何面对多重挑战",
-      "pub": "2026-12-18 08:12:54",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558612979072016384/1",
+      "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
+      "pub": "2026-12-18 11:28:14",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558679297100455936/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "欧美央行年末“分道扬镳”：通胀重压下 一场关于“滞胀”与“脱锚”的风险博弈",
-      "pub": "2026-12-18 07:52:18",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558629183434629120/1",
+      "title": "新华财经看广东｜对话明阳集团董事长张传卫",
+      "pub": "2026-12-18 10:41:11",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558415995652628480/1",
       "source": "新华财经",
       "rank": 2
-    },
-    {
-      "title": "【环球财经】科技股领涨 纽约股市三大股指17日均大幅上涨",
-      "pub": "2026-12-18 07:49:16",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558599390286405632/1",
-      "source": "新华财经",
-      "rank": 3
-    },
-    {
-      "title": "“六张网”引领稳投资“量质并进”",
-      "pub": "2026-12-18 07:17:48",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558622223784058880/1",
-      "source": "新华财经",
-      "rank": 4
-    },
-    {
-      "title": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察",
-      "pub": "2026-12-18 07:15:30",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558621917704740864/1",
-      "source": "新华财经",
-      "rank": 5
-    },
-    {
-      "title": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察",
-      "pub": "2026-12-18 07:13:20",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558620816255328256/1",
-      "source": "新华财经",
-      "rank": 6
-    },
-    {
-      "title": "【读财报】证券公司债券业务执业质量考评：15家升级 北京证券、长城国瑞等8家连续2年为C",
-      "pub": "2026-12-18 07:12:33",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558330314293059584/1",
-      "source": "新华财经",
-      "rank": 7
-    },
-    {
-      "title": "扩容提质育新机 新消费赛道蓄势启航",
-      "pub": "2026-12-18 07:12:20",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558621231977963520/1",
-      "source": "新华财经",
-      "rank": 8
-    },
-    {
-      "title": "一线放得开 二线管得住——封关一年 海南自贸港的三个变量",
-      "pub": "2026-12-18 07:09:27",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558620397222944768/1",
-      "source": "新华财经",
-      "rank": 9
     }
   ]
 }
