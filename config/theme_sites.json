@@ -33416,12 +33416,682 @@
       "title": "CDRA：消费电子精密制造向具身智能供应链延伸的协同机制 (2026)",
       "url": "https://www.cdra.org.cn/whitepaper/consumer-to-robot-2026.html",
       "time": ""
+    },
+    {
+      "theme": "半导体",
+      "company": "集成电路产业投资基金/中国半导体行业协会(CSIA)",
+      "kind": "industry",
+      "source": "official",
+      "site": "CSIA官网",
+      "title": "中国半导体行业协会",
+      "url": "https://www.csia.net.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体",
+      "company": "集微网",
+      "kind": "industry",
+      "source": "official",
+      "site": "集微网",
+      "title": "集微网-半导体产业媒体",
+      "url": "https://www.jweishi.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体",
+      "company": "瑞芯微(603893)",
+      "kind": "company",
+      "source": "official",
+      "site": "瑞芯微官网",
+      "title": "瑞芯微电子股份有限公司",
+      "url": "https://www.rock-chips.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体",
+      "company": "中芯国际(688981)",
+      "kind": "company",
+      "source": "official",
+      "site": "中芯国际官网",
+      "title": "中芯国际集成电路制造有限公司",
+      "url": "https://www.smics.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体",
+      "company": "长川科技(300604)",
+      "kind": "company",
+      "source": "official",
+      "site": "长川科技官网",
+      "title": "长川科技股份有限公司",
+      "url": "https://www.changchuan.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "半导体",
+      "company": "华峰测控(688200)",
+      "kind": "company",
+      "source": "official",
+      "site": "华峰测控官网",
+      "title": "华峰测控技术股份有限公司",
+      "url": "https://www.hfct.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "海南自由贸易港建设官方门户",
+      "kind": "industry",
+      "source": "official",
+      "site": "海南自贸港官网",
+      "title": "海南自由贸易港建设官方门户",
+      "url": "https://www.hainan.gov.cn/ztzl/zjyq/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "海南省商务厅",
+      "kind": "industry",
+      "source": "official",
+      "site": "海南省商务厅",
+      "title": "海南省商务厅",
+      "url": "https://swj.hainan.gov.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "康芝药业(300086)",
+      "kind": "company",
+      "source": "official",
+      "site": "康芝药业官网",
+      "title": "海南康芝制药股份有限公司",
+      "url": "http://www.kangzhi.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "海南瑞泽(002596)",
+      "kind": "company",
+      "source": "official",
+      "site": "海南瑞泽官网",
+      "title": "海南瑞泽新材料股份有限公司",
+      "url": "http://www.hnruize.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "海汽集团(603069)",
+      "kind": "company",
+      "source": "official",
+      "site": "海汽集团官网",
+      "title": "海南省汽车运输集团股份有限公司",
+      "url": "http://www.hnqcjt.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "海南海药(000566)",
+      "kind": "company",
+      "source": "official",
+      "site": "海南海药官网",
+      "title": "海南海药股份有限公司",
+      "url": "http://www.hnhy.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "罗牛山(000735)",
+      "kind": "company",
+      "source": "official",
+      "site": "罗牛山官网",
+      "title": "海南罗牛山股份有限公司",
+      "url": "http://www.luoniushan.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "HEPS/高效钙钛矿太阳能电池",
+      "company": "中国光伏行业协会(CPIA)",
+      "kind": "industry",
+      "source": "official",
+      "site": "CPIA官网",
+      "title": "中国光伏行业协会",
+      "url": "http://www.cpva.org.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "HEPS/高效钙钛矿太阳能电池",
+      "company": "国际光伏网(Solarbe)",
+      "kind": "industry",
+      "source": "official",
+      "site": "国际光伏网",
+      "title": "国际光伏网-光伏产业门户",
+      "url": "https://www.solarbe.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "HEPS/高效钙钛矿太阳能电池",
+      "company": "必创科技(688166)",
+      "kind": "company",
+      "source": "official",
+      "site": "必创科技官网",
+      "title": "江苏必创科技股份有限公司",
+      "url": "https://www.bctech.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "HEPS/高效钙钛矿太阳能电池",
+      "company": "阳光电源(300274)",
+      "kind": "company",
+      "source": "official",
+      "site": "阳光电源官网",
+      "title": "阳光电源股份有限公司",
+      "url": "https://www.sungrowpower.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "HEPS/高效钙钛矿太阳能电池",
+      "company": "固德威(688390)",
+      "kind": "company",
+      "source": "official",
+      "site": "固德威官网",
+      "title": "固德威技术股份有限公司",
+      "url": "https://www.goodwe.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "HEPS/高效钙钛矿太阳能电池",
+      "company": "迈为股份(300751)",
+      "kind": "company",
+      "source": "official",
+      "site": "迈为股份官网",
+      "title": "迈为科技股份有限公司",
+      "url": "https://www.mwcvd.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码",
+      "company": "中国密码学会",
+      "kind": "industry",
+      "source": "official",
+      "site": "中国密码学会官网",
+      "title": "中国密码学会",
+      "url": "https://www.crsa.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码",
+      "company": "国家商用密码管理局/商密标准院",
+      "kind": "industry",
+      "source": "official",
+      "site": "商密标准院",
+      "title": "商用密码标准化技术委员会/商密标准院",
+      "url": "https://www.oscca.gov.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码",
+      "company": "北京商用密码行业协会",
+      "kind": "industry",
+      "source": "official",
+      "site": "京商密协会",
+      "title": "北京商用密码行业协会",
+      "url": "http://www.bjca.org.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码",
+      "company": "电科网安(002268)",
+      "kind": "company",
+      "source": "official",
+      "site": "电科网安官网",
+      "title": "中国电子科技集团网络信息安全有限公司",
+      "url": "https://www.cesi.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码",
+      "company": "国新文化(300251)",
+      "kind": "company",
+      "source": "official",
+      "site": "国新文化官网",
+      "title": "北京证券通讯社有限公司/国新文化",
+      "url": "http://www.gxwh.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码",
+      "company": "神州泰岳(300002)",
+      "kind": "company",
+      "source": "official",
+      "site": "神州泰岳官网",
+      "title": "神州泰岳软件股份有限公司",
+      "url": "https://www.chinasofti.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "后量子密码",
+      "company": "吉大正元(003029)",
+      "kind": "company",
+      "source": "official",
+      "site": "吉大正元官网",
+      "title": "北京吉大正元软件股份有限公司",
+      "url": "https://www.pkichina.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "免税店",
+      "company": "中国旅游协会免税专委会",
+      "kind": "industry",
+      "source": "official",
+      "site": "中旅免税专委会",
+      "title": "中国旅游协会免税店专业委员会",
+      "url": "http://www.ctaweb.org/zyzw/mds/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "免税店",
+      "company": "中国免税品(集团)有限责任公司",
+      "kind": "industry",
+      "source": "official",
+      "site": "中免集团",
+      "title": "中国免税品(集团)有限责任公司",
+      "url": "https://www.cdfg.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "免税店",
+      "company": "凯撒旅业(000796)",
+      "kind": "company",
+      "source": "official",
+      "site": "凯撒旅业官网",
+      "title": "凯撒旅业股份有限公司",
+      "url": "https://www.caissa.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "免税店",
+      "company": "王府井(600859)",
+      "kind": "company",
+      "source": "official",
+      "site": "王府井官网",
+      "title": "王府井集团股份有限公司",
+      "url": "http://www.wfjgroup.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "免税店",
+      "company": "中国中免(601888)",
+      "kind": "company",
+      "source": "official",
+      "site": "中国中免官网",
+      "title": "中国免税品(集团)有限责任公司",
+      "url": "https://www.cdfg.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "免税店",
+      "company": "珠海免税(000348)",
+      "kind": "company",
+      "source": "official",
+      "site": "珠海免税官网",
+      "title": "珠海免税集团有限公司",
+      "url": "http://www.zhdf.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "中国机器人产业联盟(CDRA)",
+      "kind": "industry",
+      "source": "official",
+      "site": "CDRA官网",
+      "title": "中国机器人产业联盟",
+      "url": "http://www.cdrobots.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "工信部装备工业一司/机器人骨干企业名单",
+      "kind": "industry",
+      "source": "official",
+      "site": "工信部机器人名单",
+      "title": "工业和信息化部装备工业一司-机器人产业",
+      "url": "https://www.miit.gov.cn/jgsj/zbysj/qxyzl/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "金杨精密(300113)",
+      "kind": "company",
+      "source": "official",
+      "site": "金杨精密官网",
+      "title": "江苏金杨精密科技股份有限公司",
+      "url": "https://www.jypm.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "统联精密(688210)",
+      "kind": "company",
+      "source": "official",
+      "site": "统联精密官网",
+      "title": "苏州统联精密科技股份有限公司",
+      "url": "https://www.tonglink.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "同星科技(301252)",
+      "kind": "company",
+      "source": "official",
+      "site": "同星科技官网",
+      "title": "安徽同星科技股份有限公司",
+      "url": "https://www.txkj.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "襄阳轴承(000678)",
+      "kind": "company",
+      "source": "official",
+      "site": "襄阳轴承官网",
+      "title": "襄阳汽车轴承股份有限公司",
+      "url": "http://www.xyzc.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "东山精密(002384)",
+      "kind": "company",
+      "source": "official",
+      "site": "东山精密官网",
+      "title": "东山精密制造股份有限公司",
+      "url": "https://www.dsmt.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI应用",
+      "company": "中国人工智能产业发展联盟(AIIA)",
+      "kind": "industry",
+      "source": "official",
+      "site": "AIIA官网",
+      "title": "中国人工智能产业发展联盟",
+      "url": "https://www.aiia.org.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI应用",
+      "company": "工信部人工智能产业创新任务揭榜平台",
+      "kind": "industry",
+      "source": "official",
+      "site": "工信部AI揭榜",
+      "title": "工业和信息化部-人工智能产业创新任务揭榜",
+      "url": "https://www.miit.gov.cn/jgsj/tzs/qt/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI应用",
+      "company": "思特奇(300608)",
+      "kind": "company",
+      "source": "official",
+      "site": "思特奇官网",
+      "title": "北京思特奇信息技术股份有限公司",
+      "url": "https://www.systex.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI应用",
+      "company": "广和通(300638)",
+      "kind": "company",
+      "source": "official",
+      "site": "广和通官网",
+      "title": "广和通无线科技股份有限公司",
+      "url": "https://www.fibocom.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI应用",
+      "company": "慧为智能(301186)",
+      "kind": "company",
+      "source": "official",
+      "site": "慧为智能官网",
+      "title": "苏州慧为智能科技股份有限公司",
+      "url": "https://www.hiwise.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI应用",
+      "company": "立讯精密(002475)",
+      "kind": "company",
+      "source": "official",
+      "site": "立讯精密官网",
+      "title": "立讯精密工业股份有限公司",
+      "url": "https://www.luxshare-ict.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI应用",
+      "company": "工业富联(601138)",
+      "kind": "company",
+      "source": "official",
+      "site": "工业富联官网",
+      "title": "工业富联精密制造股份有限公司",
+      "url": "https://www.foxconn.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "环保/水处理/固废",
+      "company": "中国环境保护产业协会(中环协)",
+      "kind": "industry",
+      "source": "official",
+      "site": "中环协官网",
+      "title": "中国环境保护产业协会",
+      "url": "http://www.caepp.org.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "环保/水处理/固废",
+      "company": "生态环境部固体废物与化学品管理技术中心",
+      "kind": "industry",
+      "source": "official",
+      "site": "固管中心",
+      "title": "生态环境部固体废物与化学品管理技术中心",
+      "url": "https://www.meec.net.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "环保/水处理/固废",
+      "company": "盛邦安全(301161)",
+      "kind": "company",
+      "source": "official",
+      "site": "盛邦安全官网",
+      "title": "盛邦安全技术股份有限公司",
+      "url": "https://www.shengbangsec.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "环保/水处理/固废",
+      "company": "首创股份(600008)",
+      "kind": "company",
+      "source": "official",
+      "site": "首创股份官网",
+      "title": "北京首创股份有限公司",
+      "url": "http://www.bww.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "环保/水处理/固废",
+      "company": "碧水源(300070)",
+      "kind": "company",
+      "source": "official",
+      "site": "碧水源官网",
+      "title": "北京碧水源科技股份有限公司",
+      "url": "https://www.boundary.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "环保/水处理/固废",
+      "company": "桑德环境(300112)",
+      "kind": "company",
+      "source": "official",
+      "site": "桑德环境官网",
+      "title": "桑德环境科技股份有限公司",
+      "url": "http://www.sunde.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "环保/水处理/固废",
+      "company": "国祯环保(603331)",
+      "kind": "company",
+      "source": "official",
+      "site": "国祯环保官网",
+      "title": "山东国祯环保科技股份有限公司",
+      "url": "http://www.goochin.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "智慧灯杆/智慧城市",
+      "company": "中国通信工业协会智慧城市专委会(CCIT)",
+      "kind": "industry",
+      "source": "official",
+      "site": "CCIT智慧城市专委会",
+      "title": "中国通信工业协会智慧城市专业委员会",
+      "url": "http://www.ccit.org.cn/zhly/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "智慧灯杆/智慧城市",
+      "company": "中关村智慧城市产业联盟",
+      "kind": "industry",
+      "source": "official",
+      "site": "中关村智慧城市联盟",
+      "title": "中关村智慧城市产业联盟",
+      "url": "https://www.zgcsc.org/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "智慧灯杆/智慧城市",
+      "company": "高新发展(000628)",
+      "kind": "company",
+      "source": "official",
+      "site": "高新发展官网",
+      "title": "深圳市高新投集团有限公司/高新发展",
+      "url": "http://www.highnew.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "智慧灯杆/智慧城市",
+      "company": "四方精创(300468)",
+      "kind": "company",
+      "source": "official",
+      "site": "四方精创官网",
+      "title": "四方精创电气股份有限公司",
+      "url": "https://www.sfour.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "智慧灯杆/智慧城市",
+      "company": "炬华科技(300360)",
+      "kind": "company",
+      "source": "official",
+      "site": "炬华科技官网",
+      "title": "杭州炬华科技股份有限公司",
+      "url": "https://www.juhua.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "智慧灯杆/智慧城市",
+      "company": "海康威视(002415)",
+      "kind": "company",
+      "source": "official",
+      "site": "海康威视官网",
+      "title": "杭州海康威视数字技术股份有限公司",
+      "url": "https://www.hikvision.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "智慧灯杆/智慧城市",
+      "company": "大华股份(002236)",
+      "kind": "company",
+      "source": "official",
+      "site": "大华股份官网",
+      "title": "浙江大华技术股份有限公司",
+      "url": "https://www.dahuatech.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "医疗器械/创新药/高端器械",
+      "company": "中国医疗器械行业协会",
+      "kind": "industry",
+      "source": "official",
+      "site": "中国医疗器械行业协会",
+      "title": "中国医疗器械行业协会",
+      "url": "https://www.cmiia.org/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "医疗器械/创新药/高端器械",
+      "company": "国家药监局器审中心(CDE)",
+      "kind": "industry",
+      "source": "official",
+      "site": "CDE器审中心",
+      "title": "国家药品监督管理局医疗器械技术审评中心",
+      "url": "https://www.cde.org.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "医疗器械/创新药/高端器械",
+      "company": "超研股份(300560)",
+      "kind": "company",
+      "source": "official",
+      "site": "超研股份官网",
+      "title": "江苏超研股份有限公司",
+      "url": "https://www.chaoyan.com.cn/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "医疗器械/创新药/高端器械",
+      "company": "九安医疗(002432)",
+      "kind": "company",
+      "source": "official",
+      "site": "九安医疗官网",
+      "title": "安徽九安医疗科技股份有限公司",
+      "url": "https://www.ihealthlabs.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "医疗器械/创新药/高端器械",
+      "company": "迈瑞医疗(300760)",
+      "kind": "company",
+      "source": "official",
+      "site": "迈瑞医疗官网",
+      "title": "深圳迈瑞生物医疗电子股份有限公司",
+      "url": "https://www.mindray.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "医疗器械/创新药/高端器械",
+      "company": "联影医疗(688271)",
+      "kind": "company",
+      "source": "official",
+      "site": "联影医疗官网",
+      "title": "上海联影医疗科技有限公司",
+      "url": "https://www.united-imaging.com/",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "医疗器械/创新药/高端器械",
+      "company": "爱博医疗(688050)",
+      "kind": "company",
+      "source": "official",
+      "site": "爱博医疗官网",
+      "title": "江苏爱博医疗股份有限公司",
+      "url": "https://www.arp.com.cn/",
+      "time": "2026-12-17"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-18 09:40",
-    "total_items": 3351,
+    "last_updated": "2026-12-18 11:26:59",
+    "total_items": 3418,
     "unique_themes": 473,
-    "new_this_run": 38
+    "new_this_run": 67
   }
 }
