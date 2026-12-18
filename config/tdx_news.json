@@ -1,52 +1,19 @@
 {
-  "updated_at": "2026-12-18T12:00:00+08:00",
+  "updated_at": "2026-12-18T14:15:00+08:00",
   "source": "tdx_connector_wenda_news_query",
-  "window": "20261211-20261218(水位起点早于7天前，夹至7天)",
+  "window": "20261217-20261218(水位起点2026-12-17 19:54:15)",
   "themes": [
     {
-      "theme": "人形机器人·核心零部件",
+      "theme": "海南自贸港·免税消费",
       "rank": 1,
       "articles": [
         {
-          "title": "春秋电子：依托现有结构件产品拓展机器人领域应用 但目前规模较小",
-          "time": "2026-12-11 14:55:45",
-          "url": "https://www.cls.cn/detail/2559629",
-          "source": "财联社",
-          "theme": "人形机器人·核心零部件"
+          "title": "午评：沪指涨0.28% 海南自贸区板块领涨",
+          "time": "2026-12-18 11:46:54",
+          "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558688532995170304/1",
+          "source": "新华财经",
+          "theme": "海南自贸港·免税消费"
         },
-        {
-          "title": "南兴股份、索菲亚成立新公司 含智能机器人的研发业务",
-          "time": "2026-12-11 13:04:32",
-          "url": "https://www.cls.cn/detail/2559520",
-          "source": "财联社",
-          "theme": "人形机器人·核心零部件"
-        }
-      ]
-    },
-    {
-      "theme": "人形机器人·本体制造",
-      "rank": 2,
-      "articles": [
-        {
-          "title": "春秋电子：依托现有结构件产品拓展机器人领域应用 但目前规模较小",
-          "time": "2026-12-11 14:55:45",
-          "url": "https://www.cls.cn/detail/2559629",
-          "source": "财联社",
-          "theme": "人形机器人·本体制造"
-        },
-        {
-          "title": "南兴股份、索菲亚成立新公司 含智能机器人的研发业务",
-          "time": "2026-12-11 13:04:32",
-          "url": "https://www.cls.cn/detail/2559520",
-          "source": "财联社",
-          "theme": "人形机器人·本体制造"
-        }
-      ]
-    },
-    {
-      "theme": "海南自贸港·免税消费",
-      "rank": 3,
-      "articles": [
         {
           "title": "12月18日凯撒旅业（000796）股票异动解析",
           "time": "2026-12-18 11:54:08",
@@ -74,25 +41,25 @@
           "url": "http://epaper.stcn.com/con/202612/18/content_3008043.html",
           "source": "证券时报",
           "theme": "海南自贸港·免税消费"
-        },
-        {
-          "title": "海南自贸港中欧班列首发",
-          "time": "2026-12-15 12:39:01",
-          "url": "http://www.chinanews.com.cn/cj/2026/12-15/10748888.shtml",
-          "source": "中国新闻网",
-          "theme": "海南自贸港·免税消费"
         }
       ]
     },
     {
       "theme": "海南自贸港·跨境贸易物流",
-      "rank": 4,
+      "rank": 2,
       "articles": [
         {
-          "title": "海南自贸港中欧班列首发",
-          "time": "2026-12-15 12:39:01",
-          "url": "http://www.chinanews.com.cn/cj/2026/12-15/10748888.shtml",
+          "title": "海南自贸港发布封关一年“成绩单”",
+          "time": "2026-12-17 17:02:54",
+          "url": "http://www.chinanews.com.cn/cj/2026/12-17/10750432.shtml",
           "source": "中国新闻网",
+          "theme": "海南自贸港·跨境贸易物流"
+        },
+        {
+          "title": "午评：沪指涨0.28% 海南自贸区板块领涨",
+          "time": "2026-12-18 11:46:54",
+          "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558688532995170304/1",
+          "source": "新华财经",
           "theme": "海南自贸港·跨境贸易物流"
         },
         {
@@ -106,7 +73,7 @@
     },
     {
       "theme": "核电核能·核技术应用",
-      "rank": 5,
+      "rank": 3,
       "articles": [
         {
           "title": "A股异动丨海内外利好共振！核能核电股集体走强，中广核技等多股涨停",
@@ -116,216 +83,177 @@
           "theme": "核电核能·核技术应用"
         },
         {
+          "title": "港股概念追踪｜核电零碳电力证书明年起全国核发 低碳价值有望加速兑现",
+          "time": "2026-12-18 07:34:34",
+          "url": "http://www.zhitongcaijing.com/content/detail/1539614.html",
+          "source": "智通财经",
+          "theme": "核电核能·核技术应用"
+        },
+        {
+          "title": "一则消息，彻底引爆！尾盘核能概念股异动拉升",
+          "time": "2026-12-17 17:07:42",
+          "url": "https://www.stcn.com/article/detail/4385525.html",
+          "source": "证券时报",
+          "theme": "核电核能·核技术应用"
+        },
+        {
+          "title": "国家发展改革委、国家能源局：在全国范围核发核电零碳电力证书",
+          "time": "2026-12-17 16:46:06",
+          "url": "https://www.gelonghui.com/live/2815942",
+          "source": "格隆汇",
+          "theme": "核电核能·核技术应用"
+        },
+        {
           "title": "宁德时代、国家核电等在湛江成立第二核能公司",
           "time": "2026-12-17 16:09:48",
           "url": "https://www.cls.cn/detail/2564938",
           "source": "财联社",
-          "theme": "核电核能·核技术应用"
-        },
-        {
-          "title": "秦山核电核能供热扩建项目，今天投运",
-          "time": "2026-12-15 18:02:38",
-          "url": "http://www.dongtaibao.cn/#/releaseDetail?id=2094407",
-          "source": "动态宝",
-          "theme": "核电核能·核技术应用"
-        },
-        {
-          "title": "中国自主设计建造的第一座核电站迎来安全发电35周年",
-          "time": "2026-12-15 17:03:37",
-          "url": "http://www.chinanews.com.cn/cj/2026/12-15/10749096.shtml",
-          "source": "中国新闻网",
           "theme": "核电核能·核技术应用"
         }
       ]
     },
     {
       "theme": "核电核能·装备制造",
-      "rank": 6,
+      "rank": 4,
       "articles": [
-        {
-          "title": "宁德时代、国家核电等在湛江成立第二核能公司",
-          "time": "2026-12-17 16:09:48",
-          "url": "https://www.cls.cn/detail/2564938",
-          "source": "财联社",
-          "theme": "核电核能·装备制造"
-        },
         {
           "title": "A股异动丨海内外利好共振！核能核电股集体走强，中广核技等多股涨停",
           "time": "2026-12-18 09:59:30",
           "url": "https://www.gelonghui.com/live/2817517",
           "source": "格隆汇",
           "theme": "核电核能·装备制造"
+        },
+        {
+          "title": "港股概念追踪｜核电零碳电力证书明年起全国核发 低碳价值有望加速兑现",
+          "time": "2026-12-18 07:34:34",
+          "url": "http://www.zhitongcaijing.com/content/detail/1539614.html",
+          "source": "智通财经",
+          "theme": "核电核能·装备制造"
+        },
+        {
+          "title": "一则消息，彻底引爆！尾盘核能概念股异动拉升",
+          "time": "2026-12-17 17:07:42",
+          "url": "https://www.stcn.com/article/detail/4385525.html",
+          "source": "证券时报",
+          "theme": "核电核能·装备制造"
+        },
+        {
+          "title": "宁德时代、国家核电等在湛江成立第二核能公司",
+          "time": "2026-12-17 16:09:48",
+          "url": "https://www.cls.cn/detail/2564938",
+          "source": "财联社",
+          "theme": "核电核能·装备制造"
         }
       ]
     },
     {
-      "theme": "低空经济·eVTOL整机",
-      "rank": 7,
+      "theme": "量子通信·量子密码",
+      "rank": 5,
       "articles": [
         {
-          "title": "我国低空装备产值已超过580亿元",
-          "time": "2026-12-18 10:00:25",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "低空经济·eVTOL整机"
+          "title": "摩根大通上调光模块行业空间，通信ETF天弘（158110）标的指数盘中一度涨超1%",
+          "time": "2026-12-18 13:00:00",
+          "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1075892",
+          "source": "21世纪经济报道",
+          "theme": "量子通信·量子密码"
         },
         {
-          "title": "国家发改委：因地制宜推进低空经济高质量发展，避免一哄而上",
-          "time": "2026-12-15 17:05:47",
-          "url": "https://www.gelonghui.com/live/2811684",
-          "source": "格隆汇",
-          "theme": "低空经济·eVTOL整机"
+          "title": "技术领域重大突破！量子科技概念再升温，东信和平强势涨停",
+          "time": "2026-12-18 12:19:04",
+          "url": "https://m.21jingji.com/article/20261218/herald/7fd8d7026bdb7f11c7babefa3863ff32.html",
+          "source": "21世纪经济报道",
+          "theme": "量子通信·量子密码"
         },
         {
-          "title": "新劲刚(300629)：我司全资子公司广东凯际智能科技有限公司已携低空防御系列产品参加在珠海举办的第十六届中国国际航空航天博览会",
-          "time": "2026-12-14 15:13:52",
-          "url": "https://www.gelonghui.com/news/5377102",
-          "source": "格隆汇",
-          "theme": "低空经济·eVTOL整机"
+          "title": "12月18日东信和平（002017）股票异动解析",
+          "time": "2026-12-18 11:54:09",
+          "url": "https://www.jiuyangongshe.com/action/detail/11hmu3j41af",
+          "source": "韭研公社APP",
+          "theme": "量子通信·量子密码"
         },
         {
-          "title": "【e公司观察】把“账本”摊在航展展台上低空经济如何跨过商业化这道坎",
-          "time": "2026-12-13 20:24:53",
-          "url": "https://www.stcn.com/article/detail/4379026.html",
-          "source": "证券时报",
-          "theme": "低空经济·eVTOL整机"
+          "title": "异动！002017，急拉涨停，封单超20万手",
+          "time": "2026-12-18 11:14:30",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzAwODUyMjIzOQ==&mid=2651988723&idx=1&sn=9abb0d1802b3c41528a695e4d23d8e65&chksm=81587d138e08e2a9ad1a2f7c713cee7ed529534d0ed58affac4e65c5d0609d0dd60d7cdadd57#rd",
+          "source": "e公司",
+          "theme": "量子通信·量子密码"
+        },
+        {
+          "title": "量子科技概念震荡回升 东信和平涨停",
+          "time": "2026-12-18 10:56:14",
+          "url": "https://m.21jingji.com/timeline/8582e4614848df0363ec9d0f57620ad1.html",
+          "source": "21世纪经济报道",
+          "theme": "量子通信·量子密码"
         }
       ]
     },
     {
-      "theme": "低空经济·低空基建运营",
+      "theme": "人形机器人·核心零部件",
+      "rank": 6,
+      "articles": []
+    },
+    {
+      "theme": "人形机器人·本体制造",
+      "rank": 7,
+      "articles": []
+    },
+    {
+      "theme": "化学原料·制冷剂涨价",
       "rank": 8,
       "articles": [
         {
-          "title": "国家发改委：因地制宜推进低空经济高质量发展，避免一哄而上",
-          "time": "2026-12-15 17:05:47",
-          "url": "https://www.gelonghui.com/live/2811684",
-          "source": "格隆汇",
-          "theme": "低空经济·低空基建运营"
-        },
-        {
-          "title": "我国低空装备产值已超过580亿元",
-          "time": "2026-12-18 10:00:25",
+          "title": "加科思-B（01167.HK）JAB-BX467获美国FDA IND批准",
+          "time": "2026-12-18 12:11:34",
           "url": "https://data.tdx.com.cn/tdxfiles/",
           "source": "金吾财讯",
-          "theme": "低空经济·低空基建运营"
+          "theme": "化学原料·制冷剂涨价"
+        },
+        {
+          "title": "新和成(002001)：公司现已启动 HA 项目二期建设，主要规划建设 2 万吨 IPDI",
+          "time": "2026-12-18 11:52:59",
+          "url": "https://www.gelonghui.com/news/5380689",
+          "source": "格隆汇",
+          "theme": "化学原料·制冷剂涨价"
+        },
+        {
+          "title": "台华新材(603055)：公司锦纶长丝的主要原材料己内酰胺、锦纶66切片、锦纶6切片属于石化产品",
+          "time": "2026-12-17 17:50:19",
+          "url": "https://www.gelonghui.com/news/5380175",
+          "source": "格隆汇",
+          "theme": "化学原料·制冷剂涨价"
+        },
+        {
+          "title": "理文化工（00746.HK）将召开股东特别大会审议2027年化工采购协议",
+          "time": "2026-12-17 17:04:43",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "theme": "化学原料·制冷剂涨价"
+        },
+        {
+          "title": "【券商聚焦】山西证券：制冷剂价格全线上调 关注巨化股份等",
+          "time": "2026-12-17 14:24:01",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "theme": "化学原料·制冷剂涨价"
         }
       ]
     },
     {
-      "theme": "储能·户储出海",
+      "theme": "储能·电力改革",
       "rank": 9,
-      "articles": [
-        {
-          "title": "【券商聚焦】西部证券：储能景气度稳中有升 荐德业股份及阳光电源",
-          "time": "2026-12-17 14:25:20",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "储能·户储出海"
-        },
-        {
-          "title": "【券商聚焦】东吴证券：储能景气度居新能源首位 推荐阳光电源等",
-          "time": "2026-12-17 14:18:00",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "储能·户储出海"
-        },
-        {
-          "title": "新能源新周期，关注南方基金旗下新能源系列ETF布局机遇",
-          "time": "2026-12-14 12:47:27",
-          "url": "https://www.cls.cn/detail/2561022",
-          "source": "财联社",
-          "theme": "储能·户储出海"
-        },
-        {
-          "title": "国家能源局综合司向社会公开征求《新型储能项目管理规范》意见",
-          "time": "2026-12-11 09:57:04",
-          "url": "https://www.gelonghui.com/live/2805712",
-          "source": "格隆汇",
-          "theme": "储能·户储出海"
-        }
-      ]
+      "articles": []
     },
     {
-      "theme": "储能·大储&AIDC配储",
+      "theme": "旅游酒店·消费复苏",
       "rank": 10,
-      "articles": [
-        {
-          "title": "【券商聚焦】西部证券：储能景气度稳中有升 荐德业股份及阳光电源",
-          "time": "2026-12-17 14:25:20",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "储能·大储&AIDC配储"
-        },
-        {
-          "title": "【券商聚焦】东吴证券：储能景气度居新能源首位 推荐阳光电源等",
-          "time": "2026-12-17 14:18:00",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "储能·大储&AIDC配储"
-        }
-      ]
-    },
-    {
-      "theme": "芯片·国产AI算力",
-      "rank": 11,
-      "articles": [
-        {
-          "title": "多只中证芯片产业指数ETF走强",
-          "time": "2026-12-18 10:20:00",
-          "url": "https://www.stcn.com/article/detail/4386386.html",
-          "source": "证券时报",
-          "theme": "芯片·国产AI算力"
-        },
-        {
-          "title": "国产AI芯片加速落地，中科曙光、海光信息发布新品，关注科创芯片设计ETF浦银(589250）",
-          "time": "2026-12-16 09:53:54",
-          "url": "https://tongbicapital.com/article/detail?id=1512933",
-          "source": "同壁财经",
-          "theme": "芯片·国产AI算力"
-        },
-        {
-          "title": "3只中证芯片产业指数ETF涨超2%",
-          "time": "2026-12-15 14:54:34",
-          "url": "https://www.stcn.com/article/detail/4381523.html",
-          "source": "证券时报",
-          "theme": "芯片·国产AI算力"
-        },
-        {
-          "title": "26年昇腾发货量突破百万，有望5年10倍高速增长，国产AI芯片市占率抬升，关注科创芯片设计ETF浦银(589250）",
-          "time": "2026-12-14 09:48:40",
-          "url": "https://tongbicapital.com/article/detail?id=1508400",
-          "source": "同壁财经",
-          "theme": "芯片·国产AI算力"
-        }
-      ]
-    },
-    {
-      "theme": "芯片·半导体设备材料",
-      "rank": 12,
-      "articles": [
-        {
-          "title": "芯片ETF广发（159801）下跌1.49%，北方华创招制造工艺研发人才",
-          "time": "2026-12-14 17:03:06",
-          "url": "http://www.dongtaibao.cn/#/releaseDetail?id=2091450",
-          "source": "动态宝",
-          "theme": "芯片·半导体设备材料"
-        },
-        {
-          "title": "国产AI芯片加速落地，中科曙光、海光信息发布新品，关注科创芯片设计ETF浦银(589250）",
-          "time": "2026-12-16 09:53:54",
-          "url": "https://tongbicapital.com/article/detail?id=1512933",
-          "source": "同壁财经",
-          "theme": "芯片·半导体设备材料"
-        }
-      ]
+      "articles": []
     }
   ],
   "statistics": {
-    "total_themes": 12,
-    "themes_with_news": 12,
-    "themes_empty": 0,
-    "total_articles": 40,
+    "total_themes": 10,
+    "themes_with_news": 5,
+    "themes_empty": 5,
+    "total_articles": 24,
     "max_per_theme": 5
   }
 }

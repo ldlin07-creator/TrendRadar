@@ -1,20 +1,48 @@
 {
-  "updated_at": "2026-12-18 12:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 10:00:29-12:00:29(水位早于2小时前，夹至2小时)",
+  "updated_at": "2026-12-18 14:15",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 12:00:38-14:00:38(水位早于2小时前，夹至2小时)",
   "items": [
     {
-      "title": "日本央行年内三度加息至1.5% 创1995年以来新高",
-      "pub": "2026-12-18 11:28:14",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558679297100455936/1",
+      "title": "午评：沪指涨0.28% 海南自贸区板块领涨",
+      "pub": "2026-12-18 11:46:54",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558688532995170304/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "新华财经看广东｜对话明阳集团董事长张传卫",
-      "pub": "2026-12-18 10:41:11",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558415995652628480/1",
+      "title": "12月18日凯撒旅业（000796）股票异动解析",
+      "pub": "2026-12-18 11:54:08",
+      "url": "https://www.jiuyangongshe.com/action/detail/2gxk9hju248",
       "source": "新华财经",
       "rank": 2
+    },
+    {
+      "title": "12月18日海汽集团（603069）股票异动解析",
+      "pub": "2026-12-18 11:54:08",
+      "url": "https://www.jiuyangongshe.com/action/detail/3fvhksx0vtv",
+      "source": "新华财经",
+      "rank": 3
+    },
+    {
+      "title": "12月18日海南发展（002163）股票异动解析",
+      "pub": "2026-12-18 11:54:08",
+      "url": "https://www.jiuyangongshe.com/action/detail/11hmu3hldaa",
+      "source": "新华财经",
+      "rank": 4
+    },
+    {
+      "title": "【图片新闻】海南自贸港封关运作一周年成果丰硕",
+      "pub": "2026-12-18 00:00:00",
+      "url": "http://epaper.stcn.com/con/202612/18/content_3008043.html",
+      "source": "新华财经",
+      "rank": 5
+    },
+    {
+      "title": "海南自贸港发布封关一年“成绩单”",
+      "pub": "2026-12-17 17:02:54",
+      "url": "http://www.chinanews.com.cn/cj/2026/12-17/10750432.shtml",
+      "source": "新华财经",
+      "rank": 6
     }
   ]
 }
