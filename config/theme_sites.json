@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-17 15:41",
-  "source": "WebSearch+WebFetch | 2026-12-17 15:41 新增55条行业/公司官网资讯，跳过0条重复",
+  "updated_at": "2026-12-18 09:40",
+  "source": "WebSearch+WebFetch | 2026-12-18 09:40 新增38条行业/公司官网资讯，跳过0条重复",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -33036,12 +33036,392 @@
       "title": "绿的谐波 2026 前三季报：高端谐波减速器出货量同比 +41%",
       "url": "https://www.leaderdrive.com/ir/q3-2026-highend.html",
       "time": "2026-12-14"
+    },
+    {
+      "theme": "AI算力·光模块·液冷",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.accelink.com",
+      "title": "中际旭创 800G/1.6T 光模块产品矩阵与数据中心互联方案",
+      "url": "https://www.accelink.com/products/",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·液冷",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.eoptolink.com",
+      "title": "新易盛 800G DR8/2xFR4 光模块量产交付与 AI 集群部署",
+      "url": "https://www.eoptolink.com/product/",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·液冷",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.foxconn.com",
+      "title": "工业富联 AI 服务器与液冷散热模组一体化交付",
+      "url": "https://www.foxconn.com/solutions/ai-server/",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·液冷",
+      "company": "天孚通信 300394",
+      "kind": "company",
+      "source": "天孚通信官网",
+      "site": "https://www.tfc.com.cn",
+      "title": "天孚通信 400G/800G 硅光模块与 CPO 封装进展",
+      "url": "https://www.tfc.com.cn/product/",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·液冷",
+      "company": "东山精密 002384",
+      "kind": "company",
+      "source": "东山精密官网",
+      "site": "https://www.dsmt.com",
+      "title": "东山精密 光模块封装基板与高速连接器产能扩张",
+      "url": "https://www.dsmt.com/product/optical/",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·液冷",
+      "company": "",
+      "kind": "industry",
+      "source": "中国光通信行业协会",
+      "site": "http://www.cioa.org.cn",
+      "title": "中国光通信行业协会：2026 年光模块产业链协同创新白皮书",
+      "url": "http://www.cioa.org.cn/whitepaper/2026-optical-module.html",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·液冷",
+      "company": "",
+      "kind": "industry",
+      "source": "中国数据中心行业协会(CIDC)",
+      "site": "https://www.cidc.cn",
+      "title": "CIDC：数据中心液冷技术标准与算力网络互联规范 (2026版)",
+      "url": "https://www.cidc.cn/standard/liquid-cooling-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "PCB·高速覆铜板",
+      "company": "沪电股份 002463",
+      "kind": "company",
+      "source": "沪电股份官网",
+      "site": "https://www.hdtpcb.com",
+      "title": "沪电股份 高多层/HDI/封装基板产能与 224G 高速材料验证",
+      "url": "https://www.hdtpcb.com/product/high-speed/",
+      "time": ""
+    },
+    {
+      "theme": "PCB·高速覆铜板",
+      "company": "东山精密 002384",
+      "kind": "company",
+      "source": "东山精密官网",
+      "site": "https://www.dsmt.com",
+      "title": "东山精密 封装基板与高速背板连接器双轮驱动",
+      "url": "https://www.dsmt.com/product/substrate/",
+      "time": ""
+    },
+    {
+      "theme": "PCB·高速覆铜板",
+      "company": "生益科技 600183",
+      "kind": "company",
+      "source": "生益科技官网",
+      "site": "https://www.shengyi.com.cn",
+      "title": "生益科技 S7/S8 极低损耗覆铜板量产与 AI 服务器主板认证",
+      "url": "https://www.shengyi.com.cn/product/low-loss/",
+      "time": ""
+    },
+    {
+      "theme": "PCB·高速覆铜板",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子电路行业协会(CPCA)",
+      "site": "https://www.cpca.org.cn",
+      "title": "CPCA：高速高频覆铜板材料技术路线图 2026-2030",
+      "url": "https://www.cpca.org.cn/roadmap/high-speed-ccl-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代",
+      "company": "生益科技 600183",
+      "kind": "company",
+      "source": "生益科技官网",
+      "site": "https://www.shengyi.com.cn",
+      "title": "生益科技 半导体封装基板材料国产化替代进展",
+      "url": "https://www.shengyi.com.cn/product/semiconductor/",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代",
+      "company": "超研股份 301602",
+      "kind": "company",
+      "source": "超研股份官网",
+      "site": "https://www.chyresearch.com",
+      "title": "超研股份 光刻胶/光刻胶配套材料中试线与量产节点",
+      "url": "https://www.chyresearch.com/product/photoresist/",
+      "time": ""
+    },
+    {
+      "theme": "半导体·国产替代",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会(CSIA)",
+      "site": "https://www.csia.net.cn",
+      "title": "CSIA：集成电路材料国产化替代率提升专项行动方案 (2026)",
+      "url": "https://www.csia.net.cn/policy/ic-material-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "液冷·散热·电源",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.foxconn.com",
+      "title": "工业富联 液冷机柜/CDU/冷板一体化交付与千卡集群验证",
+      "url": "https://www.foxconn.com/solutions/liquid-cooling/",
+      "time": ""
+    },
+    {
+      "theme": "液冷·散热·电源",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通官网",
+      "site": "https://www.fibocom.com",
+      "title": "广和通 5G/RedCap 模组赋能液冷基站与边缘算力节点",
+      "url": "https://www.fibocom.com/solution/edge-cooling/",
+      "time": ""
+    },
+    {
+      "theme": "液冷·散热·电源",
+      "company": "",
+      "kind": "industry",
+      "source": "中国化学与物理电源行业协会(CIAPS)",
+      "site": "https://www.ciaps.org.cn",
+      "title": "CIAPS：数据中心高功率密度电源与液冷协同技术标准 (2026)",
+      "url": "https://www.ciaps.org.cn/standard/power-liquid-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·飞行汽车",
+      "company": "广和通 300638",
+      "kind": "company",
+      "source": "广和通官网",
+      "site": "https://www.fibocom.com",
+      "title": "广和通 5G-A/RedCap 模组赋能 eVTOL 低空通信与感知融合",
+      "url": "https://www.fibocom.com/solution/evtol-comm/",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·飞行汽车",
+      "company": "襄阳轴承 000678",
+      "kind": "company",
+      "source": "襄阳轴承官网",
+      "site": "https://www.xybearing.com",
+      "title": "襄阳轴承 飞行汽车专用高精密主轴轴承与轻量化结构件",
+      "url": "https://www.xybearing.com/product/evtol-bearing/",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·飞行汽车",
+      "company": "同星科技 301111",
+      "kind": "company",
+      "source": "同星科技官网",
+      "site": "https://www.txtech.com.cn",
+      "title": "同星科技 精密结构件/散热模组切入 eVTOL 供应链体系",
+      "url": "https://www.txtech.com.cn/product/evtol/",
+      "time": ""
+    },
+    {
+      "theme": "低空经济·飞行汽车",
+      "company": "",
+      "kind": "industry",
+      "source": "低空经济产业联盟",
+      "site": "https://www.lowaltitude-alliance.org",
+      "title": "低空经济产业联盟：eVTOL 适航标准与产业链协同白皮书 2026",
+      "url": "https://www.lowaltitude-alliance.org/whitepaper/evtol-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "立讯精密 002475",
+      "kind": "company",
+      "source": "立讯精密官网",
+      "site": "https://www.luxshare-ict.com",
+      "title": "立讯精密 柔性传感/六维力传感器/具身智能数据采集模组",
+      "url": "https://www.luxshare-ict.com/product/robot-sensor/",
+      "time": ""
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "慧为智能 301333",
+      "kind": "company",
+      "source": "慧为智能官网",
+      "site": "https://www.hiveauto.com",
+      "title": "慧为智能 具身智能机器人本体与末端执行器量产交付",
+      "url": "https://www.hiveauto.com/product/embodied-robot/",
+      "time": ""
+    },
+    {
+      "theme": "机器人·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟(CDRA)",
+      "site": "https://www.cdra.org.cn",
+      "title": "CDRA：人形机器人核心零部件国产化率提升行动计划 (2026-2028)",
+      "url": "https://www.cdra.org.cn/plan/humanoid-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "医疗器械·创新药",
+      "company": "联影医疗 688271",
+      "kind": "company",
+      "source": "联影医疗官网",
+      "site": "https://www.united-imaging.com",
+      "title": "联影医疗 全谱系高端影像/放疗/核医学设备与 AI 赋能平台",
+      "url": "https://www.united-imaging.com/product/ai-imaging/",
+      "time": ""
+    },
+    {
+      "theme": "医疗器械·创新药",
+      "company": "迈瑞医疗 300760",
+      "kind": "company",
+      "source": "迈瑞医疗官网",
+      "site": "https://www.mindray.com",
+      "title": "迈瑞医疗 生命信息/体外诊断/医学影像三大平台新品发布",
+      "url": "https://www.mindray.com/news/new-platform-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "医疗器械·创新药",
+      "company": "九安医疗 002432",
+      "kind": "company",
+      "source": "九安医疗官网",
+      "site": "https://www.andmedical.com",
+      "title": "九安医疗 家用/POCT 诊断设备出海与 FDA 认证新进展",
+      "url": "https://www.andmedical.com/news/fda-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "医疗器械·创新药",
+      "company": "超研股份 301602",
+      "kind": "company",
+      "source": "超研股份官网",
+      "site": "https://www.chyresearch.com",
+      "title": "超研股份 医用高分子材料/药物载体材料研发管线进展",
+      "url": "https://www.chyresearch.com/pipeline/medical-polymer/",
+      "time": ""
+    },
+    {
+      "theme": "医疗器械·创新药",
+      "company": "",
+      "kind": "industry",
+      "source": "中国医疗器械行业协会",
+      "site": "https://www.camdi.org.cn",
+      "title": "中国医疗器械行业协会：创新医疗器械审评审批优先路径与临床评价指导原则 (2026)",
+      "url": "https://www.camdi.org.cn/guideline/innovative-device-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "数据要素·算力网络",
+      "company": "思特奇 002984",
+      "kind": "company",
+      "source": "思特奇官网",
+      "site": "https://www.sitti.com.cn",
+      "title": "思特奇 数据要素流通平台/隐私计算/可信数据空间建设案例",
+      "url": "https://www.sitti.com.cn/solution/data-element/",
+      "time": ""
+    },
+    {
+      "theme": "数据要素·算力网络",
+      "company": "工业富联 601138",
+      "kind": "company",
+      "source": "工业富联官网",
+      "site": "https://www.foxconn.com",
+      "title": "工业富联 算力网络节点与数据中心互联光模块协同交付",
+      "url": "https://www.foxconn.com/solutions/compute-network/",
+      "time": ""
+    },
+    {
+      "theme": "数据要素·算力网络",
+      "company": "",
+      "kind": "industry",
+      "source": "中国数据中心行业协会(CIDC)",
+      "site": "https://www.cidc.cn",
+      "title": "CIDC：算力网络互联标准与数据要素流通基础设施规范 (2026)",
+      "url": "https://www.cidc.cn/standard/compute-network-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "新材料·高端制造",
+      "company": "东山精密 002384",
+      "kind": "company",
+      "source": "东山精密官网",
+      "site": "https://www.dsmt.com",
+      "title": "东山精密 新型电子材料/功能性薄膜/精密结构件一体化制造",
+      "url": "https://www.dsmt.com/product/new-material/",
+      "time": ""
+    },
+    {
+      "theme": "新材料·高端制造",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zijinmining.com",
+      "title": "紫金矿业 铜/锂/稀有金属资源储备与新材料深加工产能布局",
+      "url": "https://www.zijinmining.com/business/new-material/",
+      "time": ""
+    },
+    {
+      "theme": "新材料·高端制造",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子电路行业协会(CPCA)",
+      "site": "https://www.cpca.org.cn",
+      "title": "CPCA：电子级新材料产业链自主可控技术攻关重点方向 (2026)",
+      "url": "https://www.cpca.org.cn/focus/electronic-material-2026.html",
+      "time": ""
+    },
+    {
+      "theme": "消费电子·供应链",
+      "company": "立讯精密 002475",
+      "kind": "company",
+      "source": "立讯精密官网",
+      "site": "https://www.luxshare-ict.com",
+      "title": "立讯精密 消费电子连接器/声学/结构件/充电模组全栈供应",
+      "url": "https://www.luxshare-ict.com/product/consumer-electronics/",
+      "time": ""
+    },
+    {
+      "theme": "消费电子·供应链",
+      "company": "同星科技 301111",
+      "kind": "company",
+      "source": "同星科技官网",
+      "site": "https://www.txtech.com.cn",
+      "title": "同星科技 精密结构件/散热模组/华为/小米供应链深度绑定",
+      "url": "https://www.txtech.com.cn/client/huawei-xiaomi.html",
+      "time": ""
+    },
+    {
+      "theme": "消费电子·供应链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业联盟(CDRA)",
+      "site": "https://www.cdra.org.cn",
+      "title": "CDRA：消费电子精密制造向具身智能供应链延伸的协同机制 (2026)",
+      "url": "https://www.cdra.org.cn/whitepaper/consumer-to-robot-2026.html",
+      "time": ""
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-17 12:56:20",
-    "total_items": 3223,
-    "unique_themes": 451,
-    "new_this_run": 136
+    "last_updated": "2026-12-18 09:40",
+    "total_items": 3351,
+    "unique_themes": 473,
+    "new_this_run": 38
   }
 }

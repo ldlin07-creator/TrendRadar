@@ -1,206 +1,303 @@
 {
-  "updated_at": "2026-12-17 15:08:00",
-  "source": "通达信问达资讯查询(wenda_news_query) | 7正式题材 | 窗口 20261217-20261217 (水位起点 13:38:30 当日)",
-  "window": "2026-12-17 00:00:00 ~ 2026-12-17 23:59:59",
-  "items": [
+  "generated_at": "2026-12-18 09:00:37",
+  "window": {
+    "bdate": "20261217",
+    "edate": "20261218",
+    "note": "From water-level 2026-12-17 19:54:15 to current run 2026-12-18 09:00"
+  },
+  "themes": [
     {
-      "theme": "后量子密码·量子通信安全",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 11:50:47",
-      "title": "12月17日电科网安（002268）股票异动解析 - 量子科技+卫星安全+网络安全+数据安全",
-      "url": "https://www.jiuyangongshe.com/action/detail/20fjgav46pp"
+      "theme": "AI算力·光模块·液冷",
+      "keywords": "光模块",
+      "items": [
+        {
+          "title": "美光财报会实录：多重因素扰动需求 但未来两年存储仍将供不应求",
+          "time": "2026-12-18 09:15:02",
+          "url": "https://www.cls.cn/detail/2565611",
+          "source": "财联社",
+          "summary": "美光2027财年Q1营收利润创新高，HBM产能全年售罄，2027-2028年存储供需持续紧张，AI驱动数据中心需求对冲出口管制等负面影响。"
+        }
+      ]
     },
     {
-      "theme": "后量子密码·量子通信安全",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:57:34",
-      "title": "港股异动 国民技术(02701)涨超6% AWS称九成服务已支持后量子密码 公司多款芯片原生支持PQC",
-      "url": "http://www.zhitongcaijing.com/content/detail/1539096.html"
+      "theme": "人形机器人·具身智能",
+      "keywords": "人形机器人",
+      "items": []
     },
     {
-      "theme": "后量子密码·量子通信安全",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:24:16",
-      "title": "亚马逊云服务：加快后量子密码技术迁移 90%服务已提供支持",
-      "url": "https://m.21jingji.com/timeline/72b28f11f7dd60620a284265a7a9786f.html"
+      "theme": "AI应用·消费电子·华为鸿蒙",
+      "keywords": "AI应用",
+      "items": [
+        {
+          "title": "美光财报会实录：多重因素扰动需求 但未来两年存储仍将供不应求",
+          "time": "2026-12-18 09:15:02",
+          "url": "https://www.cls.cn/detail/2565611",
+          "source": "财联社",
+          "summary": "美光CEO强调AI驱动存储需求长期增长，内部AI应用投入回报率超10倍，产品开发周期有望缩短一半。"
+        },
+        {
+          "title": "具身智能是物理AI的理想载体，未来应用场景丰富，板块有望活跃",
+          "time": "2026-12-17 16:46:10",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "广发证券",
+          "summary": "GPT-6.3 Astra具身任务成功率和速度大幅提升，人形机器人任务执行能力加速强化，物理AI加速落地。"
+        },
+        {
+          "title": "【券商聚焦】国投证券：2027科技主线自主可控与AI应用",
+          "time": "2026-12-17 14:22:57",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "北美CSP资本开支维持高位，AI眼镜2026H1出货量同比增263%，Anthropic营收同比增1206%，AI应用商业化变现成关注点。"
+        },
+        {
+          "title": "上海：研究制定直播电商领域AI应用指引 探索数字人带货消费新场景",
+          "time": "2026-12-17 13:59:53",
+          "url": "https://www.cls.cn/detail/2564714",
+          "source": "财联社",
+          "summary": "上海印发《加快上海市人工智能+消费发展行动方案(2026-2028)》，支持电商平台研发智能体，创新数字人直播等沉浸式消费场景。"
+        }
+      ]
     },
     {
-      "theme": "后量子密码·量子通信安全",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:18:31",
-      "title": "亚马逊云服务：90%的服务在公共端点支持后量子密码技术 正加快推进相关迁移计划",
-      "url": "https://www.cls.cn/detail/2564528"
+      "theme": "PCB·高端制造",
+      "keywords": "PCB",
+      "items": [
+        {
+          "title": "Prismark将2026年全球PCB产值同比增速上修至约18.8%",
+          "time": "2026-12-18 07:19:16",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "预计2025-2030年全球PCB产值由858亿美元增至1446亿美元，AI算力传输速率提升推动mSAP工艺升级，覆铜板等材料供不应求。"
+        },
+        {
+          "title": "博敏电子(603936)：新一代电子信息产业投资扩建项目(一期)已建设完成",
+          "time": "2026-12-17 17:42:44",
+          "url": "https://www.gelonghui.com/news/5380128",
+          "source": "格隆汇",
+          "summary": "项目投资11.5亿元，高多层板、HDI板、特种板等高端PCB产能将增强，产品应用于AI服务器、网络通信、汽车电子等领域。"
+        },
+        {
+          "title": "12月17日协和电子(605258)股票异动解析：PCB+控股股东拟变更+PTFE+光模块+汽车电子",
+          "time": "2026-12-17 11:50:47",
+          "url": "https://www.jiuyangongshe.com/action/detail/1hzkb65n6zc",
+          "source": "韭研公社APP",
+          "summary": "协和电子为国内最早规模化加工PTFE企业之一，高频通讯线路板可应用于光模块，车载毫米波雷达已批量供货。"
+        },
+        {
+          "title": "异动快报：协和电子(605258)12月17日10点8分触及涨停板",
+          "time": "2026-12-17 10:11:11",
+          "url": "https://stock.stockstar.com/RB2026121700010475.shtml",
+          "source": "证券之星",
+          "summary": "PCB板概念上涨3.64%，毫米波雷达概念上涨2.49%，主力资金净流入2522万元。"
+        },
+        {
+          "title": "PCB概念震荡拉升 生益电子涨超10%",
+          "time": "2026-12-17 09:38:34",
+          "url": "https://m.21jingji.com/timeline/dabf4f0409e8db8a154260db60f3013e.html",
+          "source": "21世纪经济报道",
+          "summary": "生益电子涨超10%，南亚新材、广合科技、沪电股份等跟涨，PCB设备订单排产至2027年底。"
+        }
+      ]
     },
     {
-      "theme": "后量子密码·量子通信安全",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:10:48",
-      "title": "AWS加快后量子密码技术迁移 90%服务已提供支持",
-      "url": "https://www.gelonghui.com/live/2815366"
+      "theme": "数据中心·东数西算·边缘计算",
+      "keywords": "数据中心",
+      "items": [
+        {
+          "title": "美光财报会实录：数据中心SSD营收接近130亿美元 环比增30%",
+          "time": "2026-12-18 09:15:02",
+          "url": "https://www.cls.cn/detail/2565611",
+          "source": "财联社",
+          "summary": "美光数据中心SSD营收占NAND总营收7成以上，热数据、KV缓存卸载长期拉动需求，2027-2028年数据中心NAND需求维持不变。"
+        },
+        {
+          "title": "万国数据(09698)曾升逾5%突破20天线",
+          "time": "2026-12-17 09:53:00",
+          "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261217382",
+          "source": "经济通",
+          "summary": "万国数据盘中升逾5%，最高13.1元，突破20天线，成交109万股，主动买沽比率53:47。"
+        },
+        {
+          "title": "12月17日二六三(002467)股票异动解析：数字人+海缆+AI应用+CDN+数据中心",
+          "time": "2026-12-17 11:50:47",
+          "url": "https://www.jiuyangongshe.com/action/detail/2zdgsl6z6mg",
+          "source": "韭研公社APP",
+          "summary": "二六三完成向香港子公司出资2.91亿元投资海缆业务，构建国际海缆+虚拟专网+数据中心+移动网络四位一体架构。"
+        },
+        {
+          "title": "得州电网计划将数据中心审查推迟至明年4月",
+          "time": "2026-12-17 07:30:06",
+          "url": "https://www.gelonghui.com/live/2814986",
+          "source": "格隆汇",
+          "summary": "ERCOT计划2027年4月开始审查拟接入电网的数据中心项目，零批次审查流程预计10月8日完成。"
+        }
+      ]
     },
     {
-      "theme": "空心杯电机·机器人精密传动",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 11:50:46",
-      "title": "12月17日北特科技（603009）股票异动解析 - 灵巧手空心杯电机+人形机器人+华为汽车",
-      "url": "https://www.jiuyangongshe.com/action/detail/11hl61g23bs"
+      "theme": "芯片·半导体国产替代",
+      "keywords": "芯片",
+      "items": [
+        {
+          "title": "瑶芯微(09875)招股入场费3233元，上半年亏损收窄至4825万人币",
+          "time": "2026-12-18 08:53:00",
+          "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261218162",
+          "source": "经济通",
+          "summary": "功率器件及音频芯片供应商瑶芯微招股集资最高6.06亿元，晶圆代工高度依赖芯联集成，采购占比89.5%。"
+        },
+        {
+          "title": "电科芯片(600877)：股价可能存在短期上涨后下跌风险",
+          "time": "2026-12-17 20:56:49",
+          "url": "https://www.gelonghui.com/news/5380448",
+          "source": "格隆汇",
+          "summary": "连续3个交易日累计涨幅33.14%，12月17日涨停收盘13.70元，风险提示短期上涨后下跌。"
+        },
+        {
+          "title": "全球芯片LOF(501225)将于12月18日开市起至10:30停牌",
+          "time": "2026-12-17 19:10:58",
+          "url": "https://www.cls.cn/detail/2565227",
+          "source": "财联社",
+          "summary": "全球芯片LOF因指数调整停牌至10:30。"
+        },
+        {
+          "title": "芯海科技(688595)：EC芯片通过物理防篡改设计构建安全启动基石",
+          "time": "2026-12-17 17:10:58",
+          "url": "https://www.gelonghui.com/news/5380037",
+          "source": "格隆汇",
+          "summary": "EC芯片将安全机制嵌入硬件层，与鸿蒙OS深度协同，为六张网关键基础设施提供全栈芯片方案。"
+        },
+        {
+          "title": "寒武纪(688256)：智能芯片不属于CPU/DCU，专为AI领域设计",
+          "time": "2026-12-17 15:59:50",
+          "url": "https://www.gelonghui.com/news/5379862",
+          "source": "格隆汇",
+          "summary": "寒武纪持续优化智能处理器微架构指令集，针对大模型训练推理场景开展优化，推进先进封装关键技术研究。"
+        }
+      ]
     },
     {
-      "theme": "空心杯电机·机器人精密传动",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 11:50:46",
-      "title": "12月17日鸣志电器（603728）股票异动解析 - 人形机器人零部件+液冷+智能驾驶+空心杯电机全栈平台",
-      "url": "https://www.jiuyangongshe.com/action/detail/3fvfxqvsx0m"
+      "theme": "国防军工·信息安全·量子科技",
+      "keywords": "国防军工",
+      "items": [
+        {
+          "title": "【A股收盘】A股全天涨跌互现 沪指收跌0.17% 网络安全、量子科技板块走高",
+          "time": "2026-12-17 15:11:51",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "通信设备、网络安全、量子科技、移动支付板块涨幅居前，中航证券称短期A股或维持震荡，红利风格未结束。"
+        },
+        {
+          "title": "【A股午盘】A股走势分化 沪指半日跌0.12%、深成指涨0.16%",
+          "time": "2026-12-17 11:34:21",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "消费电子、贵金属、AI眼镜、数据安全板块涨幅居前；核力发电、光伏设备跌幅居前，申万宏源看好扩内需政策加码。"
+        }
+      ]
     },
     {
-      "theme": "空心杯电机·机器人精密传动",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:59:56",
-      "title": "画饼？马斯克：Optimus明年上岗洗车 - 物理AI概念延续强势，鸣志电器封涨停、北特科技秒板，空心杯电机概念涨3.09%",
-      "url": "https://www.gelonghui.com/p/7782307"
+      "theme": "黄金·稀缺资源·中特估",
+      "keywords": "黄金",
+      "items": [
+        {
+          "title": "美元回调提振黄金，金价现报3680美元日内涨0.60%",
+          "time": "2026-12-17 19:06:19",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "赤峰黄金涨3.61%、灵宝黄金涨3.33%，瑞银研报称AI泡沫破裂或致金价飙升至5500美元，国联民生证券看好黄金右侧配置窗口。"
+        },
+        {
+          "title": "白银(XAG/USD)涨逾2%至43.20美元，加息预期施压",
+          "time": "2026-12-17 15:17:08",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "白银大涨但美元走强及美联储加息预期持续压制贵金属，美元指数徘徊21个月高点106.65附近。"
+        },
+        {
+          "title": "黄金股止跌趋势明显，近3周跑赢金价超10%，黄金股ETF华夏(159562)盘中拉升",
+          "time": "2026-12-17 14:02:51",
+          "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1074801",
+          "source": "21世纪经济报道",
+          "summary": "SSH黄金股指数涨幅超14%远超金价3.68%，中证沪深港黄金产业指数PE-TTM 12.72倍处历史0.84%分位，估值性价比凸显。"
+        },
+        {
+          "title": "黄金股午后走高 赤峰黄金(06693)涨3.61%、灵宝黄金(03330)涨3.33%",
+          "time": "2026-12-17 13:30:54",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "多只黄金股扬升，瑞银指AI泡沫破裂金价可达5500美元，国联民生证券称央行购金筑牢支撑。"
+        },
+        {
+          "title": "金价跌至两周低位3665美元附近，美联储加息预期施压",
+          "time": "2026-12-17 07:25:36",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "通胀高企叠加鹰派表态强化加息预期，澳储备银行卖出36吨黄金持仓降至40吨近30年低位，技术面RSI报43动能偏弱。"
+        }
+      ]
     },
     {
-      "theme": "空心杯电机·机器人精密传动",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:36:36",
-      "title": "异动快报：鸣志电器（603728）12月17日9点33分触及涨停板 主力净流入2.82亿元",
-      "url": "https://stock.stockstar.com/RB2026121700008612.shtml"
+      "theme": "医疗器械·AI医疗",
+      "keywords": "医疗器械",
+      "items": [
+        {
+          "title": "BioCardia(BCDA.US)获FDA对Helix De Novo预提交书面回复",
+          "time": "2026-12-17 22:13:29",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "中信建投建议关注脑机接口、AI医疗、手术机器人等主题，医疗设备招标改善，集采影响下半年出清，龙头2026-2027年迎加速增长。"
+        },
+        {
+          "title": "杭州德适生物(02526.HK)披露iMed-6系列医学影像大模型及平台业务进展",
+          "time": "2026-12-17 18:33:43",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "iMed-6 Horus模型在MMMU测试获85.7分列全球第一，新一代CT模型Atlas覆盖712项疾病任务，临床阅片效率提升60%以上。"
+        },
+        {
+          "title": "九州通(600998)：子公司取得医疗器械注册证",
+          "time": "2026-12-17 15:37:19",
+          "url": "https://www.gelonghui.com/news/5379819",
+          "source": "格隆汇",
+          "summary": "天津艾维迪获2张体外诊断试剂注册证：呼吸道合胞病毒/腺病毒/副流感病毒核酸检测、甲乙流/肺炎支原体核酸检测。"
+        },
+        {
+          "title": "【券商聚焦】长江证券：医疗设备招采有望恢复增长 维持看好评级",
+          "time": "2026-12-17 14:25:39",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "2025年招采2004亿同比增28%，2026年11月单月217亿创年内新高，国产化率升至51%，联影医疗11月招采同比增39%。"
+        },
+        {
+          "title": "【券商聚焦】机构：手术机器人需求释放 关注迈瑞联影",
+          "time": "2026-12-17 14:17:27",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "十五五配置证规划腔镜手术机器人新增1362台远超十四五，高端医疗设备技术分获重视，建议关注迈瑞医疗、联影医疗等龙头。"
+        }
+      ]
     },
     {
-      "theme": "空心杯电机·机器人精密传动",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:30:18",
-      "title": "鸣志电器开盘即涨停 空心杯电机/减速器双题材共振 连续第二日涨停",
-      "url": "https://www.gelonghui.com/p/7782307"
-    },
-    {
-      "theme": "中电科系·军工电子重组",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 11:50:47",
-      "title": "12月17日电科芯片（600877）股票异动解析 - 卫星芯片+商业航天+薄膜铌酸锂+低空经济",
-      "url": "https://www.jiuyangongshe.com/action/detail/2gxhmfhuhsd"
-    },
-    {
-      "theme": "中电科系·军工电子重组",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:10:52",
-      "title": "异动快报：电科网安（002268）12月17日10点8分触及涨停板 后量子密码/国产芯片概念热股",
-      "url": "https://stock.stockstar.com/RB2026121700010467.shtml"
-    },
-    {
-      "theme": "中电科系·军工电子重组",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:55:34",
-      "title": "异动快报：电科数字（600850）12月17日9点54分触及涨停板 人形机器人/AIGC概念",
-      "url": "https://stock.stockstar.com/RB2026121700009682.shtml"
-    },
-    {
-      "theme": "中电科系·军工电子重组",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:45:37",
-      "title": "电科芯片连收3个涨停板 累计涨幅33.14% 龙虎榜沪股通净买入374万",
-      "url": "https://www.stcn.com/article/detail/4384687.html"
-    },
-    {
-      "theme": "中电科系·军工电子重组",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:40:38",
-      "title": "异动快报：电科芯片（600877）12月17日9点38分触及涨停板 半导体/第三代半导体/氮化镓概念热股",
-      "url": "https://stock.stockstar.com/RB2026121700008860.shtml"
-    },
-    {
-      "theme": "通信技术·eSIM车联网",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 11:50:48",
-      "title": "12月17日东方通信（600776）股票异动解析 - 网络安全+卫星通信+量子安全技术突破",
-      "url": "https://www.jiuyangongshe.com/action/detail/4ete808x6sk"
-    },
-    {
-      "theme": "通信技术·eSIM车联网",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 11:27:07",
-      "title": "端侧AI落地加速，消费电子ETF易方达标的指数盘中上涨1.7% 通信设备/光互联受益",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1074659"
-    },
-    {
-      "theme": "通信技术·eSIM车联网",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:16:37",
-      "title": "券商晨会精华：通信方面CPO/NPO/LPO光电融合路线快速演进 超节点互联推动光引擎/高速光模块需求增长",
-      "url": "http://www.zhitongcaijing.com/content/detail/1539046.html"
-    },
-    {
-      "theme": "通信技术·eSIM车联网",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:00:00",
-      "title": "6G标准有望于2029年3月冻结，通信ETF天弘（158110）今日重磅上市",
-      "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1073675"
-    },
-    {
-      "theme": "高能物理·HEPS装备",
-      "source": "tdx_wenda_news",
-      "time": "",
-      "title": "[Gap] 今日窗口无相关资讯返回",
-      "url": ""
-    },
-    {
-      "theme": "电子元件·数据要素确权",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 14:18:08",
-      "title": "【券商聚焦】万联证券：电子行业强于大市 关注国产替代与AI机遇",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "电子元件·数据要素确权",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 10:11:11",
-      "title": "异动快报：协和电子（605258）12月17日10点8分触及涨停板 PCB板/毫米波雷达概念热股",
-      "url": "https://stock.stockstar.com/RB2026121700010475.shtml"
-    },
-    {
-      "theme": "电子元件·数据要素确权",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:34:13",
-      "title": "【券商聚焦】国元证券：存储成本压力有望消化 关注手机及光学龙头",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "电子元件·数据要素确权",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:40:38",
-      "title": "异动快报：电科芯片（600877）12月17日9点38分触及涨停板 半导体/第三代半导体/氮化镓概念热股",
-      "url": "https://stock.stockstar.com/RB2026121700008860.shtml"
-    },
-    {
-      "theme": "电子元件·数据要素确权",
-      "source": "tdx_wenda_news",
-      "time": "2026-12-17 09:34:13",
-      "title": "电子行业前三季营收4.37万亿净利4218亿 国产替代/AI算力/物理AI三主线",
-      "url": "https://data.tdx.com.cn/tdxfiles/"
-    },
-    {
-      "theme": "机器人数据采集·具身智能",
-      "source": "tdx_wenda_news",
-      "time": "",
-      "title": "[Gap] 今日窗口无相关资讯返回",
-      "url": ""
+      "theme": "低空经济·飞行汽车",
+      "keywords": "低空经济",
+      "items": [
+        {
+          "title": "【券商聚焦】华泰证券：供需油汇或可共振 航空具备较高配置性价比",
+          "time": "2026-12-17 08:54:28",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "测算2027E供给增速3.9%，内生需求同增5.2%快于供给，航煤价格下降5.4%，燃油附加费上调覆盖成本增量约70%，供需结构改善提供反转动力。"
+        },
+        {
+          "title": "航空股走低 中国国航(00753)跌2.81% 机构指板块持仓关注度仍处较低水平",
+          "time": "2026-12-17 10:17:46",
+          "url": "https://data.tdx.com.cn/tdxfiles/",
+          "source": "金吾财讯",
+          "summary": "三大航ASK/RPK同比收窄，11月客座率同增1.1pct至87%，国内线含油票价同增22.5%，新加坡航煤价格较11月下降13.4%。"
+        }
+      ]
     }
   ],
-  "summary": {
-    "total_items": 36,
-    "themes_covered": 7,
-    "formal_themes": 7,
-    "watchlist_themes": 0,
-    "gaps": 2,
-    "gap_themes": ["高能物理·HEPS装备", "机器人数据采集·具身智能"],
-    "per_theme_counts": {
-      "后量子密码·量子通信安全": 5,
-      "空心杯电机·机器人精密传动": 5,
-      "中电科系·军工电子重组": 5,
-      "通信技术·eSIM车联网": 4,
-      "高能物理·HEPS装备": 0,
-      "电子元件·数据要素确权": 5,
-      "机器人数据采集·具身智能": 0
-    }
-  }
+  "total_items": 37,
+  "max_per_theme": 5,
+  "max_total": 40
 }
