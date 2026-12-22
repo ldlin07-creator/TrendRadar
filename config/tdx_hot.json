@@ -1,6 +1,154 @@
 {
-  "updated_at": "2026-12-22 11:00",
-  "source": "通达信MCP(tdx_screener) | 今日涨停前30 | 缺口：TDX连接器tdx_screener工具不可用，neodata市场广度显示今日涨停27家",
-  "items": [],
-  "gap_note": "TDX连接器无tdx_screener工具，neodata市场广度确认今日涨停27家、跌停25家、上涨1182家、下跌4244家。旧文件保留12-18数据供参考"
+  "updated_at": "2026-12-22 12:10",
+  "source": "ifind搜热点资讯(搜索'涨停' 24小时) | 兜底TDX不可用 | neodata市场广度确认涨停27家",
+  "items": [
+    {
+      "title": "秦川机床(000837) 涨停（开盘2分钟直线涨停、人形机器人概念持续活跃、九部门印发标准体系建设指南）",
+      "pub": "2026-12-22",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDIwNDEyMg==&chksm=bce503af561469180c5e47b6e707f8e4935f0b406a5b8be3fb22fa7a7de36e88b67931031487&idx=1&mid=2651285438&sn=cf9c99f8c716afa4382a6712844c3ac0",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 1
+    },
+    {
+      "title": "丰立智能(301368) 涨停（20cm涨停、人形机器人执行器核心标的、机构看好量产节奏）",
+      "pub": "2026-12-22",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDIwNDEyMg==&chksm=bce503af561469180c5e47b6e707f8e4935f0b406a5b8be3fb22fa7a7de36e88b67931031487&idx=1&mid=2651285438&sn=cf9c99f8c716afa4382a6712844c3ac0",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 2
+    },
+    {
+      "title": "兆威机电(003021) 涨停（10%幅度涨停、人形机器人灵巧手/执行器、量产交付预期）",
+      "pub": "2026-12-22",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDIwNDEyMg==&chksm=bce503af561469180c5e47b6e707f8e4935f0b406a5b8be3fb22fa7a7de36e88b67931031487&idx=1&mid=2651285438&sn=cf9c99f8c716afa4382a6712844c3ac0",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 3
+    },
+    {
+      "title": "英洛华(000795) 涨停（盘中快速涨停、稀土永磁+机器人磁材、镨钕氧化物价格反弹）",
+      "pub": "2026-12-22",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDEzMTAwMA==&chksm=bc6df2de9364a35d879339ba9b3301936138d7c90b7c71c7b29cddfd06f2e4b113acbc1989c8&idx=1&mid=2652710960&sn=e909b6777334c6f3ab13468b172746f3",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 4
+    },
+    {
+      "title": "中交发展(600070) 涨停（开盘6秒封板、全城市服务+全交通服务、轻资产运营转型、数据中心新业态）",
+      "pub": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzMwNjM0MA==&chksm=bc191d661867908066698d757a61c412625cb5a0141c7fea8dc0daeeef17da457a0e72d63dc8&idx=1&mid=2651380070&sn=c1fc6b3d4adfe0fcc1936c2d7aec2d9d",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 5
+    },
+    {
+      "title": "中国长城(000066) 涨停（强势涨停、中字头算力龙头、主力净流入18亿、国产计算产业引领者）",
+      "pub": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4MDY5NDMyMg==&chksm=cee1cd7914d71198ced9bed440edc2fcca59b1c4675fbad145f6d5593b43bb7e3c445dc16406&idx=1&mid=2247827902&sn=08f186a9a1908aafec3947a13b098a95",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 6
+    },
+    {
+      "title": "宇信科技(300674) 涨停（量子科技概念、收盘封板、游资章盟主/中山东路抢筹、机构现身龙虎榜）",
+      "pub": "2026-12-21",
+      "url": "https://www.sfccn.com/2026/12-21/1NMDE1MjBfMjM0NTk1NA.html",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 7
+    },
+    {
+      "title": "凯撒旅业(000796) 涨停（连收3板、海南自贸区核心、机构/深股通净买入、换手13.24%）",
+      "pub": "2026-12-21",
+      "url": "https://www.stcn.com/article/detail/4390479.html",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 8
+    },
+    {
+      "title": "海能达(002583) 涨停（连收4板、专网通信龙头、机构净卖出但营业部合计净买入1.67亿）",
+      "pub": "2026-12-21",
+      "url": "https://www.stcn.com/article/detail/4390442.html",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 9
+    },
+    {
+      "title": "良品铺子(603719) 涨停（12/22 10:02触板、休闲食品龙头、社区团购/网红概念、换手9.76%成交12.9亿）",
+      "pub": "2026-12-22",
+      "url": "https://wap.stockstar.com/detail/RB2026122200010087",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 10
+    },
+    {
+      "title": "圣龙股份(603178) 涨停（12/22 9:32触板、轮毂电机/机器人概念、新能源汽车轻量化、领涨轮毂电机板块）",
+      "pub": "2026-12-22",
+      "url": "https://wap.stockstar.com/detail/RB2026122200008507",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 11
+    },
+    {
+      "title": "中晶科技(003026) 涨停（12/22 9:36触板、半导体/国产芯片、主力净流入732万、领涨半导体概念）",
+      "pub": "2026-12-22",
+      "url": "https://wap.stockstar.com/detail/RB2026122200008736",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 12
+    },
+    {
+      "title": "铭利达(301268) 涨停（12/22 9:33触板、液冷服务器/光伏/华为产业链、游资净买入241万）",
+      "pub": "2026-12-22",
+      "url": "https://wap.stockstar.com/detail/RB2026122200008506",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 13
+    },
+    {
+      "title": "蒙娜丽莎(002918) 涨停（12/22 10:16触板、陶瓷基板/家具家居、行业下跌中逆势涨停）",
+      "pub": "2026-12-22",
+      "url": "https://wap.stockstar.com/detail/RB2026122200010793",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 14
+    },
+    {
+      "title": "众生药业(002317) 涨停（12/21盘后宣布22亿美元BD大单、GLP-1/GIP双受体激动剂、艾伯维独家授权）",
+      "pub": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&chksm=8a025027664cd64a9cd499d35577f99964a957596cb7bd0d7a187fad6b5ac57f7bb9b90b2a35&idx=1&mid=2656431824&sn=9da289ab2fb6c4e554cccfa26fee0b83",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 15
+    },
+    {
+      "title": "广田集团(002482) 涨停（连续14日破面值、第六次退市风险提示、深投控拟2亿买入、控股股东增持）",
+      "pub": "2026-12-21",
+      "url": "http://www.nbd.com.cn/rss/tonghuashun/articles/4683771.html",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 16
+    },
+    {
+      "title": "峨眉山A(000888) 涨停（9天5板、低空经济概念、前三季度无人机收入仅15.5万、异动公告提示风险）",
+      "pub": "2026-12-21",
+      "url": "http://www.nbd.com.cn/rss/tonghuashun/articles/4683838.html",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 17
+    },
+    {
+      "title": "百傲化学(603360) 涨停（刚涨停即爆雷被ST、财务造假虚增利润2480万、监管立案调查）",
+      "pub": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MDEzNjQwMA==&chksm=8a3ffaa25634ee75007b3dafae96ab922b43ac7990519cd8dd8af775dea1761d9121eaf0845b&idx=1&mid=2656431733&sn=2ebd870d09217cc21d28546f578f3cc4",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 18
+    },
+    {
+      "title": "健麾信息(605186) 涨停（12/21 13:02触板、AI医疗/AI智能体/SPD概念、主力净流入9万）",
+      "pub": "2026-12-21",
+      "url": "https://wap.stockstar.com/detail/RB2026122100013986",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 19
+    },
+    {
+      "title": "*ST美丽(000010) 涨停（12/22 9:58触板、新型城镇化/园林概念、主力大幅流出694万）",
+      "pub": "2026-12-22",
+      "url": "https://wap.stockstar.com/detail/RB2026122200009859",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 20
+    },
+    {
+      "title": "皓元医药(688131) 涨停（Anthropic论文引用MCE试剂、AI带动CXO新需求、公司称勿炒作）",
+      "pub": "2026-12-21",
+      "url": "https://www.chinastarmarket.cn/detail/2567751",
+      "source": "通达信涨停(ifind兜底)",
+      "rank": 21
+    }
+  ],
+  "gap_note": "TDX连接器tdx_screener/wenda_news_query工具不可用，使用ifind搜热点资讯兜底；neodata市场广度确认今日涨停27家、跌停25家、上涨1206家、下跌4228家"
 }

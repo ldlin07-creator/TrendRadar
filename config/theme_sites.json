@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-22 11:28:13",
-  "source": "WebSearch+WebFetch | 2026-12-22 11:28:13 新增 9 条，跳过重复 0 条",
+  "updated_at": "2026-12-22 12:21:45",
+  "source": "WebSearch+WebFetch | 2026-12-22 11:28:13 新增 9 条，跳过重复 0 条 | 公司官网新闻追加 32 条 (2026-12-22 12:21)",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -34891,12 +34891,334 @@
       "title": "中船防务：12月18日获融资买入998.95万元",
       "url": "http://news.10jqka.com.cn/field/20261219/683060139.shtml",
       "time": "2026-12-18"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "丰立智能 (301368.SZ)",
+      "kind": "company",
+      "source": "丰立智能官网",
+      "site": "https://www.fore.cn",
+      "title": "丰立智能：投资者关系活动记录表",
+      "url": "https://www.fore.cn/Investor.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "丰立智能 (301368.SZ)",
+      "kind": "company",
+      "source": "丰立智能官网",
+      "site": "https://www.fore.cn",
+      "title": "丰立智能：关于选举职工代表董事的公告",
+      "url": "https://www.fore.cn/Investor.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "丰立智能 (301368.SZ)",
+      "kind": "company",
+      "source": "丰立智能官网",
+      "site": "https://www.fore.cn",
+      "title": "丰立智能：关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+      "url": "https://www.fore.cn/Investor.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "兆威机电 (003021.SZ)",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "2026 | ZWHAND × 世界机器人博览会（WRC）",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/2026zwhandx-shi-jie-ji-qi-ren-bo-lan-hui-wrc.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "兆威机电 (003021.SZ)",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "time": "2026-04-21"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "兆威机电 (003021.SZ)",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.com",
+      "title": "2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.com/inzhaowei/news/2026zwhandx-ru-zhu-guang-zhou-mei-xin-sha-xian-xia-ti-yan.html",
+      "time": "2026-04-04"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "三花智控 (002050.SZ)",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.zjshc.com",
+      "title": "从技术集成到持续创新｜三花汽零再度亮相 IZB 2026",
+      "url": "https://mp.weixin.qq.com/s/3MmMxTntUnkz8ZtaI1tnKQ",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "三花智控 (002050.SZ)",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.zjshc.com",
+      "title": "从核心部件到系统方案｜三花亮相Chillventa 2026",
+      "url": "https://mp.weixin.qq.com/s/Mu8BmR3m7mWo-O1Dqnfalg",
+      "time": "2026-10-15"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "三花智控 (002050.SZ)",
+      "kind": "company",
+      "source": "三花智控官网",
+      "site": "https://www.zjshc.com",
+      "title": "一份冷量的“数据中心之旅”：从冷源到芯片，三花新加坡展台全链路揭秘",
+      "url": "https://mp.weixin.qq.com/s/MwldWXMRKFIIXC5tegU8Bg",
+      "time": "2026-09-29"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "汇川技术 (300124.SZ)",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "汇川技术亮相工博会 让智能扎根制造现场",
+      "url": "https://mp.weixin.qq.com/s/DejhwmvWzHmWaimfRj8l_g",
+      "time": "2026-10-13"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "汇川技术 (300124.SZ)",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "Make Intelligence R.E.A.L｜汇川技术工博会4大亮点高能剧透",
+      "url": "https://mp.weixin.qq.com/s/M3zunr1dbF2EW9jx4ntxtA",
+      "time": "2026-09-22"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "汇川技术 (300124.SZ)",
+      "kind": "company",
+      "source": "汇川技术官网",
+      "site": "https://www.inovance.com",
+      "title": "一图看懂｜汇川技术2026年上半年经营业绩",
+      "url": "https://mp.weixin.qq.com/s/89mkBhc464So32Dy7PzCNQ",
+      "time": "2026-08-28"
+    },
+    {
+      "theme": "中船系·军工船舶",
+      "company": "昆船智能 (301311.SZ)",
+      "kind": "company",
+      "source": "昆船智能官网",
+      "site": "https://www.ksecit.com",
+      "title": "关于部分非昆船智能技术股份有限公司及所属企业使用“昆船智能”、“昆船智能装备”字号的声明",
+      "url": "https://www.ksecit.com/cnPc/gsxw/478.html",
+      "time": "2025-02-13"
+    },
+    {
+      "theme": "中船系·军工船舶",
+      "company": "昆船智能 (301311.SZ)",
+      "kind": "company",
+      "source": "昆船智能官网",
+      "site": "https://www.ksecit.com",
+      "title": "昆船智能公司宣传样册",
+      "url": "https://www.ksecit.com/cnPc/gsxw/486.html",
+      "time": "2025-10-27"
+    },
+    {
+      "theme": "中船系·军工船舶",
+      "company": "昆船智能 (301311.SZ)",
+      "kind": "company",
+      "source": "昆船智能官网",
+      "site": "https://www.ksecit.com",
+      "title": "实干开局树信心，团结协作中大标 ——记昆船智能斩获重大项目的奋斗征程",
+      "url": "https://www.ksecit.com/cnPc/gsxw/485.html",
+      "time": "2025-04-08"
+    },
+    {
+      "theme": "海南自贸区·自贸港",
+      "company": "海汽集团 (603069.SH)",
+      "kind": "company",
+      "source": "海汽集团官网",
+      "site": "https://www.0898hq.com",
+      "title": "海汽集团与海南省地质局开展座谈交流",
+      "url": "https://www.0898hq.com/News/showContent.aspx?nid=38447",
+      "time": "2026-11-28"
+    },
+    {
+      "theme": "海南自贸区·自贸港",
+      "company": "海汽集团 (603069.SH)",
+      "kind": "company",
+      "source": "海汽集团官网",
+      "site": "https://www.0898hq.com",
+      "title": "优势互补聚合力 携手共赢谱新篇——海汽集团与海口交投集团展开座谈交流",
+      "url": "https://www.0898hq.com/News/showContent.aspx?nid=38412",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "海南自贸区·自贸港",
+      "company": "海汽集团 (603069.SH)",
+      "kind": "company",
+      "source": "海汽集团官网",
+      "site": "https://www.0898hq.com",
+      "title": "省运会执委会致信感谢海汽集团",
+      "url": "https://www.0898hq.com/News/showContent.aspx?nid=38364",
+      "time": "2026-10-28"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "良品铺子 (603719.SH)",
+      "kind": "company",
+      "source": "良品铺子官网",
+      "site": "https://www.517lppz.com",
+      "title": "拥抱自然的年轻人，都想放肆地吃一场",
+      "url": "https://www.517lppz.com/news/media/987.html",
+      "time": "2024-07-12"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "劲仔食品 (003000.SZ)",
+      "kind": "company",
+      "source": "劲仔食品官网",
+      "site": "https://www.jinzaifood.com.cn",
+      "title": "岳商大会传喜报！劲仔食品荣获两项殊荣",
+      "url": "https://www.jinzaifood.com.cn/content/details115_1329.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "劲仔食品 (003000.SZ)",
+      "kind": "company",
+      "source": "劲仔食品官网",
+      "site": "https://www.jinzaifood.com.cn",
+      "title": "增速超100%跻身Top3！劲仔食品黑五欧洲市场表现亮眼",
+      "url": "https://www.jinzaifood.com.cn/content/details115_1328.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "劲仔食品 (003000.SZ)",
+      "kind": "company",
+      "source": "劲仔食品官网",
+      "site": "https://www.jinzaifood.com.cn",
+      "title": "劲仔食品获深交所信息披露评价最高等级！",
+      "url": "https://www.jinzaifood.com.cn/content/details115_1327.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车",
+      "company": "圣龙股份 (603178.SH)",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "圣龙股份SRM项目上线，助力采购智慧升级",
+      "url": "https://www.sheng-long.com/index.php?m=home&c=View&a=index&aid=288",
+      "time": "2025-06-25"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车",
+      "company": "圣龙股份 (603178.SH)",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "圣龙众成汽车零部件（安徽）有限公司 开业",
+      "url": "https://www.sheng-long.com/index.php?m=home&c=View&a=index&aid=286",
+      "time": "2024-09-27"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车",
+      "company": "圣龙股份 (603178.SH)",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "圣龙股份：弯道加速，得靠“硬实力”",
+      "url": "https://www.sheng-long.com/index.php?m=home&c=View&a=index&aid=283",
+      "time": "2023-11-27"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "浙江鼎力 (603338.SH)",
+      "kind": "company",
+      "source": "浙江鼎力官网",
+      "site": "https://www.cndingli.com",
+      "title": "展会讯息丨美国拉斯维加斯工程机械展闭幕，鼎力收官！",
+      "url": "https://www.cndingli.com/news/companynews-detail-4644.htm",
+      "time": "2023-03-19"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "三一重工 (600031.SH)",
+      "kind": "company",
+      "source": "三一重工官网",
+      "site": "https://www.sany.com.cn",
+      "title": "2024上海宝马展圆满收官，三一现场签约超80亿元！",
+      "url": "https://www.sany.com.cn/news/57683.html",
+      "time": "2024-11-26"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "三一重工 (600031.SH)",
+      "kind": "company",
+      "source": "三一重工官网",
+      "site": "https://www.sany.com.cn",
+      "title": "200000台！三一中挖达成新的里程碑！",
+      "url": "https://www.sany.com.cn/news/57647.html",
+      "time": "2024-11-20"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "三一重工 (600031.SH)",
+      "kind": "company",
+      "source": "三一重工官网",
+      "site": "https://www.sany.com.cn",
+      "title": "三一再登福布斯！",
+      "url": "https://www.sany.com.cn/news/57646.html",
+      "time": "2024-11-19"
+    },
+    {
+      "theme": "航运港口·海运",
+      "company": "中远海控 (601919.SH)",
+      "kind": "company",
+      "source": "中远海控官网",
+      "site": "https://hold.coscoshipping.com",
+      "title": "中远海控旗下中远海运集运首艘24000TEU甲醇双燃料集装箱船命名",
+      "url": "https://hold.coscoshipping.com/col/col25043/art/2026/art_d89eac3026a4476599482aaa5b8476f6.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "航运港口·海运",
+      "company": "中远海控 (601919.SH)",
+      "kind": "company",
+      "source": "中远海控官网",
+      "site": "https://hold.coscoshipping.com",
+      "title": "中远海控旗下东方海外“东方诚信”轮在南通完成命名仪式",
+      "url": "https://hold.coscoshipping.com/col/col25043/art/2026/art_bd3c580a07754a5f9c377a688a4a016f.html",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "航运港口·海运",
+      "company": "中远海控 (601919.SH)",
+      "kind": "company",
+      "source": "中远海控官网",
+      "site": "https://hold.coscoshipping.com",
+      "title": "中远海控召开2026年第三季度业绩说明会",
+      "url": "https://hold.coscoshipping.com/col/col25043/art/2026/art_6a406611cbbf4a57ba57744e2b1b080c.html",
+      "time": "2026-11-17"
     }
   ],
   "metadata": {
     "last_updated": "2026-12-22 10:24:11",
-    "total_items": 3483,
+    "total_items": 3524,
     "unique_themes": 490,
-    "new_this_run": 10
+    "new_this_run": 10,
+    "last_company_append": "2026-12-22 12:21:45",
+    "added_this_run": 32
   }
 }

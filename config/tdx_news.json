@@ -1,120 +1,127 @@
 {
-  "updated_at": "2026-12-22 11:00",
-  "source": "ifind_search_news | bdate=20261217 edate=20261222(水位起点2026-12-17 19:54:15，未超7天)",
+  "updated_at": "2026-12-22 12:10",
+  "source": "ifind_search_news | bdate=20261221 edate=20261222(水位起点2026-12-21 22:54:39，未超7天) | TDX wenda_news_query不可用，ifind兜底",
   "themes": [
     {
-      "theme": "海南自贸区·政策预期",
+      "theme": "机器人执行器·人形机器人",
       "rank": 1,
       "articles": [
         {
-          "title": "开放的海南 流动的中国｜3 亿件快递见证海南自贸港澎湃活力",
-          "time": "2026-12-18",
-          "url": "https://finance.sina.cn/2026-12-18/detail-inkepxnq0675840.d.html",
-          "source": "新浪财经",
-          "theme": "海南自贸区·政策预期"
-        },
-        {
-          "title": "海南自贸港封关运作一周年观察",
-          "time": "2026-12-19",
-          "url": "https://www.yangtse.com/news/tt/202612/t20261219_423962.html",
-          "source": "扬子晚报",
-          "theme": "海南自贸区·政策预期"
-        },
-        {
-          "title": "改革潮起千帆劲——海南自贸港封关运作一周年观察",
-          "time": "2026-12-19",
-          "url": "https://www.gsjb.com/system/2026/12/19/031475607.shtml",
-          "source": "甘肃经济网",
-          "theme": "海南自贸区·政策预期"
-        },
-        {
-          "title": "潮起自贸港 通途向深蓝",
-          "time": "2026-12-18",
-          "url": "https://www.zgjtb.com/2026-12/18/content_549396.html",
-          "source": "中国交通新闻网",
-          "theme": "海南自贸区·政策预期"
-        },
-        {
-          "title": "封关一年，海南自贸港开放活力持续涌动",
-          "time": "2026-12-17",
-          "url": "https://www.sanqin.com/2026-12/17/content_20230870.html",
-          "source": "三秦都市报",
-          "theme": "海南自贸区·政策预期"
-        }
-      ]
-    },
-    {
-      "theme": "机器人执行器·产业趋势",
-      "rank": 2,
-      "articles": [
-        {
-          "title": "人形机器人核心零部件----机器人执行器！",
-          "time": "2026-12-19",
-          "url": "https://m-robo.datayes.com/feed/detail?id=667177",
-          "source": "萝卜投研",
-          "theme": "机器人执行器·产业趋势"
+          "title": "九部门重磅印发：《国家人形机器人产业标准体系建设指南（2026版）》",
+          "time": "2026-12-21",
+          "url": "https://www.sohu.com/a/1117493476_777213",
+          "source": "搜狐",
+          "theme": "机器人执行器·人形机器人"
         },
         {
           "title": "特斯拉人形机器人概念相关的股票有哪些？",
           "time": "2026-12-21",
           "url": "https://www.southmoney.com/subject/jiqiren/202612/2870891.html",
           "source": "南方财富网",
-          "theme": "机器人执行器·产业趋势"
+          "theme": "机器人执行器·人形机器人"
         },
         {
           "title": "人形机器人，核心公司梳理（附名单）",
           "time": "2026-12-21",
           "url": "https://m-robo.datayes.com/feed/detail?id=671080",
           "source": "萝卜投研",
-          "theme": "机器人执行器·产业趋势"
+          "theme": "机器人执行器·人形机器人"
         },
         {
-          "title": "避开题材陷阱！人形机器人 + 物理 AI，9 家真实进度对比",
-          "time": "2026-12-17",
-          "url": "https://www.tgb.cn/a/2xBjdet3Tz0",
-          "source": "淘股吧",
-          "theme": "机器人执行器·产业趋势"
+          "title": "九部门部署 标准体系建设护航人形机器人产业发展",
+          "time": "2026-12-21",
+          "url": "http://tibet.cn/cn/Instant/municipal/202612/t20261221_8081482.html",
+          "source": "tibet.cn",
+          "theme": "机器人执行器·人形机器人"
         },
         {
-          "title": "人形机器人+三季报业绩增长，核心公司梳理（附名单）",
-          "time": "2026-12-18",
-          "url": "https://m-robo.datayes.com/feed/detail?id=663661",
-          "source": "萝卜投研",
-          "theme": "机器人执行器·产业趋势"
+          "title": "特斯拉人形机器人产业链上市企业梳理",
+          "time": "2026-12-21",
+          "url": "https://www.southmoney.com/subject/jiqiren/202612/2870634.html",
+          "source": "南方财富网",
+          "theme": "机器人执行器·人形机器人"
         }
       ]
     },
     {
-      "theme": "中船系·国防军工",
+      "theme": "中船系·军工船舶",
+      "rank": 2,
+      "articles": [
+        {
+          "title": "国防军工板块表现亮眼，军工ETF国泰（512660）标的指数涨逾3%",
+          "time": "2026-12-21",
+          "url": "https://m.163.com/dy/article/LEM5CK9E0512B07B.html",
+          "source": "同花顺投资频道",
+          "theme": "中船系·军工船舶"
+        },
+        {
+          "title": "中国船舶今日股价现三连阳，这些ETF重仓持有该股",
+          "time": "2026-12-21",
+          "url": "http://news.10jqka.com.cn/19700122/c683090547.shtml",
+          "source": "同花顺财经",
+          "theme": "中船系·军工船舶"
+        },
+        {
+          "title": "主板船舶概念股票,建议收藏!(名单)",
+          "time": "2026-12-21",
+          "url": "http://www.southmoney.com/Special/gainiangu/202612/67698472.html",
+          "source": "南方财富网",
+          "theme": "中船系·军工船舶"
+        },
+        {
+          "title": "中船防务(600685) 公司资料-财务诊断 详细情况",
+          "time": "2026-12-22",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/company?code=600685&marketid=17&code_name=%E4%B8%AD%E8%88%B9%E9%98%B2%E5%8A%A1",
+          "source": "同花顺F10",
+          "theme": "中船系·军工船舶"
+        },
+        {
+          "title": "中船防务(600685) 经营分析-主营业务构成",
+          "time": "2026-12-22",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=600685&marketid=17&code_name=%E4%B8%AD%E8%88%B9%E9%98%B2%E5%8A%A1",
+          "source": "同花顺F10",
+          "theme": "中船系·军工船舶"
+        }
+      ]
+    },
+    {
+      "theme": "海南自贸区·自贸港",
       "rank": 3,
       "articles": [
         {
-          "title": "中船防务(600685) 概念题材-财务诊断 相关概念 上涨周期 题材要点",
+          "title": "焦点访谈丨海南自贸港封关一年：政策落地 红利生长",
+          "time": "2026-12-21",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqq2946310.shtml",
+          "source": "新浪财经",
+          "theme": "海南自贸区·自贸港"
+        },
+        {
+          "title": "海南自由贸易港发展圆桌对话会举行",
+          "time": "2026-12-21",
+          "url": "http://cn.chinagate.cn/news/2026-12/21/content_118822212.shtml",
+          "source": "中国发展门户网",
+          "theme": "海南自贸区·自贸港"
+        },
+        {
+          "title": "高水平对外开放迈出坚实步伐",
+          "time": "2026-12-21",
+          "url": "https://news.hndaily.cn/html/2026-12/21/content_58465_20125050.htm",
+          "source": "海南农垦报",
+          "theme": "海南自贸区·自贸港"
+        },
+        {
+          "title": "海南自贸区概念12月21日收涨0.14%：凯撒旅业涨10.06% 成分股一览",
+          "time": "2026-12-21",
+          "url": "http://news.10jqka.com.cn/19700122/c683105911.shtml",
+          "source": "同花顺财经",
+          "theme": "海南自贸区·自贸港"
+        },
+        {
+          "title": "海航控股(600221) 经营分析-零关税飞机购置政策解读",
           "time": "2026-12-22",
-          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/concept?code=600685&marketid=17&code_name=%E4%B8%AD%E8%88%B9%E9%98%B2%E5%8A%A1",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=600221&marketid=17&code_name=%E6%B5%B7%E8%88%AA%E6%8E%A7%E8%82%A1",
           "source": "同花顺F10",
-          "theme": "中船系·国防军工"
-        },
-        {
-          "title": "中船汉光收涨1.13%，当日主力净流入138.35万元",
-          "time": "2026-12-18",
-          "url": "https://www.sohu.com/a/1116644830_122014422",
-          "source": "搜狐",
-          "theme": "中船系·国防军工"
-        },
-        {
-          "title": "中船防务新接订单完成年度计划217.97%；沪电股份224Gbps产品小批量供货",
-          "time": "2026-12-18",
-          "url": "https://www.toutiao.com/article/7720435411835568681/?upstream_biz=VolcEngine&source=m_redirect",
-          "source": "m.toutiao.com",
-          "theme": "中船系·国防军工"
-        },
-        {
-          "title": "中船防务(600685) 经营分析-财务诊断 主营介绍 运营业务数据",
-          "time": "2026-12-22",
-          "url": "https://basic.10jqka.com.cn/600685/event.html",
-          "source": "同花顺F10",
-          "theme": "中船系·国防军工"
+          "theme": "海南自贸区·自贸港"
         }
       ]
     },
@@ -123,36 +130,36 @@
       "rank": 4,
       "articles": [
         {
-          "title": "桂发祥2026年12月18日涨停分析：休闲食品+财务稳健+消费复苏",
-          "time": "2026-12-18",
-          "url": "https://www.sohu.com/a/1116449186_122014422",
-          "source": "搜狐",
+          "title": "甘源食品(002991) 经营分析-休闲食品行业多样化创新化健康化趋势",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=002991&marketid=33&code_name=%E7%94%98%E6%BA%90%E9%A3%9F%E5%93%81",
+          "source": "同花顺F10",
           "theme": "休闲食品·消费复苏"
         },
         {
-          "title": "休闲食品10大相关企业排行榜_毛利率排名前十查询（第三季度）",
-          "time": "2026-12-17",
-          "url": "https://www.southmoney.com/xiaofei/202612/2865968.html",
-          "source": "南方财富网",
+          "title": "劲仔食品(003000) 经营分析-深海鳀鱼/鹌鹑蛋双龙头、高蛋白零食赛道",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=003000&marketid=33&code_name=%E5%8A%B2%E4%BB%94%E9%A3%9F%E5%93%81",
+          "source": "同花顺F10",
           "theme": "休闲食品·消费复苏"
         },
         {
-          "title": "食品饮料行业：板块已过凸点 关注行情扩散",
-          "time": "2026-12-20",
-          "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/851121118370/index.phtml",
-          "source": "新浪财经",
+          "title": "来伊份(603777) 经营分析-清洁标签/功能日常化/情绪消费三大趋势",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=603777&marketid=17&code_name=%E6%9D%A5%E4%BC%8A%E4%BB%BD",
+          "source": "同花顺F10",
           "theme": "休闲食品·消费复苏"
         },
         {
-          "title": "休闲食品10大企业排行榜（2026年12月16日成交量榜）",
-          "time": "2026-12-17",
-          "url": "http://www.southmoney.com/shipin/202612/2864793.html",
-          "source": "南方财富网",
-          "theme": "休闲食品·消费复苏"
-        },
-        {
-          "title": "劲仔食品(003000) 概念题材-财务诊断 相关概念 上涨周期 题材要点",
+          "title": "我市两集群入选省特色优势食品产业集群名单",
           "time": "2026-12-22",
+          "url": "http://www.heze.cn/hzrb/pc/c/content_166013.html",
+          "source": "中国菏泽网",
+          "theme": "休闲食品·消费复苏"
+        },
+        {
+          "title": "劲仔食品(003000) 概念题材-休闲鱼制品连续多年销量第一",
+          "time": "2026-12-21",
           "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/concept?code=003000&marketid=33&code_name=%E5%8A%B2%E4%BB%94%E9%A3%9F%E5%93%81",
           "source": "同花顺F10",
           "theme": "休闲食品·消费复苏"
@@ -160,90 +167,125 @@
       ]
     },
     {
-      "theme": "轮毂电机·新能源车",
+      "theme": "轮毂电机·新能源汽车",
       "rank": 5,
       "articles": [
         {
-          "title": "华阳智能、华阳智能电驱申请磁通轮毂电机相关专利，改进轮毂电机结构",
-          "time": "2026-12-20",
-          "url": "https://baijiahao.baidu.com/s?for=pc&id=1885056802240567226&wfr=spider",
-          "source": "百家号",
-          "theme": "轮毂电机·新能源车"
+          "title": "四电机与800V上身，宝马纯电M3要在CES回答身份问题",
+          "time": "2026-12-21",
+          "url": "https://www.itbear.com.cn/html/2026-12/1637383.html",
+          "source": "ITBear科技资讯",
+          "theme": "轮毂电机·新能源汽车"
         },
         {
-          "title": "WINICE与永久电助力自行车实测：中置电机和轮毂电机哪个好？",
-          "time": "2026-12-18",
-          "url": "https://www.sohu.com/a/1116603437_122645100",
+          "title": "永久电助力自行车选购指南：中置电机和轮毂电机哪个好，实战一测便知",
+          "time": "2026-12-21",
+          "url": "https://www.sohu.com/a/1117719600_122645100",
           "source": "搜狐",
-          "theme": "轮毂电机·新能源车"
+          "theme": "轮毂电机·新能源汽车"
         },
         {
-          "title": "2027-2033年中国电动自行车车轮行业现状与行业前景分析报告",
-          "time": "2026-12-19",
-          "url": "https://www.cir.cn/5/71/DianDongZiXingCheCheLunDeXianZhuangYuQianJing.html",
-          "source": "产业调研网",
-          "theme": "轮毂电机·新能源车"
+          "title": "苏州信测成功入选省级制造业中试平台升级名单！为新能源汽车产业创新再添助推器",
+          "time": "2026-12-21",
+          "url": "http://news.10jqka.com.cn/19700122/c683101972.shtml",
+          "source": "同花顺财经",
+          "theme": "轮毂电机·新能源汽车"
         },
         {
-          "title": "2027年阿塞拜疆新能源电动车及充电桩展EVCA 2027",
-          "time": "2026-12-18",
-          "url": "https://cj.sina.com.cn/articles/view/2342387077/8b9dfd8500101j2oh",
-          "source": "新浪财经网",
-          "theme": "轮毂电机·新能源车"
+          "title": "新能源汽车废旧动力电池回收管理暂行办法印发",
+          "time": "2026-01-19",
+          "url": "https://www.cnal.com/news-%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6/",
+          "source": "世铝网",
+          "theme": "轮毂电机·新能源汽车"
         },
         {
-          "title": "2027越南胡志明新能源电动车展Vietnam Cycle 2027",
-          "time": "2026-12-18",
-          "url": "https://www.sohu.com/a/1116400870_416504?type=slides",
-          "source": "搜狐",
-          "theme": "轮毂电机·新能源车"
+          "title": "今飞凯达年产200万件新能源汽车铝合金轮毂项目投产",
+          "time": "2026-01-16",
+          "url": "https://www.cnal.com/news-%E6%96%B0%E8%83%BD%E6%BA%90/",
+          "source": "世铝网",
+          "theme": "轮毂电机·新能源汽车"
         }
       ]
     },
     {
-      "theme": "海南自贸港·跨境物流",
+      "theme": "工程机械·基建",
       "rank": 6,
       "articles": [
         {
-          "title": "开放的海南 流动的中国｜3 亿件快递见证海南自贸港澎湃活力",
-          "time": "2026-12-18",
-          "url": "https://finance.sina.cn/2026-12-18/detail-inkepxnq0675840.d.html",
-          "source": "新浪财经",
-          "theme": "海南自贸港·跨境物流"
+          "title": "建设机械市盈率（TTM）-1.76倍：12月18日历史分位41.6%，处于历史中间区间",
+          "time": "2026-12-21",
+          "url": "http://news.10jqka.com.cn/19700122/c683087092.shtml",
+          "source": "同花顺财经",
+          "theme": "工程机械·基建"
         },
         {
-          "title": "海南自贸港封关运作一周年观察",
-          "time": "2026-12-19",
-          "url": "https://www.yangtse.com/news/tt/202612/t20261219_423962.html",
-          "source": "扬子晚报",
-          "theme": "海南自贸港·跨境物流"
+          "title": "建设机械(600984) 资讯列表-HD现代拿下3800亿韩元燃气发电机组订单供美国数据中心",
+          "time": "2026-12-17",
+          "url": "https://basic.10jqka.com.cn/600984/news.html",
+          "source": "同花顺F10",
+          "theme": "工程机械·基建"
         },
         {
-          "title": "潮起自贸港 通途向深蓝",
-          "time": "2026-12-18",
-          "url": "https://www.zgjtb.com/2026-12/18/content_549396.html",
-          "source": "中国交通新闻网",
-          "theme": "海南自贸港·跨境物流"
+          "title": "建设机械(600984) 经营分析-筑路工程机械/租赁/钢结构多元业务",
+          "time": "2026-12-22",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=600984&marketid=17&code_name=%E5%BB%BA%E8%AE%BE%E6%9C%BA%E6%A2%B0",
+          "source": "同花顺F10",
+          "theme": "工程机械·基建"
+        },
+        {
+          "title": "徐工机械(000425) 经营分析-智能化/绿色化/全球化/服务化四大趋势",
+          "time": "2026-12-22",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=000425&marketid=33&code_name=%E5%BE%90%E5%B7%A5%E6%9C%BA%E6%A2%B0",
+          "source": "同花顺F10",
+          "theme": "工程机械·基建"
+        },
+        {
+          "title": "危大工程的5大文件汇编：37号令+31号文+48号文+63号文+5号文",
+          "time": "2026-12-21",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNzIxODQ0Mw==&chksm=f1c260320a8fbabce9234ad7483524ea3c170c0f11a3e8a621f87795a1c1c2a6e6bf1cf1fdbe&idx=2&mid=2650154539&sn=fb19ac378d05a7600dfb3402ba9f6a17",
+          "source": "微信公众平台",
+          "theme": "工程机械·基建"
         }
       ]
     },
     {
-      "theme": "机器人本体·整机制造",
+      "theme": "航运港口·海运",
       "rank": 7,
       "articles": [
         {
-          "title": "人形机器人，核心公司梳理（附名单）",
+          "title": "地中海航运印巴红海线宁波首航 宁波舟山港全港集装箱航线总数已超310条",
           "time": "2026-12-21",
-          "url": "https://m-robo.datayes.com/feed/detail?id=671080",
-          "source": "萝卜投研",
-          "theme": "机器人本体·整机制造"
+          "url": "https://zjnews.zjol.com.cn/zjnews/202612/t20261221_32100664.shtml",
+          "source": "浙江在线",
+          "theme": "航运港口·海运"
         },
         {
-          "title": "人形机器人+三季报业绩增长，核心公司梳理（附名单）",
-          "time": "2026-12-18",
-          "url": "https://m-robo.datayes.com/feed/detail?id=663661",
-          "source": "萝卜投研",
-          "theme": "机器人本体·整机制造"
+          "title": "招商港口(001872) 公司资料-全球六大洲港口网络布局",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/company?code=001872&marketid=33&code_name=%E6%8B%9B%E5%95%86%E6%B8%AF%E5%8F%A3",
+          "source": "同花顺F10",
+          "theme": "航运港口·海运"
+        },
+        {
+          "title": "招商港口(001872) 经营分析-港口投资/运营/物流/智慧科技四大业务",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=001872&marketid=33&code_name=%E6%8B%9B%E5%95%86%E6%B8%AF%E5%8F%A3",
+          "source": "同花顺F10",
+          "theme": "航运港口·海运"
+        },
+        {
+          "title": "梧州：港口码头作业忙 通江达海货运旺",
+          "time": "2026-12-21",
+          "url": "http://www.gxnews.com.cn/staticpages/20261221/newgx6b2912f1-22028928.shtml",
+          "source": "广西新闻网",
+          "theme": "航运港口·海运"
+        },
+        {
+          "title": "行业追踪|港口航运市场（12月15日-12月21日）：巴拿马极限型(BPI)价格环比大幅下跌",
+          "time": "2026-12-21",
+          "url": "http://news.10jqka.com.cn/19700122/c683101918.shtml",
+          "source": "同花顺财经",
+          "theme": "航运港口·海运"
         }
       ]
     }
@@ -252,7 +294,8 @@
     "total_themes": 7,
     "themes_with_news": 7,
     "themes_empty": 0,
-    "total_articles": 32,
+    "total_articles": 35,
     "max_per_theme": 5
-  }
+  },
+  "gap_note": "TDX连接器wenda_news_query工具不可用，使用ifind search_news兜底；水位起点2026-12-21 22:54:39，bdate=20261221 edate=20261222"
 }
