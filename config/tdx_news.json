@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:15:00+08:00",
-  "source": "tdx_connector_wenda_news_query",
+  "updated_at": "2026-12-18T14:30:00+08:00",
+  "source": "ifind_search_news",
   "window": "20261217-20261218(水位起点2026-12-17 19:54:15)",
   "themes": [
     {
@@ -190,12 +190,84 @@
     {
       "theme": "人形机器人·核心零部件",
       "rank": 6,
-      "articles": []
+      "articles": [
+        {
+          "title": "九部门印发人形机器人标准指南，2028年前补齐至少100项关键标准",
+          "time": "2026-12-18 00:00:00",
+          "url": "http://news.10jqka.com.cn/deep-topic/topic/dt_01MA3EX4WYBVF1WQAEJ1WMTN74",
+          "source": "同花顺财经",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "2027-2032年中国人形机器人行业竞争分析及发展前景预测研究分析",
+          "time": "2026-12-18 00:00:00",
+          "url": "https://www.chinairn.com/hyzx/20261218/172528113.shtml",
+          "source": "中国航空新闻网",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "谐波减速器行业深度报告：机器人核心赛道系列：具身爆发前夜将至，迎谐波减速器之春",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTY2MDA2MA==&chksm=819fe2fe9feeb9a12a3a873698c3949abb0e644f2a430a212e680a6dbedf0063cac8abdf3f58&idx=4&mid=2653789774&sn=83251e40f6b3d6afacc4a4f7b6880477",
+          "source": "微信公众平台",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "2026年中国人形机器人行业现状与未来趋势分析",
+          "time": "2026-12-18 00:00:00",
+          "url": "https://www.chinairn.com/hyzx/20261218/173116900.shtml",
+          "source": "中国航空新闻网",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "人形机器人史上最全面国家标准将至",
+          "time": "2026-12-18 00:00:00",
+          "url": "http://www.chinaaet.com/article/3000182801",
+          "source": "电子技术应用",
+          "theme": "人形机器人·核心零部件"
+        }
+      ]
     },
     {
       "theme": "人形机器人·本体制造",
       "rank": 7,
-      "articles": []
+      "articles": [
+        {
+          "title": "中联重科人形机器人征战顶级赛事！“机器人世界杯”长沙赛精彩开赛",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://jixie.ibicn.com/news/hangye/27475.html",
+          "source": "jixie.ibicn.com",
+          "theme": "人形机器人·本体制造"
+        },
+        {
+          "title": "2026年中国人形机器人行业现状与未来趋势分析",
+          "time": "2026-12-18 00:00:00",
+          "url": "https://www.chinairn.com/hyzx/20261218/173116900.shtml",
+          "source": "中国航空新闻网",
+          "theme": "人形机器人·本体制造"
+        },
+        {
+          "title": "物理AI进入落地关键期：六家上市公司的系统、本体与部件布局",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://www.sohu.com/a/1116041939_122650448",
+          "source": "搜狐",
+          "theme": "人形机器人·本体制造"
+        },
+        {
+          "title": "工信部等九部门：建设人形机器人产业标准体系结构",
+          "time": "2026-12-18 00:00:00",
+          "url": "https://www.yicai.com/brief/103496132.html",
+          "source": "第一财经",
+          "theme": "人形机器人·本体制造"
+        },
+        {
+          "title": "多重产业利好共振，人形机器人板块再度集体爆发，安培龙涨超10%",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://cj.sina.com.cn/articles/view/5952915705/162d248f906703v2k0",
+          "source": "新浪财经网",
+          "theme": "人形机器人·本体制造"
+        }
+      ]
     },
     {
       "theme": "化学原料·制冷剂涨价",
@@ -241,19 +313,91 @@
     {
       "theme": "储能·电力改革",
       "rank": 9,
-      "articles": []
+      "articles": [
+        {
+          "title": "今日行业动态｜河北发布明确电网侧独立储能电价政策有关事项的通知！容量电价标准200元/KW·年，6h折算",
+          "time": "2026-12-18 00:00:00",
+          "url": "https://www.escn.com.cn/news/show-2345719.html",
+          "source": "中国储能网",
+          "theme": "储能·电力改革"
+        },
+        {
+          "title": "中国储能企业系统级安全回应全球储能市场需求",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://m.huanqiu.com/article/4USx924kUJ3",
+          "source": "环球网",
+          "theme": "储能·电力改革"
+        },
+        {
+          "title": "2027年，能源规则换了打法",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://www.cpnn.com.cn/news/zngc/202612/t20261217_1933683.html",
+          "source": "中国能源新闻网",
+          "theme": "储能·电力改革"
+        },
+        {
+          "title": "“十五五”新型储能三道必答题",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://cj.sina.com.cn/articles/view/8009774129/1dd6b74310010203i7",
+          "source": "新浪财经网",
+          "theme": "储能·电力改革"
+        },
+        {
+          "title": "2027年储能行业策略(大储)：国内部分储能政策边际向好 海外需求旺盛",
+          "time": "2026-12-18 00:00:00",
+          "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850968291372/index.phtml",
+          "source": "新浪财经",
+          "theme": "储能·电力改革"
+        }
+      ]
     },
     {
       "theme": "旅游酒店·消费复苏",
       "rank": 10,
-      "articles": []
+      "articles": [
+        {
+          "title": "旅游酒店概念震荡回升 曲江文旅直线涨停",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://www.toutiao.com/article/7720086483613073939/?upstream_biz=VolcEngine&source=m_redirect",
+          "source": "m.toutiao.com",
+          "theme": "旅游酒店·消费复苏"
+        },
+        {
+          "title": "文旅动线加县城配套，雅斯特酒店在县域找到双客群的平衡点",
+          "time": "2026-12-18 00:00:00",
+          "url": "https://www.cinic.org.cn/zgzz/qy/1667388.html",
+          "source": "中国产业经济信息网",
+          "theme": "旅游酒店·消费复苏"
+        },
+        {
+          "title": "旅游酒店板块午后回暖，曲江文旅回封涨停",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://stock.stockstar.com/IG2026121700017765.shtml",
+          "source": "证券之星",
+          "theme": "旅游酒店·消费复苏"
+        },
+        {
+          "title": "旅游酒店概念震荡回升",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://www.yicai.com/brief/103494468.html",
+          "source": "第一财经",
+          "theme": "旅游酒店·消费复苏"
+        },
+        {
+          "title": "旅游酒店板块短线拉升，曲江文旅涨停",
+          "time": "2026-12-17 00:00:00",
+          "url": "https://stock.stockstar.com/IG2026121700010670.shtml",
+          "source": "证券之星",
+          "theme": "旅游酒店·消费复苏"
+        }
+      ]
     }
   ],
   "statistics": {
     "total_themes": 10,
-    "themes_with_news": 5,
-    "themes_empty": 5,
-    "total_articles": 24,
+    "themes_with_news": 10,
+    "themes_empty": 0,
+    "total_articles": 44,
     "max_per_theme": 5
   }
 }

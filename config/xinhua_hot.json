@@ -1,48 +1,27 @@
 {
-  "updated_at": "2026-12-18 14:15",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 12:00:38-14:00:38(水位早于2小时前，夹至2小时)",
+  "updated_at": "2026-12-22 10:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 08:00:00-10:00:00(水位起点早于2小时前，夹至2小时)",
   "items": [
     {
-      "title": "午评：沪指涨0.28% 海南自贸区板块领涨",
-      "pub": "2026-12-18 11:46:54",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558688532995170304/1",
+      "title": "【五大信披媒体精华摘要】12月22日",
+      "pub": "2026-12-22 08:01:07",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560070701508534272/1",
       "source": "新华财经",
       "rank": 1
     },
     {
-      "title": "12月18日凯撒旅业（000796）股票异动解析",
-      "pub": "2026-12-18 11:54:08",
-      "url": "https://www.jiuyangongshe.com/action/detail/2gxk9hju248",
+      "title": "货币市场日报：12月21日",
+      "pub": "2026-12-21 19:54:35",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/559896111641894912/1",
       "source": "新华财经",
       "rank": 2
     },
     {
-      "title": "12月18日海汽集团（603069）股票异动解析",
-      "pub": "2026-12-18 11:54:08",
-      "url": "https://www.jiuyangongshe.com/action/detail/3fvhksx0vtv",
+      "title": "百万元“抗癌针”诊疗服务有了收费规范",
+      "pub": "2026-12-22 08:05:27",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560083124689166336/1",
       "source": "新华财经",
       "rank": 3
-    },
-    {
-      "title": "12月18日海南发展（002163）股票异动解析",
-      "pub": "2026-12-18 11:54:08",
-      "url": "https://www.jiuyangongshe.com/action/detail/11hmu3hldaa",
-      "source": "新华财经",
-      "rank": 4
-    },
-    {
-      "title": "【图片新闻】海南自贸港封关运作一周年成果丰硕",
-      "pub": "2026-12-18 00:00:00",
-      "url": "http://epaper.stcn.com/con/202612/18/content_3008043.html",
-      "source": "新华财经",
-      "rank": 5
-    },
-    {
-      "title": "海南自贸港发布封关一年“成绩单”",
-      "pub": "2026-12-17 17:02:54",
-      "url": "http://www.chinanews.com.cn/cj/2026/12-17/10750432.shtml",
-      "source": "新华财经",
-      "rank": 6
     }
   ]
 }

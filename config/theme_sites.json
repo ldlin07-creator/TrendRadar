@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-18 14:44",
-  "source": "WebSearch+WebFetch | 2026-12-18 14:44:26 新增0条行业/0条公司官网资讯",
+  "updated_at": "2026-12-22 10:24",
+  "source": "WebSearch+WebFetch | 2026-12-22 10:24:11 新增6条行业/4条公司官网资讯",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -34691,12 +34691,122 @@
       "url": "http://www.jinjiang.com/news/20261214_003.html",
       "time": "2026-12-14 12:30",
       "fetched_at": "2026-12-18 14:44:25"
+    },
+    {
+      "theme": "人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://zria.org.cn",
+      "title": "浙江省机器人产业发展协会 - 首页",
+      "url": "https://zria.org.cn",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "核电核能",
+      "company": "",
+      "kind": "industry",
+      "source": "中国核能行业协会",
+      "site": "https://china-nea.cn",
+      "title": "中国核能行业协会 - 首页",
+      "url": "https://china-nea.cn",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "量子通信",
+      "company": "",
+      "kind": "industry",
+      "source": "陕西省量子通信产业协会",
+      "site": "https://sxlzxh.com",
+      "title": "陕西省量子通信产业协会 - 首页",
+      "url": "https://sxlzxh.com",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "海南自贸港",
+      "company": "",
+      "kind": "industry",
+      "source": "海南省会展协会",
+      "site": "https://hncea.com.cn",
+      "title": "海南省会展协会 - 首页",
+      "url": "https://hncea.com.cn",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "化学原料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国制冷空调工业协会",
+      "site": "https://chinacraa.org",
+      "title": "中国制冷空调工业协会 - 首页",
+      "url": "https://chinacraa.org",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "储能",
+      "company": "",
+      "kind": "industry",
+      "source": "中关村储能产业技术联盟",
+      "site": "https://cnesa.org",
+      "title": "中关村储能产业技术联盟 - 首页",
+      "url": "https://cnesa.org",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "人形机器人·核心零部件",
+      "company": "绿的谐波 688017",
+      "kind": "company",
+      "source": "绿的谐波官网",
+      "site": "https://leaderdrive.cn",
+      "title": "绿的谐波 - 谐波减速器/RV减速器/精密传动核心部件/人形机器人关节模组",
+      "url": "https://leaderdrive.cn",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "人形机器人·核心零部件",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://szzhaowei.net",
+      "title": "兆威机电 - 精密传动系统/微型减速电机/人形机器人核心部件",
+      "url": "https://szzhaowei.net",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "核电核能",
+      "company": "中广核技 000881",
+      "kind": "company",
+      "source": "中广核技官网",
+      "site": "https://cgnnt.com.cn",
+      "title": "中广核技 - 核技术应用/辐照加工/核电站运维/核能装备",
+      "url": "https://cgnnt.com.cn",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "量子通信",
+      "company": "东信和平 600391",
+      "kind": "company",
+      "source": "东信和平官网",
+      "site": "https://eastcompeace.com.cn",
+      "title": "东信和平 - 量子通信/网络安全/密码产品/数据安全解决方案",
+      "url": "https://eastcompeace.com.cn",
+      "time": "2026-12-22",
+      "fetched_at": "2026-12-22 10:24:11"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-18 12:32:59",
-    "total_items": 3418,
-    "unique_themes": 473,
-    "new_this_run": 0
+    "last_updated": "2026-12-22 10:24:11",
+    "total_items": 3483,
+    "unique_themes": 490,
+    "new_this_run": 10
   }
 }
