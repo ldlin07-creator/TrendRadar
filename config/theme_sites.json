@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-22 13:24:15",
-  "source": "WebSearch+WebFetch | 2026-12-22 13:24:15 新增 15 条，跳过重复 0 条",
+  "updated_at": "2026-12-22 16:25:55",
+  "source": "WebSearch+WebFetch | 2026-12-22 16:25:55 新增 37 条，跳过重复 2 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -35361,6 +35361,376 @@
       "title": "徐工3家企业获AEO高级认证",
       "url": "https://www.xcmg.com/aboutus/news-detail-1129065.htm",
       "time": "2026-12-17"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟动态｜联盟受邀出席第三届人形机器人投融资研讨会，关注2027年产业与投资方向",
+      "url": "https://www.cdra.hk/news/100678",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟汇总｜2026具身智能机器人产业全景图",
+      "url": "https://www.cdra.hk/news/99860",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人产业发展联盟",
+      "site": "https://www.cdra.hk",
+      "title": "联盟观察｜国家数据基础设施建设征求意见，机器人训练数据有哪些新方向？",
+      "url": "https://www.cdra.hk/news/99558",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://zria.org.cn",
+      "title": "【协会动态】由我会主办的具身智能科技文旅专题研讨交流会今日在杭州举办",
+      "url": "https://zria.org.cn/index/xhdt/942.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://zria.org.cn",
+      "title": "【协会动态】由我会主办的具身智能产业创新与基础设施技术交流会在杭举办",
+      "url": "https://zria.org.cn/index/xhdt/938.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "",
+      "kind": "industry",
+      "source": "浙江省机器人产业发展协会",
+      "site": "https://zria.org.cn",
+      "title": "【协会动态】浙江省机器人产业发展协会第二届会员大会第三次会议顺利召开",
+      "url": "https://zria.org.cn/index/xhdt/923.html",
+      "time": "2026-11-16"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "苏州市机器人产业协会",
+      "site": "http://robotsz.org.cn",
+      "title": "事关智能机器人，八大发展趋势发布！",
+      "url": "https://mp.weixin.qq.com/s/oTJai1VIpffFhsjfEKg05Q",
+      "time": "2026-07-30"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "苏州市机器人产业协会",
+      "site": "http://robotsz.org.cn",
+      "title": "工信部数据：累计400款人形机器人，比去年多了70款，采购额翻了2.3倍",
+      "url": "https://mp.weixin.qq.com/s/XaIQ48LWoIsCs2zI3aHxgA",
+      "time": "2026-07-22"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "",
+      "kind": "industry",
+      "source": "苏州市机器人产业协会",
+      "site": "http://robotsz.org.cn",
+      "title": "我国人形机器人今年整机产量有望破10万台",
+      "url": "https://mp.weixin.qq.com/s/ulgwcXwxIb6wCk6g8WSq-Q",
+      "time": "2026-07-08"
+    },
+    {
+      "theme": "海南自贸区·自由贸易港",
+      "company": "",
+      "kind": "industry",
+      "source": "海南自由贸易港官网",
+      "site": "https://www.hnftp.gov.cn",
+      "title": "海南《人民日报》报道：自贸港封关首年，海口空港综合保税区进境维修飞机数量已经过百",
+      "url": "https://www.hnftp.gov.cn/xwzx/ywsd/202612/t20261222_4200139.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "海南自贸区·自由贸易港",
+      "company": "",
+      "kind": "industry",
+      "source": "海南自由贸易港官网",
+      "site": "https://www.hnftp.gov.cn",
+      "title": "丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动",
+      "url": "https://www.hnftp.gov.cn/xwzx/ywsd/202612/t20261222_4200136.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "海南自贸区·自由贸易港",
+      "company": "",
+      "kind": "industry",
+      "source": "海南自由贸易港官网",
+      "site": "https://www.hnftp.gov.cn",
+      "title": "海南自贸港封关运作一年主题巡展走进海南大学",
+      "url": "https://www.hnftp.gov.cn/xwzx/ywsd/202612/t20261222_4200131.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国副食流通协会",
+      "site": "https://www.cfca.net.cn",
+      "title": "中国副食流通协会ISGC烈酒大赛在遵义启幕",
+      "url": "https://www.cfca.net.cn/xwdt/xhdt/25349.html",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国焙烤食品糖制品工业协会",
+      "site": "http://www.china-bakery.com.cn",
+      "title": "三天盛会说透“鲜”+“实”！2026秋季焙烤展圆满闭幕，明年秋展成都见",
+      "url": "https://mp.weixin.qq.com/s/P1VV1IuXXBm-mKNBPqx4nw",
+      "time": "2026-10-24"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国焙烤食品糖制品工业协会",
+      "site": "http://www.china-bakery.com.cn",
+      "title": "2026秋季焙烤展在武汉开幕，“新鲜零食”生态全景落地成全场焦点",
+      "url": "https://mp.weixin.qq.com/s/TVI-3GNu6W-3ARRuPwWsAg",
+      "time": "2026-10-23"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国焙烤食品糖制品工业协会",
+      "site": "http://www.china-bakery.com.cn",
+      "title": "关于发布《食品安全国家标准 食品中污染物限量》（GB 2762-2026）等23项食品安全国家标准和修改单的公告（2026年 第8号）",
+      "url": "https://www.nhc.gov.cn/sps/c100088/202612/14e8e0f6ed7945c0a7783a9651847838.shtml",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "秦川机床 000837",
+      "kind": "company",
+      "source": "秦川机床官网",
+      "site": "https://www.qinchuan.com",
+      "title": "【集团资讯】法士特集团外部董事到公司开展调研工作",
+      "url": "https://www.qinchuan.com/show-28-1895-1.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "秦川机床 000837",
+      "kind": "company",
+      "source": "秦川机床官网",
+      "site": "https://www.qinchuan.com",
+      "title": "【集团资讯】干部月度综合例会丨奋力决战收好官 前瞻谋篇启新局",
+      "url": "https://www.qinchuan.com/show-28-1893-1.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "秦川机床 000837",
+      "kind": "company",
+      "source": "秦川机床官网",
+      "site": "https://www.qinchuan.com",
+      "title": "【集团资讯】秦川集团荣获2026年度机械工业科学技术奖",
+      "url": "https://www.qinchuan.com/show-28-1882-1.html",
+      "time": "2026-11-19"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 | ZWHAND × 世界机器人博览会（WRC）",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-shi-jie-ji-qi-ren-bo-lan-hui-wrc.html",
+      "time": "2026-08-24"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "承远志，拓新天——兆威机电二十五载智造之路",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/cheng-yuan-zhi-ta-xin-tian-zhao-wei-ji-dian-er-shi-wu-zai.html",
+      "time": "2026-04-21"
+    },
+    {
+      "theme": "机器人执行器·人形机器人",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.szzhaowei.net",
+      "title": "2026 ZWHAND × 入驻广州梅心沙线下体验店",
+      "url": "https://www.szzhaowei.net/inzhaowei/news/2026zwhandx-ru-zhu-guang-zhou-mei-xin-sha-xian-xia-ti-yan.html",
+      "time": "2026-04-04"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com",
+      "title": "海天瑞声亮相2026声音探索者系列论坛，方言数据集入选实践案例",
+      "url": "https://www.haitianruisheng.com/news-12484.htm",
+      "time": "2026-10-30"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com",
+      "title": "专注AI数据二十余年｜海天瑞声入选2026北京民营企业专精特新百强",
+      "url": "https://www.haitianruisheng.com/news-10608.htm",
+      "time": "2026-09-22"
+    },
+    {
+      "theme": "机器人数据采集·具身智能",
+      "company": "海天瑞声 688787",
+      "kind": "company",
+      "source": "海天瑞声官网",
+      "site": "https://www.haitianruisheng.com",
+      "title": "海天瑞声获颁国家首批数据产权登记凭证，推动高质量数据价值释放",
+      "url": "https://www.haitianruisheng.com/news-12448.htm",
+      "time": "2026-09-21"
+    },
+    {
+      "theme": "海南自贸区·自由贸易港",
+      "company": "海汽集团 603069",
+      "kind": "company",
+      "source": "海汽集团官网",
+      "site": "https://www.0898hq.com",
+      "title": "定安海汽实业有限公司定安汽车总站项目3#楼招租中选候选人公示",
+      "url": "https://www.0898hq.com/News/showContent.aspx?nid=38474",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "海南自贸区·自由贸易港",
+      "company": "海汽集团 603069",
+      "kind": "company",
+      "source": "海汽集团官网",
+      "site": "https://www.0898hq.com",
+      "title": "海汽大厦2027年度售电服务采购项目中选候选人公示",
+      "url": "https://www.0898hq.com/News/showContent.aspx?nid=38473",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "海南自贸区·自由贸易港",
+      "company": "海汽集团 603069",
+      "kind": "company",
+      "source": "海汽集团官网",
+      "site": "https://www.0898hq.com",
+      "title": "海南海汽旅游汽车租赁有限公司秀英汽车维修厂售电服务采购项目公开比选公告",
+      "url": "https://www.0898hq.com/News/showContent.aspx?nid=38472",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车",
+      "company": "圣龙股份 603178",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "圣龙股份SRM项目上线，助力采购智慧升级",
+      "url": "https://www.sheng-long.com/index.php?a=index&aid=288&c=View&m=home",
+      "time": "2025-06"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车",
+      "company": "圣龙股份 603178",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "圣龙众成汽车零部件（安徽）有限公司 开业",
+      "url": "https://www.sheng-long.com/index.php?a=index&aid=286&c=View&m=home",
+      "time": "2024-09"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车",
+      "company": "圣龙股份 603178",
+      "kind": "company",
+      "source": "圣龙股份官网",
+      "site": "https://www.sheng-long.com",
+      "title": "圣龙股份：弯道加速，得靠“硬实力”",
+      "url": "https://www.sheng-long.com/index.php?a=index&aid=283&c=View&m=home",
+      "time": "2023-11"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "华宝股份 603517",
+      "kind": "company",
+      "source": "华宝股份官网",
+      "site": "https://hbglobal.com",
+      "title": "深入创新促零售汤底新标准 全链服务展解决方案专业功底——嘉豪定制汤底方案落地，助力头部零售渠道鲜熬原汤上新",
+      "url": "https://www.hbglobal.com/news-graphics/619.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "华宝股份 603517",
+      "kind": "company",
+      "source": "华宝股份官网",
+      "site": "https://hbglobal.com",
+      "title": "以香筑底，以味传脉—华宝集团全链赋能中餐走向世界",
+      "url": "https://www.hbglobal.com/news-graphics/618.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "华宝股份 603517",
+      "kind": "company",
+      "source": "华宝股份官网",
+      "site": "https://hbglobal.com",
+      "title": "华宝集团CEO夏利群一行调研广东嘉豪 共探调味品业务增长路径",
+      "url": "https://www.hbglobal.com/news-graphics/617.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "波罗的海干散货·航运周期",
+      "company": "中远海特 600428",
+      "kind": "company",
+      "source": "中远海特官网",
+      "site": "https://spe.coscoshipping.com",
+      "title": "服务2030摩洛哥世界杯，这批中国内燃机车已就位",
+      "url": "https://spe.coscoshipping.com/main/index",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "波罗的海干散货·航运周期",
+      "company": "中远海特 600428",
+      "kind": "company",
+      "source": "中远海特官网",
+      "site": "https://spe.coscoshipping.com",
+      "title": "又一个“高佬”乘坐特运大船！还实现了国内同类设备首次出口",
+      "url": "https://spe.coscoshipping.com/main/index",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "波罗的海干散货·航运周期",
+      "company": "中远海特 600428",
+      "kind": "company",
+      "source": "中远海特官网",
+      "site": "https://spe.coscoshipping.com",
+      "title": "10层楼高、重430吨的卸船机完成整机跨洋“搬家”",
+      "url": "https://spe.coscoshipping.com/main/index",
+      "time": "2026-12-08"
     }
   ],
   "metadata": {
