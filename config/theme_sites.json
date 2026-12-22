@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-22 12:21:45",
-  "source": "WebSearch+WebFetch | 2026-12-22 11:28:13 新增 9 条，跳过重复 0 条 | 公司官网新闻追加 32 条 (2026-12-22 12:21)",
+  "updated_at": "2026-12-22 13:24:15",
+  "source": "WebSearch+WebFetch | 2026-12-22 13:24:15 新增 15 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -35211,13 +35211,163 @@
       "title": "中远海控召开2026年第三季度业绩说明会",
       "url": "https://hold.coscoshipping.com/col/col25043/art/2026/art_6a406611cbbf4a57ba57744e2b1b080c.html",
       "time": "2026-11-17"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国副食流通协会",
+      "site": "https://cfca.net.cn",
+      "title": "追溯大会 | 2025（第十届）中国食品安全追溯大会在京召开",
+      "url": "https://cfca.net.cn/index/25264.html?1796109299087",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国副食流通协会",
+      "site": "https://cfca.net.cn",
+      "title": "2026（第十一届）食品安全追溯大会暨ISGC烈酒大赛酒水供需对接会在贵州遵义召开",
+      "url": "https://cfca.net.cn/xwdt/xhdt/25348.html?1796109299087",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "休闲食品·消费复苏",
+      "company": "",
+      "kind": "industry",
+      "source": "中国副食流通协会",
+      "site": "https://cfca.net.cn",
+      "title": "会议通知丨关于召开2026（第十一届）食品安全追溯大会暨ISGC大赛酒水供需对接会的通知",
+      "url": "https://cfca.net.cn/xwdt/xhdt/25345.html?1796109299087",
+      "time": "2026-12-01"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工程机械工业协会",
+      "site": "http://www.cncma.org",
+      "title": "BICES 2027商务洽谈会在上海举办",
+      "url": "http://www.cncma.org/article/22917",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工程机械工业协会",
+      "site": "http://www.cncma.org",
+      "title": "bauma CHINA 2026工程机械市场营销与出海大会在上海召开",
+      "url": "http://www.cncma.org/article/22905",
+      "time": "2026-11-25"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "",
+      "kind": "industry",
+      "source": "中国工程机械工业协会",
+      "site": "http://www.cncma.org",
+      "title": "bauma CHINA 2026工程机械科技创新大会在上海召开",
+      "url": "http://www.cncma.org/article/22890",
+      "time": "2026-11-23"
+    },
+    {
+      "theme": "航运港口·海运",
+      "company": "",
+      "kind": "industry",
+      "source": "中国港口协会",
+      "site": "https://www.chinaports.org",
+      "title": "喜报——中国港口协会获选2026年上海市促进现代航运服务业创新项目",
+      "url": "https://www.chinaports.org/site/content/260048.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "航运港口·海运",
+      "company": "",
+      "kind": "industry",
+      "source": "中国港口协会",
+      "site": "https://www.chinaports.org",
+      "title": "顾金山会长会见扬州市市长郑海涛一行",
+      "url": "https://www.chinaports.org/site/content/260032.html",
+      "time": "2026-11-05"
+    },
+    {
+      "theme": "航运港口·海运",
+      "company": "",
+      "kind": "industry",
+      "source": "中国港口协会",
+      "site": "https://www.chinaports.org",
+      "title": "顾金山：绿色低碳港口建设成效丰硕 锚定未来推进港航全链条深度减碳",
+      "url": "https://www.chinaports.org/site/content/260012.html",
+      "time": "2026-10-24"
+    },
+    {
+      "theme": "中船系·军工船舶",
+      "company": "中船防务 (601669.SH)",
+      "kind": "company",
+      "source": "中船防务官网",
+      "site": "http://www.csic.com.cn",
+      "title": "今日冬至｜中船二十四节气",
+      "url": "http://www.csic.com.cn/n5/n18/c34512/content.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "中船系·军工船舶",
+      "company": "中船防务 (601669.SH)",
+      "kind": "company",
+      "source": "中船防务官网",
+      "site": "http://www.csic.com.cn",
+      "title": "徐鹏与上海电气党委书记、董事长吴磊会谈 进一步深化战略合作伙伴关系",
+      "url": "http://www.csic.com.cn/n5/n18/c34501/content.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "中船系·军工船舶",
+      "company": "中船防务 (601669.SH)",
+      "kind": "company",
+      "source": "中船防务官网",
+      "site": "http://www.csic.com.cn",
+      "title": "船音访谈｜探寻百年学堂遗址 回望中船集团八院向海图强的奋斗征程",
+      "url": "http://www.csic.com.cn/n5/n18/c34496/content.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "徐工机械 (000425.SZ)",
+      "kind": "company",
+      "source": "徐工机械官网",
+      "site": "https://www.xcmg.com",
+      "title": "徐工华东大区正式启航",
+      "url": "https://www.xcmg.com/aboutus/news-detail-1129067.htm",
+      "time": "2026-12-20"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "徐工机械 (000425.SZ)",
+      "kind": "company",
+      "source": "徐工机械官网",
+      "site": "https://www.xcmg.com",
+      "title": "徐工连续三年入选福布斯出海全球化旗舰品牌",
+      "url": "https://www.xcmg.com/aboutus/news-detail-1129064.htm",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "工程机械·基建",
+      "company": "徐工机械 (000425.SZ)",
+      "kind": "company",
+      "source": "徐工机械官网",
+      "site": "https://www.xcmg.com",
+      "title": "徐工3家企业获AEO高级认证",
+      "url": "https://www.xcmg.com/aboutus/news-detail-1129065.htm",
+      "time": "2026-12-17"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-22 10:24:11",
-    "total_items": 3524,
+    "last_updated": "2026-12-22 13:24:15",
+    "total_items": 3539,
     "unique_themes": 490,
-    "new_this_run": 10,
+    "new_this_run": 15,
     "last_company_append": "2026-12-22 12:21:45",
     "added_this_run": 32
   }
