@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-22 10:24",
-  "source": "WebSearch+WebFetch | 2026-12-22 10:24:11 新增6条行业/4条公司官网资讯",
+  "updated_at": "2026-12-22 11:28:13",
+  "source": "WebSearch+WebFetch | 2026-12-22 11:28:13 新增 9 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -34801,6 +34801,96 @@
       "url": "https://eastcompeace.com.cn",
       "time": "2026-12-22",
       "fetched_at": "2026-12-22 10:24:11"
+    },
+    {
+      "theme": "机器人执行器·新能源车",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人在线",
+      "site": "https://www.imrobotic.com",
+      "title": "发布即落地，方案见真章丨海康机器人携手吉利汽车把SPS物流新解法",
+      "url": "https://www.imrobotic.com/news/detail/37967",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·新能源车",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人在线",
+      "site": "https://www.imrobotic.com",
+      "title": "把运动控制写进国产操作系统 德壹医疗以具身智能国产底座筑牢数据安全防线",
+      "url": "https://www.imrobotic.com/news/detail/37966",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·新能源车",
+      "company": "",
+      "kind": "industry",
+      "source": "机器人在线",
+      "site": "https://www.imrobotic.com",
+      "title": "凯乐士科技通过IEC 62443-4-1认证，为全球客户提供可验证的安全开发保障",
+      "url": "https://www.imrobotic.com/news/detail/37905",
+      "time": ""
+    },
+    {
+      "theme": "机器人执行器·新能源车",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "具身智能最强教具！数据采集五大路线盘点",
+      "url": "https://www.aibangbots.com/a/15361",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "机器人执行器·新能源车",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "高擎新一代关节模组发布，扭矩密度、力控精度等多项核心指标提升",
+      "url": "https://www.aibangbots.com/a/15346",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "机器人执行器·新能源车",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人",
+      "site": "https://www.aibangbots.com",
+      "title": "自变量发布 XRZero-G1： 无本体数据训出全身移动操作，无需真机数据采集",
+      "url": "https://www.aibangbots.com/a/15337",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "中船系·国防军工",
+      "company": "中船防务 600685",
+      "kind": "company",
+      "source": "同花顺F10",
+      "site": "https://basic.10jqka.com.cn/600685",
+      "title": "中船防务：12月21日获融资买入1526.28万元",
+      "url": "http://news.10jqka.com.cn/field/20261222/683117813.shtml",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "中船系·国防军工",
+      "company": "中船防务 600685",
+      "kind": "company",
+      "source": "同花顺F10",
+      "site": "https://basic.10jqka.com.cn/600685",
+      "title": "2027-2033年深海经济行业市场调查分析与前景趋势预判专项报告",
+      "url": "http://news.10jqka.com.cn/field/20261219/683063446.shtml",
+      "time": "2026-12-19"
+    },
+    {
+      "theme": "中船系·国防军工",
+      "company": "中船防务 600685",
+      "kind": "company",
+      "source": "同花顺F10",
+      "site": "https://basic.10jqka.com.cn/600685",
+      "title": "中船防务：12月18日获融资买入998.95万元",
+      "url": "http://news.10jqka.com.cn/field/20261219/683060139.shtml",
+      "time": "2026-12-18"
     }
   ],
   "metadata": {

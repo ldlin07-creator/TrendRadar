@@ -1,403 +1,258 @@
 {
-  "updated_at": "2026-12-18T14:30:00+08:00",
-  "source": "ifind_search_news",
-  "window": "20261217-20261218(水位起点2026-12-17 19:54:15)",
+  "updated_at": "2026-12-22 11:00",
+  "source": "ifind_search_news | bdate=20261217 edate=20261222(水位起点2026-12-17 19:54:15，未超7天)",
   "themes": [
     {
-      "theme": "海南自贸港·免税消费",
+      "theme": "海南自贸区·政策预期",
       "rank": 1,
       "articles": [
         {
-          "title": "午评：沪指涨0.28% 海南自贸区板块领涨",
-          "time": "2026-12-18 11:46:54",
-          "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558688532995170304/1",
-          "source": "新华财经",
-          "theme": "海南自贸港·免税消费"
+          "title": "开放的海南 流动的中国｜3 亿件快递见证海南自贸港澎湃活力",
+          "time": "2026-12-18",
+          "url": "https://finance.sina.cn/2026-12-18/detail-inkepxnq0675840.d.html",
+          "source": "新浪财经",
+          "theme": "海南自贸区·政策预期"
         },
         {
-          "title": "12月18日凯撒旅业（000796）股票异动解析",
-          "time": "2026-12-18 11:54:08",
-          "url": "https://www.jiuyangongshe.com/action/detail/2gxk9hju248",
-          "source": "韭研公社APP",
-          "theme": "海南自贸港·免税消费"
+          "title": "海南自贸港封关运作一周年观察",
+          "time": "2026-12-19",
+          "url": "https://www.yangtse.com/news/tt/202612/t20261219_423962.html",
+          "source": "扬子晚报",
+          "theme": "海南自贸区·政策预期"
         },
         {
-          "title": "12月18日海汽集团（603069）股票异动解析",
-          "time": "2026-12-18 11:54:08",
-          "url": "https://www.jiuyangongshe.com/action/detail/3fvhksx0vtv",
-          "source": "韭研公社APP",
-          "theme": "海南自贸港·免税消费"
+          "title": "改革潮起千帆劲——海南自贸港封关运作一周年观察",
+          "time": "2026-12-19",
+          "url": "https://www.gsjb.com/system/2026/12/19/031475607.shtml",
+          "source": "甘肃经济网",
+          "theme": "海南自贸区·政策预期"
         },
         {
-          "title": "12月18日海南发展（002163）股票异动解析",
-          "time": "2026-12-18 11:54:08",
-          "url": "https://www.jiuyangongshe.com/action/detail/11hmu3hldaa",
-          "source": "韭研公社APP",
-          "theme": "海南自贸港·免税消费"
+          "title": "潮起自贸港 通途向深蓝",
+          "time": "2026-12-18",
+          "url": "https://www.zgjtb.com/2026-12/18/content_549396.html",
+          "source": "中国交通新闻网",
+          "theme": "海南自贸区·政策预期"
         },
         {
-          "title": "【图片新闻】海南自贸港封关运作一周年成果丰硕",
-          "time": "2026-12-18 00:00:00",
-          "url": "http://epaper.stcn.com/con/202612/18/content_3008043.html",
-          "source": "证券时报",
-          "theme": "海南自贸港·免税消费"
+          "title": "封关一年，海南自贸港开放活力持续涌动",
+          "time": "2026-12-17",
+          "url": "https://www.sanqin.com/2026-12/17/content_20230870.html",
+          "source": "三秦都市报",
+          "theme": "海南自贸区·政策预期"
         }
       ]
     },
     {
-      "theme": "海南自贸港·跨境贸易物流",
+      "theme": "机器人执行器·产业趋势",
       "rank": 2,
       "articles": [
         {
-          "title": "海南自贸港发布封关一年“成绩单”",
-          "time": "2026-12-17 17:02:54",
-          "url": "http://www.chinanews.com.cn/cj/2026/12-17/10750432.shtml",
-          "source": "中国新闻网",
-          "theme": "海南自贸港·跨境贸易物流"
+          "title": "人形机器人核心零部件----机器人执行器！",
+          "time": "2026-12-19",
+          "url": "https://m-robo.datayes.com/feed/detail?id=667177",
+          "source": "萝卜投研",
+          "theme": "机器人执行器·产业趋势"
         },
         {
-          "title": "午评：沪指涨0.28% 海南自贸区板块领涨",
-          "time": "2026-12-18 11:46:54",
-          "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558688532995170304/1",
-          "source": "新华财经",
-          "theme": "海南自贸港·跨境贸易物流"
+          "title": "特斯拉人形机器人概念相关的股票有哪些？",
+          "time": "2026-12-21",
+          "url": "https://www.southmoney.com/subject/jiqiren/202612/2870891.html",
+          "source": "南方财富网",
+          "theme": "机器人执行器·产业趋势"
         },
         {
-          "title": "【图片新闻】海南自贸港封关运作一周年成果丰硕",
-          "time": "2026-12-18 00:00:00",
-          "url": "http://epaper.stcn.com/con/202612/18/content_3008043.html",
-          "source": "证券时报",
-          "theme": "海南自贸港·跨境贸易物流"
+          "title": "人形机器人，核心公司梳理（附名单）",
+          "time": "2026-12-21",
+          "url": "https://m-robo.datayes.com/feed/detail?id=671080",
+          "source": "萝卜投研",
+          "theme": "机器人执行器·产业趋势"
+        },
+        {
+          "title": "避开题材陷阱！人形机器人 + 物理 AI，9 家真实进度对比",
+          "time": "2026-12-17",
+          "url": "https://www.tgb.cn/a/2xBjdet3Tz0",
+          "source": "淘股吧",
+          "theme": "机器人执行器·产业趋势"
+        },
+        {
+          "title": "人形机器人+三季报业绩增长，核心公司梳理（附名单）",
+          "time": "2026-12-18",
+          "url": "https://m-robo.datayes.com/feed/detail?id=663661",
+          "source": "萝卜投研",
+          "theme": "机器人执行器·产业趋势"
         }
       ]
     },
     {
-      "theme": "核电核能·核技术应用",
+      "theme": "中船系·国防军工",
       "rank": 3,
       "articles": [
         {
-          "title": "A股异动丨海内外利好共振！核能核电股集体走强，中广核技等多股涨停",
-          "time": "2026-12-18 09:59:30",
-          "url": "https://www.gelonghui.com/live/2817517",
-          "source": "格隆汇",
-          "theme": "核电核能·核技术应用"
+          "title": "中船防务(600685) 概念题材-财务诊断 相关概念 上涨周期 题材要点",
+          "time": "2026-12-22",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/concept?code=600685&marketid=17&code_name=%E4%B8%AD%E8%88%B9%E9%98%B2%E5%8A%A1",
+          "source": "同花顺F10",
+          "theme": "中船系·国防军工"
         },
         {
-          "title": "港股概念追踪｜核电零碳电力证书明年起全国核发 低碳价值有望加速兑现",
-          "time": "2026-12-18 07:34:34",
-          "url": "http://www.zhitongcaijing.com/content/detail/1539614.html",
-          "source": "智通财经",
-          "theme": "核电核能·核技术应用"
+          "title": "中船汉光收涨1.13%，当日主力净流入138.35万元",
+          "time": "2026-12-18",
+          "url": "https://www.sohu.com/a/1116644830_122014422",
+          "source": "搜狐",
+          "theme": "中船系·国防军工"
         },
         {
-          "title": "一则消息，彻底引爆！尾盘核能概念股异动拉升",
-          "time": "2026-12-17 17:07:42",
-          "url": "https://www.stcn.com/article/detail/4385525.html",
-          "source": "证券时报",
-          "theme": "核电核能·核技术应用"
+          "title": "中船防务新接订单完成年度计划217.97%；沪电股份224Gbps产品小批量供货",
+          "time": "2026-12-18",
+          "url": "https://www.toutiao.com/article/7720435411835568681/?upstream_biz=VolcEngine&source=m_redirect",
+          "source": "m.toutiao.com",
+          "theme": "中船系·国防军工"
         },
         {
-          "title": "国家发展改革委、国家能源局：在全国范围核发核电零碳电力证书",
-          "time": "2026-12-17 16:46:06",
-          "url": "https://www.gelonghui.com/live/2815942",
-          "source": "格隆汇",
-          "theme": "核电核能·核技术应用"
-        },
-        {
-          "title": "宁德时代、国家核电等在湛江成立第二核能公司",
-          "time": "2026-12-17 16:09:48",
-          "url": "https://www.cls.cn/detail/2564938",
-          "source": "财联社",
-          "theme": "核电核能·核技术应用"
+          "title": "中船防务(600685) 经营分析-财务诊断 主营介绍 运营业务数据",
+          "time": "2026-12-22",
+          "url": "https://basic.10jqka.com.cn/600685/event.html",
+          "source": "同花顺F10",
+          "theme": "中船系·国防军工"
         }
       ]
     },
     {
-      "theme": "核电核能·装备制造",
+      "theme": "休闲食品·消费复苏",
       "rank": 4,
       "articles": [
         {
-          "title": "A股异动丨海内外利好共振！核能核电股集体走强，中广核技等多股涨停",
-          "time": "2026-12-18 09:59:30",
-          "url": "https://www.gelonghui.com/live/2817517",
-          "source": "格隆汇",
-          "theme": "核电核能·装备制造"
+          "title": "桂发祥2026年12月18日涨停分析：休闲食品+财务稳健+消费复苏",
+          "time": "2026-12-18",
+          "url": "https://www.sohu.com/a/1116449186_122014422",
+          "source": "搜狐",
+          "theme": "休闲食品·消费复苏"
         },
         {
-          "title": "港股概念追踪｜核电零碳电力证书明年起全国核发 低碳价值有望加速兑现",
-          "time": "2026-12-18 07:34:34",
-          "url": "http://www.zhitongcaijing.com/content/detail/1539614.html",
-          "source": "智通财经",
-          "theme": "核电核能·装备制造"
+          "title": "休闲食品10大相关企业排行榜_毛利率排名前十查询（第三季度）",
+          "time": "2026-12-17",
+          "url": "https://www.southmoney.com/xiaofei/202612/2865968.html",
+          "source": "南方财富网",
+          "theme": "休闲食品·消费复苏"
         },
         {
-          "title": "一则消息，彻底引爆！尾盘核能概念股异动拉升",
-          "time": "2026-12-17 17:07:42",
-          "url": "https://www.stcn.com/article/detail/4385525.html",
-          "source": "证券时报",
-          "theme": "核电核能·装备制造"
+          "title": "食品饮料行业：板块已过凸点 关注行情扩散",
+          "time": "2026-12-20",
+          "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/851121118370/index.phtml",
+          "source": "新浪财经",
+          "theme": "休闲食品·消费复苏"
         },
         {
-          "title": "宁德时代、国家核电等在湛江成立第二核能公司",
-          "time": "2026-12-17 16:09:48",
-          "url": "https://www.cls.cn/detail/2564938",
-          "source": "财联社",
-          "theme": "核电核能·装备制造"
+          "title": "休闲食品10大企业排行榜（2026年12月16日成交量榜）",
+          "time": "2026-12-17",
+          "url": "http://www.southmoney.com/shipin/202612/2864793.html",
+          "source": "南方财富网",
+          "theme": "休闲食品·消费复苏"
+        },
+        {
+          "title": "劲仔食品(003000) 概念题材-财务诊断 相关概念 上涨周期 题材要点",
+          "time": "2026-12-22",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/concept?code=003000&marketid=33&code_name=%E5%8A%B2%E4%BB%94%E9%A3%9F%E5%93%81",
+          "source": "同花顺F10",
+          "theme": "休闲食品·消费复苏"
         }
       ]
     },
     {
-      "theme": "量子通信·量子密码",
+      "theme": "轮毂电机·新能源车",
       "rank": 5,
       "articles": [
         {
-          "title": "摩根大通上调光模块行业空间，通信ETF天弘（158110）标的指数盘中一度涨超1%",
-          "time": "2026-12-18 13:00:00",
-          "url": "https://terminal.sfccn.com/news-detail/newsDetail/1/1075892",
-          "source": "21世纪经济报道",
-          "theme": "量子通信·量子密码"
+          "title": "华阳智能、华阳智能电驱申请磁通轮毂电机相关专利，改进轮毂电机结构",
+          "time": "2026-12-20",
+          "url": "https://baijiahao.baidu.com/s?for=pc&id=1885056802240567226&wfr=spider",
+          "source": "百家号",
+          "theme": "轮毂电机·新能源车"
         },
         {
-          "title": "技术领域重大突破！量子科技概念再升温，东信和平强势涨停",
-          "time": "2026-12-18 12:19:04",
-          "url": "https://m.21jingji.com/article/20261218/herald/7fd8d7026bdb7f11c7babefa3863ff32.html",
-          "source": "21世纪经济报道",
-          "theme": "量子通信·量子密码"
+          "title": "WINICE与永久电助力自行车实测：中置电机和轮毂电机哪个好？",
+          "time": "2026-12-18",
+          "url": "https://www.sohu.com/a/1116603437_122645100",
+          "source": "搜狐",
+          "theme": "轮毂电机·新能源车"
         },
         {
-          "title": "12月18日东信和平（002017）股票异动解析",
-          "time": "2026-12-18 11:54:09",
-          "url": "https://www.jiuyangongshe.com/action/detail/11hmu3j41af",
-          "source": "韭研公社APP",
-          "theme": "量子通信·量子密码"
+          "title": "2027-2033年中国电动自行车车轮行业现状与行业前景分析报告",
+          "time": "2026-12-19",
+          "url": "https://www.cir.cn/5/71/DianDongZiXingCheCheLunDeXianZhuangYuQianJing.html",
+          "source": "产业调研网",
+          "theme": "轮毂电机·新能源车"
         },
         {
-          "title": "异动！002017，急拉涨停，封单超20万手",
-          "time": "2026-12-18 11:14:30",
-          "url": "http://mp.weixin.qq.com/s?__biz=MzAwODUyMjIzOQ==&mid=2651988723&idx=1&sn=9abb0d1802b3c41528a695e4d23d8e65&chksm=81587d138e08e2a9ad1a2f7c713cee7ed529534d0ed58affac4e65c5d0609d0dd60d7cdadd57#rd",
-          "source": "e公司",
-          "theme": "量子通信·量子密码"
+          "title": "2027年阿塞拜疆新能源电动车及充电桩展EVCA 2027",
+          "time": "2026-12-18",
+          "url": "https://cj.sina.com.cn/articles/view/2342387077/8b9dfd8500101j2oh",
+          "source": "新浪财经网",
+          "theme": "轮毂电机·新能源车"
         },
         {
-          "title": "量子科技概念震荡回升 东信和平涨停",
-          "time": "2026-12-18 10:56:14",
-          "url": "https://m.21jingji.com/timeline/8582e4614848df0363ec9d0f57620ad1.html",
-          "source": "21世纪经济报道",
-          "theme": "量子通信·量子密码"
+          "title": "2027越南胡志明新能源电动车展Vietnam Cycle 2027",
+          "time": "2026-12-18",
+          "url": "https://www.sohu.com/a/1116400870_416504?type=slides",
+          "source": "搜狐",
+          "theme": "轮毂电机·新能源车"
         }
       ]
     },
     {
-      "theme": "人形机器人·核心零部件",
+      "theme": "海南自贸港·跨境物流",
       "rank": 6,
       "articles": [
         {
-          "title": "九部门印发人形机器人标准指南，2028年前补齐至少100项关键标准",
-          "time": "2026-12-18 00:00:00",
-          "url": "http://news.10jqka.com.cn/deep-topic/topic/dt_01MA3EX4WYBVF1WQAEJ1WMTN74",
-          "source": "同花顺财经",
-          "theme": "人形机器人·核心零部件"
+          "title": "开放的海南 流动的中国｜3 亿件快递见证海南自贸港澎湃活力",
+          "time": "2026-12-18",
+          "url": "https://finance.sina.cn/2026-12-18/detail-inkepxnq0675840.d.html",
+          "source": "新浪财经",
+          "theme": "海南自贸港·跨境物流"
         },
         {
-          "title": "2027-2032年中国人形机器人行业竞争分析及发展前景预测研究分析",
-          "time": "2026-12-18 00:00:00",
-          "url": "https://www.chinairn.com/hyzx/20261218/172528113.shtml",
-          "source": "中国航空新闻网",
-          "theme": "人形机器人·核心零部件"
+          "title": "海南自贸港封关运作一周年观察",
+          "time": "2026-12-19",
+          "url": "https://www.yangtse.com/news/tt/202612/t20261219_423962.html",
+          "source": "扬子晚报",
+          "theme": "海南自贸港·跨境物流"
         },
         {
-          "title": "谐波减速器行业深度报告：机器人核心赛道系列：具身爆发前夜将至，迎谐波减速器之春",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTY2MDA2MA==&chksm=819fe2fe9feeb9a12a3a873698c3949abb0e644f2a430a212e680a6dbedf0063cac8abdf3f58&idx=4&mid=2653789774&sn=83251e40f6b3d6afacc4a4f7b6880477",
-          "source": "微信公众平台",
-          "theme": "人形机器人·核心零部件"
-        },
-        {
-          "title": "2026年中国人形机器人行业现状与未来趋势分析",
-          "time": "2026-12-18 00:00:00",
-          "url": "https://www.chinairn.com/hyzx/20261218/173116900.shtml",
-          "source": "中国航空新闻网",
-          "theme": "人形机器人·核心零部件"
-        },
-        {
-          "title": "人形机器人史上最全面国家标准将至",
-          "time": "2026-12-18 00:00:00",
-          "url": "http://www.chinaaet.com/article/3000182801",
-          "source": "电子技术应用",
-          "theme": "人形机器人·核心零部件"
+          "title": "潮起自贸港 通途向深蓝",
+          "time": "2026-12-18",
+          "url": "https://www.zgjtb.com/2026-12/18/content_549396.html",
+          "source": "中国交通新闻网",
+          "theme": "海南自贸港·跨境物流"
         }
       ]
     },
     {
-      "theme": "人形机器人·本体制造",
+      "theme": "机器人本体·整机制造",
       "rank": 7,
       "articles": [
         {
-          "title": "中联重科人形机器人征战顶级赛事！“机器人世界杯”长沙赛精彩开赛",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://jixie.ibicn.com/news/hangye/27475.html",
-          "source": "jixie.ibicn.com",
-          "theme": "人形机器人·本体制造"
+          "title": "人形机器人，核心公司梳理（附名单）",
+          "time": "2026-12-21",
+          "url": "https://m-robo.datayes.com/feed/detail?id=671080",
+          "source": "萝卜投研",
+          "theme": "机器人本体·整机制造"
         },
         {
-          "title": "2026年中国人形机器人行业现状与未来趋势分析",
-          "time": "2026-12-18 00:00:00",
-          "url": "https://www.chinairn.com/hyzx/20261218/173116900.shtml",
-          "source": "中国航空新闻网",
-          "theme": "人形机器人·本体制造"
-        },
-        {
-          "title": "物理AI进入落地关键期：六家上市公司的系统、本体与部件布局",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://www.sohu.com/a/1116041939_122650448",
-          "source": "搜狐",
-          "theme": "人形机器人·本体制造"
-        },
-        {
-          "title": "工信部等九部门：建设人形机器人产业标准体系结构",
-          "time": "2026-12-18 00:00:00",
-          "url": "https://www.yicai.com/brief/103496132.html",
-          "source": "第一财经",
-          "theme": "人形机器人·本体制造"
-        },
-        {
-          "title": "多重产业利好共振，人形机器人板块再度集体爆发，安培龙涨超10%",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://cj.sina.com.cn/articles/view/5952915705/162d248f906703v2k0",
-          "source": "新浪财经网",
-          "theme": "人形机器人·本体制造"
-        }
-      ]
-    },
-    {
-      "theme": "化学原料·制冷剂涨价",
-      "rank": 8,
-      "articles": [
-        {
-          "title": "加科思-B（01167.HK）JAB-BX467获美国FDA IND批准",
-          "time": "2026-12-18 12:11:34",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "化学原料·制冷剂涨价"
-        },
-        {
-          "title": "新和成(002001)：公司现已启动 HA 项目二期建设，主要规划建设 2 万吨 IPDI",
-          "time": "2026-12-18 11:52:59",
-          "url": "https://www.gelonghui.com/news/5380689",
-          "source": "格隆汇",
-          "theme": "化学原料·制冷剂涨价"
-        },
-        {
-          "title": "台华新材(603055)：公司锦纶长丝的主要原材料己内酰胺、锦纶66切片、锦纶6切片属于石化产品",
-          "time": "2026-12-17 17:50:19",
-          "url": "https://www.gelonghui.com/news/5380175",
-          "source": "格隆汇",
-          "theme": "化学原料·制冷剂涨价"
-        },
-        {
-          "title": "理文化工（00746.HK）将召开股东特别大会审议2027年化工采购协议",
-          "time": "2026-12-17 17:04:43",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "化学原料·制冷剂涨价"
-        },
-        {
-          "title": "【券商聚焦】山西证券：制冷剂价格全线上调 关注巨化股份等",
-          "time": "2026-12-17 14:24:01",
-          "url": "https://data.tdx.com.cn/tdxfiles/",
-          "source": "金吾财讯",
-          "theme": "化学原料·制冷剂涨价"
-        }
-      ]
-    },
-    {
-      "theme": "储能·电力改革",
-      "rank": 9,
-      "articles": [
-        {
-          "title": "今日行业动态｜河北发布明确电网侧独立储能电价政策有关事项的通知！容量电价标准200元/KW·年，6h折算",
-          "time": "2026-12-18 00:00:00",
-          "url": "https://www.escn.com.cn/news/show-2345719.html",
-          "source": "中国储能网",
-          "theme": "储能·电力改革"
-        },
-        {
-          "title": "中国储能企业系统级安全回应全球储能市场需求",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://m.huanqiu.com/article/4USx924kUJ3",
-          "source": "环球网",
-          "theme": "储能·电力改革"
-        },
-        {
-          "title": "2027年，能源规则换了打法",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://www.cpnn.com.cn/news/zngc/202612/t20261217_1933683.html",
-          "source": "中国能源新闻网",
-          "theme": "储能·电力改革"
-        },
-        {
-          "title": "“十五五”新型储能三道必答题",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://cj.sina.com.cn/articles/view/8009774129/1dd6b74310010203i7",
-          "source": "新浪财经网",
-          "theme": "储能·电力改革"
-        },
-        {
-          "title": "2027年储能行业策略(大储)：国内部分储能政策边际向好 海外需求旺盛",
-          "time": "2026-12-18 00:00:00",
-          "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850968291372/index.phtml",
-          "source": "新浪财经",
-          "theme": "储能·电力改革"
-        }
-      ]
-    },
-    {
-      "theme": "旅游酒店·消费复苏",
-      "rank": 10,
-      "articles": [
-        {
-          "title": "旅游酒店概念震荡回升 曲江文旅直线涨停",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://www.toutiao.com/article/7720086483613073939/?upstream_biz=VolcEngine&source=m_redirect",
-          "source": "m.toutiao.com",
-          "theme": "旅游酒店·消费复苏"
-        },
-        {
-          "title": "文旅动线加县城配套，雅斯特酒店在县域找到双客群的平衡点",
-          "time": "2026-12-18 00:00:00",
-          "url": "https://www.cinic.org.cn/zgzz/qy/1667388.html",
-          "source": "中国产业经济信息网",
-          "theme": "旅游酒店·消费复苏"
-        },
-        {
-          "title": "旅游酒店板块午后回暖，曲江文旅回封涨停",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://stock.stockstar.com/IG2026121700017765.shtml",
-          "source": "证券之星",
-          "theme": "旅游酒店·消费复苏"
-        },
-        {
-          "title": "旅游酒店概念震荡回升",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://www.yicai.com/brief/103494468.html",
-          "source": "第一财经",
-          "theme": "旅游酒店·消费复苏"
-        },
-        {
-          "title": "旅游酒店板块短线拉升，曲江文旅涨停",
-          "time": "2026-12-17 00:00:00",
-          "url": "https://stock.stockstar.com/IG2026121700010670.shtml",
-          "source": "证券之星",
-          "theme": "旅游酒店·消费复苏"
+          "title": "人形机器人+三季报业绩增长，核心公司梳理（附名单）",
+          "time": "2026-12-18",
+          "url": "https://m-robo.datayes.com/feed/detail?id=663661",
+          "source": "萝卜投研",
+          "theme": "机器人本体·整机制造"
         }
       ]
     }
   ],
   "statistics": {
-    "total_themes": 10,
-    "themes_with_news": 10,
+    "total_themes": 7,
+    "themes_with_news": 7,
     "themes_empty": 0,
-    "total_articles": 44,
+    "total_articles": 32,
     "max_per_theme": 5
   }
 }

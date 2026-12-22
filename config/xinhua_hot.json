@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-22 10:00",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 08:00:00-10:00:00(水位起点早于2小时前，夹至2小时)",
-  "items": [
-    {
-      "title": "【五大信披媒体精华摘要】12月22日",
-      "pub": "2026-12-22 08:01:07",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560070701508534272/1",
-      "source": "新华财经",
-      "rank": 1
-    },
-    {
-      "title": "货币市场日报：12月21日",
-      "pub": "2026-12-21 19:54:35",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/559896111641894912/1",
-      "source": "新华财经",
-      "rank": 2
-    },
-    {
-      "title": "百万元“抗癌针”诊疗服务有了收费规范",
-      "pub": "2026-12-22 08:05:27",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560083124689166336/1",
-      "source": "新华财经",
-      "rank": 3
-    }
-  ]
+  "updated_at": "2026-12-22 11:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 09:00:15-11:00:15(水位起点2026-12-17 19:54:15早于2小时前，夹至2小时) | 本轮返回空",
+  "items": [],
+  "gap_note": "本轮时间窗(09:00-11:00)接口返回空数据，保留旧文件供参考"
 }
