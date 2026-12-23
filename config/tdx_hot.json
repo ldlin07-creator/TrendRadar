@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 14:10:30",
-  "source": "NeoData股票涨跌幅排行(2026-12-23午间) | 兜底TDX不可用 | neodata市场广度确认涨停29家、跌停30家",
+  "updated_at": "2026-12-23 15:12:00",
+  "source": "NeoData股票涨跌幅排行(2026-12-23收盘) | 兜底TDX不可用 | neodata市场广度确认涨停35家、跌停35家",
   "items": [
     {
       "title": "绿控传动(301655) 涨停（人形机器人·精密传动·空心杯电机·20cm）",
@@ -206,5 +206,5 @@
       "rank": 29
     }
   ],
-  "gap_note": "TDX连接器tdx_screener工具持续不可用(auth-required)，使用NeoData股票涨跌幅排行兜底(2026-12-23午间实时数据)；neodata市场广度确认涨停29家、跌停30家"
+  "gap_note": "TDX连接器tdx_screener工具持续不可用(auth-required)，使用NeoData股票涨跌幅排行兜底(2026-12-23收盘实时数据)；neodata市场广度确认涨停35家、跌停35家"
 }

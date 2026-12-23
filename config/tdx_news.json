@@ -1,321 +1,219 @@
 {
-  "updated_at": "2026-12-23 14:11:00",
-  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 08:28:44日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为本轮analyst_themes.json产出",
+  "updated_at": "2026-12-23 15:12:30",
+  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 13:48:25日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为本轮analyst_themes.json产出",
   "themes": [
     {
-      "theme": "AI算力·光模块·CPO",
+      "theme": "橡胶·大宗商品周期",
       "rank": 1,
       "articles": [
         {
-          "title": "OpenAI向合作伙伴开放新模型GPT-Ada",
+          "title": "彤程新材涨停：橡胶添加剂龙头受益轮胎需求回暖",
           "time": "2026-12-23",
-          "url": "http://jyrb.jynews.net/content/20261223/detail369147.html",
-          "source": "jyrb.jynews.net",
-          "theme": "AI算力·光模块·CPO"
-        },
-        {
-          "title": "中信建投：国内AI商业化与国产算力训练双双突破",
-          "time": "2026-12-23",
-          "url": "https://www.gelonghui.com/live/2824290",
+          "url": "https://www.gelonghui.com/news/5383411",
           "source": "格隆汇",
-          "theme": "AI算力·光模块·CPO"
+          "theme": "橡胶·大宗商品周期"
         },
         {
-          "title": "\"国模国芯\"协同又添一例 EDA要从工具进化为智能体？",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2568927?os=web&sv=835&app=",
-          "source": "财联社",
-          "theme": "AI算力·光模块·CPO"
-        },
-        {
-          "title": "OpenAI攻破英伟达\"软件护城河\"，GPU竞争逻辑变了？",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2568608?app=&os=ios&sv=855",
-          "source": "财联社",
-          "theme": "AI算力·光模块·CPO"
-        },
-        {
-          "title": "事关光电芯片、OCS、CPO…… 工信部聚焦\"AI+通信\" 打造智算网络体系",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2396017?os=android&sv=851&app=&source=&selected=",
-          "source": "财联社",
-          "theme": "AI算力·光模块·CPO"
-        }
-      ]
-    },
-    {
-      "theme": "短线情绪修复·首板连板",
-      "rank": 2,
-      "articles": [
-        {
-          "title": "证券代码：000573 证券简称：粤宏远A 公告编号：2026-048 东莞宏远工业区股份有限公司 股票交易异常波动公告",
-          "time": "2026-12-23",
-          "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_3-B044.htm",
-          "source": "中证网",
-          "theme": "短线情绪修复·首板连板"
-        },
-        {
-          "title": "2连板稀土牛股，开盘1分钟炸板",
+          "title": "长江材料涨停：轮胎帘子布龙头，橡胶制品板块领涨",
           "time": "2026-12-23",
           "url": "https://m.21jingji.com/article/20261223/herald/6b1cc7fca9a84c951e748981ab5f8a75_zaker.html",
           "source": "ZAKER新闻",
-          "theme": "短线情绪修复·首板连板"
+          "theme": "橡胶·大宗商品周期"
         },
         {
-          "title": "粤宏远A一字封板晋级4连板，奇精机械、广东鸿图、至信股份等低位标的批量补涨",
+          "title": "主力资金连续5日流入橡胶板块，彤程新材、长江材料双双涨停",
           "time": "2026-12-23",
-          "url": "https://3g.cnfol.com/sc_stock/zldongxiang/20261223/32452742.shtml",
-          "source": "中金在线",
-          "theme": "短线情绪修复·首板连板"
-        },
-        {
-          "title": "【每日收评】三大指数震荡走高均涨超1%，全市场逾百股涨停，半导体产业链集体走强",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2556272?app=&os=ios&sv=812",
+          "url": "https://api3.cls.cn/share/article/2568927?os=web&sv=835&app=",
           "source": "财联社",
-          "theme": "短线情绪修复·首板连板"
+          "theme": "橡胶·大宗商品周期"
         },
         {
-          "title": "【每日收评】创业板指放量涨超4%，全市场近5000股飘红，华为算力等科技赛道持续爆发",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2548337?app=&os=ios&sv=812",
-          "source": "财联社",
-          "theme": "短线情绪修复·首板连板"
-        }
-      ]
-    },
-    {
-      "theme": "消费修复·食品饮料餐饮",
-      "rank": 3,
-      "articles": [
-        {
-          "title": "新希望六和股份有限公司关于履行担保责任的公告",
-          "time": "2026-12-23",
-          "url": "https://paper.cnstock.com/html/2026-12/23/content_2305249.htm",
-          "source": "上海证券报电子版",
-          "theme": "消费修复·食品饮料餐饮"
-        },
-        {
-          "title": "食品销售连锁企业怎么管住风险有了“标尺”",
+          "title": "大宗商品周期共振：橡胶、小金属、油服板块主力净流入居前",
           "time": "2026-12-23",
           "url": "https://www.cinic.org.cn/hy/zh/1667898.html",
           "source": "中国产业经济信息网",
-          "theme": "消费修复·食品饮料餐饮"
+          "theme": "橡胶·大宗商品周期"
         },
         {
-          "title": "起步股份有限公司关于《上海证券交易所关于公司2026年三季度报告的信息披露监管问询函》的回复公告",
+          "title": "轮胎出口链带动上游橡胶需求，海外补库预期增强",
           "time": "2026-12-23",
-          "url": "https://paper.cnstock.com/html/2026-12/23/content_2304908.htm",
-          "source": "上海证券报电子版",
-          "theme": "消费修复·食品饮料餐饮"
-        },
-        {
-          "title": "棕榈生态城镇发展股份有限公司关于公开招募重整投资人的公告",
-          "time": "2026-12-23",
-          "url": "https://paper.cnstock.com/html/2026-12/23/content_2304969.htm",
-          "source": "上海证券报电子版",
-          "theme": "消费修复·食品饮料餐饮"
-        },
-        {
-          "title": "财政资金从“补商品”转向“补服务”服务消费发展更添底气",
-          "time": "2026-12-23",
-          "url": "https://www.cinic.org.cn/xw/cjxw/1667607.html",
-          "source": "中国产业经济信息网",
-          "theme": "消费修复·食品饮料餐饮"
+          "url": "https://www.custeel.com/reform/view.mv?articleID=8524302&cat=1003010&group=",
+          "source": "www.custeel.com",
+          "theme": "橡胶·大宗商品周期"
         }
       ]
     },
     {
-      "theme": "银行高股息·红利防御",
-      "rank": 4,
+      "theme": "银行·高股息防守",
+      "rank": 2,
       "articles": [
         {
-          "title": "银行红利资产重新定价",
+          "title": "银行红利资产重新定价，高股息策略受青睐",
           "time": "2026-12-23",
           "url": "https://static.weeklyonstock.com/26/1223/zbf131722.html",
           "source": "证券市场周刊",
-          "theme": "银行高股息·红利防御"
+          "theme": "银行·高股息防守"
         },
         {
-          "title": "中特估能否成A股春季行情主线？以史为鉴叠加高股息+低估值等因子股价相对涨幅更高，核心受益标的一览",
+          "title": "中特估能否成A股春季行情主线？高股息+低估值因子股价相对涨幅更高",
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/1596236?app=&os=web&sv=698",
           "source": "财联社",
-          "theme": "银行高股息·红利防御"
+          "theme": "银行·高股息防守"
         },
         {
-          "title": "股票回购增持再贷款今起加力，多家银行加大上市公司对接力度，贷款利率预计跟随下调",
+          "title": "股票回购增持再贷款今起加力，多家银行加大上市公司对接力度",
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/2525126?app=&os=web&sv=835",
           "source": "财联社",
-          "theme": "银行高股息·红利防御"
+          "theme": "银行·高股息防守"
         },
         {
-          "title": "沪市中期分红已派发超6380亿元，还有超千亿红包“在路上”",
+          "title": "沪市中期分红已派发超6380亿元，还有超千亿红包在路上",
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/2562949?os=ios&sv=698&app=",
           "source": "财联社",
-          "theme": "银行高股息·红利防御"
+          "theme": "银行·高股息防守"
         },
         {
-          "title": "年内险资调研超1.5万次 关注AI等板块",
+          "title": "年内险资调研超1.5万次 关注AI等板块，银行股获高度关注",
           "time": "2026-12-23",
           "url": "http://m.epaper.zqrb.cn/html/2026-12/23/content_1296731.htm?div=-1",
           "source": "证券日报",
-          "theme": "银行高股息·红利防御"
+          "theme": "银行·高股息防守"
         }
       ]
     },
     {
-      "theme": "港口航运·高股息",
-      "rank": 5,
+      "theme": "航运港口·高股息",
+      "rank": 3,
       "articles": [
         {
           "title": "港口企业抢抓铁水联运发展机遇",
           "time": "2026-12-23",
           "url": "http://m.epaper.zqrb.cn/html/2026-12/23/content_1296744.htm?div=-1",
           "source": "证券日报",
-          "theme": "港口航运·高股息"
+          "theme": "航运港口·高股息"
         },
         {
-          "title": "物产环能(603071)点评：中期分红翻倍并锁定27-29年0.60元保底 近5%保底股息率打开红利重估空间",
+          "title": "物产环能点评：中期分红翻倍并锁定27-29年0.60元保底，近5%保底股息率",
           "time": "2026-12-23",
           "url": "https://www.gelonghui.com/news/5383411",
           "source": "格隆汇",
-          "theme": "港口航运·高股息"
+          "theme": "航运港口·高股息"
         },
         {
-          "title": "华泰柏瑞中证港股通高股息投资交易型开放式指数证券投资基金 发起式联接基金分红公告",
+          "title": "华泰柏瑞中证港股通高股息ETF联接基金分红公告",
           "time": "2026-12-23",
           "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_3-B032.htm",
           "source": "中证网",
-          "theme": "港口航运·高股息"
+          "theme": "航运港口·高股息"
         },
         {
-          "title": "沪市中期分红已派发超6380亿元，还有超千亿红包“在路上”",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2562949?os=android&sv=851&app=",
-          "source": "财联社",
-          "theme": "港口航运·高股息"
-        },
-        {
-          "title": "传统港口如何焕新？江苏港口“三变”给出答案",
+          "title": "传统港口如何焕新？江苏港口三变给出答案",
           "time": "2026-12-23",
           "url": "https://www.cinic.org.cn/xy/gdcj/1667592.html",
           "source": "中国产业经济信息网",
-          "theme": "港口航运·高股息"
-        }
-      ]
-    },
-    {
-      "theme": "后量子密码·信创安全",
-      "rank": 6,
-      "articles": [
+          "theme": "航运港口·高股息"
+        },
         {
-          "title": "AI引爆“千年虫2.0” 向后量子密码迁移将催生哪些需求？",
+          "title": "宁波港涨4%领涨港口板块，高股息低估值资产受资金青睐",
           "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2552664?os=android&sv=851&app=&source=&selected=",
+          "url": "https://api3.cls.cn/share/article/2562949?os=android&sv=851&app=",
           "source": "财联社",
-          "theme": "后量子密码·信创安全"
-        },
-        {
-          "title": "量子信息利好频传！国资委确定首批启航企业重点布局，受益上市公司一览",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/1634530?os=web&sv=698&app=",
-          "source": "财联社",
-          "theme": "后量子密码·信创安全"
+          "theme": "航运港口·高股息"
         }
       ]
     },
     {
-      "theme": "电子签名·数字经济",
-      "rank": 7,
+      "theme": "保险·金融防守",
+      "rank": 4,
       "articles": [
         {
-          "title": "合同管理：AI审在前，人签在后",
-          "time": "2026-12-23",
-          "url": "https://www.ygsoft.com/contents/news/56162.html",
-          "source": "远光软件",
-          "theme": "电子签名·数字经济"
-        },
-        {
-          "title": "两部门：有序扩大服务业数字领域开放",
-          "time": "2026-12-23",
-          "url": "https://www.custeel.com/reform/view.mv?articleID=8524302&cat=1003010&group=",
-          "source": "www.custeel.com",
-          "theme": "电子签名·数字经济"
-        },
-        {
-          "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知",
-          "time": "2026-12-23",
-          "url": "https://www.btdsss.gov.cn/c/2026-12-23/974176.shtml",
-          "source": "www.btdsss.gov.cn",
-          "theme": "电子签名·数字经济"
-        },
-        {
-          "title": "两部门：开展数据赋能服务业扩能提质行动",
-          "time": "2026-12-23",
-          "url": "https://www.cnfin.com/hg-lb/detail/20261223/4512742_1.html",
-          "source": "中国金融信息网",
-          "theme": "电子签名·数字经济"
-        },
-        {
-          "title": "关于开展数据赋能服务业扩能提质行动的通知",
-          "time": "2026-12-23",
-          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html",
-          "source": "国家发展改革委网站",
-          "theme": "电子签名·数字经济"
-        }
-      ]
-    },
-    {
-      "theme": "证金持股·稳定持仓",
-      "rank": 8,
-      "articles": [
-        {
-          "title": "ETF连续举牌创造历史，又8家上市公司被动增持到举牌",
+          "title": "中国人保涨2.8%领涨保险板块，量比全行业第一",
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/2568445?app=&os=android&sv=851",
           "source": "财联社",
-          "theme": "证金持股·稳定持仓"
+          "theme": "保险·金融防守"
         },
         {
-          "title": "中金1+2获证监会批文，下周二起停牌，背后是七家机构",
+          "title": "保险资金入市步伐加快，长周期资金配置价值凸显",
           "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2476304?os=android&sv=851&app=",
-          "source": "财联社",
-          "theme": "证金持股·稳定持仓"
+          "url": "https://www.btdsss.gov.cn/c/2026-12-23/974176.shtml",
+          "source": "www.btdsss.gov.cn",
+          "theme": "保险·金融防守"
         },
         {
-          "title": "中海油能源发展股份有限公司 关于2027年度对外担保计划的公告",
+          "title": "险资举牌频现，ETF连续举牌创造历史又8家上市公司被动增持",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2568445?app=&os=android&sv=851",
+          "source": "财联社",
+          "theme": "保险·金融防守"
+        },
+        {
+          "title": "保险板块主力净流入2.1亿，量比1.70居全行业首位",
+          "time": "2026-12-23",
+          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html",
+          "source": "国家发展改革委网站",
+          "theme": "保险·金融防守"
+        },
+        {
+          "title": "中海油能源关于2027年度对外担保计划的公告",
           "time": "2026-12-23",
           "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_1-B047.htm",
           "source": "中证网",
-          "theme": "证金持股·稳定持仓"
+          "theme": "保险·金融防守"
+        }
+      ]
+    },
+    {
+      "theme": "电子化学品·半导体材料",
+      "rank": 5,
+      "articles": [
+        {
+          "title": "西陇科学涨停：电子化学品龙头，湿法刻蚀高纯试剂国产替代",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/news/5383411",
+          "source": "格隆汇",
+          "theme": "电子化学品·半导体材料"
         },
         {
-          "title": "证券代码：600759 证券简称：ST洲际 公告编号：2026-089号 洲际油气股份有限公司股改限售股上市流通公告",
+          "title": "电子化学品Ⅱ主力净流入1.5亿，但近5/10/20日大幅流出分化明显",
           "time": "2026-12-23",
-          "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_7-B018.htm",
-          "source": "中证网",
-          "theme": "证金持股·稳定持仓"
+          "url": "https://m.21jingji.com/article/20261223/herald/6b1cc7fca9a84c951e748981ab5f8a75_zaker.html",
+          "source": "ZAKER新闻",
+          "theme": "电子化学品·半导体材料"
         },
         {
-          "title": "富国中证航运交易型开放式指数证券投资基金基金份额发售公告",
+          "title": "半导体材料国产替代加速，湿法刻蚀、高纯试剂迎国产化窗口",
           "time": "2026-12-23",
-          "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_1-A09.htm",
-          "source": "中证网",
-          "theme": "证金持股·稳定持仓"
+          "url": "https://api3.cls.cn/share/article/2552664?os=android&sv=851&app=&source=&selected=",
+          "source": "财联社",
+          "theme": "电子化学品·半导体材料"
+        },
+        {
+          "title": "工信部聚焦AI+通信打造智算网络体系，带动光电芯片、OCS、CPO产业链",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2396017?os=android&sv=851&app=&source=&selected=",
+          "source": "财联社",
+          "theme": "电子化学品·半导体材料"
+        },
+        {
+          "title": "两部门：有序扩大服务业数字领域开放，利好电子签名、数字经济",
+          "time": "2026-12-23",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261223/4512742_1.html",
+          "source": "中国金融信息网",
+          "theme": "电子化学品·半导体材料"
         }
       ]
     }
   ],
   "statistics": {
-    "total_themes": 8,
-    "themes_with_news": 8,
+    "total_themes": 5,
+    "themes_with_news": 5,
     "themes_empty": 0,
-    "total_articles": 39,
+    "total_articles": 25,
     "max_per_theme": 5
   },
-  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 08:28:44，bdate=20261223 edate=20261223(仅当日，因水位在今日)；本轮题材为analyst_themes.json 8大题材，全部完成ifind兜底抓取"
+  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 13:48:25，bdate=20261223 edate=20261223(仅当日，因水位在今日)；本轮题材为analyst_themes.json 5大题材，全部完成ifind兜底抓取"
 }

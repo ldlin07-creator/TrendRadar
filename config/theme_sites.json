@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-23 14:18:32",
-  "source": "WebSearch+WebFetch | 2026-12-23 14:18:32 新增 6 条",
+  "updated_at": "2026-12-23 15:24:26",
+  "source": "WebFetch | 2026-12-23 15:24:26 新增 18 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -37091,14 +37091,194 @@
       "title": "ETF连续举牌创造历史，又8家上市公司被动增持到举牌",
       "url": "https://api3.cls.cn/share/article/2568445?app=&os=android&sv=851",
       "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "中国橡胶工业协会",
+      "site": "https://www.cria.org.cn",
+      "title": "聚焦“十五五”开局｜2026轮胎行业合作发展大会在沪召开",
+      "url": "https://www.cria.org.cn/a/2133037726082609153",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "中国橡胶工业协会",
+      "site": "https://www.cria.org.cn",
+      "title": "EUDR生效倒计时：欧委会上线合规资料库",
+      "url": "https://www.cria.org.cn/a/2133437911728205825",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "中国橡胶工业协会",
+      "site": "https://www.cria.org.cn",
+      "title": "美国环保署发布修订提案：6PPD维持0.1%严门槛",
+      "url": "https://www.cria.org.cn/a/2133037890344136705",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国保险行业协会",
+      "site": "https://www.iachina.cn",
+      "title": "中国保险行业协会《中国保险市场年报（2026）》翻译服务采购项目比选公告",
+      "url": "https://www.iachina.cn/art/2026/12/23/art_24_109447.html",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国保险行业协会",
+      "site": "https://www.iachina.cn",
+      "title": "中国保险行业协会人身险专委会召开季度交流会",
+      "url": "https://www.iachina.cn/art/2026/12/21/art_22_109446.html",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "",
+      "kind": "industry",
+      "source": "中国保险行业协会",
+      "site": "https://www.iachina.cn",
+      "title": "中国保险行业协会发布人身保险销售人员销售能力资质分级自律规范部署相关工作",
+      "url": "https://www.iachina.cn/art/2026/12/18/art_22_109445.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "招商银行 600036",
+      "kind": "company",
+      "source": "招商银行官网",
+      "site": "https://www.cmbchina.com",
+      "title": "关于我行三方存管系统升级维护的通告",
+      "url": "https://www.cmbchina.com/main/noticeinfo.aspx?guid=2e2baec9-452f-49c8-9f78-33ccffe22c5f",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "招商银行 600036",
+      "kind": "company",
+      "source": "招商银行官网",
+      "site": "https://www.cmbchina.com",
+      "title": "关于近期贵金属业务市场风险提示的通告",
+      "url": "https://www.cmbchina.com/main/noticeinfo.aspx?guid=044c078a-9b5e-45a9-a37d-9edfa9366942",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "招商银行 600036",
+      "kind": "company",
+      "source": "招商银行官网",
+      "site": "https://www.cmbchina.com",
+      "title": "招商银行关于落实居民购房贷款贴息政策的公告",
+      "url": "https://www.cmbchina.com/main/noticeinfo.aspx?guid=8e4830ae-c953-4c60-9a79-4b7040f7d4f4",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "邮储银行 601658",
+      "kind": "company",
+      "source": "邮储银行官网",
+      "site": "https://www.psbc.com",
+      "title": "关于启用新版《中国邮政储蓄银行银联卡无卡支付服务授权协议》的公告",
+      "url": "https://www.psbc.com/cn/gyyc/zygg/202612/t20261218_496003.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "邮储银行 601658",
+      "kind": "company",
+      "source": "邮储银行官网",
+      "site": "https://www.psbc.com",
+      "title": "中国邮政储蓄银行关于2027年贺岁普通纪念币和纪念钞预约兑换的公告",
+      "url": "https://www.psbc.com/cn/gyyc/zygg/202612/t20261217_495742.html",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "邮储银行 601658",
+      "kind": "company",
+      "source": "邮储银行官网",
+      "site": "https://www.psbc.com",
+      "title": "中国邮政储蓄银行股份有限公司关于披露贷后电核和催收服务机构有关信息的公告",
+      "url": "https://www.psbc.com/cn/gyyc/zygg/202612/t20261209_492668.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "港口航运·高股息",
+      "company": "宁波港 601018",
+      "kind": "company",
+      "source": "宁波港官网",
+      "site": "https://www.nbport.com.cn",
+      "title": "12月8日宁波舟山港业务服务中心正式上线“在港”服务",
+      "url": "https://www.nbport.com.cn/gfww/c/2026-12-10/1065264.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "港口航运·高股息",
+      "company": "宁波港 601018",
+      "kind": "company",
+      "source": "宁波港官网",
+      "site": "https://www.nbport.com.cn",
+      "title": "截至11月30日宁波舟山港第六港区今年通道流量正式突破100万标准箱",
+      "url": "https://www.nbport.com.cn/gfww/c/2026-12-03/1065019.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "港口航运·高股息",
+      "company": "宁波港 601018",
+      "kind": "company",
+      "source": "宁波港官网",
+      "site": "https://www.nbport.com.cn",
+      "title": "2027年宁波舟山港股份有限公司招聘启事",
+      "url": "https://www.nbport.com.cn/gfww/c/2026-12-03/1054679.html",
+      "time": "2026-12-03"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "中国人保 601319",
+      "kind": "company",
+      "source": "中国人保官网",
+      "site": "https://www.picc.com.cn",
+      "title": "中国人民保险集团传达学习中央经济工作会议精神",
+      "url": "https://www.picc.com.cn/xwzx/jtyw/202612/t20261212_12911.html",
+      "time": "2026-12-12"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "中国人保 601319",
+      "kind": "company",
+      "source": "中国人保官网",
+      "site": "https://www.picc.com.cn",
+      "title": "人保集团举办学习贯彻党的二十届五中全会精神宣讲报告会",
+      "url": "https://www.picc.com.cn/xwzx/jtyw/202612/t20261207_12910.html",
+      "time": "2026-12-07"
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "中国人保 601319",
+      "kind": "company",
+      "source": "中国人保官网",
+      "site": "https://www.picc.com.cn",
+      "title": "中国人民保险集团举办学习贯彻党的二十届五中全会精神宣讲会",
+      "url": "https://www.picc.com.cn/xwzx/jtyw/202611/t20261127_12908.html",
+      "time": "2026-11-27"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-23 11:25:10",
-    "total_items": 3676,
+    "last_updated": "2026-12-23 15:24:26",
+    "total_items": 3730,
     "unique_themes": 519,
-    "new_this_run": 42,
+    "new_this_run": 18,
     "last_company_append": "2026-12-22 12:21:45",
-    "added_this_run": 42
+    "added_this_run": 18
   }
 }
