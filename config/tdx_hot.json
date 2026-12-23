@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:22",
+  "updated_at": "2026-12-23 10:12",
   "source": "NeoData股票涨跌幅排行(2026-12-22收盘) | 兜底TDX不可用 | neodata市场广度确认涨停36家、跌停29家",
   "items": [
     {
@@ -213,5 +213,5 @@
       "rank": 30
     }
   ],
-  "gap_note": "TDX连接器tdx_screener工具持续不可用(auth-required)，使用NeoData股票涨跌幅排行兜底(2026-12-22收盘数据)；neodata市场广度确认涨停36家、跌停29家"
+  "gap_note": "TDX连接器tdx_screener工具持续不可用(auth-required)，使用NeoData股票涨跌幅排行兜底(2026-12-22收盘数据)；neodata市场广度确认涨停36家、跌停29家；本轮10:12尝试TDX仍失败"
 }

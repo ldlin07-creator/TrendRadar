@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-23 09:20",
+  "updated_at": "2026-12-23 10:10",
   "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
-  "items": [],
-  "gap_note": "水位起点 2026-12-23 08:28:44 至 09:15:00 仅 46 分钟，MCP 返回空数组"
+  "items": [
+    {
+      "title": "年内险资调研超1.5万次 关注AI等板块",
+      "pub": "2026-12-23 08:37:59",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560452889047392256/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "【五大信披媒体精华摘要】12月23日",
+      "pub": "2026-12-23 08:32:00",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560434051299860480/1",
+      "source": "新华财经",
+      "rank": 2
+    }
+  ]
 }

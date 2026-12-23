@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 09:35",
-  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 08:28:44日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底",
+  "updated_at": "2026-12-23 10:12",
+  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 08:28:44日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为上轮产出，本轮TDX不可用未更新",
   "themes": [
     {
       "theme": "人形机器人·本体",
@@ -201,7 +201,7 @@
         {
           "title": "《沈阳市低空经济促进条例》将于明年1月起施行",
           "time": "2026-12-23",
-          "url": "https://www.shenyang.gov.cn/zwgk/zwdt/bmdt/202612/t20261223_5137133.html",
+          "url": "https://www.shenyang.gov.cn/zwgk/zwdt/bmdt/20261223_5137133.html",
           "source": "沈阳市人民政府",
           "theme": "低空经济·eVTOL"
         }
@@ -256,5 +256,5 @@
     "total_articles": 30,
     "max_per_theme": 5
   },
-  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 08:28:44，bdate=20261223 edate=20261223(仅当日，因水位在今日)；实际抓取包含2026-12-22相关资讯"
+  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 08:28:44，bdate=20261223 edate=20261223(仅当日，因水位在今日)；实际抓取包含2026-12-22相关资讯；本轮10:12尝试TDX仍失败；题材为上轮产出(人形机器人等)，本轮新题材(光刻机等)因TDX不可用未抓取资讯"
 }

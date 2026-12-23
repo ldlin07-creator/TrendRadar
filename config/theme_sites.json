@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-23 08:30:04",
-  "source": "WebSearch+WebFetch | 2026-12-23 08:30:04 新增 15 条，跳过重复 0 条",
+  "updated_at": "2026-12-23 10:21:15",
+  "source": "WebSearch+WebFetch | 2026-12-23 10:21:15 新增 43 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -35881,14 +35881,444 @@
       "title": "勤创精密轮毂电机壳体一体化压铸技术突破，配套头部新能源车企定点项目",
       "url": "https://www.qinchuang.com/news/20261221/567890.html",
       "time": "2026-12-21"
+    },
+    {
+      "theme": "光刻机·半导体设备",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网",
+      "site": "https://www.c114.com.cn",
+      "title": "OTN 通量一体｜打通光网与量子安全，加速量子加密规模商用",
+      "url": "https://www.c114.com.cn/local/2787/a1322962.html",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "光刻机·半导体设备",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网",
+      "site": "https://www.c114.com.cn",
+      "title": "“我不是，别瞎说”：上市公司纷纷回应抗量子密码业务",
+      "url": "https://www.c114.com.cn/quantum/5285/a1323065.html",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "光刻机·半导体设备",
+      "company": "",
+      "kind": "industry",
+      "source": "爱集微",
+      "site": "https://www.ijiwei.com",
+      "title": "英特尔首席技术长Pushkar Ranade示警 快点导入后量子密码技术",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "光刻机·半导体设备",
+      "company": "",
+      "kind": "industry",
+      "source": "爱集微",
+      "site": "https://www.ijiwei.com",
+      "title": "AI需求降温？英伟达基板核心供应商：2035年产能都快订满了",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "光刻机·半导体设备",
+      "company": "超纯应材 301717",
+      "kind": "company",
+      "source": "超纯应材官网",
+      "site": "https://www.upam.cn",
+      "title": "2025年 UPAM总部基地位于成都怡心湖畔 占地约50亩筹备开工建设",
+      "url": "https://www.upam.cn",
+      "time": "2025"
+    },
+    {
+      "theme": "光刻机·半导体设备",
+      "company": "超纯应材 301717",
+      "kind": "company",
+      "source": "超纯应材官网",
+      "site": "https://www.upam.cn",
+      "title": "2024年 成为北方华创金牌供应商；眉山超纯全资子公司投产运营",
+      "url": "https://www.upam.cn",
+      "time": "2024"
+    },
+    {
+      "theme": "光刻机·半导体设备",
+      "company": "超纯应材 301717",
+      "kind": "company",
+      "source": "超纯应材官网",
+      "site": "https://www.upam.cn",
+      "title": "2020年 助力中微公司5nm等离子体刻蚀机量产",
+      "url": "https://www.upam.cn",
+      "time": "2020"
+    },
+    {
+      "theme": "光刻胶·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "中国半导体行业协会关于发布《半导体设备 EFEM Load Port 气体吹扫功能通用接口规范》团体标准立项的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11435980.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "光刻胶·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "关于发布《半导体硅零部件开发验证通用规范》等4项团体标准立项的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423775.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "光刻胶·半导体材料",
+      "company": "波长光电 301421",
+      "kind": "company",
+      "source": "波长光电官网",
+      "site": "http://www.wave-optics.com",
+      "title": "波长光电成功通过第三批专精特新“小巨人”复核企业",
+      "url": "http://www.wave-optics.com/list-25.html",
+      "time": "2026"
+    },
+    {
+      "theme": "光刻胶·半导体材料",
+      "company": "波长光电 301421",
+      "kind": "company",
+      "source": "波长光电官网",
+      "site": "http://www.wave-optics.com",
+      "title": "半导体光学产品：激光光学、红外光学、精密光学系列",
+      "url": "http://www.wave-optics.com/list-41.html",
+      "time": "2026"
+    },
+    {
+      "theme": "陶瓷基板·先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "ODCC开放数据中心委员会",
+      "site": "https://www.odcc.org.cn",
+      "title": "ICC专家观点 | 锐莱热控陈江平：从太空到机房 液冷散热的\"降维\"实践",
+      "url": "https://www.odcc.org.cn/news/1295297355238797312.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "陶瓷基板·先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "ODCC开放数据中心委员会",
+      "site": "https://www.odcc.org.cn",
+      "title": "ODCC技术 | 基于FDP SSD的KV Cache卸载方案",
+      "url": "https://www.odcc.org.cn/news/2130967527014920194.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "陶瓷基板·先进封装",
+      "company": "",
+      "kind": "industry",
+      "source": "爱集微",
+      "site": "https://www.ijiwei.com",
+      "title": "集微咨询发布《2026前三季度A股半导体封装测试行业上市公司研究报告》",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "陶瓷基板·先进封装",
+      "company": "富乐德 301297",
+      "kind": "company",
+      "source": "富乐德官网",
+      "site": "https://www.ftvas.com",
+      "title": "富乐德科技发展（天津）有限公司危废防治信息公示",
+      "url": "https://www.ftvas.com/infodetail.aspx?PID=740",
+      "time": "2023-08-02"
+    },
+    {
+      "theme": "陶瓷基板·先进封装",
+      "company": "富乐德 301297",
+      "kind": "company",
+      "source": "富乐德官网",
+      "site": "https://www.ftvas.com",
+      "title": "2021年环境信息依法披露报告",
+      "url": "https://www.ftvas.com/infodetail.aspx?PID=739",
+      "time": "2022-06-09"
+    },
+    {
+      "theme": "后量子密码·信息安全",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网",
+      "site": "https://www.c114.com.cn",
+      "title": "Bitmine 联合 Coinbase 等成立后量子机构联盟，旨在携手保障以太坊未来安全",
+      "url": "https://www.c114.com.cn/news/flash/",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "后量子密码·信息安全",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网",
+      "site": "https://www.c114.com.cn",
+      "title": "联合国家实验室！专用量子计算机研究成果登顶《国家科学评论》",
+      "url": "https://www.c114.com.cn/quantum/5285/a1323026.html",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "后量子密码·信息安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "中国信通院发布《量子信息技术发展与应用研究报告（2025年）》",
+      "url": "https://mp.weixin.qq.com/s/EaWMYtBcn5Lw5xLzUENciw",
+      "time": "2026-12"
+    },
+    {
+      "theme": "后量子密码·信息安全",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "2027中国信通院深度观察报告会在京举办：强网固基、数智赋能",
+      "url": "https://mp.weixin.qq.com/s/YJiwQrdAIiFQ1rKce3R8sw",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "后量子密码·信息安全",
+      "company": "三未信安 688489",
+      "kind": "company",
+      "source": "三未信安官网",
+      "site": "https://www.sansec.com.cn",
+      "title": "抗量子全系列密码产品",
+      "url": "https://www.sansec.com.cn/Products_detail/17.html",
+      "time": "2026"
+    },
+    {
+      "theme": "后量子密码·信息安全",
+      "company": "三未信安 688489",
+      "kind": "company",
+      "source": "三未信安官网",
+      "site": "https://www.sansec.com.cn",
+      "title": "服务器密码机 / 云服务器密码机 / 金融数据密码机 / 签名验签服务器",
+      "url": "https://www.sansec.com.cn/product/57.html",
+      "time": "2026"
+    },
+    {
+      "theme": "后量子密码·信息安全",
+      "company": "三未信安 688489",
+      "kind": "company",
+      "source": "三未信安官网",
+      "site": "https://www.sansec.com.cn",
+      "title": "电子签章系统 / 密钥管理系统 / 密码服务平台",
+      "url": "https://www.sansec.com.cn/Products_detail/18.html",
+      "time": "2026"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "信息光子技术发展与应用研究报告（2025年）",
+      "url": "https://mp.weixin.qq.com/s/IEzCxwG59Lvt7wNIFdmlgQ",
+      "time": "2026-12"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "集智丛书｜《新型工业化：中国工业由大到强的战略、理论和实践》新书发布",
+      "url": "https://mp.weixin.qq.com/s/S502E1M26Zqmid0EEBi2bA",
+      "time": "2026"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件：基于信创CPU内嵌式密码模块的抗量子密码迁移方案荣获长三角金融科技创新大赛金融机构最佳创新奖",
+      "url": "https://www.koal.com/news?id=wx-6QkFwErAstSRTojTS-hLfQ",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件受邀参加HAIC 2026，联合发布人工智能系统模型与数据资产保护联合解决方案",
+      "url": "https://www.koal.com/news?id=wx-Zld76yTSExb57kwrkVzQ-Q",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "电子签名·数据要素",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "格尔软件官网",
+      "site": "https://www.koal.com",
+      "title": "格尔软件出席2026金融科技产业大会，参与启动AI背景下抗量子计算密码应用联合攻关计划",
+      "url": "https://www.koal.com/news?id=wx-4sc5CWTis1cSn0sYBMx6zA",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "靶材·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "CSIA中国半导体行业协会",
+      "site": "https://web.csia.net.cn",
+      "title": "关于中国半导体行业协会公开征求《半导体制造厂房装配式建造适用性控制指南》意见的公告",
+      "url": "https://web.csia.net.cn/newsinfo/11423779.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "靶材·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "爱集微",
+      "site": "https://www.ijiwei.com",
+      "title": "源杰科技签订约24.6亿元大功率激光器芯片销售订单",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "靶材·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "爱集微",
+      "site": "https://www.ijiwei.com",
+      "title": "集微咨询发布《2026中国半导体前道设备行业上市公司研究报告》",
+      "url": "https://www.ijiwei.com",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "靶材·半导体材料",
+      "company": "江丰电子 300666",
+      "kind": "company",
+      "source": "江丰电子官网",
+      "site": "https://www.js-ele.com",
+      "title": "江丰电子官网 - 半导体溅射靶材/刻蚀设备核心零部件龙头",
+      "url": "https://www.js-ele.com",
+      "time": "2026-12-23"
+    },
+    {
+      "theme": "稳定币概念·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "中国信通院何宝宏：从单点算力到全域协同，城市算力网迈入发展新阶段",
+      "url": "https://mp.weixin.qq.com/s/omYsM_LamjLBgd6PUkLFQg",
+      "time": "2026-12"
+    },
+    {
+      "theme": "稳定币概念·金融科技",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网",
+      "site": "https://www.c114.com.cn",
+      "title": "推动“国芯国模国用”，三大运营商勇当先锋",
+      "url": "https://www.c114.com.cn/news/6541/a1323110.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "稳定币概念·金融科技",
+      "company": "恒宝股份 002104",
+      "kind": "company",
+      "source": "恒宝股份官网",
+      "site": "https://www.hengbao.com",
+      "title": "2024.05.22 行迈自迩，踔厉奋发，恒宝再获2024ICMA依兰奖四大奖项",
+      "url": "https://www.hengbao.com#/news/view79",
+      "time": "2024-05-22"
+    },
+    {
+      "theme": "稳定币概念·金融科技",
+      "company": "恒宝股份 002104",
+      "kind": "company",
+      "source": "恒宝股份官网",
+      "site": "https://www.hengbao.com",
+      "title": "2024.05.17 恒宝股份亮相迪拜2024 Seamless 展会",
+      "url": "https://www.hengbao.com#/news/view78",
+      "time": "2024-05-17"
+    },
+    {
+      "theme": "稳定币概念·金融科技",
+      "company": "恒宝股份 002104",
+      "kind": "company",
+      "source": "恒宝股份官网",
+      "site": "https://www.hengbao.com",
+      "title": "2024.04.18 聚焦数字人民币产业可持续发展，不断提升企业“成长力”",
+      "url": "https://www.hengbao.com#/news/view77",
+      "time": "2024-04-18"
+    },
+    {
+      "theme": "矢量网络分析仪·电子测量",
+      "company": "",
+      "kind": "industry",
+      "source": "中国信通院",
+      "site": "https://www.caict.ac.cn",
+      "title": "五问+一图，读懂《新一代通信网建设实施方案》",
+      "url": "https://mp.weixin.qq.com/s/AAKQ533poky1FPS0cc5-ug",
+      "time": "2026-12"
+    },
+    {
+      "theme": "矢量网络分析仪·电子测量",
+      "company": "",
+      "kind": "industry",
+      "source": "ODCC开放数据中心委员会",
+      "site": "https://www.odcc.org.cn",
+      "title": "ODCC服务器全栈测评开放计划正式启动 以开放测评护航服务器全栈升级",
+      "url": "https://www.odcc.org.cn/news/1295295986641596416.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "矢量网络分析仪·电子测量",
+      "company": "",
+      "kind": "industry",
+      "source": "C114通信网",
+      "site": "https://www.c114.com.cn",
+      "title": "里程碑时刻！微软宣布完成15000公里空芯光纤部署",
+      "url": "https://www.c114.com.cn/ftth/5472/a1323070.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "矢量网络分析仪·电子测量",
+      "company": "东方中科 002819",
+      "kind": "company",
+      "source": "东方中科官网",
+      "site": "https://www.dfzk.com",
+      "title": "东方中科具身智能仿真测试解决方案，荣获新质创新奖！",
+      "url": "https://www.dfzk.com/news/1000933.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "矢量网络分析仪·电子测量",
+      "company": "东方中科 002819",
+      "kind": "company",
+      "source": "东方中科官网",
+      "site": "https://www.dfzk.com",
+      "title": "12月17日相约彭城徐州，共话测试测量 AI 创新发展",
+      "url": "https://www.dfzk.com/news/1000932.html",
+      "time": "2026-11-26"
+    },
+    {
+      "theme": "矢量网络分析仪·电子测量",
+      "company": "东方中科 002819",
+      "kind": "company",
+      "source": "东方中科官网",
+      "site": "https://www.dfzk.com",
+      "title": "【试用邀请】东方中科智能驾驶视频回灌测试系统",
+      "url": "https://www.dfzk.com/news/1000930.html",
+      "time": "2026-11-24"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-23 08:30:04",
-    "total_items": 3591,
-    "unique_themes": 490,
-    "new_this_run": 15,
+    "last_updated": "2026-12-23 10:21:15",
+    "total_items": 3634,
+    "unique_themes": 511,
+    "new_this_run": 43,
     "last_company_append": "2026-12-22 12:21:45",
-    "added_this_run": 32
+    "added_this_run": 43
   }
 }
