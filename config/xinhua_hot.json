@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-23 08:25",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 窗口 06:25:00-08:25:00(水位起点2026-12-22 22:54:22早于2小时前，被夹到当前时间-2小时)",
-  "items": [
-    {
-      "title": "【环球财经】芯片股承压  纽约股市三大股指22日均下跌",
-      "pub": "2026-12-23 07:10:59",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560415104752066560/1",
-      "source": "新华财经",
-      "rank": 1
-    },
-    {
-      "title": "向新向优 进中提质——从“三个过半”看山东高质量发展新成效",
-      "pub": "2026-12-23 07:04:39",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560430883304742912/1",
-      "source": "新华财经",
-      "rank": 2
-    },
-    {
-      "title": "【看新股】上舜科技冲刺北交所IPO：2026年业绩大幅预增 留意毛利率下降风险",
-      "pub": "2026-12-23 06:56:38",
-      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560206753280139264/1",
-      "source": "新华财经",
-      "rank": 3
-    }
-  ]
+  "updated_at": "2026-12-23 09:20",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
+  "items": [],
+  "gap_note": "水位起点 2026-12-23 08:28:44 至 09:15:00 仅 46 分钟，MCP 返回空数组"
 }

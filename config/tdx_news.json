@@ -1,222 +1,250 @@
 {
-  "updated_at": "2026-12-23 08:25",
-  "source": "ifind_search_news | bdate=20261222 edate=20261223(水位起点2026-12-22 22:54:22日期为20261222，未超7天) | TDX wenda_news_query不可用，ifind兜底",
+  "updated_at": "2026-12-23 09:35",
+  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 08:28:44日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底",
   "themes": [
     {
-      "theme": "休闲食品·消费修复",
+      "theme": "人形机器人·本体",
       "rank": 1,
       "articles": [
         {
-          "title": "A股异动丨消费股迎岁末布局窗口？休闲零食概念爆发，来伊份、良品铺子涨停",
+          "title": "人形机器人标准落地 灵巧手产业链迎量产拐点",
           "time": "2026-12-22",
-          "url": "https://www.gelonghui.com/live/2822665",
-          "source": "格隆汇",
-          "theme": "休闲食品·消费修复"
+          "url": "https://www.cfi.net.cn/p20261222000305.html",
+          "source": "中财网",
+          "theme": "人形机器人·本体"
         },
         {
-          "title": "艾媒咨询 | 2026-2027年中国新消费趋势及健康烘焙食品行业洞察报告",
+          "title": "人形机器人标准化分技委在重庆成立 全产业链标准体系加快健全",
           "time": "2026-12-22",
-          "url": "https://www.iimedia.cn/c400/121782.html",
-          "source": "艾媒网",
-          "theme": "休闲食品·消费修复"
+          "url": "https://www.itbear.com.cn/html/2026-12/1639006.html",
+          "source": "ITBear科技资讯",
+          "theme": "人形机器人·本体"
         },
         {
-          "title": "我市两集群入选省特色优势食品产业集群名单",
+          "title": "九部门联合印发 我国人形机器人产业标准体系建设指南出炉",
           "time": "2026-12-22",
-          "url": "http://www.heze.cn/hzrb/pc/c/content_166013.html",
-          "source": "中国菏泽网",
-          "theme": "休闲食品·消费修复"
+          "url": "https://www.rmzxw.com.cn/c/2026-12-22/4029533.shtml",
+          "source": "人民政协报",
+          "theme": "人形机器人·本体"
         },
         {
-          "title": "A股午评：创业板指下跌1.88%，休闲食品板块涨幅居前，27股涨停",
+          "title": "政策落地叠加产业链协同提速，双林股份以磨床设备自主布局夯实人形机器人制造底座",
           "time": "2026-12-22",
-          "url": "https://m.21jingji.com/article/20261222/herald/0a5a450d31b68bf7569d2d6c148780dc_zaker.html",
-          "source": "ZAKER新闻",
-          "theme": "休闲食品·消费修复"
+          "url": "https://www.chanjingnet.com/index.php/jss/29085.html",
+          "source": "产经网",
+          "theme": "人形机器人·本体"
         },
         {
-          "title": "证券日报 - 零食企业竞逐细分赛道 供应链与盈利模型成关键考验",
+          "title": "人形机器人进厂先卡在力传感器和灵巧手",
           "time": "2026-12-22",
-          "url": "http://m.epaper.zqrb.cn/html/2026-12/22/content_1296702.htm?div=-1",
-          "source": "证券日报",
-          "theme": "休闲食品·消费修复"
+          "url": "http://news.10jqka.com.cn/19700122/c683116984.shtml",
+          "source": "同花顺财经",
+          "theme": "人形机器人·本体"
         }
       ]
     },
     {
-      "theme": "机器人执行器·人形机器人产业链",
+      "theme": "人形机器人·灵巧手",
       "rank": 2,
       "articles": [
         {
-          "title": "人形机器人中国标准建设指南出炉 业内预判：2027年行业迎来特定场景规模化应用窗口",
+          "title": "人形机器人进厂先卡在力传感器和灵巧手",
           "time": "2026-12-22",
-          "url": "https://stock.caijing.com.cn/20261222/5198380.shtml",
-          "source": "财经网",
-          "theme": "机器人执行器·人形机器人产业链"
+          "url": "http://news.10jqka.com.cn/19700122/c683116984.shtml",
+          "source": "同花顺财经",
+          "theme": "人形机器人·灵巧手"
         },
         {
-          "title": "中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国",
+          "title": "【JH-13142】灵巧手：人形机器人的“能力之巅，量产之关”（24页）",
           "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2557610?app=&os=web&sv=835",
-          "source": "财联社",
-          "theme": "机器人执行器·人形机器人产业链"
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzU5Mjk4MQ==&chksm=89a64d4ee7668aca8a42461cd6a172a7f5a95a7dc63a2d4f064256df1e16f2a954c16ebb4bc0&idx=4&mid=2452717283&sn=6bf06c28b90ab5e69d1ad0e90746763d",
+          "source": "微信公众平台(开源证券)",
+          "theme": "人形机器人·灵巧手"
         },
         {
-          "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系",
+          "title": "帕西尼多维触觉传感器集成至中科灵犀灵巧手，覆盖三条技术路线，共拓精细作业新边界",
           "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2565612?os=ios&sv=698&app=",
-          "source": "财联社",
-          "theme": "机器人执行器·人形机器人产业链"
+          "url": "http://news.10jqka.com.cn/19700122/c683140112.shtml",
+          "source": "同花顺财经",
+          "theme": "人形机器人·灵巧手"
         },
         {
-          "title": "供需偏紧+人形机器人催化！稀土永磁逆势走强 2026预测高增股来了",
+          "title": "北卡罗来纳大学丁明宇：机器人换一双手，为什么还要重新学习？丨GAIR 2026",
           "time": "2026-12-22",
-          "url": "https://3g.cnfol.com/sc_stock/gushijujiao/20261222/32452024.shtml",
-          "source": "中金在线",
-          "theme": "机器人执行器·人形机器人产业链"
+          "url": "https://www.sohu.com/a/1118272703_122014422",
+          "source": "搜狐",
+          "theme": "人形机器人·灵巧手"
         },
         {
-          "title": "华为、小鹏加码布局！人形机器人龙头15天11板，零部件成本占比超15%的A股上市公司名单及相关业务一览",
+          "title": "人形机器人标准落地 灵巧手产业链迎量产拐点",
           "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/1853806?os=ios&sv=811&app=",
-          "source": "财联社",
-          "theme": "机器人执行器·人形机器人产业链"
+          "url": "https://estate.cfi.cn/p20261222000305.html",
+          "source": "中财网",
+          "theme": "人形机器人·灵巧手"
         }
       ]
     },
     {
-      "theme": "轮毂电机·新能源汽车零部件",
+      "theme": "量子通信·后量子密码",
       "rank": 3,
       "articles": [
         {
-          "title": "兆威机电(02692.HK)：传统业务增长承压 灵巧手持续迭代拓展成长空间",
+          "title": "阿里云：后量子密码是未来数年最重要的安全工程之一，迁移工作正在推进",
           "time": "2026-12-22",
-          "url": "https://www.gelonghui.com/news/5382559",
-          "source": "格隆汇",
-          "theme": "轮毂电机·新能源汽车零部件"
+          "url": "http://news.10jqka.com.cn/19700122/c683139505.shtml",
+          "source": "同花顺财经",
+          "theme": "量子通信·后量子密码"
         },
         {
-          "title": "轮胎企业密集调价应对成本波动",
+          "title": "国内云计算服务商加速后量子密码迁移",
           "time": "2026-12-22",
-          "url": "http://www.senn.com.cn/qc/2026/12/22/28084.html",
-          "source": "南方企业新闻网",
-          "theme": "轮毂电机·新能源汽车零部件"
+          "url": "https://m.cnfin.com/gs-lb//zixun/20261222/4512548_1.html",
+          "source": "中国金融信息网",
+          "theme": "量子通信·后量子密码"
         },
         {
-          "title": "两部门：对部分腿式机器人相关物项实施出口管制",
+          "title": "阿里云：四条行动路线推动后量子密码迁移",
           "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2548604?os=web&sv=835&app=",
-          "source": "财联社",
-          "theme": "轮毂电机·新能源汽车零部件"
+          "url": "https://www.yicai.com/brief/103501368.html",
+          "source": "第一财经",
+          "theme": "量子通信·后量子密码"
+        },
+        {
+          "title": "阿里云，正推进后量子密码迁移",
+          "time": "2026-12-22",
+          "url": "https://www.21jingji.com/article/20261222/herald/f896e5d6f1997160d0199273e2e81caf.html",
+          "source": "21经济网",
+          "theme": "量子通信·后量子密码"
+        },
+        {
+          "title": "从一条专线到五大板块 中国电信量子应用在广西加快铺开",
+          "time": "2026-12-22",
+          "url": "http://www.gx.chinanews.com.cn/kjny/2026-12-22/detail-ihfpfiqn6822044.shtml",
+          "source": "中新网广西新闻",
+          "theme": "量子通信·后量子密码"
         }
       ]
     },
     {
-      "theme": "海南自贸港·区域政策题材",
+      "theme": "电力设备·柔性直流",
       "rank": 4,
       "articles": [
         {
-          "title": "海南自贸港核心政策发展实效显现 “海上班轮环线”助力跨境物流货运倍增",
+          "title": "柔性直流输电概念12月22日收跌2.02%：百利电气涨3.45% 成分股一览",
           "time": "2026-12-22",
-          "url": "https://www.cinic.org.cn/hy/wl/1667373.html",
-          "source": "中国产业经济信息网",
-          "theme": "海南自贸港·区域政策题材"
+          "url": "http://news.10jqka.com.cn/19700122/c683139505.shtml",
+          "source": "同花顺财经",
+          "theme": "电力设备·柔性直流"
         },
         {
-          "title": "封关一年立潮头——海南海口以高质量党建赋能自贸港核心引领区建设",
+          "title": "风光装机先后超越火电、煤电，新型电力系统进入大规模技术验证关键阶段｜能源科技发展白皮书2026",
           "time": "2026-12-22",
-          "url": "https://www.cinic.org.cn/dj/1667794.html",
-          "source": "中国产业经济信息网",
-          "theme": "海南自贸港·区域政策题材"
+          "url": "http://news.10jqka.com.cn/19700122/c683148525.shtml",
+          "source": "同花顺财经",
+          "theme": "电力设备·柔性直流"
         },
         {
-          "title": "潮起海之南 开放谋共赢",
+          "title": "藏粤直流工程滇桂粤段首基铁塔组立 “绿电天路”入湾区",
           "time": "2026-12-22",
-          "url": "https://ggrb.ggnews.com.cn/html/2026-12/22/content_27337_4135746.htm",
-          "source": "ggrb.ggnews.com.cn",
-          "theme": "海南自贸港·区域政策题材"
+          "url": "https://www.cei.cn:443//defaultsite/s/article/2026/12/22/4b4ff607-a29afac5-01a2-9b6827d1-03d5_home.html?columnId=4028c7ca-39905444-0139-90673495-02b5&referCode=sxp0a",
+          "source": "中国能源网",
+          "theme": "电力设备·柔性直流"
         },
         {
-          "title": "海南自贸区板块逆势走高",
-          "time": "2026-12-22",
-          "url": "https://www.yicai.com/brief/103500961.html",
-          "source": "第一财经",
-          "theme": "海南自贸港·区域政策题材"
+          "title": "西高院(688334) 经营分析-特高压及以下柔性直流输电工程用电压源换流器阀型式试验技术",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=688334&marketid=17&code_name=%E8%A5%BF%E9%AB%98%E9%99%A2",
+          "source": "同花顺F10",
+          "theme": "电力设备·柔性直流"
         },
         {
-          "title": "封关周年余温未了 海南自贸局部回暖 融资客近期布局这些股(名单)",
-          "time": "2026-12-22",
-          "url": "https://3g.cnfol.com/sc_stock/bkjujiao/20261222/32452023.shtml",
-          "source": "中金在线",
-          "theme": "海南自贸港·区域政策题材"
+          "title": "电科院(300215) 概念题材-柔性直流输电相关概念",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/concept?code=300215&marketid=33&code_name=%E7%94%B5%E7%A7%91%E9%99%A2",
+          "source": "同花顺F10",
+          "theme": "电力设备·柔性直流"
         }
       ]
     },
     {
-      "theme": "BDI航运指数·大宗商品运费",
+      "theme": "低空经济·eVTOL",
       "rank": 5,
       "articles": [
         {
-          "title": "港股异动丨海运股持续上涨，太平洋航运5连升，BDI反弹叠加外资看多",
+          "title": "不懂行的投资人撤了，低空经济“收敛”",
           "time": "2026-12-22",
-          "url": "https://www.gelonghui.com/live/2822552",
-          "source": "格隆汇",
-          "theme": "BDI航运指数·大宗商品运费"
+          "url": "https://www.chinaventure.com.cn/news/110-20261222-394572.html",
+          "source": "投中网",
+          "theme": "低空经济·eVTOL"
         },
         {
-          "title": "摩根士丹利基金：干散货行业景气节奏相对独立，走势紧密跟随全球实物贸易",
-          "time": "2026-12-22",
-          "url": "https://www.morganstanleyfunds.com.cn/news/newsviews/58532",
-          "source": "www.morganstanleyfunds.com.cn",
-          "theme": "BDI航运指数·大宗商品运费"
-        },
-        {
-          "title": "高价单兑现 在手订单爆满产能紧张 国内船厂迎“丰收”后续接单趋谨慎|传真",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2423779?app=&os=web&sv=835",
+          "title": "深圳：将加快推动设立低空经济产业基金 全周期、全链条支持低空经济产业发展",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/1752196?app=&os=ios&selected=&source=&sv=698",
           "source": "财联社",
-          "theme": "BDI航运指数·大宗商品运费"
+          "theme": "低空经济·eVTOL"
         },
         {
-          "title": "驻津央企发布三款港口智能化装备",
+          "title": "中国电信扶风低空经济AI网络平台启动",
           "time": "2026-12-22",
-          "url": "https://www.tjxq.gov.cn/xwzx/jrgz/202612/t20261222_7692538.html",
-          "source": "www.tjxq.gov.cn",
-          "theme": "BDI航运指数·大宗商品运费"
+          "url": "http://applocal.myzaker.com/news/article.php?pk=6b2a137b1bc8e0f27a000001",
+          "source": "ZAKER新闻",
+          "theme": "低空经济·eVTOL"
         },
         {
-          "title": "四部门：到2028年，“一箱制”集装箱铁水联运量年均增长率7%以上",
+          "title": "长治：让长治低空经济蓄势高飞",
           "time": "2026-12-22",
-          "url": "https://www.cinic.org.cn/hy/wl/1667636.html",
-          "source": "中国产业经济信息网",
-          "theme": "BDI航运指数·大宗商品运费"
+          "url": "http://www.casx.gov.cn/content/2026-12/22/content_13730832.htm",
+          "source": "www.casx.gov.cn",
+          "theme": "低空经济·eVTOL"
+        },
+        {
+          "title": "《沈阳市低空经济促进条例》将于明年1月起施行",
+          "time": "2026-12-23",
+          "url": "https://www.shenyang.gov.cn/zwgk/zwdt/bmdt/202612/t20261223_5137133.html",
+          "source": "沈阳市人民政府",
+          "theme": "低空经济·eVTOL"
         }
       ]
     },
     {
-      "theme": "连板接力·超短情绪修复",
+      "theme": "AI应用·语音数据",
       "rank": 6,
       "articles": [
         {
-          "title": "粤宏远A(000573) 4连板领涨情绪股，ST股接力风险提示",
+          "title": "天奇股份以高质量多模态数据，破解具身智能落地痛点",
           "time": "2026-12-22",
-          "url": "https://www.yicai.com/brief/103500614.html",
-          "source": "第一财经",
-          "theme": "连板接力·超短情绪修复"
+          "url": "http://news.10jqka.com.cn/19700122/c683138490.shtml",
+          "source": "同花顺财经(中国证券报)",
+          "theme": "AI应用·语音数据"
         },
         {
-          "title": "昨日连板概念涨3.5% *ST春兴领涨 短线情绪修复透支",
+          "title": "机器人ETF汇添富（159213）标的指数震荡上涨！从定标准到采数据，人形机器人走到哪一步了？",
           "time": "2026-12-22",
-          "url": "https://wap.stockstar.com/detail/RB2026122200008507",
-          "source": "证券之星",
-          "theme": "连板接力·超短情绪修复"
+          "url": "https://www.sfccn.com/2026/12-22/wOMDE1MjBfMjM0NjYwOA.html",
+          "source": "南方财经网(国信证券)",
+          "theme": "AI应用·语音数据"
         },
         {
-          "title": "A股情绪周期拐点观察：连板高度能否突破5板",
+          "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
           "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2560541?os=web&sv=835&app=&source=&selected=",
+          "url": "https://api3.cls.cn/share/article/2560541?app=&os=web&selected=&source=&sv=835",
           "source": "财联社",
-          "theme": "连板接力·超短情绪修复"
+          "theme": "AI应用·语音数据"
+        },
+        {
+          "title": "机器人ETF汇添富标的指数震荡上涨！从定标准到采数据，人形机器人走到哪一步了？",
+          "time": "2026-12-22",
+          "url": "http://news.10jqka.com.cn/19700122/c683137922.shtml",
+          "source": "同花顺财经(国信证券)",
+          "theme": "AI应用·语音数据"
+        },
+        {
+          "title": "天奇股份(002009) 公司大事-具身智能数据采集与实训中心投入使用",
+          "time": "2026-12-21",
+          "url": "https://basic.10jqka.com.cn/002009/event.html",
+          "source": "同花顺F10",
+          "theme": "AI应用·语音数据"
         }
       ]
     }
@@ -225,8 +253,8 @@
     "total_themes": 6,
     "themes_with_news": 6,
     "themes_empty": 0,
-    "total_articles": 26,
+    "total_articles": 30,
     "max_per_theme": 5
   },
-  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-22 22:54:22，bdate=20261222 edate=20261223"
+  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 08:28:44，bdate=20261223 edate=20261223(仅当日，因水位在今日)；实际抓取包含2026-12-22相关资讯"
 }
