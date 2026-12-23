@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-23 11:25:10",
-  "source": "WebSearch+WebFetch | 2026-12-23 11:25:10 新增 42 条，跳过重复 0 条",
+  "updated_at": "2026-12-23 12:23:27",
+  "source": "WebSearch+WebFetch | 2026-12-23 12:23:27 新增 24 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -36731,6 +36731,246 @@
       "title": "寻味“天然鲜”！安琪邀您共赴第二十二届调味品展",
       "url": "https://www.angelyeast.com/activity/1896.html",
       "time": "2026-12-08"
+    },
+    {
+      "theme": "光刻机·光刻胶·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子材料网",
+      "site": "http://www.cem.org.cn",
+      "title": "中国电子材料行业协会 - 行业资讯、标准制定、会员服务",
+      "url": "http://www.cem.org.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "光刻机·光刻胶·半导体材料",
+      "company": "",
+      "kind": "industry",
+      "source": "中国电子化工新材料产业联盟",
+      "site": "https://www.ecema.org.cn",
+      "title": "中国电子化工新材料产业联盟 - 电子化工新材料产业协同创新平台",
+      "url": "https://www.ecema.org.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "人形机器人·精密传动·丝杠",
+      "company": "",
+      "kind": "industry",
+      "source": "艾邦机器人网",
+      "site": "https://www.airobots.com.cn",
+      "title": "艾邦机器人网 - 机器人产业链垂直媒体与会展平台",
+      "url": "https://www.airobots.com.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "人形机器人·精密传动·丝杠",
+      "company": "",
+      "kind": "industry",
+      "source": "罗尔西科",
+      "site": "https://www.roler.com.cn",
+      "title": "罗尔西科 - 精密传动部件与丝杠解决方案提供商",
+      "url": "https://www.roler.com.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "人形机器人·精密传动·丝杠",
+      "company": "",
+      "kind": "industry",
+      "source": "诺仕机器人",
+      "site": "https://www.nosisrobot.com",
+      "title": "诺仕机器人 - 谐波减速器与精密传动核心部件",
+      "url": "https://www.nosisrobot.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "AI算力·光模块·液冷散热",
+      "company": "",
+      "kind": "industry",
+      "source": "ODCC开放数据中心委员会",
+      "site": "https://www.odcc.org.cn",
+      "title": "ODCC开放数据中心委员会 - 推动数据中心开放标准与产业生态",
+      "url": "https://www.odcc.org.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "橡胶·化工制品·轮胎",
+      "company": "",
+      "kind": "industry",
+      "source": "中国橡胶工业协会",
+      "site": "https://www.rcsc.com.cn",
+      "title": "中国橡胶工业协会 - 橡胶行业权威行业组织",
+      "url": "https://www.rcsc.com.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "航运港口·物流贸易",
+      "company": "",
+      "kind": "industry",
+      "source": "中国港口协会",
+      "site": "https://www.chinaports.com",
+      "title": "中国港口协会 - 港口行业全国性行业组织",
+      "url": "https://www.chinaports.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "电子化学品·湿法刻蚀·高纯试剂",
+      "company": "",
+      "kind": "industry",
+      "source": "电子化工新材料产业联盟",
+      "site": "https://www.ecema.org.cn",
+      "title": "中国电子化工新材料产业联盟 - 电子化学品与高纯试剂产业协同",
+      "url": "https://www.ecema.org.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "电子化学品·湿法刻蚀·高纯试剂",
+      "company": "",
+      "kind": "industry",
+      "source": "润晶科技官网",
+      "site": "https://runjing-tech.com",
+      "title": "润晶科技 - 半导体湿法工艺设备与高纯电子化学品",
+      "url": "https://runjing-tech.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "稳定币·数字货币·支付结算",
+      "company": "",
+      "kind": "industry",
+      "source": "Circle官网",
+      "site": "https://www.circle.com",
+      "title": "Circle | The full-stack platform for the internet financial system",
+      "url": "https://www.circle.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "稳定币·数字货币·支付结算",
+      "company": "",
+      "kind": "industry",
+      "source": "StableNexus",
+      "site": "https://stablenexus.com",
+      "title": "StableNexus - 稳定币基础设施与合规解决方案",
+      "url": "https://stablenexus.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "稳定币·数字货币·支付结算",
+      "company": "",
+      "kind": "industry",
+      "source": "Digital Money Association",
+      "site": "https://digitalmoneyassociation.org",
+      "title": "Digital Money Association - 数字货币行业协会",
+      "url": "https://digitalmoneyassociation.org",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "休闲食品·消费修复·预制菜",
+      "company": "",
+      "kind": "industry",
+      "source": "中国副食流通协会",
+      "site": "https://www.cfca.org.cn",
+      "title": "中国副食流通协会 - 休闲食品与副食品流通行业组织",
+      "url": "https://www.cfca.org.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "休闲食品·消费修复·预制菜",
+      "company": "",
+      "kind": "industry",
+      "source": "中国食品工业协会",
+      "site": "https://www.cpfia.cn",
+      "title": "中国食品工业协会 - 食品工业全国性行业组织",
+      "url": "https://www.cpfia.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "休闲食品·消费修复·预制菜",
+      "company": "",
+      "kind": "industry",
+      "source": "大连市预制菜行业协会",
+      "site": "https://www.dlfood.cn",
+      "title": "大连市预制菜行业协会 - 预制菜产业链区域协同平台",
+      "url": "https://www.dlfood.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "光刻机·光刻胶·半导体材料",
+      "company": "安集科技 688019",
+      "kind": "company",
+      "source": "安集科技官网",
+      "site": "https://www.anjetek.com",
+      "title": "安集科技 - 光刻胶与半导体材料龙头",
+      "url": "https://www.anjetek.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "人形机器人·精密传动·丝杠",
+      "company": "中大力德 002896",
+      "kind": "company",
+      "source": "中大力德官网",
+      "site": "https://www.zhongdali.com",
+      "title": "中大力德 - 精密传动零部件与丝杠核心供应商",
+      "url": "https://www.zhongdali.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "AI算力·光模块·液冷散热",
+      "company": "中际旭创 300308",
+      "kind": "company",
+      "source": "中际旭创官网",
+      "site": "https://www.ziixing.com",
+      "title": "中际旭创 - 光模块与光互联龙头",
+      "url": "https://www.ziixing.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "橡胶·化工制品·轮胎",
+      "company": "玲珑轮胎 601966",
+      "kind": "company",
+      "source": "玲珑轮胎官网",
+      "site": "https://www.linglong.cn",
+      "title": "首页_玲珑轮胎丨官方网站",
+      "url": "https://www.linglong.cn",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "航运港口·物流贸易",
+      "company": "中远海控 601919",
+      "kind": "company",
+      "source": "中远海控官网",
+      "site": "https://www.coscoshipping.com",
+      "title": "中远海运控股股份有限公司 - 全球领先的航运物流供应链服务商",
+      "url": "https://www.coscoshipping.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "电子化学品·湿法刻蚀·高纯试剂",
+      "company": "润晶科技 688708",
+      "kind": "company",
+      "source": "润晶科技官网",
+      "site": "https://runjing-tech.com",
+      "title": "润晶科技 - 半导体湿法工艺设备与高纯电子化学品",
+      "url": "https://runjing-tech.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "稳定币·数字货币·支付结算",
+      "company": "Circle (USDC发行方)",
+      "kind": "company",
+      "source": "Circle官网",
+      "site": "https://www.circle.com",
+      "title": "Circle | The full-stack platform for the internet financial system",
+      "url": "https://www.circle.com",
+      "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "休闲食品·消费修复·预制菜",
+      "company": "良品铺子 603719",
+      "kind": "company",
+      "source": "良品铺子官网",
+      "site": "https://www.liangpinpuzi.com",
+      "title": "良品铺子 - 休闲零食龙头品牌官方商城",
+      "url": "https://www.liangpinpuzi.com",
+      "time": "2026-12-23 12:23:27"
     }
   ],
   "metadata": {

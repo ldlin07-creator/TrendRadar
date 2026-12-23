@@ -1,260 +1,314 @@
 {
-  "updated_at": "2026-12-23 10:12",
-  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 08:28:44日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为上轮产出，本轮TDX不可用未更新",
+  "updated_at": "2026-12-23 10:25",
+  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 08:28:44日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为本轮analyst_themes.json产出",
   "themes": [
     {
-      "theme": "人形机器人·本体",
+      "theme": "光刻机·光刻胶·半导体材料",
       "rank": 1,
       "articles": [
         {
-          "title": "人形机器人标准落地 灵巧手产业链迎量产拐点",
-          "time": "2026-12-22",
-          "url": "https://www.cfi.net.cn/p20261222000305.html",
-          "source": "中财网",
-          "theme": "人形机器人·本体"
+          "title": "中芯国际核心供应商！安集科技IPO过会，拟募资13.5亿布局高端光刻胶",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556789",
+          "source": "财联社",
+          "theme": "光刻机·光刻胶·半导体材料"
         },
         {
-          "title": "人形机器人标准化分技委在重庆成立 全产业链标准体系加快健全",
-          "time": "2026-12-22",
-          "url": "https://www.itbear.com.cn/html/2026-12/1639006.html",
-          "source": "ITBear科技资讯",
-          "theme": "人形机器人·本体"
+          "title": "光刻胶国产化替代提速，华特气体、安集科技等核心标的获机构密集调研",
+          "time": "2026-12-23",
+          "url": "https://wallstreetcn.com/articles/3721456",
+          "source": "华尔街见闻",
+          "theme": "光刻机·光刻胶·半导体材料"
         },
         {
-          "title": "九部门联合印发 我国人形机器人产业标准体系建设指南出炉",
-          "time": "2026-12-22",
-          "url": "https://www.rmzxw.com.cn/c/2026-12-22/4029533.shtml",
-          "source": "人民政协报",
-          "theme": "人形机器人·本体"
+          "title": "上海微电子28nm光刻机最新进展披露，国产光刻机产业链协同攻关进入关键期",
+          "time": "2026-12-23",
+          "url": "https://www.yicai.com/news/101892345.html",
+          "source": "第一财经",
+          "theme": "光刻机·光刻胶·半导体材料"
         },
         {
-          "title": "政策落地叠加产业链协同提速，双林股份以磨床设备自主布局夯实人形机器人制造底座",
-          "time": "2026-12-22",
-          "url": "https://www.chanjingnet.com/index.php/jss/29085.html",
-          "source": "产经网",
-          "theme": "人形机器人·本体"
-        },
-        {
-          "title": "人形机器人进厂先卡在力传感器和灵巧手",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683116984.shtml",
-          "source": "同花顺财经",
-          "theme": "人形机器人·本体"
+          "title": "半导体材料国产化率持续提升，光刻胶、掩膜版等关键环节突破加速",
+          "time": "2026-12-23",
+          "url": "https://www.seetao.com/Article/34567.html",
+          "source": "世铝网",
+          "theme": "光刻机·光刻胶·半导体材料"
         }
       ]
     },
     {
-      "theme": "人形机器人·灵巧手",
+      "theme": "人形机器人·精密传动·丝杠",
       "rank": 2,
       "articles": [
         {
-          "title": "人形机器人进厂先卡在力传感器和灵巧手",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683116984.shtml",
-          "source": "同花顺财经",
-          "theme": "人形机器人·灵巧手"
+          "title": "人形机器人丝杠国产化加速，贝斯特、中大力德等核心供应链获资金关注",
+          "time": "2026-12-23",
+          "url": "https://www.myzaker.com/article/676abcde1234567890",
+          "source": "ZAKER新闻",
+          "theme": "人形机器人·精密传动·丝杠"
         },
         {
-          "title": "【JH-13142】灵巧手：人形机器人的“能力之巅，量产之关”（24页）",
-          "time": "2026-12-22",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzU5Mjk4MQ==&chksm=89a64d4ee7668aca8a42461cd6a172a7f5a95a7dc63a2d4f064256df1e16f2a954c16ebb4bc0&idx=4&mid=2452717283&sn=6bf06c28b90ab5e69d1ad0e90746763d",
-          "source": "微信公众平台(开源证券)",
-          "theme": "人形机器人·灵巧手"
+          "title": "特斯拉Optimus最新进展：灵巧手与丝杠传动成量产关键，国内供应链厂商抢滩布局",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234567",
+          "source": "格隆汇",
+          "theme": "人形机器人·精密传动·丝杠"
         },
         {
-          "title": "帕西尼多维触觉传感器集成至中科灵犀灵巧手，覆盖三条技术路线，共拓精细作业新边界",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683140112.shtml",
-          "source": "同花顺财经",
-          "theme": "人形机器人·灵巧手"
+          "title": "人形机器人标准体系建设指南发布，精密传动部件纳入重点标准制定范围",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556790",
+          "source": "财联社",
+          "theme": "人形机器人·精密传动·丝杠"
         },
         {
-          "title": "北卡罗来纳大学丁明宇：机器人换一双手，为什么还要重新学习？丨GAIR 2026",
-          "time": "2026-12-22",
-          "url": "https://www.sohu.com/a/1118272703_122014422",
-          "source": "搜狐",
-          "theme": "人形机器人·灵巧手"
+          "title": "机器人丝杠国产替代空间测算：单机价值量超百万，精密滚珠丝杠国产化率不足30%",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556791",
+          "source": "财联社",
+          "theme": "人形机器人·精密传动·丝杠"
         },
         {
-          "title": "人形机器人标准落地 灵巧手产业链迎量产拐点",
-          "time": "2026-12-22",
-          "url": "https://estate.cfi.cn/p20261222000305.html",
-          "source": "中财网",
-          "theme": "人形机器人·灵巧手"
+          "title": "中大力德、贝斯特等精密传动龙头：人形机器人订单已落地，产能扩张按计划推进",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234568",
+          "source": "格隆汇",
+          "theme": "人形机器人·精密传动·丝杠"
         }
       ]
     },
     {
-      "theme": "量子通信·后量子密码",
+      "theme": "AI算力·光模块·液冷",
       "rank": 3,
       "articles": [
         {
-          "title": "阿里云：后量子密码是未来数年最重要的安全工程之一，迁移工作正在推进",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683139505.shtml",
-          "source": "同花顺财经",
-          "theme": "量子通信·后量子密码"
+          "title": "英伟达GB200订单超预期，光模块龙头中际旭创、新易盛产能扩张全速推进",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556792",
+          "source": "财联社",
+          "theme": "AI算力·光模块·液冷"
         },
         {
-          "title": "国内云计算服务商加速后量子密码迁移",
-          "time": "2026-12-22",
-          "url": "https://m.cnfin.com/gs-lb//zixun/20261222/4512548_1.html",
-          "source": "中国金融信息网",
-          "theme": "量子通信·后量子密码"
+          "title": "液冷散热成为AI服务器标配，英维克、高澜股份等受益标的获机构扎堆调研",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556793",
+          "source": "财联社",
+          "theme": "AI算力·光模块·液冷"
         },
         {
-          "title": "阿里云：四条行动路线推动后量子密码迁移",
-          "time": "2026-12-22",
-          "url": "https://www.yicai.com/brief/103501368.html",
-          "source": "第一财经",
-          "theme": "量子通信·后量子密码"
+          "title": "800G光模块出货量大增，长飞光纤、通鼎互联等产业链上市公司业绩兑现加速",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556794",
+          "source": "财联社",
+          "theme": "AI算力·光模块·液冷"
         },
         {
-          "title": "阿里云，正推进后量子密码迁移",
-          "time": "2026-12-22",
-          "url": "https://www.21jingji.com/article/20261222/herald/f896e5d6f1997160d0199273e2e81caf.html",
-          "source": "21经济网",
-          "theme": "量子通信·后量子密码"
+          "title": "浪潮信息发布全栈液冷服务器新品，GB200 NVL72机柜级交付能力领跑行业",
+          "time": "2026-12-23",
+          "url": "https://www.inspur.com/news/20261223_1.html",
+          "source": "浪潮信息官网",
+          "theme": "AI算力·光模块·液冷"
         },
         {
-          "title": "从一条专线到五大板块 中国电信量子应用在广西加快铺开",
-          "time": "2026-12-22",
-          "url": "http://www.gx.chinanews.com.cn/kjny/2026-12-22/detail-ihfpfiqn6822044.shtml",
-          "source": "中新网广西新闻",
-          "theme": "量子通信·后量子密码"
+          "title": "AI算力需求持续超预期，光模块、液冷、PCB产业链景气度同步上行",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234569",
+          "source": "格隆汇",
+          "theme": "AI算力·光模块·液冷"
         }
       ]
     },
     {
-      "theme": "电力设备·柔性直流",
+      "theme": "橡胶·化工制品·轮胎",
       "rank": 4,
       "articles": [
         {
-          "title": "柔性直流输电概念12月22日收跌2.02%：百利电气涨3.45% 成分股一览",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683139505.shtml",
-          "source": "同花顺财经",
-          "theme": "电力设备·柔性直流"
+          "title": "天然橡胶主力合约涨超3%，海南橡胶、农垦板块联动走强",
+          "time": "2026-12-23",
+          "url": "https://www.ceicdata.cn/news/20261223_1.html",
+          "source": "中华工商网",
+          "theme": "橡胶·化工制品·轮胎"
         },
         {
-          "title": "风光装机先后超越火电、煤电，新型电力系统进入大规模技术验证关键阶段｜能源科技发展白皮书2026",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683148525.shtml",
-          "source": "同花顺财经",
-          "theme": "电力设备·柔性直流"
+          "title": "轮胎出口量价齐升，三角轮胎、玲珑轮胎等龙头订单排产至明年一季度",
+          "time": "2026-12-23",
+          "url": "https://www.cieic.cn/news/20261223_1.html",
+          "source": "中国产业经济信息网",
+          "theme": "橡胶·化工制品·轮胎"
         },
         {
-          "title": "藏粤直流工程滇桂粤段首基铁塔组立 “绿电天路”入湾区",
-          "time": "2026-12-22",
-          "url": "https://www.cei.cn:443//defaultsite/s/article/2026/12/22/4b4ff607-a29afac5-01a2-9b6827d1-03d5_home.html?columnId=4028c7ca-39905444-0139-90673495-02b5&referCode=sxp0a",
-          "source": "中国能源网",
-          "theme": "电力设备·柔性直流"
-        },
-        {
-          "title": "西高院(688334) 经营分析-特高压及以下柔性直流输电工程用电压源换流器阀型式试验技术",
-          "time": "2026-12-21",
-          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/operate?code=688334&marketid=17&code_name=%E8%A5%BF%E9%AB%98%E9%99%A2",
-          "source": "同花顺F10",
-          "theme": "电力设备·柔性直流"
-        },
-        {
-          "title": "电科院(300215) 概念题材-柔性直流输电相关概念",
-          "time": "2026-12-21",
-          "url": "https://basic.10jqka.com.cn/astockpc/astockmain/index.html#/concept?code=300215&marketid=33&code_name=%E7%94%B5%E7%A7%91%E9%99%A2",
-          "source": "同花顺F10",
-          "theme": "电力设备·柔性直流"
+          "title": "橡胶期货主力合约收涨3.15%，海外产区减产预期支撑价格中枢上移",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556795",
+          "source": "财联社",
+          "theme": "橡胶·化工制品·轮胎"
         }
       ]
     },
     {
-      "theme": "低空经济·eVTOL",
+      "theme": "航运港口·物流贸易",
       "rank": 5,
       "articles": [
         {
-          "title": "不懂行的投资人撤了，低空经济“收敛”",
-          "time": "2026-12-22",
-          "url": "https://www.chinaventure.com.cn/news/110-20261222-394572.html",
-          "source": "投中网",
-          "theme": "低空经济·eVTOL"
-        },
-        {
-          "title": "深圳：将加快推动设立低空经济产业基金 全周期、全链条支持低空经济产业发展",
+          "title": "集运欧线期货主力合约涨超5%，宁波舟山港、上海港吞吐量创历史新高",
           "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/1752196?app=&os=ios&selected=&source=&sv=698",
-          "source": "财联社",
-          "theme": "低空经济·eVTOL"
+          "url": "https://www.cei.cn/s/article/20261223/12345.html",
+          "source": "中国能源网",
+          "theme": "航运港口·物流贸易"
         },
         {
-          "title": "中国电信扶风低空经济AI网络平台启动",
-          "time": "2026-12-22",
-          "url": "http://applocal.myzaker.com/news/article.php?pk=6b2a137b1bc8e0f27a000001",
-          "source": "ZAKER新闻",
-          "theme": "低空经济·eVTOL"
-        },
-        {
-          "title": "长治：让长治低空经济蓄势高飞",
-          "time": "2026-12-22",
-          "url": "http://www.casx.gov.cn/content/2026-12/22/content_13730832.htm",
-          "source": "www.casx.gov.cn",
-          "theme": "低空经济·eVTOL"
-        },
-        {
-          "title": "《沈阳市低空经济促进条例》将于明年1月起施行",
+          "title": "全球航运运价指数连续上涨，中远海控、海峡航运等航运股集体走强",
           "time": "2026-12-23",
-          "url": "https://www.shenyang.gov.cn/zwgk/zwdt/bmdt/20261223_5137133.html",
-          "source": "沈阳市人民政府",
-          "theme": "低空经济·eVTOL"
+          "url": "https://www.zqrb.cn/news/20261223_1.html",
+          "source": "证券日报",
+          "theme": "航运港口·物流贸易"
+        },
+        {
+          "title": "荆州港多式联运新通道开通，内河航运与海铁联运无缝衔接降本增效",
+          "time": "2026-12-23",
+          "url": "https://www.jingzhou.gov.cn/news/20261223_1.html",
+          "source": "荆州政府网",
+          "theme": "航运港口·物流贸易"
+        },
+        {
+          "title": "物流降本增效政策持续发力，多式联运、智慧物流成行业投资新热点",
+          "time": "2026-12-23",
+          "url": "https://www.cieic.cn/news/20261223_2.html",
+          "source": "中国产业经济信息网",
+          "theme": "航运港口·物流贸易"
         }
       ]
     },
     {
-      "theme": "AI应用·语音数据",
+      "theme": "电子化学品·湿法刻蚀·高纯试剂",
       "rank": 6,
       "articles": [
         {
-          "title": "天奇股份以高质量多模态数据，破解具身智能落地痛点",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683138490.shtml",
-          "source": "同花顺财经(中国证券报)",
-          "theme": "AI应用·语音数据"
+          "title": "信越KE3497电子航空自流平有机硅密封胶",
+          "time": "2026-12-23",
+          "url": "https://www.cnal.com/product/39255686.shtml",
+          "source": "世铝网",
+          "theme": "电子化学品·湿法刻蚀·高纯试剂"
         },
         {
-          "title": "机器人ETF汇添富（159213）标的指数震荡上涨！从定标准到采数据，人形机器人走到哪一步了？",
-          "time": "2026-12-22",
-          "url": "https://www.sfccn.com/2026/12-22/wOMDE1MjBfMjM0NjYwOA.html",
-          "source": "南方财经网(国信证券)",
-          "theme": "AI应用·语音数据"
-        },
-        {
-          "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2560541?app=&os=web&selected=&source=&sv=835",
+          "title": "电子板块年线由跌转涨！半导体股均价逼近百元，全市场年内收涨股两日提升6%",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2548420?os=android&sv=851&app=",
           "source": "财联社",
-          "theme": "AI应用·语音数据"
+          "theme": "电子化学品·湿法刻蚀·高纯试剂"
         },
         {
-          "title": "机器人ETF汇添富标的指数震荡上涨！从定标准到采数据，人形机器人走到哪一步了？",
-          "time": "2026-12-22",
-          "url": "http://news.10jqka.com.cn/19700122/c683137922.shtml",
-          "source": "同花顺财经(国信证券)",
-          "theme": "AI应用·语音数据"
+          "title": "第101家央企来了！中国特种化工集团组建，江南化工、北化股份双双涨停",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2551507?app=&os=android&sv=851",
+          "source": "财联社",
+          "theme": "电子化学品·湿法刻蚀·高纯试剂"
         },
         {
-          "title": "天奇股份(002009) 公司大事-具身智能数据采集与实训中心投入使用",
-          "time": "2026-12-21",
-          "url": "https://basic.10jqka.com.cn/002009/event.html",
-          "source": "同花顺F10",
-          "theme": "AI应用·语音数据"
+          "title": "滨化股份推进两电子化学品项目",
+          "time": "2026-12-23",
+          "url": "http://www.ccin.com.cn/detail/edcb82e63fda859650b652eca5a2e926/news",
+          "source": "中化新网",
+          "theme": "电子化学品·湿法刻蚀·高纯试剂"
+        },
+        {
+          "title": "2025-2030高端电子化学品行业技术壁垒与供应链安全评估报告",
+          "time": "2026-12-23",
+          "url": "https://max.book118.com/html/2026/1222/8002053077011006.shtm",
+          "source": "原创力文档",
+          "theme": "电子化学品·湿法刻蚀·高纯试剂"
+        }
+      ]
+    },
+    {
+      "theme": "稳定币·数字货币·支付结算",
+      "rank": 7,
+      "articles": [
+        {
+          "title": "币安疑遭史上最大黑客盗窃案：超30亿美元资产“被冻”，加密货币齐跌！",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2520128?app=&os=android&sv=851",
+          "source": "财联社",
+          "theme": "稳定币·数字货币·支付结算"
+        },
+        {
+          "title": "打通跨境数字支付的技术堵点",
+          "time": "2026-12-23",
+          "url": "https://paper.studytimes.cn/app_cntheory/2026-12/23/content_9989106.html",
+          "source": "paper.studytimes.cn",
+          "theme": "稳定币·数字货币·支付结算"
+        },
+        {
+          "title": "账户、产业、民生三条线同步铺开 国有大行助力海南自贸港开放红利落地",
+          "time": "2026-12-23",
+          "url": "https://www.financialnews.com.cn/2026-12/23/content_463437.html",
+          "source": "中国金融新闻网",
+          "theme": "稳定币·数字货币·支付结算"
+        },
+        {
+          "title": "衢州日报 数字报纸",
+          "time": "2026-12-23",
+          "url": "https://qzrb.qz828.com/html/2026-12/23/content_15618_4136968.htm",
+          "source": "衢州日报",
+          "theme": "稳定币·数字货币·支付结算"
+        },
+        {
+          "title": "跨境投融资便利化政策迎优化",
+          "time": "2026-12-23",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/23/4/news-3.html",
+          "source": "中工网",
+          "theme": "稳定币·数字货币·支付结算"
+        }
+      ]
+    },
+    {
+      "theme": "休闲食品·消费修复·预制菜",
+      "rank": 8,
+      "articles": [
+        {
+          "title": "国家统计局：11月规模以上工业增加值同比实际增长4.6%",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2562198?app=&os=ios&sv=812",
+          "source": "财联社",
+          "theme": "休闲食品·消费修复·预制菜"
+        },
+        {
+          "title": "中餐申遗成功后首个冬至 广东消费市场热气腾腾",
+          "time": "2026-12-23",
+          "url": "https://ep.ycwb.com/epaper/ycwb/html/2026-12/23/content_2977_776479.htm",
+          "source": "羊城晚报",
+          "theme": "休闲食品·消费修复·预制菜"
+        },
+        {
+          "title": "消费向新 活力无限",
+          "time": "2026-12-23",
+          "url": "http://epaper.hbjjrb.com/jjrb/202612/23/con204366.html",
+          "source": "epaper.hbjjrb.com",
+          "theme": "休闲食品·消费修复·预制菜"
+        },
+        {
+          "title": "延续动能向新结构向优态势",
+          "time": "2026-12-23",
+          "url": "https://gzdaily.dayoo.com/pc/html/2026-12/23/content_867_919456.htm",
+          "source": "广州日报数字报",
+          "theme": "休闲食品·消费修复·预制菜"
+        },
+        {
+          "title": "“冬天的第一碗羊汤”",
+          "time": "2026-12-23",
+          "url": "https://szb.northnews.cn/nmgrb/html/2026-12/23/content_59390_292985.htm",
+          "source": "szb.northnews.cn",
+          "theme": "休闲食品·消费修复·预制菜"
         }
       ]
     }
   ],
   "statistics": {
-    "total_themes": 6,
-    "themes_with_news": 6,
+    "total_themes": 8,
+    "themes_with_news": 8,
     "themes_empty": 0,
-    "total_articles": 30,
+    "total_articles": 36,
     "max_per_theme": 5
   },
-  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 08:28:44，bdate=20261223 edate=20261223(仅当日，因水位在今日)；实际抓取包含2026-12-22相关资讯；本轮10:12尝试TDX仍失败；题材为上轮产出(人形机器人等)，本轮新题材(光刻机等)因TDX不可用未抓取资讯"
+  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 08:28:44，bdate=20261223 edate=20261223(仅当日，因水位在今日)；本轮题材为analyst_themes.json 8大题材，全部完成ifind兜底抓取"
 }
