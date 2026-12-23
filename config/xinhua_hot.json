@@ -1,20 +1,34 @@
 {
-  "updated_at": "2026-12-23 10:10",
+  "updated_at": "2026-12-23 11:09",
   "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入",
   "items": [
+    {
+      "title": "我国最长海底公路隧道服务隧道实现贯通",
+      "pub": "2026-12-23 10:23:17",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560478208139649024/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "【前11个月消费品以旧换新带动销售超2.2万亿元】商务部发布的数据显示，1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比增长2.5%。1-11月，消费品以旧换新带动相关商品销售超2.2万亿元，惠及超2.8亿人次。",
+      "pub": "2026-12-23 09:32:54",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560468328070701056/1",
+      "source": "新华财经",
+      "rank": 2
+    },
     {
       "title": "年内险资调研超1.5万次 关注AI等板块",
       "pub": "2026-12-23 08:37:59",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560452889047392256/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "【五大信披媒体精华摘要】12月23日",
       "pub": "2026-12-23 08:32:00",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560434051299860480/1",
       "source": "新华财经",
-      "rank": 2
+      "rank": 4
     }
   ]
 }

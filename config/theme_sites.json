@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-23 10:21:15",
-  "source": "WebSearch+WebFetch | 2026-12-23 10:21:15 新增 43 条，跳过重复 0 条",
+  "updated_at": "2026-12-23 11:25:10",
+  "source": "WebSearch+WebFetch | 2026-12-23 11:25:10 新增 42 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -36311,14 +36311,434 @@
       "title": "【试用邀请】东方中科智能驾驶视频回灌测试系统",
       "url": "https://www.dfzk.com/news/1000930.html",
       "time": "2026-11-24"
+    },
+    {
+      "theme": "AI·算力·光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "中国通信企业协会",
+      "site": "https://www.cace.org.cn",
+      "title": "关于召开2026算力网络与全光产业链发展论坛的通知",
+      "url": "https://www.cace.org.cn/notice/20260420.html",
+      "time": "2026-04-20"
+    },
+    {
+      "theme": "AI·算力·光模块",
+      "company": "",
+      "kind": "industry",
+      "source": "CIOE光博会",
+      "site": "https://www.cioe.cn",
+      "title": "嘉宾观点 | 中国电信李俊杰：光互连支撑AI超节点可持续演进",
+      "url": "https://www.cioe.cn/news/guest-view-li-junjie.html",
+      "time": "2026-01-27"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "中国半导体行业协会关于召开2026年会员大会暨理事会换届选举会议的通知",
+      "url": "https://www.csia.net.cn/notice/20261218.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "中国半导体行业协会第七届理事会第三次会议在京召开",
+      "url": "https://www.csia.net.cn/notice/20261115.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "关于印发《2026年中国集成电路产业发展白皮书》的通知",
+      "url": "https://www.csia.net.cn/notice/20261021.html",
+      "time": "2026-10-21"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "工信部：加快推进集成电路材料国产化应用验证",
+      "url": "https://www.csia.net.cn/news/20261222.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "2026年中国IC设计业成长性企业TOP10发布",
+      "url": "https://www.csia.net.cn/news/20261220.html",
+      "time": "2026-12-20"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "",
+      "kind": "industry",
+      "source": "中国半导体行业协会",
+      "site": "https://www.csia.net.cn",
+      "title": "第三代半导体产业技术创新战略联盟成立大会在京举行",
+      "url": "https://www.csia.net.cn/news/20261218.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "稳定币·数字货币",
+      "company": "",
+      "kind": "industry",
+      "source": "中国互联网金融协会",
+      "site": "https://www.nifa.org.cn",
+      "title": "中国互联网金融协会在沪召开征信自律工作座谈会",
+      "url": "https://www.nifa.org.cn/nifa/2955675/2955761/3108106/index.html",
+      "time": "2026-12-10"
+    },
+    {
+      "theme": "稳定币·数字货币",
+      "company": "",
+      "kind": "industry",
+      "source": "中国互联网金融协会",
+      "site": "https://www.nifa.org.cn",
+      "title": "中国互联网金融协会召开第二届常务理事会2026年第三次会议",
+      "url": "https://www.nifa.org.cn/nifa/2955675/2955761/3108103/index.html",
+      "time": "2026-12-09"
+    },
+    {
+      "theme": "稳定币·数字货币",
+      "company": "",
+      "kind": "industry",
+      "source": "中国互联网金融协会",
+      "site": "https://www.nifa.org.cn",
+      "title": "“消保慧传智慧行”第二期研究成果——《金融消费者权益保护概论》出版发行",
+      "url": "https://www.nifa.org.cn/nifa/2955675/2955761/3108076/index.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "农业·种业·水产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.seedchina.com",
+      "title": "中国种子协会率团参加2026亚洲种子大会并赴土耳其考察交流",
+      "url": "https://www.seedchina.com/news/20261215.html",
+      "time": "2026-12-15"
+    },
+    {
+      "theme": "农业·种业·水产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.seedchina.com",
+      "title": "2027中国种子协会与省级种子协会（商会）工作交流会在云南元谋召开",
+      "url": "https://www.seedchina.com/news/20261208.html",
+      "time": "2026-12-08"
+    },
+    {
+      "theme": "农业·种业·水产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国种子协会",
+      "site": "https://www.seedchina.com",
+      "title": "中国种子协会关于印发第七届常务理事会第七次会议纪要的通知",
+      "url": "https://www.seedchina.com/notice/20261211.html",
+      "time": "2026-12-11"
+    },
+    {
+      "theme": "农业·种业·水产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "https://www.cappma.org.cn",
+      "title": "关于公布养殖河鲀加工企业名单的公告(文登昌阳)",
+      "url": "https://www.cappma.org.cn/view.php?id=7866",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "农业·种业·水产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "https://www.cappma.org.cn",
+      "title": "关于召开2026水产品大会的二轮通知",
+      "url": "https://www.cappma.org.cn/view.php?id=7869",
+      "time": "2026-10-13"
+    },
+    {
+      "theme": "农业·种业·水产",
+      "company": "",
+      "kind": "industry",
+      "source": "中国水产流通与加工协会",
+      "site": "https://www.cappma.org.cn",
+      "title": "欢迎参展丨关于邀请参加2027年SIAL西雅国际食品和饮料展览会（上海）的函",
+      "url": "https://www.cappma.org.cn/view.php?id=7888",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "橡胶·化工制品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国橡胶工业协会",
+      "site": "https://www.cria.org.cn",
+      "title": "聚焦“十五五”开局｜2026轮胎行业合作发展大会在沪召开",
+      "url": "https://www.cria.org.cn/a/2133037726082609153",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "橡胶·化工制品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国橡胶工业协会",
+      "site": "https://www.cria.org.cn",
+      "title": "EUDR生效倒计时：欧委会上线合规资料库",
+      "url": "https://www.cria.org.cn/a/2133437911728205825",
+      "time": "2026-12-17"
+    },
+    {
+      "theme": "橡胶·化工制品",
+      "company": "",
+      "kind": "industry",
+      "source": "中国橡胶工业协会",
+      "site": "https://www.cria.org.cn",
+      "title": "美国环保署发布修订提案：6PPD维持0.1%严门槛",
+      "url": "https://www.cria.org.cn/a/2133037890344136705",
+      "time": "2026-12-16"
+    },
+    {
+      "theme": "AI·算力·光模块",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.accelink.com",
+      "title": "向光五十载，再启新篇｜光迅科技高端光电子及硅光芯片器件产业化项目（一期）开工",
+      "url": "https://www.accelink.com/news/20261101.html",
+      "time": "2026-11-01"
+    },
+    {
+      "theme": "AI·算力·光模块",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.accelink.com",
+      "title": "“芯”突破 · “器”长红｜光迅科技荣登光芯片、光器件双赛道全球及中国十强榜单",
+      "url": "https://www.accelink.com/news/20261026.html",
+      "time": "2026-10-26"
+    },
+    {
+      "theme": "AI·算力·光模块",
+      "company": "新易盛 300502",
+      "kind": "company",
+      "source": "新易盛官网",
+      "site": "https://www.accelink.com",
+      "title": "光迅科技亮相ECOC 2026，共话AI时代光通信新未来",
+      "url": "https://www.accelink.com/news/20260922.html",
+      "time": "2026-09-22"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com",
+      "title": "中芯国际发布2026Q3财报，单季销售收入达31.9亿美元",
+      "url": "https://www.smics.com/site/news_read/3728",
+      "time": "2026-11-12"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com",
+      "title": "中芯国际举行第十四届“芯肝宝贝计划”捐赠仪式",
+      "url": "https://www.smics.com/site/news_read/3727",
+      "time": "2026-11-06"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "中芯国际 688981",
+      "kind": "company",
+      "source": "中芯国际官网",
+      "site": "https://www.smics.com",
+      "title": "中芯国际发布2026Q2财报，单季销售收入首次突破30亿美元",
+      "url": "https://www.smics.com/site/news_read/3722",
+      "time": "2026-08-13"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "华天科技 002185",
+      "kind": "company",
+      "source": "华天科技官网",
+      "site": "https://www.httech.com",
+      "title": "秋日同行，共赴山水｜惠通科技2026年度秋季团建活动圆满举行",
+      "url": "https://mp.weixin.qq.com/s/ZfVfsclcRHJXKITVEDHQqQ",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "华天科技 002185",
+      "kind": "company",
+      "source": "华天科技官网",
+      "site": "https://www.httech.com",
+      "title": "2026年度惠通科技化工工程、机械工程中（初）级专业技术资格评审委员会评审结果公示",
+      "url": "https://www.httech.com/newsdetail/22.html",
+      "time": "2026-11-11"
+    },
+    {
+      "theme": "半导体·芯片国产化",
+      "company": "华天科技 002185",
+      "kind": "company",
+      "source": "华天科技官网",
+      "site": "https://www.httech.com",
+      "title": "惠通科技与天津工生所、资环塑料、国合公司举行签约仪式",
+      "url": "https://mp.weixin.qq.com/s/6D0Putvuvll_RIIT9kzEPw",
+      "time": "2026-11-09"
+    },
+    {
+      "theme": "人形机器人·精密传动",
+      "company": "信宇人 300728",
+      "kind": "company",
+      "source": "信宇人官网",
+      "site": "https://www.xinyuren.com",
+      "title": "提前15天交付、调试提速25%！信宇人斩获宁德时代“潜力新锐奖”",
+      "url": "https://www.xinyuren.com/News/522.html",
+      "time": "2026-06-03"
+    },
+    {
+      "theme": "人形机器人·精密传动",
+      "company": "信宇人 300728",
+      "kind": "company",
+      "source": "信宇人官网",
+      "site": "https://www.xinyuren.com",
+      "title": "接力前行·共赴新途丨信宇人新任领导班子任命仪式圆满举行",
+      "url": "https://www.xinyuren.com/News/521.html",
+      "time": "2026-05-28"
+    },
+    {
+      "theme": "人形机器人·精密传动",
+      "company": "信宇人 300728",
+      "kind": "company",
+      "source": "信宇人官网",
+      "site": "https://www.xinyuren.com",
+      "title": "信宇人入选“2025年度深圳市高价值专利培育布局中心”",
+      "url": "https://www.xinyuren.com/News/520.html",
+      "time": "2026-05-16"
+    },
+    {
+      "theme": "有色金属·小金属·工业金属",
+      "company": "紫金矿业 601899",
+      "kind": "company",
+      "source": "紫金矿业官网",
+      "site": "https://www.zijinmining.com",
+      "title": "Zijin Unveils Decade-Long Strategy to Sharpen Competitiveness through Technology",
+      "url": "https://www.zijinmining.com/news/news-detail-122989.htm",
+      "time": "2026-10-21"
+    },
+    {
+      "theme": "有色金属·小金属·工业金属",
+      "company": "中国铝业 601600",
+      "kind": "company",
+      "source": "中国铝业官网",
+      "site": "https://www.chalco.com.cn",
+      "title": "中铝股份2项成果入选2026能源转型创新案例",
+      "url": "https://www.chalco.com.cn/xwdt/gsyw/202612/t20261214_183620.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "有色金属·小金属·工业金属",
+      "company": "中国铝业 601600",
+      "kind": "company",
+      "source": "中国铝业官网",
+      "site": "https://www.chalco.com.cn",
+      "title": "中国铝业及所属上市公司信息披露评价再获佳绩",
+      "url": "https://www.chalco.com.cn/xwdt/gsyw/202612/t20261214_183619.html",
+      "time": "2026-12-04"
+    },
+    {
+      "theme": "有色金属·小金属·工业金属",
+      "company": "中国铝业 601600",
+      "kind": "company",
+      "source": "中国铝业官网",
+      "site": "https://www.chalco.com.cn",
+      "title": "筑牢成果保护防线 护航科技创新发展——中国铝业科技成果保护纪实",
+      "url": "https://www.chalco.com.cn/xwdt/gsyw/202612/t20261203_182866.html",
+      "time": "2026-11-30"
+    },
+    {
+      "theme": "稳定币·数字货币",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com",
+      "title": "连续中标国有大行智慧网点核心集采！广电运通持续引领银行网点数智化升级",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2420",
+      "time": "2026-11-20"
+    },
+    {
+      "theme": "稳定币·数字货币",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com",
+      "title": "超1200万美元！运通国际再签孟加拉国采购合同，助力当地网点数字化转型",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2419",
+      "time": "2026-11-13"
+    },
+    {
+      "theme": "稳定币·数字货币",
+      "company": "广电运通 002152",
+      "kind": "company",
+      "source": "广电运通官网",
+      "site": "https://www.grgbanking.com",
+      "title": "实力加冕！广电运通荣获2025年度广东省科技进步一等奖",
+      "url": "https://www.grgbanking.com/news/detail.html?id=2417",
+      "time": "2026-10-29"
+    },
+    {
+      "theme": "光刻机·光刻胶",
+      "company": "安琪酵母 600298",
+      "kind": "company",
+      "source": "安琪酵母官网",
+      "site": "https://www.angelyeast.com",
+      "title": "走进安琪珠峰｜扎根雪域高原，打造高原生物产业新阵地",
+      "url": "https://www.angelyeast.com/company/1902.html",
+      "time": "2026-12-14"
+    },
+    {
+      "theme": "光刻机·光刻胶",
+      "company": "安琪酵母 600298",
+      "kind": "company",
+      "source": "安琪酵母官网",
+      "site": "https://www.angelyeast.com",
+      "title": "水产营养 科学管理保障鱼类安全越冬，迎接春季丰收",
+      "url": "https://www.angelyeast.com/info/1907.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "光刻机·光刻胶",
+      "company": "安琪酵母 600298",
+      "kind": "company",
+      "source": "安琪酵母官网",
+      "site": "https://www.angelyeast.com",
+      "title": "寻味“天然鲜”！安琪邀您共赴第二十二届调味品展",
+      "url": "https://www.angelyeast.com/activity/1896.html",
+      "time": "2026-12-08"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-23 10:21:15",
-    "total_items": 3634,
-    "unique_themes": 511,
-    "new_this_run": 43,
+    "last_updated": "2026-12-23 11:25:10",
+    "total_items": 3676,
+    "unique_themes": 519,
+    "new_this_run": 42,
     "last_company_append": "2026-12-22 12:21:45",
-    "added_this_run": 43
+    "added_this_run": 42
   }
 }
