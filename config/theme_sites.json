@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-23 13:13:32",
-  "source": "WebSearch+WebFetch | 2026-12-23 13:13:32 新增 0 条，跳过重复 39 条",
+  "updated_at": "2026-12-23 14:18:32",
+  "source": "WebSearch+WebFetch | 2026-12-23 14:18:32 新增 6 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -36971,6 +36971,126 @@
       "title": "良品铺子 - 休闲零食龙头品牌官方商城",
       "url": "https://www.liangpinpuzi.com",
       "time": "2026-12-23 12:23:27"
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "开放数据中心委员会 ODCC",
+      "site": "https://www.odcc.org.cn",
+      "title": "静待相适，共赴新程——2026 ICC智能计算大会",
+      "url": "https://www.odcc.org.cn/news/2128762377093320706.html",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "开放数据中心委员会 ODCC",
+      "site": "https://www.odcc.org.cn",
+      "title": "ODCC技术 | 基于FDP SSD的KV Cache卸载方案",
+      "url": "https://www.odcc.org.cn/news/2130967527014920194.html",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "",
+      "kind": "industry",
+      "source": "开放数据中心委员会 ODCC",
+      "site": "https://www.odcc.org.cn",
+      "title": "ICC专家观点 | 燧原科技崔駜雄：GCU 调试工具链实践",
+      "url": "https://www.odcc.org.cn/news/1295298488715898880.html",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "德豪润达 002005",
+      "kind": "company",
+      "source": "德豪润达官网",
+      "site": "http://www.electech.com.cn",
+      "title": "喜报｜德豪润达摘帽成功 焕新再出发！",
+      "url": "http://www.electech.com.cn/article/4922/10.html",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "德豪润达 002005",
+      "kind": "company",
+      "source": "德豪润达官网",
+      "site": "http://www.electech.com.cn",
+      "title": "ACA T10胶囊面包机重磅发布 携手面包胶囊开启全民烘焙新时代",
+      "url": "http://www.electech.com.cn/article/4908/11.html",
+      "time": ""
+    },
+    {
+      "theme": "AI算力·光模块·CPO",
+      "company": "德豪润达 002005",
+      "kind": "company",
+      "source": "德豪润达官网",
+      "site": "http://www.electech.com.cn",
+      "title": "安徽锐拓电子闪耀IFAL论坛，荣膺杰出合作伙伴",
+      "url": "http://www.electech.com.cn/article/4785/10.html",
+      "time": ""
+    },
+    {
+      "theme": "短线情绪修复·首板连板",
+      "company": "粤宏远A 000573",
+      "kind": "company",
+      "source": "巨潮资讯网",
+      "site": "http://www.cninfo.com.cn",
+      "title": "证券代码：000573 证券简称：粤宏远A 公告编号：2026-048 东莞宏远工业区股份有限公司 股票交易异常波动公告",
+      "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_3-B044.htm",
+      "time": ""
+    },
+    {
+      "theme": "银行高股息·红利防御",
+      "company": "长沙银行 601577",
+      "kind": "company",
+      "source": "财联社",
+      "site": "https://www.cls.cn",
+      "title": "中特估能否成A股春季行情主线？以史为鉴叠加高股息+低估值等因子股价相对涨幅更高，核心受益标的一览",
+      "url": "https://api3.cls.cn/share/article/1596236?app=&os=web&sv=698",
+      "time": ""
+    },
+    {
+      "theme": "港口航运·高股息",
+      "company": "宁波港 601018",
+      "kind": "company",
+      "source": "证券日报",
+      "site": "http://www.zqrb.cn",
+      "title": "港口企业抢抓铁水联运发展机遇",
+      "url": "http://m.epaper.zqrb.cn/html/2026-12/23/content_1296744.htm?div=-1",
+      "time": ""
+    },
+    {
+      "theme": "后量子密码·信创安全",
+      "company": "格尔软件 603232",
+      "kind": "company",
+      "source": "财联社",
+      "site": "https://www.cls.cn",
+      "title": "AI引爆“千年虫2.0” 向后量子密码迁移将催生哪些需求？",
+      "url": "https://api3.cls.cn/share/article/2552664?os=android&sv=851&app=&source=&selected=",
+      "time": ""
+    },
+    {
+      "theme": "电子签名·数字经济",
+      "company": "远光软件",
+      "kind": "company",
+      "source": "远光软件官网",
+      "site": "https://www.ygsoft.com",
+      "title": "合同管理：AI审在前，人签在后",
+      "url": "https://www.ygsoft.com/contents/news/56162.html",
+      "time": ""
+    },
+    {
+      "theme": "证金持股·稳定持仓",
+      "company": "佰维存储",
+      "kind": "company",
+      "source": "财联社",
+      "site": "https://www.cls.cn",
+      "title": "ETF连续举牌创造历史，又8家上市公司被动增持到举牌",
+      "url": "https://api3.cls.cn/share/article/2568445?app=&os=android&sv=851",
+      "time": ""
     }
   ],
   "metadata": {
