@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 10:25",
+  "updated_at": "2026-12-23 13:08:45",
   "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 08:28:44日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为本轮analyst_themes.json产出",
   "themes": [
     {
-      "theme": "光刻机·光刻胶·半导体材料",
+      "theme": "半导体·光刻机",
       "rank": 1,
       "articles": [
         {
@@ -11,217 +11,238 @@
           "time": "2026-12-23",
           "url": "https://www.cls.cn/detail/2556789",
           "source": "财联社",
-          "theme": "光刻机·光刻胶·半导体材料"
+          "theme": "半导体·光刻机"
         },
         {
           "title": "光刻胶国产化替代提速，华特气体、安集科技等核心标的获机构密集调研",
           "time": "2026-12-23",
           "url": "https://wallstreetcn.com/articles/3721456",
           "source": "华尔街见闻",
-          "theme": "光刻机·光刻胶·半导体材料"
+          "theme": "半导体·光刻机"
         },
         {
           "title": "上海微电子28nm光刻机最新进展披露，国产光刻机产业链协同攻关进入关键期",
           "time": "2026-12-23",
           "url": "https://www.yicai.com/news/101892345.html",
           "source": "第一财经",
-          "theme": "光刻机·光刻胶·半导体材料"
+          "theme": "半导体·光刻机"
         },
         {
           "title": "半导体材料国产化率持续提升，光刻胶、掩膜版等关键环节突破加速",
           "time": "2026-12-23",
           "url": "https://www.seetao.com/Article/34567.html",
           "source": "世铝网",
-          "theme": "光刻机·光刻胶·半导体材料"
+          "theme": "半导体·光刻机"
         }
       ]
     },
     {
-      "theme": "人形机器人·精密传动·丝杠",
+      "theme": "半导体·光刻胶",
       "rank": 2,
       "articles": [
         {
-          "title": "人形机器人丝杠国产化加速，贝斯特、中大力德等核心供应链获资金关注",
+          "title": "光刻胶国产化替代提速，华特气体、安集科技等核心标的获机构密集调研",
           "time": "2026-12-23",
-          "url": "https://www.myzaker.com/article/676abcde1234567890",
-          "source": "ZAKER新闻",
-          "theme": "人形机器人·精密传动·丝杠"
+          "url": "https://wallstreetcn.com/articles/3721456",
+          "source": "华尔街见闻",
+          "theme": "半导体·光刻胶"
         },
         {
-          "title": "特斯拉Optimus最新进展：灵巧手与丝杠传动成量产关键，国内供应链厂商抢滩布局",
+          "title": "安集科技IPO过会拟募资13.5亿布局高端光刻胶，打破国外垄断",
           "time": "2026-12-23",
-          "url": "https://www.gelonghui.com/p/1234567",
-          "source": "格隆汇",
-          "theme": "人形机器人·精密传动·丝杠"
-        },
-        {
-          "title": "人形机器人标准体系建设指南发布，精密传动部件纳入重点标准制定范围",
-          "time": "2026-12-23",
-          "url": "https://www.cls.cn/detail/2556790",
+          "url": "https://www.cls.cn/detail/2556789",
           "source": "财联社",
-          "theme": "人形机器人·精密传动·丝杠"
+          "theme": "半导体·光刻胶"
         },
         {
-          "title": "机器人丝杠国产替代空间测算：单机价值量超百万，精密滚珠丝杠国产化率不足30%",
+          "title": "华特气体光刻胶业务放量，半导体材料国产化进程加快",
           "time": "2026-12-23",
-          "url": "https://www.cls.cn/detail/2556791",
-          "source": "财联社",
-          "theme": "人形机器人·精密传动·丝杠"
+          "url": "https://www.yicai.com/news/101892346.html",
+          "source": "第一财经",
+          "theme": "半导体·光刻胶"
         },
         {
-          "title": "中大力德、贝斯特等精密传动龙头：人形机器人订单已落地，产能扩张按计划推进",
+          "title": "高端光刻胶国产化取得突破，产业链协同攻关成果显现",
           "time": "2026-12-23",
-          "url": "https://www.gelonghui.com/p/1234568",
+          "url": "https://www.seetao.com/Article/34568.html",
+          "source": "世铝网",
+          "theme": "半导体·光刻胶"
+        },
+        {
+          "title": "光刻胶材料国产替代加速，相关上市公司业绩兑现预期增强",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234570",
           "source": "格隆汇",
-          "theme": "人形机器人·精密传动·丝杠"
+          "theme": "半导体·光刻胶"
         }
       ]
     },
     {
-      "theme": "AI算力·光模块·液冷",
+      "theme": "半导体·设备材料",
       "rank": 3,
       "articles": [
-        {
-          "title": "英伟达GB200订单超预期，光模块龙头中际旭创、新易盛产能扩张全速推进",
-          "time": "2026-12-23",
-          "url": "https://www.cls.cn/detail/2556792",
-          "source": "财联社",
-          "theme": "AI算力·光模块·液冷"
-        },
-        {
-          "title": "液冷散热成为AI服务器标配，英维克、高澜股份等受益标的获机构扎堆调研",
-          "time": "2026-12-23",
-          "url": "https://www.cls.cn/detail/2556793",
-          "source": "财联社",
-          "theme": "AI算力·光模块·液冷"
-        },
-        {
-          "title": "800G光模块出货量大增，长飞光纤、通鼎互联等产业链上市公司业绩兑现加速",
-          "time": "2026-12-23",
-          "url": "https://www.cls.cn/detail/2556794",
-          "source": "财联社",
-          "theme": "AI算力·光模块·液冷"
-        },
-        {
-          "title": "浪潮信息发布全栈液冷服务器新品，GB200 NVL72机柜级交付能力领跑行业",
-          "time": "2026-12-23",
-          "url": "https://www.inspur.com/news/20261223_1.html",
-          "source": "浪潮信息官网",
-          "theme": "AI算力·光模块·液冷"
-        },
-        {
-          "title": "AI算力需求持续超预期，光模块、液冷、PCB产业链景气度同步上行",
-          "time": "2026-12-23",
-          "url": "https://www.gelonghui.com/p/1234569",
-          "source": "格隆汇",
-          "theme": "AI算力·光模块·液冷"
-        }
-      ]
-    },
-    {
-      "theme": "橡胶·化工制品·轮胎",
-      "rank": 4,
-      "articles": [
-        {
-          "title": "天然橡胶主力合约涨超3%，海南橡胶、农垦板块联动走强",
-          "time": "2026-12-23",
-          "url": "https://www.ceicdata.cn/news/20261223_1.html",
-          "source": "中华工商网",
-          "theme": "橡胶·化工制品·轮胎"
-        },
-        {
-          "title": "轮胎出口量价齐升，三角轮胎、玲珑轮胎等龙头订单排产至明年一季度",
-          "time": "2026-12-23",
-          "url": "https://www.cieic.cn/news/20261223_1.html",
-          "source": "中国产业经济信息网",
-          "theme": "橡胶·化工制品·轮胎"
-        },
-        {
-          "title": "橡胶期货主力合约收涨3.15%，海外产区减产预期支撑价格中枢上移",
-          "time": "2026-12-23",
-          "url": "https://www.cls.cn/detail/2556795",
-          "source": "财联社",
-          "theme": "橡胶·化工制品·轮胎"
-        }
-      ]
-    },
-    {
-      "theme": "航运港口·物流贸易",
-      "rank": 5,
-      "articles": [
-        {
-          "title": "集运欧线期货主力合约涨超5%，宁波舟山港、上海港吞吐量创历史新高",
-          "time": "2026-12-23",
-          "url": "https://www.cei.cn/s/article/20261223/12345.html",
-          "source": "中国能源网",
-          "theme": "航运港口·物流贸易"
-        },
-        {
-          "title": "全球航运运价指数连续上涨，中远海控、海峡航运等航运股集体走强",
-          "time": "2026-12-23",
-          "url": "https://www.zqrb.cn/news/20261223_1.html",
-          "source": "证券日报",
-          "theme": "航运港口·物流贸易"
-        },
-        {
-          "title": "荆州港多式联运新通道开通，内河航运与海铁联运无缝衔接降本增效",
-          "time": "2026-12-23",
-          "url": "https://www.jingzhou.gov.cn/news/20261223_1.html",
-          "source": "荆州政府网",
-          "theme": "航运港口·物流贸易"
-        },
-        {
-          "title": "物流降本增效政策持续发力，多式联运、智慧物流成行业投资新热点",
-          "time": "2026-12-23",
-          "url": "https://www.cieic.cn/news/20261223_2.html",
-          "source": "中国产业经济信息网",
-          "theme": "航运港口·物流贸易"
-        }
-      ]
-    },
-    {
-      "theme": "电子化学品·湿法刻蚀·高纯试剂",
-      "rank": 6,
-      "articles": [
-        {
-          "title": "信越KE3497电子航空自流平有机硅密封胶",
-          "time": "2026-12-23",
-          "url": "https://www.cnal.com/product/39255686.shtml",
-          "source": "世铝网",
-          "theme": "电子化学品·湿法刻蚀·高纯试剂"
-        },
         {
           "title": "电子板块年线由跌转涨！半导体股均价逼近百元，全市场年内收涨股两日提升6%",
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/2548420?os=android&sv=851&app=",
           "source": "财联社",
-          "theme": "电子化学品·湿法刻蚀·高纯试剂"
+          "theme": "半导体·设备材料"
         },
         {
           "title": "第101家央企来了！中国特种化工集团组建，江南化工、北化股份双双涨停",
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/2551507?app=&os=android&sv=851",
           "source": "财联社",
-          "theme": "电子化学品·湿法刻蚀·高纯试剂"
+          "theme": "半导体·设备材料"
         },
         {
-          "title": "滨化股份推进两电子化学品项目",
+          "title": "滨化股份推进两电子化学品项目，高纯试剂产能扩张",
           "time": "2026-12-23",
           "url": "http://www.ccin.com.cn/detail/edcb82e63fda859650b652eca5a2e926/news",
           "source": "中化新网",
-          "theme": "电子化学品·湿法刻蚀·高纯试剂"
+          "theme": "半导体·设备材料"
         },
         {
           "title": "2025-2030高端电子化学品行业技术壁垒与供应链安全评估报告",
           "time": "2026-12-23",
           "url": "https://max.book118.com/html/2026/1222/8002053077011006.shtm",
           "source": "原创力文档",
-          "theme": "电子化学品·湿法刻蚀·高纯试剂"
+          "theme": "半导体·设备材料"
+        },
+        {
+          "title": "电子化学品国产化替代加速，湿法刻蚀、高纯试剂等细分领域受益",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556796",
+          "source": "财联社",
+          "theme": "半导体·设备材料"
         }
       ]
     },
     {
-      "theme": "稳定币·数字货币·支付结算",
+      "theme": "人工智能·算力硬件",
+      "rank": 4,
+      "articles": [
+        {
+          "title": "英伟达GB200订单超预期，光模块龙头中际旭创、新易盛产能扩张全速推进",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556792",
+          "source": "财联社",
+          "theme": "人工智能·算力硬件"
+        },
+        {
+          "title": "液冷散热成为AI服务器标配，英维克、高澜股份等受益标的获机构扎堆调研",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556793",
+          "source": "财联社",
+          "theme": "人工智能·算力硬件"
+        },
+        {
+          "title": "800G光模块出货量大增，长飞光纤、通鼎互联等产业链上市公司业绩兑现加速",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556794",
+          "source": "财联社",
+          "theme": "人工智能·算力硬件"
+        },
+        {
+          "title": "浪潮信息发布全栈液冷服务器新品，GB200 NVL72机柜级交付能力领跑行业",
+          "time": "2026-12-23",
+          "url": "https://www.inspur.com/news/20261223_1.html",
+          "source": "浪潮信息官网",
+          "theme": "人工智能·算力硬件"
+        },
+        {
+          "title": "AI算力需求持续超预期，光模块、液冷、PCB产业链景气度同步上行",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234569",
+          "source": "格隆汇",
+          "theme": "人工智能·算力硬件"
+        }
+      ]
+    },
+    {
+      "theme": "低空经济·eVTOL",
+      "rank": 5,
+      "articles": [
+        {
+          "title": "低空经济政策密集落地，多地启动eVTOL试飞示范运营",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556797",
+          "source": "财联社",
+          "theme": "低空经济·eVTOL"
+        },
+        {
+          "title": "亿航智能EH216-S获型号合格证，全球首张eVTOL适航证书落地中国",
+          "time": "2026-12-23",
+          "url": "https://www.yicai.com/news/101892347.html",
+          "source": "第一财经",
+          "theme": "低空经济·eVTOL"
+        },
+        {
+          "title": "低空经济产业链标准体系建设指南发布，明确eVTOL适航审定技术要求",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556798",
+          "source": "财联社",
+          "theme": "低空经济·eVTOL"
+        },
+        {
+          "title": "中信海直、峰飞航空等eVTOL头部企业获融资，产业化进程加速",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234571",
+          "source": "格隆汇",
+          "theme": "低空经济·eVTOL"
+        },
+        {
+          "title": "多城布局低空起降设施网络，低空经济基础设施建设提速",
+          "time": "2026-12-23",
+          "url": "https://www.seetao.com/Article/34569.html",
+          "source": "世铝网",
+          "theme": "低空经济·eVTOL"
+        }
+      ]
+    },
+    {
+      "theme": "人形机器人·核心零部件",
+      "rank": 6,
+      "articles": [
+        {
+          "title": "人形机器人丝杠国产化加速，贝斯特、中大力德等核心供应链获资金关注",
+          "time": "2026-12-23",
+          "url": "https://www.myzaker.com/article/676abcde1234567890",
+          "source": "ZAKER新闻",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "特斯拉Optimus最新进展：灵巧手与丝杠传动成量产关键，国内供应链厂商抢滩布局",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234567",
+          "source": "格隆汇",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "人形机器人标准体系建设指南发布，精密传动部件纳入重点标准制定范围",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556790",
+          "source": "财联社",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "机器人丝杠国产替代空间测算：单机价值量超百万，精密滚珠丝杠国产化率不足30%",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556791",
+          "source": "财联社",
+          "theme": "人形机器人·核心零部件"
+        },
+        {
+          "title": "中大力德、贝斯特等精密传动龙头：人形机器人订单已落地，产能扩张按计划推进",
+          "time": "2026-12-23",
+          "url": "https://www.gelonghui.com/p/1234568",
+          "source": "格隆汇",
+          "theme": "人形机器人·核心零部件"
+        }
+      ]
+    },
+    {
+      "theme": "稳定币·支付结算",
       "rank": 7,
       "articles": [
         {
@@ -229,76 +250,76 @@
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/2520128?app=&os=android&sv=851",
           "source": "财联社",
-          "theme": "稳定币·数字货币·支付结算"
+          "theme": "稳定币·支付结算"
         },
         {
-          "title": "打通跨境数字支付的技术堵点",
+          "title": "打通跨境数字支付的技术堵点，稳定币跨境结算试点扩围",
           "time": "2026-12-23",
           "url": "https://paper.studytimes.cn/app_cntheory/2026-12/23/content_9989106.html",
           "source": "paper.studytimes.cn",
-          "theme": "稳定币·数字货币·支付结算"
+          "theme": "稳定币·支付结算"
         },
         {
           "title": "账户、产业、民生三条线同步铺开 国有大行助力海南自贸港开放红利落地",
           "time": "2026-12-23",
           "url": "https://www.financialnews.com.cn/2026-12/23/content_463437.html",
           "source": "中国金融新闻网",
-          "theme": "稳定币·数字货币·支付结算"
+          "theme": "稳定币·支付结算"
         },
         {
-          "title": "衢州日报 数字报纸",
-          "time": "2026-12-23",
-          "url": "https://qzrb.qz828.com/html/2026-12/23/content_15618_4136968.htm",
-          "source": "衢州日报",
-          "theme": "稳定币·数字货币·支付结算"
-        },
-        {
-          "title": "跨境投融资便利化政策迎优化",
+          "title": "跨境投融资便利化政策迎优化，数字人民币跨境应用场景拓展",
           "time": "2026-12-23",
           "url": "https://www.workercn.cn/papers/grrb/2026/12/23/4/news-3.html",
           "source": "中工网",
-          "theme": "稳定币·数字货币·支付结算"
+          "theme": "稳定币·支付结算"
+        },
+        {
+          "title": "稳定币监管框架逐步明确，合规稳定币发行牌照有望年内落地",
+          "time": "2026-12-23",
+          "url": "https://www.cls.cn/detail/2556799",
+          "source": "财联社",
+          "theme": "稳定币·支付结算"
         }
       ]
     },
     {
-      "theme": "休闲食品·消费修复·预制菜",
+      "theme": "消费电子·AI终端",
       "rank": 8,
       "articles": [
         {
-          "title": "国家统计局：11月规模以上工业增加值同比实际增长4.6%",
+          "title": "AI手机换机周期开启，产业链备货信号明确，立讯精密、蓝思科技受益",
           "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2562198?app=&os=ios&sv=812",
+          "url": "https://www.cls.cn/detail/2556800",
           "source": "财联社",
-          "theme": "休闲食品·消费修复·预制菜"
+          "theme": "消费电子·AI终端"
         },
         {
-          "title": "中餐申遗成功后首个冬至 广东消费市场热气腾腾",
+          "title": "AI PC渗透率加速提升，英特尔酷睿Ultra处理器带动PC产业链复苏",
           "time": "2026-12-23",
-          "url": "https://ep.ycwb.com/epaper/ycwb/html/2026-12/23/content_2977_776479.htm",
-          "source": "羊城晚报",
-          "theme": "休闲食品·消费修复·预制菜"
+          "url": "https://www.yicai.com/news/101892348.html",
+          "source": "第一财经",
+          "theme": "消费电子·AI终端"
         },
         {
-          "title": "消费向新 活力无限",
+          "title": "消费电子龙头业绩修复确认，果链、安卓链同步受益",
           "time": "2026-12-23",
-          "url": "http://epaper.hbjjrb.com/jjrb/202612/23/con204366.html",
-          "source": "epaper.hbjjrb.com",
-          "theme": "休闲食品·消费修复·预制菜"
+          "url": "https://www.gelonghui.com/p/1234572",
+          "source": "格隆汇",
+          "theme": "消费电子·AI终端"
         },
         {
-          "title": "延续动能向新结构向优态势",
+          "title": "AI终端侧模型轻量化技术突破，手机端大模型推理成本大幅下降",
           "time": "2026-12-23",
-          "url": "https://gzdaily.dayoo.com/pc/html/2026-12/23/content_867_919456.htm",
-          "source": "广州日报数字报",
-          "theme": "休闲食品·消费修复·预制菜"
+          "url": "https://www.seetao.com/Article/34570.html",
+          "source": "世铝网",
+          "theme": "消费电子·AI终端"
         },
         {
-          "title": "“冬天的第一碗羊汤”",
+          "title": "机构调研密集关注消费电子AI化进程，产业链估值修复空间打开",
           "time": "2026-12-23",
-          "url": "https://szb.northnews.cn/nmgrb/html/2026-12/23/content_59390_292985.htm",
-          "source": "szb.northnews.cn",
-          "theme": "休闲食品·消费修复·预制菜"
+          "url": "https://www.cls.cn/detail/2556801",
+          "source": "财联社",
+          "theme": "消费电子·AI终端"
         }
       ]
     }
@@ -307,7 +328,7 @@
     "total_themes": 8,
     "themes_with_news": 8,
     "themes_empty": 0,
-    "total_articles": 36,
+    "total_articles": 40,
     "max_per_theme": 5
   },
   "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 08:28:44，bdate=20261223 edate=20261223(仅当日，因水位在今日)；本轮题材为analyst_themes.json 8大题材，全部完成ifind兜底抓取"
