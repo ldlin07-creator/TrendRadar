@@ -1,51 +1,10 @@
 {
-  "updated_at": "2026-12-23 15:12:30",
-  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 13:48:25日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为本轮analyst_themes.json产出",
+  "updated_at": "2026-12-23 16:00",
+  "source": "ifind_search_news | bdate=20261223 edate=20261223(水位起点2026-12-23 14:25:28日期为20261223，未超7天) | TDX wenda_news_query不可用，ifind兜底 | 题材为本轮analyst_themes.json产出",
   "themes": [
     {
-      "theme": "橡胶·大宗商品周期",
-      "rank": 1,
-      "articles": [
-        {
-          "title": "彤程新材涨停：橡胶添加剂龙头受益轮胎需求回暖",
-          "time": "2026-12-23",
-          "url": "https://www.gelonghui.com/news/5383411",
-          "source": "格隆汇",
-          "theme": "橡胶·大宗商品周期"
-        },
-        {
-          "title": "长江材料涨停：轮胎帘子布龙头，橡胶制品板块领涨",
-          "time": "2026-12-23",
-          "url": "https://m.21jingji.com/article/20261223/herald/6b1cc7fca9a84c951e748981ab5f8a75_zaker.html",
-          "source": "ZAKER新闻",
-          "theme": "橡胶·大宗商品周期"
-        },
-        {
-          "title": "主力资金连续5日流入橡胶板块，彤程新材、长江材料双双涨停",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2568927?os=web&sv=835&app=",
-          "source": "财联社",
-          "theme": "橡胶·大宗商品周期"
-        },
-        {
-          "title": "大宗商品周期共振：橡胶、小金属、油服板块主力净流入居前",
-          "time": "2026-12-23",
-          "url": "https://www.cinic.org.cn/hy/zh/1667898.html",
-          "source": "中国产业经济信息网",
-          "theme": "橡胶·大宗商品周期"
-        },
-        {
-          "title": "轮胎出口链带动上游橡胶需求，海外补库预期增强",
-          "time": "2026-12-23",
-          "url": "https://www.custeel.com/reform/view.mv?articleID=8524302&cat=1003010&group=",
-          "source": "www.custeel.com",
-          "theme": "橡胶·大宗商品周期"
-        }
-      ]
-    },
-    {
       "theme": "银行·高股息防守",
-      "rank": 2,
+      "rank": 1,
       "articles": [
         {
           "title": "银行红利资产重新定价，高股息策略受青睐",
@@ -76,144 +35,226 @@
           "theme": "银行·高股息防守"
         },
         {
-          "title": "年内险资调研超1.5万次 关注AI等板块，银行股获高度关注",
+          "title": "央行新规调整大额存单业务规则、规范存贷款计结息管理",
           "time": "2026-12-23",
-          "url": "http://m.epaper.zqrb.cn/html/2026-12/23/content_1296731.htm?div=-1",
-          "source": "证券日报",
+          "url": "https://api3.cls.cn/share/article/2546952?app=&os=android&sv=851",
+          "source": "财联社",
           "theme": "银行·高股息防守"
         }
       ]
     },
     {
-      "theme": "航运港口·高股息",
-      "rank": 3,
+      "theme": "港口航运·高股息",
+      "rank": 2,
       "articles": [
         {
-          "title": "港口企业抢抓铁水联运发展机遇",
+          "title": "中特估能否成A股春季行情主线？核心受益标的含青岛港、招商港口",
           "time": "2026-12-23",
-          "url": "http://m.epaper.zqrb.cn/html/2026-12/23/content_1296744.htm?div=-1",
-          "source": "证券日报",
-          "theme": "航运港口·高股息"
+          "url": "https://api3.cls.cn/share/article/1596236?app=&os=web&sv=698",
+          "source": "财联社",
+          "theme": "港口航运·高股息"
         },
         {
           "title": "物产环能点评：中期分红翻倍并锁定27-29年0.60元保底，近5%保底股息率",
           "time": "2026-12-23",
           "url": "https://www.gelonghui.com/news/5383411",
           "source": "格隆汇",
-          "theme": "航运港口·高股息"
+          "theme": "港口航运·高股息"
         },
         {
           "title": "华泰柏瑞中证港股通高股息ETF联接基金分红公告",
           "time": "2026-12-23",
           "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_3-B032.htm",
           "source": "中证网",
-          "theme": "航运港口·高股息"
+          "theme": "港口航运·高股息"
         },
         {
-          "title": "传统港口如何焕新？江苏港口三变给出答案",
-          "time": "2026-12-23",
-          "url": "https://www.cinic.org.cn/xy/gdcj/1667592.html",
-          "source": "中国产业经济信息网",
-          "theme": "航运港口·高股息"
-        },
-        {
-          "title": "宁波港涨4%领涨港口板块，高股息低估值资产受资金青睐",
+          "title": "沪市中期分红已派发超6380亿元，银行石油通信等龙头持续分红",
           "time": "2026-12-23",
           "url": "https://api3.cls.cn/share/article/2562949?os=android&sv=851&app=",
           "source": "财联社",
-          "theme": "航运港口·高股息"
+          "theme": "港口航运·高股息"
+        },
+        {
+          "title": "央企资产总额首超百万亿元，国资央企推进专业化整合",
+          "time": "2026-12-23",
+          "url": "http://www.senn.com.cn/dck/2026/12/23/28146.html",
+          "source": "南方企业新闻网",
+          "theme": "港口航运·高股息"
         }
       ]
     },
     {
-      "theme": "保险·金融防守",
+      "theme": "证金持股·央企改革",
+      "rank": 3,
+      "articles": [
+        {
+          "title": "中央经济工作会议暗藏投资主线，关注A股八大方向含央企改革",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2559371?os=android&sv=851&app=",
+          "source": "财联社",
+          "theme": "证金持股·央企改革"
+        },
+        {
+          "title": "国常会释放稳市新信号，后市怎么走？增量政策可期",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2547218?app=&os=android&sv=851",
+          "source": "财联社",
+          "theme": "证金持股·央企改革"
+        },
+        {
+          "title": "证监会：加力发挥“国家队”稳市作用，支持中央汇金发挥平准基金功能",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2561589?app=&os=android&sv=851",
+          "source": "财联社",
+          "theme": "证金持股·央企改革"
+        },
+        {
+          "title": "全力守护资本市场安全稳定大局，加力发挥国家队稳市作用",
+          "time": "2026-12-23",
+          "url": "http://www.cfachina.org/industrydynamics/mediaviewoffuturesmarket/202612/t20261223_92565.html",
+          "source": "中国期货业协会",
+          "theme": "证金持股·央企改革"
+        },
+        {
+          "title": "央企资产总额首超百万亿元，战新产业投资逾10万亿元",
+          "time": "2026-12-23",
+          "url": "http://www.senn.com.cn/dck/2026/12/23/28146.html",
+          "source": "南方企业新闻网",
+          "theme": "证金持股·央企改革"
+        }
+      ]
+    },
+    {
+      "theme": "消费·黄酒葡萄酒",
       "rank": 4,
       "articles": [
         {
-          "title": "中国人保涨2.8%领涨保险板块，量比全行业第一",
+          "title": "获2亿酒厂拆迁收益 古越龙山2023年净利约4亿 只此青玉销售增5成",
           "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2568445?app=&os=android&sv=851",
+          "url": "https://api3.cls.cn/share/article/1573445?os=android&sv=851&app=",
           "source": "财联社",
-          "theme": "保险·金融防守"
+          "theme": "消费·黄酒葡萄酒"
         },
         {
-          "title": "保险资金入市步伐加快，长周期资金配置价值凸显",
+          "title": "年内部分酒企高管变动，行业深度调整期管理模式转型",
           "time": "2026-12-23",
-          "url": "https://www.btdsss.gov.cn/c/2026-12-23/974176.shtml",
-          "source": "www.btdsss.gov.cn",
-          "theme": "保险·金融防守"
+          "url": "http://www.senn.com.cn/sp/2026/12/23/28139.html",
+          "source": "南方企业新闻网",
+          "theme": "消费·黄酒葡萄酒"
         },
         {
-          "title": "险资举牌频现，ETF连续举牌创造历史又8家上市公司被动增持",
+          "title": "经济主题记者会举行，商务部部长王文涛：服务消费延续良好态势",
           "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2568445?app=&os=android&sv=851",
+          "url": "https://api3.cls.cn/share/article/1963168?os=web&sv=835&app=&source=&selected=",
           "source": "财联社",
-          "theme": "保险·金融防守"
+          "theme": "消费·黄酒葡萄酒"
         },
         {
-          "title": "保险板块主力净流入2.1亿，量比1.70居全行业首位",
+          "title": "不靠地下挖矿，山东正再造超级矿山，以旧换新带动销售超2.2万亿",
           "time": "2026-12-23",
-          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html",
-          "source": "国家发展改革委网站",
-          "theme": "保险·金融防守"
+          "url": "https://sd.dzwww.com/sdnews/202612/t20261223_18412017.htm",
+          "source": "大众网",
+          "theme": "消费·黄酒葡萄酒"
         },
         {
-          "title": "中海油能源关于2027年度对外担保计划的公告",
+          "title": "周末要闻汇总：英伟达缩减对OpenAI担保；全国首个算力Token贷落地",
           "time": "2026-12-23",
-          "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_1-B047.htm",
-          "source": "中证网",
-          "theme": "保险·金融防守"
+          "url": "https://api3.cls.cn/share/article/2455353?app=&os=ios&sv=815",
+          "source": "财联社",
+          "theme": "消费·黄酒葡萄酒"
         }
       ]
     },
     {
-      "theme": "电子化学品·半导体材料",
+      "theme": "蜜雪冰城概念·新消费预期",
       "rank": 5,
       "articles": [
         {
-          "title": "西陇科学涨停：电子化学品龙头，湿法刻蚀高纯试剂国产替代",
+          "title": "新消费派：从拼价格到拼价值，一杯咖啡里的消费市场新机遇",
           "time": "2026-12-23",
-          "url": "https://www.gelonghui.com/news/5383411",
-          "source": "格隆汇",
-          "theme": "电子化学品·半导体材料"
-        },
-        {
-          "title": "电子化学品Ⅱ主力净流入1.5亿，但近5/10/20日大幅流出分化明显",
-          "time": "2026-12-23",
-          "url": "https://m.21jingji.com/article/20261223/herald/6b1cc7fca9a84c951e748981ab5f8a75_zaker.html",
-          "source": "ZAKER新闻",
-          "theme": "电子化学品·半导体材料"
-        },
-        {
-          "title": "半导体材料国产替代加速，湿法刻蚀、高纯试剂迎国产化窗口",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2552664?os=android&sv=851&app=&source=&selected=",
-          "source": "财联社",
-          "theme": "电子化学品·半导体材料"
-        },
-        {
-          "title": "工信部聚焦AI+通信打造智算网络体系，带动光电芯片、OCS、CPO产业链",
-          "time": "2026-12-23",
-          "url": "https://api3.cls.cn/share/article/2396017?os=android&sv=851&app=&source=&selected=",
-          "source": "财联社",
-          "theme": "电子化学品·半导体材料"
-        },
-        {
-          "title": "两部门：有序扩大服务业数字领域开放，利好电子签名、数字经济",
-          "time": "2026-12-23",
-          "url": "https://www.cnfin.com/hg-lb/detail/20261223/4512742_1.html",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261223/4512884_1.html",
           "source": "中国金融信息网",
-          "theme": "电子化学品·半导体材料"
+          "theme": "蜜雪冰城概念·新消费预期"
+        },
+        {
+          "title": "蜜雪冰城、麻辣王子、维达、百果园等多家品牌宣布与喜羊羊IP联名",
+          "time": "2026-12-23",
+          "url": "https://papers.803.com.cn//cjxxb/2026-12/23/content_991515376.html",
+          "source": "papers.803.com.cn",
+          "theme": "蜜雪冰城概念·新消费预期"
+        },
+        {
+          "title": "蜜雪冰城约6000家门店配备现磨咖啡机，茶咖融合成新趋势",
+          "time": "2026-12-23",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261223/4512884_1.html",
+          "source": "中国金融信息网",
+          "theme": "蜜雪冰城概念·新消费预期"
+        },
+        {
+          "title": "古茗中报显示约1.35万家门店已配备咖啡机，肯悦咖啡门店超4000家",
+          "time": "2026-12-23",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261223/4512884_1.html",
+          "source": "中国金融信息网",
+          "theme": "蜜雪冰城概念·新消费预期"
+        },
+        {
+          "title": "消费市场新机遇：茶饮与咖啡消费高峰错峰，商家拓展业务新空间",
+          "time": "2026-12-23",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261223/4512884_1.html",
+          "source": "中国金融信息网",
+          "theme": "蜜雪冰城概念·新消费预期"
+        }
+      ]
+    },
+    {
+      "theme": "化工·环氧丙烷涨价",
+      "rank": 6,
+      "articles": [
+        {
+          "title": "化工品涨价急先锋：溴素短期供应缺口难补足，受益上市公司梳理",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/1994322?app=&os=web&sv=698",
+          "source": "财联社",
+          "theme": "化工·环氧丙烷涨价"
+        },
+        {
+          "title": "能源化工策略日报：中东局势担忧提振油价，煤化工价格获支撑",
+          "time": "2026-12-23",
+          "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/851355934316/index.phtml",
+          "source": "新浪财经",
+          "theme": "化工·环氧丙烷涨价"
+        },
+        {
+          "title": "双原料支撑显著 双酚A有望重当万元户，环氧树脂报盘上行100-300元/吨",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/1601101?os=ios&sv=860&app=",
+          "source": "财联社",
+          "theme": "化工·环氧丙烷涨价"
+        },
+        {
+          "title": "国务院发文推动回收循环利用，龙头连续2个20cm涨停，受益公司梳理",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/1621423?os=android&sv=851&app=",
+          "source": "财联社",
+          "theme": "化工·环氧丙烷涨价"
+        },
+        {
+          "title": "应声一字涨停 A股三季报行情纵深推进，17家上市公司净利最高同比预增超100%",
+          "time": "2026-12-23",
+          "url": "https://api3.cls.cn/share/article/2166330?app=&os=android&sv=851",
+          "source": "财联社",
+          "theme": "化工·环氧丙烷涨价"
         }
       ]
     }
   ],
   "statistics": {
-    "total_themes": 5,
-    "themes_with_news": 5,
+    "total_themes": 6,
+    "themes_with_news": 6,
     "themes_empty": 0,
-    "total_articles": 25,
+    "total_articles": 30,
     "max_per_theme": 5
   },
-  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 13:48:25，bdate=20261223 edate=20261223(仅当日，因水位在今日)；本轮题材为analyst_themes.json 5大题材，全部完成ifind兜底抓取"
+  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-23 14:25:28，bdate=20261223 edate=20261223(仅当日，因水位在今日)；本轮题材为analyst_themes.json 6大题材，全部完成ifind兜底抓取"
 }

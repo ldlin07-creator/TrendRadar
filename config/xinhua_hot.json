@@ -1,62 +1,83 @@
 {
-  "updated_at": "2026-12-23 15:11:30",
-  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点 2026-12-23 13:48:25 本轮新增 1 条",
+  "updated_at": "2026-12-23 16:00",
+  "source": "新华财经资讯MCP(get_xhcj_hotNews) | 桥接写入 | 水位起点 2026-12-23 14:25:28 本轮新增 3 条",
   "items": [
+    {
+      "title": "收评：创业板指跌超2% 银行等板块涨幅居前",
+      "pub": "2026-12-23 15:29:06",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560553758649081856/1",
+      "source": "新华财经",
+      "rank": 1
+    },
+    {
+      "title": "首席债市岁望｜曾羽：2027年债市小幅偏强 波段比追高更重要",
+      "pub": "2026-12-23 14:53:32",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560500494532009984/1",
+      "source": "新华财经",
+      "rank": 2
+    },
+    {
+      "title": "【中经社信号】“单机智能”跃迁“场景智能” 智能化工程机械迈向大规模商业化落地",
+      "pub": "2026-12-23 15:07:55",
+      "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558764602268688384/1",
+      "source": "新华财经",
+      "rank": 3
+    },
     {
       "title": "世界气象组织：本轮厄尔尼诺强度接近峰值",
       "pub": "2026-12-23 14:05:16",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560526099654991872/1",
       "source": "新华财经",
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "午评：创业板指缩量下跌1.06% 光刻机概念股走强",
       "pub": "2026-12-23 11:53:02",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560500859583700992/1",
       "source": "新华财经",
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "“追觅概念股”，一字涨停",
       "pub": "2026-12-23 11:37:42",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560498970058137600/1",
       "source": "新华财经",
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "我国最长海底公路隧道服务隧道实现贯通",
       "pub": "2026-12-23 10:23:17",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560478208139649024/1",
       "source": "新华财经",
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "【前11个月消费品以旧换新带动销售超2.2万亿元】商务部发布的数据显示，1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比增长2.5%。1-11月，消费品以旧换新带动相关商品销售超2.2万亿元，惠及超2.8亿人次。",
       "pub": "2026-12-23 09:32:54",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560468328070701056/1",
       "source": "新华财经",
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "年内险资调研超1.5万次 关注AI等板块",
       "pub": "2026-12-23 08:37:59",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560452889047392256/1",
       "source": "新华财经",
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "【五大信披媒体精华摘要】12月23日",
       "pub": "2026-12-23 08:32:00",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560434051299860480/1",
       "source": "新华财经",
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "智融惠畅聚合力 重庆擘画西部金融新图景 2026江北嘴新金融大会在两江新区召开",
       "pub": "2026-12-22 18:46:26",
       "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560244476770328576/1",
       "source": "新华财经",
-      "rank": 8
+      "rank": 11
     }
   ]
 }
