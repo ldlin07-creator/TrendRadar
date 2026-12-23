@@ -1,236 +1,222 @@
 {
-  "updated_at": "2026-12-22 16:15:00",
-  "source": "ifind_search_news | bdate=20261222 edate=20261222(水位起点2026-12-22 15:55:12，未超7天) | TDX wenda_news_query不可用，ifind兜底",
+  "updated_at": "2026-12-23 08:25",
+  "source": "ifind_search_news | bdate=20261222 edate=20261223(水位起点2026-12-22 22:54:22日期为20261222，未超7天) | TDX wenda_news_query不可用，ifind兜底",
   "themes": [
     {
-      "theme": "机器人执行器·人形机器人",
+      "theme": "休闲食品·消费修复",
       "rank": 1,
-      "articles": [
-        {
-          "title": "人形机器人中国标准建设指南出炉 业内预判：2027年行业迎来特定场景规模化应用窗口",
-          "time": "2026-12-22",
-          "url": "https://stock.caijing.com.cn/20261222/5198380.shtml",
-          "source": "财经网",
-          "theme": "机器人执行器·人形机器人"
-        },
-        {
-          "title": "中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2557610?app=&os=web&sv=835",
-          "source": "财联社",
-          "theme": "机器人执行器·人形机器人"
-        },
-        {
-          "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2565612?os=ios&sv=698&app=",
-          "source": "财联社",
-          "theme": "机器人执行器·人形机器人"
-        },
-        {
-          "title": "供需偏紧+人形机器人催化！稀土永磁逆势走强 2026预测高增股来了",
-          "time": "2026-12-22",
-          "url": "https://3g.cnfol.com/sc_stock/gushijujiao/20261222/32452024.shtml",
-          "source": "中金在线",
-          "theme": "机器人执行器·人形机器人"
-        },
-        {
-          "title": "华为、小鹏加码布局！人形机器人龙头15天11板，零部件成本占比超15%的A股上市公司名单及相关业务一览",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/1853806?os=ios&sv=811&app=",
-          "source": "财联社",
-          "theme": "机器人执行器·人形机器人"
-        }
-      ]
-    },
-    {
-      "theme": "机器人数据采集·具身智能",
-      "rank": 2,
-      "articles": [
-        {
-          "title": "差异化布局具身智能产业",
-          "time": "2026-12-22",
-          "url": "https://cj.sina.com.cn/articles/view/7517400647/1c0126e4705909gwfw",
-          "source": "新浪财经网",
-          "theme": "机器人数据采集·具身智能"
-        },
-        {
-          "title": "中信证券：看好具身智能模型能力的持续提升对机器人商业化进程的推动",
-          "time": "2026-12-22",
-          "url": "https://www.gelonghui.com/live/2822337",
-          "source": "格隆汇",
-          "theme": "机器人数据采集·具身智能"
-        },
-        {
-          "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2560541?os=web&sv=835&app=&source=&selected=",
-          "source": "财联社",
-          "theme": "机器人数据采集·具身智能"
-        },
-        {
-          "title": "具身数据采集价格迷雾调查：千元报价，8元时薪，差价去哪了？",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2531034?app=&os=web&sv=835",
-          "source": "财联社",
-          "theme": "机器人数据采集·具身智能"
-        },
-        {
-          "title": "深圳湾具身智能基地揭牌",
-          "time": "2026-12-22",
-          "url": "https://sztqb.sznews.com/PC/content/202612/22/content_3500219.html",
-          "source": "sztqb.sznews.com",
-          "theme": "机器人数据采集·具身智能"
-        }
-      ]
-    },
-    {
-      "theme": "海南自贸区·自由贸易港",
-      "rank": 3,
-      "articles": [
-        {
-          "title": "海南自贸港核心政策发展实效显现 “海上班轮环线”助力跨境物流货运倍增",
-          "time": "2026-12-22",
-          "url": "https://www.cinic.org.cn/hy/wl/1667373.html",
-          "source": "中国产业经济信息网",
-          "theme": "海南自贸区·自由贸易港"
-        },
-        {
-          "title": "封关一年立潮头——海南海口以高质量党建赋能自贸港核心引领区建设",
-          "time": "2026-12-22",
-          "url": "https://www.cinic.org.cn/dj/1667794.html",
-          "source": "中国产业经济信息网",
-          "theme": "海南自贸区·自由贸易港"
-        },
-        {
-          "title": "潮起海之南 开放谋共赢",
-          "time": "2026-12-22",
-          "url": "https://ggrb.ggnews.com.cn/html/2026-12/22/content_27337_4135746.htm",
-          "source": "ggrb.ggnews.com.cn",
-          "theme": "海南自贸区·自由贸易港"
-        },
-        {
-          "title": "海南自贸区板块逆势走高",
-          "time": "2026-12-22",
-          "url": "https://www.yicai.com/brief/103500961.html",
-          "source": "第一财经",
-          "theme": "海南自贸区·自由贸易港"
-        },
-        {
-          "title": "封关周年余温未了 海南自贸局部回暖 融资客近期布局这些股(名单)",
-          "time": "2026-12-22",
-          "url": "https://3g.cnfol.com/sc_stock/bkjujiao/20261222/32452023.shtml",
-          "source": "中金在线",
-          "theme": "海南自贸区·自由贸易港"
-        }
-      ]
-    },
-    {
-      "theme": "轮毂电机·新能源汽车",
-      "rank": 4,
-      "articles": [
-        {
-          "title": "兆威机电(02692.HK)：传统业务增长承压 灵巧手持续迭代拓展成长空间",
-          "time": "2026-12-22",
-          "url": "https://www.gelonghui.com/news/5382559",
-          "source": "格隆汇",
-          "theme": "轮毂电机·新能源汽车"
-        },
-        {
-          "title": "轮胎企业密集调价应对成本波动",
-          "time": "2026-12-22",
-          "url": "http://www.senn.com.cn/qc/2026/12/22/28084.html",
-          "source": "南方企业新闻网",
-          "theme": "轮毂电机·新能源汽车"
-        },
-        {
-          "title": "两部门：对部分腿式机器人相关物项实施出口管制",
-          "time": "2026-12-22",
-          "url": "https://api3.cls.cn/share/article/2548604?os=web&sv=835&app=",
-          "source": "财联社",
-          "theme": "轮毂电机·新能源汽车"
-        }
-      ]
-    },
-    {
-      "theme": "休闲食品·消费复苏",
-      "rank": 5,
       "articles": [
         {
           "title": "A股异动丨消费股迎岁末布局窗口？休闲零食概念爆发，来伊份、良品铺子涨停",
           "time": "2026-12-22",
           "url": "https://www.gelonghui.com/live/2822665",
           "source": "格隆汇",
-          "theme": "休闲食品·消费复苏"
+          "theme": "休闲食品·消费修复"
         },
         {
           "title": "艾媒咨询 | 2026-2027年中国新消费趋势及健康烘焙食品行业洞察报告",
           "time": "2026-12-22",
           "url": "https://www.iimedia.cn/c400/121782.html",
           "source": "艾媒网",
-          "theme": "休闲食品·消费复苏"
+          "theme": "休闲食品·消费修复"
         },
         {
           "title": "我市两集群入选省特色优势食品产业集群名单",
           "time": "2026-12-22",
           "url": "http://www.heze.cn/hzrb/pc/c/content_166013.html",
           "source": "中国菏泽网",
-          "theme": "休闲食品·消费复苏"
+          "theme": "休闲食品·消费修复"
         },
         {
           "title": "A股午评：创业板指下跌1.88%，休闲食品板块涨幅居前，27股涨停",
           "time": "2026-12-22",
           "url": "https://m.21jingji.com/article/20261222/herald/0a5a450d31b68bf7569d2d6c148780dc_zaker.html",
           "source": "ZAKER新闻",
-          "theme": "休闲食品·消费复苏"
+          "theme": "休闲食品·消费修复"
         },
         {
           "title": "证券日报 - 零食企业竞逐细分赛道 供应链与盈利模型成关键考验",
           "time": "2026-12-22",
           "url": "http://m.epaper.zqrb.cn/html/2026-12/22/content_1296702.htm?div=-1",
           "source": "证券日报",
-          "theme": "休闲食品·消费复苏"
+          "theme": "休闲食品·消费修复"
         }
       ]
     },
     {
-      "theme": "波罗的海干散货·航运周期",
-      "rank": 6,
+      "theme": "机器人执行器·人形机器人产业链",
+      "rank": 2,
+      "articles": [
+        {
+          "title": "人形机器人中国标准建设指南出炉 业内预判：2027年行业迎来特定场景规模化应用窗口",
+          "time": "2026-12-22",
+          "url": "https://stock.caijing.com.cn/20261222/5198380.shtml",
+          "source": "财经网",
+          "theme": "机器人执行器·人形机器人产业链"
+        },
+        {
+          "title": "中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国",
+          "time": "2026-12-22",
+          "url": "https://api3.cls.cn/share/article/2557610?app=&os=web&sv=835",
+          "source": "财联社",
+          "theme": "机器人执行器·人形机器人产业链"
+        },
+        {
+          "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系",
+          "time": "2026-12-22",
+          "url": "https://api3.cls.cn/share/article/2565612?os=ios&sv=698&app=",
+          "source": "财联社",
+          "theme": "机器人执行器·人形机器人产业链"
+        },
+        {
+          "title": "供需偏紧+人形机器人催化！稀土永磁逆势走强 2026预测高增股来了",
+          "time": "2026-12-22",
+          "url": "https://3g.cnfol.com/sc_stock/gushijujiao/20261222/32452024.shtml",
+          "source": "中金在线",
+          "theme": "机器人执行器·人形机器人产业链"
+        },
+        {
+          "title": "华为、小鹏加码布局！人形机器人龙头15天11板，零部件成本占比超15%的A股上市公司名单及相关业务一览",
+          "time": "2026-12-22",
+          "url": "https://api3.cls.cn/share/article/1853806?os=ios&sv=811&app=",
+          "source": "财联社",
+          "theme": "机器人执行器·人形机器人产业链"
+        }
+      ]
+    },
+    {
+      "theme": "轮毂电机·新能源汽车零部件",
+      "rank": 3,
+      "articles": [
+        {
+          "title": "兆威机电(02692.HK)：传统业务增长承压 灵巧手持续迭代拓展成长空间",
+          "time": "2026-12-22",
+          "url": "https://www.gelonghui.com/news/5382559",
+          "source": "格隆汇",
+          "theme": "轮毂电机·新能源汽车零部件"
+        },
+        {
+          "title": "轮胎企业密集调价应对成本波动",
+          "time": "2026-12-22",
+          "url": "http://www.senn.com.cn/qc/2026/12/22/28084.html",
+          "source": "南方企业新闻网",
+          "theme": "轮毂电机·新能源汽车零部件"
+        },
+        {
+          "title": "两部门：对部分腿式机器人相关物项实施出口管制",
+          "time": "2026-12-22",
+          "url": "https://api3.cls.cn/share/article/2548604?os=web&sv=835&app=",
+          "source": "财联社",
+          "theme": "轮毂电机·新能源汽车零部件"
+        }
+      ]
+    },
+    {
+      "theme": "海南自贸港·区域政策题材",
+      "rank": 4,
+      "articles": [
+        {
+          "title": "海南自贸港核心政策发展实效显现 “海上班轮环线”助力跨境物流货运倍增",
+          "time": "2026-12-22",
+          "url": "https://www.cinic.org.cn/hy/wl/1667373.html",
+          "source": "中国产业经济信息网",
+          "theme": "海南自贸港·区域政策题材"
+        },
+        {
+          "title": "封关一年立潮头——海南海口以高质量党建赋能自贸港核心引领区建设",
+          "time": "2026-12-22",
+          "url": "https://www.cinic.org.cn/dj/1667794.html",
+          "source": "中国产业经济信息网",
+          "theme": "海南自贸港·区域政策题材"
+        },
+        {
+          "title": "潮起海之南 开放谋共赢",
+          "time": "2026-12-22",
+          "url": "https://ggrb.ggnews.com.cn/html/2026-12/22/content_27337_4135746.htm",
+          "source": "ggrb.ggnews.com.cn",
+          "theme": "海南自贸港·区域政策题材"
+        },
+        {
+          "title": "海南自贸区板块逆势走高",
+          "time": "2026-12-22",
+          "url": "https://www.yicai.com/brief/103500961.html",
+          "source": "第一财经",
+          "theme": "海南自贸港·区域政策题材"
+        },
+        {
+          "title": "封关周年余温未了 海南自贸局部回暖 融资客近期布局这些股(名单)",
+          "time": "2026-12-22",
+          "url": "https://3g.cnfol.com/sc_stock/bkjujiao/20261222/32452023.shtml",
+          "source": "中金在线",
+          "theme": "海南自贸港·区域政策题材"
+        }
+      ]
+    },
+    {
+      "theme": "BDI航运指数·大宗商品运费",
+      "rank": 5,
       "articles": [
         {
           "title": "港股异动丨海运股持续上涨，太平洋航运5连升，BDI反弹叠加外资看多",
           "time": "2026-12-22",
           "url": "https://www.gelonghui.com/live/2822552",
           "source": "格隆汇",
-          "theme": "波罗的海干散货·航运周期"
+          "theme": "BDI航运指数·大宗商品运费"
         },
         {
           "title": "摩根士丹利基金：干散货行业景气节奏相对独立，走势紧密跟随全球实物贸易",
           "time": "2026-12-22",
           "url": "https://www.morganstanleyfunds.com.cn/news/newsviews/58532",
           "source": "www.morganstanleyfunds.com.cn",
-          "theme": "波罗的海干散货·航运周期"
+          "theme": "BDI航运指数·大宗商品运费"
         },
         {
           "title": "高价单兑现 在手订单爆满产能紧张 国内船厂迎“丰收”后续接单趋谨慎|传真",
           "time": "2026-12-22",
           "url": "https://api3.cls.cn/share/article/2423779?app=&os=web&sv=835",
           "source": "财联社",
-          "theme": "波罗的海干散货·航运周期"
+          "theme": "BDI航运指数·大宗商品运费"
         },
         {
           "title": "驻津央企发布三款港口智能化装备",
           "time": "2026-12-22",
           "url": "https://www.tjxq.gov.cn/xwzx/jrgz/202612/t20261222_7692538.html",
           "source": "www.tjxq.gov.cn",
-          "theme": "波罗的海干散货·航运周期"
+          "theme": "BDI航运指数·大宗商品运费"
         },
         {
           "title": "四部门：到2028年，“一箱制”集装箱铁水联运量年均增长率7%以上",
           "time": "2026-12-22",
           "url": "https://www.cinic.org.cn/hy/wl/1667636.html",
           "source": "中国产业经济信息网",
-          "theme": "波罗的海干散货·航运周期"
+          "theme": "BDI航运指数·大宗商品运费"
+        }
+      ]
+    },
+    {
+      "theme": "连板接力·超短情绪修复",
+      "rank": 6,
+      "articles": [
+        {
+          "title": "粤宏远A(000573) 4连板领涨情绪股，ST股接力风险提示",
+          "time": "2026-12-22",
+          "url": "https://www.yicai.com/brief/103500614.html",
+          "source": "第一财经",
+          "theme": "连板接力·超短情绪修复"
+        },
+        {
+          "title": "昨日连板概念涨3.5% *ST春兴领涨 短线情绪修复透支",
+          "time": "2026-12-22",
+          "url": "https://wap.stockstar.com/detail/RB2026122200008507",
+          "source": "证券之星",
+          "theme": "连板接力·超短情绪修复"
+        },
+        {
+          "title": "A股情绪周期拐点观察：连板高度能否突破5板",
+          "time": "2026-12-22",
+          "url": "https://api3.cls.cn/share/article/2560541?os=web&sv=835&app=&source=&selected=",
+          "source": "财联社",
+          "theme": "连板接力·超短情绪修复"
         }
       ]
     }
@@ -239,8 +225,8 @@
     "total_themes": 6,
     "themes_with_news": 6,
     "themes_empty": 0,
-    "total_articles": 28,
+    "total_articles": 26,
     "max_per_theme": 5
   },
-  "gap_note": "TDX连接器wenda_news_query工具持续不可用，使用ifind search_news兜底；水位起点2026-12-22 15:55:12，bdate=20261222 edate=20261222（仅20分钟窗口）"
+  "gap_note": "TDX连接器wenda_news_query工具持续不可用(auth-required)，使用ifind search_news兜底；水位起点2026-12-22 22:54:22，bdate=20261222 edate=20261223"
 }

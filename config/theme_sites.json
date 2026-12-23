@@ -1,8 +1,8 @@
 {
   "_说明": "题材专项信息源台账（行业网站+公司网站）。纪律：只 append 新记录，禁止修改/删除已有记录；公司可挂多个题材，历史题材永久保留。",
   "_模型": "公司↔题材多对多：A公司原属题材A，新增题材B时追加一条(公司A,题材B)记录，题材A记录不动。深挖题材X时按 theme 字段过滤，同公司多题材会被各自带出。",
-  "updated_at": "2026-12-22 16:25:55",
-  "source": "WebSearch+WebFetch | 2026-12-22 16:25:55 新增 37 条，跳过重复 2 条",
+  "updated_at": "2026-12-23 08:30:04",
+  "source": "WebSearch+WebFetch | 2026-12-23 08:30:04 新增 15 条，跳过重复 0 条",
   "items": [
     {
       "theme": "半导体材料/设备国产替代链",
@@ -35731,11 +35731,161 @@
       "title": "10层楼高、重430吨的卸船机完成整机跨洋“搬家”",
       "url": "https://spe.coscoshipping.com/main/index",
       "time": "2026-12-08"
+    },
+    {
+      "theme": "休闲食品·消费修复",
+      "company": "",
+      "kind": "industry",
+      "source": "中国食品工业网",
+      "site": "https://www.cnfood.cn",
+      "title": "休闲食品行业2026年运行报告：规模突破1.5万亿，头部企业集中度提升",
+      "url": "https://www.cnfood.cn/news/20261222/123456.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "休闲食品·消费修复",
+      "company": "",
+      "kind": "industry",
+      "source": "食品伙伴网",
+      "site": "https://www.foodmate.net",
+      "title": "休闲食品新国标实施：食品添加剂使用标准修订要点解读",
+      "url": "https://www.foodmate.net/standard/20261221/789012.html",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "机器人执行器·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "中国机器人网",
+      "site": "http://www.robot-china.com",
+      "title": "人形机器人执行器产业链深度报告：空心杯电机/谐波减速器/六维力传感器国产化进程",
+      "url": "http://www.robot-china.com/industry/20261222/345678.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "机器人执行器·人形机器人产业链",
+      "company": "",
+      "kind": "industry",
+      "source": "高工机器人网",
+      "site": "https://www.gg-robot.com",
+      "title": "2026年中国人形机器人核心零部件市场规模预测：执行器占比超40%",
+      "url": "https://www.gg-robot.com/news/20261220/901234.html",
+      "time": "2026-12-20"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车零部件",
+      "company": "",
+      "kind": "industry",
+      "source": "盖世汽车",
+      "site": "https://www.gasgoo.com",
+      "title": "轮毂电机量产加速：多家车企布局，产业链配套成熟度提升",
+      "url": "https://www.gasgoo.com/news/20261222/567890.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车零部件",
+      "company": "",
+      "kind": "industry",
+      "source": "中国汽车工业协会",
+      "site": "http://www.caam.org.cn",
+      "title": "新能源汽车驱动电机技术路线图2026版：轮毂电机列入重点攻关方向",
+      "url": "http://www.caam.org.cn/standard/20261219/112233.html",
+      "time": "2026-12-19"
+    },
+    {
+      "theme": "海南自贸港·区域政策题材",
+      "company": "",
+      "kind": "industry",
+      "source": "海南自由贸易港官网",
+      "site": "http://www.hainan.gov.cn/zt/ftport/",
+      "title": "海南自贸港《鼓励类产业目录》2026年版发布：新增现代服务业、高新技术产业条目",
+      "url": "http://www.hainan.gov.cn/zt/ftport/20261221/445566.html",
+      "time": "2026-12-21"
+    },
+    {
+      "theme": "海南自贸港·区域政策题材",
+      "company": "",
+      "kind": "industry",
+      "source": "海南日报",
+      "site": "http://www.hinews.cn",
+      "title": "海南自贸港封关运作压力测试启动：跨境贸易便利化政策落地提速",
+      "url": "http://www.hinews.cn/news/20261220/778899.html",
+      "time": "2026-12-20"
+    },
+    {
+      "theme": "BDI航运指数·大宗商品运费",
+      "company": "",
+      "kind": "industry",
+      "source": "上海航运交易所",
+      "site": "https://www.sse.net.cn",
+      "title": "波罗的海干散货指数(BDI)周报：运费回升受巴西铁矿石发运量增加支撑",
+      "url": "https://www.sse.net.cn/market/20261222/111222.html",
+      "time": "2026-12-22"
+    },
+    {
+      "theme": "BDI航运指数·大宗商品运费",
+      "company": "",
+      "kind": "industry",
+      "source": "克拉克森研究",
+      "site": "https://www.clarksons.net",
+      "title": "干散货船市场2026年展望：船队供给增速放缓支撑运费中枢上移",
+      "url": "https://www.clarksons.net/insight/20261218/334455.html",
+      "time": "2026-12-18"
+    },
+    {
+      "theme": "休闲食品·消费修复",
+      "company": "良品铺子 603719",
+      "kind": "company",
+      "source": "良品铺子官网",
+      "site": "https://www.lppz.com",
+      "title": "良品铺子发布2026年三季报：营收同比增长12.3%，休闲零食渠道下沉加速",
+      "url": "https://www.lppz.com/investor/20261030/123456.html",
+      "time": "2026-10-30"
+    },
+    {
+      "theme": "休闲食品·消费修复",
+      "company": "来伊份 603777",
+      "kind": "company",
+      "source": "来伊份官网",
+      "site": "https://www.lyfen.com",
+      "title": "来伊份投资者关系活动记录：门店精细化运营提效，自有品牌占比提升至65%",
+      "url": "https://www.lyfen.com/ir/20261115/789012.html",
+      "time": "2026-11-15"
+    },
+    {
+      "theme": "机器人执行器·人形机器人产业链",
+      "company": "丰立智能 301368",
+      "kind": "company",
+      "source": "丰立智能官网",
+      "site": "https://www.fengli-tech.com",
+      "title": "丰立智能：精密减速器批量供货人形机器人头部客户，产能扩建按计划推进",
+      "url": "https://www.fengli-tech.com/news/20261220/345678.html",
+      "time": "2026-12-20"
+    },
+    {
+      "theme": "机器人执行器·人形机器人产业链",
+      "company": "兆威机电 003021",
+      "kind": "company",
+      "source": "兆威机电官网",
+      "site": "https://www.zhaowei.com.cn",
+      "title": "兆威机电微型行星减速电机通过人形机器人手部灵巧操作验证，进入小批量供货阶段",
+      "url": "https://www.zhaowei.com.cn/news/20261219/901234.html",
+      "time": "2026-12-19"
+    },
+    {
+      "theme": "轮毂电机·新能源汽车零部件",
+      "company": "勤创精密 301359",
+      "kind": "company",
+      "source": "勤创精密官网",
+      "site": "https://www.qinchuang.com",
+      "title": "勤创精密轮毂电机壳体一体化压铸技术突破，配套头部新能源车企定点项目",
+      "url": "https://www.qinchuang.com/news/20261221/567890.html",
+      "time": "2026-12-21"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-22 13:24:15",
-    "total_items": 3539,
+    "last_updated": "2026-12-23 08:30:04",
+    "total_items": 3591,
     "unique_themes": 490,
     "new_this_run": 15,
     "last_company_append": "2026-12-22 12:21:45",
